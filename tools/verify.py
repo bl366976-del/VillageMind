@@ -82,6 +82,35 @@ def extract(archive, folders):
     return sorted(files)
 
 
+def verify_package(path):
+    """Catch missing client resources that a headless GameTest cannot render."""
+    base = "assets/villagemind"
+    with zipfile.ZipFile(path) as jar:
+        if jar.testzip() is not None:
+            raise RuntimeError("JAR com entrada danificada")
+        meta = json.loads(jar.read("fabric.mod.json"))
+        if meta["id"] != "villagemind" or meta["version"] != version:
+            raise RuntimeError("Metadados divergentes do projeto")
+        translations = [json.loads(jar.read(f"{base}/lang/{lang}.json"))
+                        for lang in ("pt_br", "en_us")]
+        if translations[0].keys() != translations[1].keys():
+            raise RuntimeError("As traduções têm chaves diferentes")
+        for block in ("sawmill", "drafting_table"):
+            key = "block.villagemind." + block
+            if not all(lang.get(key) for lang in translations):
+                raise RuntimeError(f"Bloco sem tradução: {block}")
+            model = json.loads(jar.read(f"{base}/models/block/{block}.json"))
+            for face in ("top", "bottom", "side"):
+                texture = model["textures"][face].removeprefix("villagemind:")
+                png = jar.read(f"{base}/textures/{texture}.png")
+                if not png.startswith(b"\x89PNG\r\n\x1a\n") or png[16:24] != bytes.fromhex("0000001000000010"):
+                    raise RuntimeError(f"Textura inválida: {texture}")
+            for folder in (f"{base}/items", f"{base}/blockstates",
+                           "data/villagemind/recipe", "data/villagemind/loot_table/blocks"):
+                json.loads(jar.read(f"{folder}/{block}.json"))
+    print("JAR, estações, texturas e idiomas OK", flush=True)
+
+
 def launch(java, cp, folder, mods, selector, phase, benchmark=False):
     directory = cache / folder
     moddir = directory / "mods"
@@ -103,7 +132,7 @@ def launch(java, cp, folder, mods, selector, phase, benchmark=False):
     with (directory / (phase + ".log")).open("wb") as log:
         subprocess.run(params, stdout=log, stderr=subprocess.STDOUT, cwd=directory, check=True)
     tests = list(ET.parse(report).iter("testcase"))
-    if len(tests) != (45 if phase == "write" else 1) or any(len(t) for t in tests):
+    if len(tests) != (60 if phase == "write" else 1) or any(len(t) for t in tests):
         raise RuntimeError("Relatório ausente ou incompleto: " + str(report))
     print(folder, phase, len(tests), "OK", flush=True)
 
@@ -114,6 +143,7 @@ def main():
                         help="Rodadas funcionais com escrita e leitura em JVMs distintas.")
     parser.add_argument("--benchmark", action="store_true")
     parser.add_argument("--soak", action="store_true", help="Repetir logística por 72.000 ticks.")
+    parser.add_argument("--trace", action="store_true", help="Registrar o trajeto da obra em forest.csv.")
     parser.add_argument("--gradle", help="Gradle 9.8.0 local. O padrão usa o wrapper.")
     args = parser.parse_args()
     env = os.environ.copy()
@@ -130,6 +160,7 @@ def main():
     subprocess.run([gradle, "--offline", "--max-workers", "3", "clean", "build", "gameTestJar", "benchJar"],
                    cwd=root, env=env, check=True)
     mod = root / f"build/libs/villagemind-{version}.jar"
+    verify_package(mod)
     tests = [mod, api, testapi, root / f"build/verification/villagemind-gameTest-{version}.jar"]
     cp = os.pathsep.join(map(str, game))
     for number in range(args.repeat):
@@ -143,6 +174,8 @@ def main():
         launch(java, cp, "withmod", bench + [mod], "vmbench:*", "bench", True)
     if args.soak:
         launch(java, cp, "soak", tests, "vmtests:traffic_*", "soak", True)
+    if args.trace:
+        launch(java, cp, "trace", tests, "vmtests:real_tests_forest_to_house", "trace")
 
 
 if __name__ == "__main__":

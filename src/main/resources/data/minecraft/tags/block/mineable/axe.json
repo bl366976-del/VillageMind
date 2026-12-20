@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "villagemind:sawmill"
+    "villagemind:sawmill",
+    "villagemind:drafting_table"
   ]
 }

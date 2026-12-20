@@ -4,6 +4,7 @@ from pathlib import Path
 import subprocess
 import tempfile
 import unittest
+import zipfile
 from unittest.mock import patch
 
 import verify
@@ -55,6 +56,35 @@ class JdkPreflightTests(unittest.TestCase):
         with patch.object(verify.subprocess, "run", return_value=subprocess.CompletedProcess([], 0, "", "")):
             with self.assertRaisesRegex(RuntimeError, "não identificado"):
                 verify.require_jdk25({})
+
+
+class PackageTests(unittest.TestCase):
+    def check_resources(self, filename, replacement):
+        resources = verify.root / "src/main/resources"
+        with tempfile.TemporaryDirectory() as tmp:
+            archive = Path(tmp) / "resources.zip"
+            with zipfile.ZipFile(archive, "w") as out:
+                for path in resources.rglob("*"):
+                    if path.is_file():
+                        name = path.relative_to(resources).as_posix()
+                        if name == filename:
+                            if replacement is not None:
+                                out.writestr(name, replacement)
+                        else:
+                            out.write(path, name)
+            verify.verify_package(archive)
+
+    def test_missing_desk_top(self):
+        with self.assertRaisesRegex(KeyError, "drafting_table_top"):
+            self.check_resources("assets/villagemind/textures/block/drafting_table_top.png", None)
+
+    def test_corrupt_sawmill_side(self):
+        with self.assertRaisesRegex(RuntimeError, "Textura inválida"):
+            self.check_resources("assets/villagemind/textures/block/sawmill_side.png", b"")
+
+    def test_missing_english_keys(self):
+        with self.assertRaisesRegex(RuntimeError, "traduções"):
+            self.check_resources("assets/villagemind/lang/en_us.json", b"{}")
 
 
 if __name__ == "__main__":

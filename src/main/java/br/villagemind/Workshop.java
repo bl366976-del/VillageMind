@@ -21,7 +21,8 @@ final class Workshop {
     BANCADA,
     OBRA,
     PEDREIRA,
-    SERRARIA
+    SERRARIA,
+    PROJETO
   }
 
   static final AttachmentType<String> KEY = Journal.key("workshop");
@@ -96,6 +97,7 @@ final class Workshop {
                   || b == Blocks.CHEST && state.getValue(ChestBlock.TYPE) == ChestType.SINGLE;
           case CORTE -> b == Blocks.OAK_LOG;
           case HORTA -> b == Blocks.CARROTS || b == Blocks.FARMLAND || b == Blocks.WHEAT;
+          case PROJETO -> b == Workstations.desk;
           case SERRARIA -> b == Sawmill.BLOCK;
           case BANCADA -> b == Blocks.CRAFTING_TABLE;
           case PEDREIRA -> b == Blocks.STONE;

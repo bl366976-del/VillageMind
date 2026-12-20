@@ -95,6 +95,14 @@ final class Panel {
                     "Cancelar pedido",
                     new StaticAction(new ClickEvent.RunCommand("/aldeao responder cancele"))),
                 button(
+                    "estimate",
+                    "Orçamento",
+                    new StaticAction(new ClickEvent.RunCommand("/aldeao responder orcamento"))),
+                button(
+                    "career",
+                    "Carpintaria",
+                    new StaticAction(new ClickEvent.RunCommand("/aldeao responder carreira"))),
+                button(
                     "family",
                     "Família",
                     new StaticAction(new ClickEvent.RunCommand("/aldeao responder familia")))),

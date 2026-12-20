@@ -217,6 +217,27 @@ public class Tests {
     check(Order.parse("serre 68 tábuas de carvalho").action() == SAW_QUANTITY, "limite da bancada");
     check(Order.parse("não serre 12 tábuas de carvalho").action() == DENY, "negação na serraria");
     check(Order.parse("pegue 12 tábuas de carvalho").action() == FETCH, "retirada não é produção");
+    var plan = Order.parse("Você pode construir uma casa pequena com a serraria e corte?");
+    check(plan.action() == PROJECT && plan.field(), "projeto com corte expresso");
+    check(!Order.parse("repare a casa usando a serraria").field(), "reparo não presume corte");
+    check(
+        Order.parse("construa uma casa com a serraria sem corte").action() == DENY,
+        "não ignora restrição");
+    check(
+        Order.parse("seria bom se ele dissesse construa uma casa com a serraria e corte").action()
+            == CHAT,
+        "história não autoriza projeto");
+    check(Order.parse("quanto custa uma casa?").action() == ESTIMATE, "orçamento");
+    check(Order.parse("qual sua experiência?").action() == EXPERIENCE, "experiência");
+    check(
+        Order.parse("build a house with the sawmill and logging").action() == PROJECT,
+        "projeto em inglês");
+    var apprentice = new Journal();
+    check(Carpentry.rank(apprentice) == 0, "novato");
+    apprentice.skills.put("CARPENTRY", 64);
+    check(
+        Carpentry.rank(apprentice) == 7 && Carpentry.experience(apprentice).contains("Lendário"),
+        "último nível");
     System.out.println("Novos testes " + n + " | total com legado " + (n + 22));
   }
 }

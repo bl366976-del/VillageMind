@@ -10,5 +10,8 @@
   "villagemind.close": "Close",
   "villagemind.feeling": "How do you feel?",
   "villagemind.plans": "Plans",
-  "block.villagemind.sawmill": "Sawyer’s Bench"
+  "block.villagemind.sawmill": "Sawyer’s Bench",
+  "block.villagemind.drafting_table": "Drafting Table",
+  "villagemind.estimate": "Estimate",
+  "villagemind.career": "Carpentry"
 }

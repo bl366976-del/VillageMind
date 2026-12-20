@@ -10,5 +10,8 @@
   "villagemind.close": "Fechar",
   "villagemind.feeling": "Como se sente?",
   "villagemind.plans": "Planos",
-  "block.villagemind.sawmill": "Bancada de serraria"
+  "block.villagemind.sawmill": "Bancada de serraria",
+  "block.villagemind.drafting_table": "Mesa de projetos",
+  "villagemind.estimate": "Orçamento",
+  "villagemind.career": "Carpintaria"
 }

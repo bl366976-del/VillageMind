@@ -5,6 +5,22 @@ import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.item.*;
 
 final class Stock {
+  // Dry run on copies, including stack components, before touching either live inventory.
+  static boolean canPackOak(Container from, SimpleContainer bag, int planks, int logs) {
+    var preview = new SimpleContainer(bag.getContainerSize());
+    for (int i = 0; i < bag.getContainerSize(); i++) preview.setItem(i, bag.getItem(i).copy());
+    for (int i = 0; i < slots(from); i++) {
+      var stack = from.getItem(i);
+      if (planks > 0 && stack.is(Items.OAK_PLANKS))
+        planks -= insert(preview, stack, Math.min(planks, stack.getCount()));
+    }
+    for (int i = 0; i < slots(from) && logs > 0; i++) {
+      var stack = from.getItem(i);
+      if (stack.is(Items.OAK_LOG)) logs -= insert(preview, stack, Math.min(logs, stack.getCount()));
+    }
+    return planks == 0 && logs == 0;
+  }
+
   static int slots(Container c) {
     return c instanceof Inventory ? Math.min(36, c.getContainerSize()) : c.getContainerSize();
   }

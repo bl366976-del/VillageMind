@@ -10,6 +10,8 @@ record Options(
     boolean harvest,
     boolean build,
     boolean sawmill,
+    boolean projects,
+    boolean mentoring,
     int budget,
     int period,
     int range,
@@ -27,7 +29,7 @@ record Options(
                 + "work=true\n"
                 + "harvest=true\n"
                 + "build=true\n"
-                + "sawmill=true\n");
+                + "sawmill=true\nprojects=true\nmentoring=true\n");
       }
       try (var in = Files.newInputStream(path)) {
         p.load(in);
@@ -57,6 +59,8 @@ record Options(
         flag(p, "harvest"),
         flag(p, "build"),
         flag(p, "sawmill"),
+        flag(p, "projects"),
+        flag(p, "mentoring"),
         limits[0],
         limits[1],
         limits[2],

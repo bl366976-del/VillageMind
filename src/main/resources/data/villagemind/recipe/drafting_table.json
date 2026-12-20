@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PIP",
+    "TTT",
+    "T T"
+  ],
+  "key": {
+    "P": "minecraft:paper",
+    "I": "minecraft:ink_sac",
+    "T": "#minecraft:planks"
+  },
+  "result": {
+    "id": "villagemind:drafting_table"
+  }
+}

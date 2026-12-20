@@ -33,6 +33,7 @@ public final class VillageMind implements ModInitializer {
   final Map<UUID, Conversation> talks = new HashMap<>();
   final Map<UUID, Long> rate = new HashMap<>();
   long steps, peak, total;
+  final PlotBook plots = new PlotBook();
   final Community community = new Community();
   MemoryStore old;
 
@@ -98,7 +99,7 @@ public final class VillageMind implements ModInitializer {
   }
 
   public void onInitialize() {
-    Sawmill.register();
+    Workstations.register();
     Journal.register();
     Objects.requireNonNull(Workshop.KEY);
     Objects.requireNonNull(Job.KEY);
@@ -147,6 +148,7 @@ public final class VillageMind implements ModInitializer {
           var s = worlds.get(w.getServer());
           if (entity instanceof Villager v && s != null) {
             s.active.remove(v);
+            s.plots.release(v);
             s.community.unload(v);
           }
         });
@@ -223,16 +225,29 @@ public final class VillageMind implements ModInitializer {
       if (e == null) break;
       var v = e.getKey();
       var job = e.getValue();
-      if (!v.isAlive()) continue;
+      if (!v.isAlive()) {
+        plots.release(v);
+        continue;
+      }
       var p = server.getPlayerList().getPlayer(job.owner);
       try {
-        job.step(p, v, Workshop.get(v), now);
+        var shop = Workshop.get(v);
+        if (job.construction()
+            && !job.returning
+            && shop.pos(Workshop.Mark.OBRA) != null
+            && p != null
+            && shop.owns(p)
+            && !plots.reserve(v, shop.pos(Workshop.Mark.OBRA), now))
+          job.finish("Outra pessoa já está trabalhando neste lote.");
+        else job.step(p, v, shop, now);
+        if (job.returning) plots.release(v);
         if (job.done) end(v, job, p);
         else if (v.isAlive()) {
           job.persist(v);
           active.put(v, job);
         }
       } catch (RuntimeException ex) {
+        plots.release(v);
         job.route.release(v);
         Journal.target(v).removeAttached(Job.KEY);
         LOG.error("Pedido interrompido {}", v.getUUID(), ex);
@@ -249,12 +264,15 @@ public final class VillageMind implements ModInitializer {
 
   void end(Villager v, Job job, ServerPlayer p) {
     active.remove(v);
+    plots.release(v);
     job.route.release(v);
     Journal.target(v).removeAttached(Job.KEY);
     var j = Journal.read(v);
     j.rememberWork(job.owner, job.progress());
     if (job.success) {
       j.jobs = Math.min(1000000, j.jobs + 1);
+      if (job.boards > 0 || job.construction() && job.placed > 0)
+        j.skills.merge("CARPENTRY", 1, (a, b) -> Math.min(100, a + b));
       j.skills.merge(job.order.action().name(), 1, (x, y) -> Math.min(100, x + y));
       var b = j.bond(job.owner);
       b.respect = Math.min(100, b.respect + 1);
@@ -435,6 +453,8 @@ public final class VillageMind implements ModInitializer {
                                     Component.literal(
                                         "Pedidos "
                                             + s.active.size()
+                                            + " · lotes "
+                                            + s.plots.count()
                                             + " · ciclos "
                                             + s.steps
                                             + " · acumulado "

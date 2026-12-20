@@ -3,49 +3,17 @@ package br.villagemind;
 import static br.villagemind.Workshop.Mark.SERRARIA;
 
 import java.util.List;
-import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
-import net.minecraft.core.Registry;
-import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.core.registries.Registries;
-import net.minecraft.resources.Identifier;
-import net.minecraft.resources.ResourceKey;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.SimpleContainer;
 import net.minecraft.world.entity.npc.villager.Villager;
-import net.minecraft.world.item.BlockItem;
-import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 import net.minecraft.world.item.crafting.CraftingInput;
 import net.minecraft.world.item.crafting.RecipeType;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.sounds.BlockSoundSets;
-import net.minecraft.world.level.block.state.BlockBehaviour;
-import net.minecraft.world.level.material.MapColor;
 
 /** Operator-marked workstation. Inputs, output and progress travel with the worker. */
 final class Sawmill {
   static Block BLOCK;
-
-  static void register() {
-    var id = Identifier.fromNamespaceAndPath("villagemind", "sawmill");
-    var blockKey = ResourceKey.create(Registries.BLOCK, id);
-    var properties =
-        BlockBehaviour.Properties.of()
-            .setId(blockKey)
-            .strength(2.5f)
-            .sound(BlockSoundSets.WOOD)
-            .mapColor(MapColor.WOOD);
-    BLOCK = Registry.register(BuiltInRegistries.BLOCK, blockKey, new Block(properties));
-    var itemKey = ResourceKey.create(Registries.ITEM, id);
-    Registry.register(
-        BuiltInRegistries.ITEM,
-        itemKey,
-        new BlockItem(BLOCK, new Item.Properties().setId(itemKey).useBlockDescriptionPrefix()));
-    var tab =
-        ResourceKey.create(
-            Registries.CREATIVE_MODE_TAB, Identifier.withDefaultNamespace("functional_blocks"));
-    CreativeModeTabEvents.modifyOutputEvent(tab).register(output -> output.accept(BLOCK));
-  }
 
   static boolean validQuantity(int amount) {
     return amount >= 4 && amount <= 64 && amount % 4 == 0;
@@ -62,12 +30,7 @@ final class Sawmill {
       else if (sent == 0) job.finish("Não consegui entregar o restante. Confira os inventários.");
       return;
     }
-    var pos = shop.pos(SERRARIA);
-    var level = player.level();
-    if (!VillageMind.options.sawmill()
-        || pos == null
-        || !shop.permits(player, worker, SERRARIA, pos)
-        || !level.getBlockState(pos).is(BLOCK)) {
+    if (!available(player, worker, shop)) {
       job.finish("Preciso de uma serraria marcada e autorizada.");
       return;
     }
@@ -78,7 +41,22 @@ final class Sawmill {
       job.obtain(player, worker, shop, Items.OAK_LOG, needed - available, now);
       return;
     }
-    job.stage = "Serrando tábuas · " + job.boards + "/" + job.order.amount() + " prontas";
+    saw(job, player, worker, shop, now, job.order.amount());
+  }
+
+  static boolean available(ServerPlayer player, Villager worker, Workshop shop) {
+    var pos = shop.pos(SERRARIA);
+    return VillageMind.options.sawmill()
+        && pos != null
+        && shop.permits(player, worker, SERRARIA, pos)
+        && player.level().getBlockState(pos).is(BLOCK);
+  }
+
+  static void saw(
+      Job job, ServerPlayer player, Villager worker, Workshop shop, long now, int target) {
+    var pos = shop.pos(SERRARIA);
+    var bag = worker.getInventory();
+    job.stage = "Serrando tábuas · " + job.boards + "/" + target + " prontas";
     if (!job.approach(worker, pos, now, false)) {
       job.ready = 0;
       return;

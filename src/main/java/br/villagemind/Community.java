@@ -12,6 +12,7 @@ final class Community {
     SHARE("Levando pão para "),
     INFORM("Levando notícias para "),
     COMFORT("Indo consolar "),
+    TEACH("Vou ensinar carpintaria a "),
     VISIT("Indo visitar ");
     final String text;
 
@@ -126,7 +127,13 @@ final class Community {
       boolean hungry =
           surplus && peer.wantsMoreFood() && peer.getInventory().countItem(Items.BREAD) == 0;
       var choice = choose(j, t, peer.getUUID(), hungry, surplus, now);
-      if (choice == null || !v.hasLineOfSight(peer)) continue;
+      if (choice == null && Carpentry.practice(j) < 6) continue;
+      if (!v.hasLineOfSight(peer)) continue;
+      if ((choice == null || choice.goal == Goal.VISIT)
+          && Carpentry.practice(j) >= 6
+          && Carpentry.canTeach(v, j, peer, Journal.read(peer), now))
+        choice = new Choice(Goal.TEACH, 48 + t.empathy() / 5 + t.discipline() / 6);
+      if (choice == null) continue;
       double score = choice.score - v.distanceTo(peer) * (1 + t.caution() / 100.0);
       if (score > bestScore) {
         bestScore = score;
@@ -164,6 +171,9 @@ final class Community {
       var fact = event.get();
       receiver.accept(fact.via(actor.getUUID()), peer.getUUID(), now);
       donor.bond(peer.getUUID()).reported = fact.id();
+    } else if (visit.goal == Goal.TEACH) {
+      if (!Carpentry.canTeach(actor, donor, peer, receiver, now)) return false;
+      Carpentry.teach(actor, donor, peer, receiver, now);
     } else if (visit.goal == Goal.COMFORT) {
       // A loss is shared only after both have learned of the same death.
       var grief = receiver.grief(now);

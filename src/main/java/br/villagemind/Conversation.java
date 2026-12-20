@@ -72,6 +72,8 @@ final class Conversation {
               job == null
                   ? j.outcome(pid)
                   : job.owner.equals(pid) ? job.progress() : "Estou ajudando outra pessoa.";
+          case ESTIMATE -> Carpentry.estimate(p, v, Workshop.get(v));
+          case EXPERIENCE -> Carpentry.experience(j);
           case ASK -> "Você quer toras ou tábuas de carvalho?";
           case SAW_QUANTITY -> "Cada tora rende quatro tábuas. Peça um múltiplo de 4, de 4 a 64.";
           case DENY ->
@@ -113,11 +115,19 @@ final class Conversation {
                 && request.action() != FOLLOW
                 && (!options.work() || !Workshop.get(v).owns(p)))
               yield "Preciso que o administrador marque uma oficina para você.";
+            if (request.action() == PROJECT && !options.projects())
+              yield "Projetos integrados estão desativados.";
             if (s.active.size() >= options.budget() * 3) yield "A fila de trabalho está cheia.";
             s.community.cancel(v);
             var fresh = new Job(pid, request, now);
             fresh.persist(v);
             s.active.put(v, fresh);
+            if (request.action() == PROJECT)
+              yield request.field()
+                  ? "Vou conferir o lote, buscar o estoque e cortar só o que faltar na área"
+                      + " autorizada."
+                  : "Vou conferir o lote e usar as tábuas e toras disponíveis. Se faltar madeira,"
+                      + " aviso.";
             yield "Vou tentar. Você pode acompanhar o progresso ou cancelar.";
           }
         };

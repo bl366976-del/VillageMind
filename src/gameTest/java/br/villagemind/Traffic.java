@@ -49,6 +49,10 @@ public final class Traffic {
       shop.save(worker);
     }
     var order = Order.parse("pegue 64 toras de carvalho");
+    var reasons = new ArrayList<String>();
+    reasons.add("tick,worker,stage,reason,delivered");
+    var previous = new HashMap<Villager, Job>();
+    var stages = new HashMap<Villager, String>();
     var times = new long[duration];
     var spikes = new ArrayList<String>();
     spikes.add("sample,ms");
@@ -73,11 +77,31 @@ public final class Traffic {
           for (var v : couriers) {
             h.assertTrue(v.isAlive(), "courier lost");
             sum += v.getInventory().countItem(goods);
+            var last = previous.get(v);
+            if (last != null && !runtime.active.containsKey(v)) {
+              if (!last.success)
+                reasons.add(
+                    tick
+                        + ","
+                        + couriers.indexOf(v)
+                        + ","
+                        + stages.get(v).replace(',', ' ')
+                        + ","
+                        + last.stage.replace(',', ' ')
+                        + ","
+                        + last.delivered);
+              previous.remove(v);
+            }
             if (!runtime.active.containsKey(v) && tick < duration) {
               var work = new Job(player.getUUID(), order, world.getGameTime());
               work.persist(v);
               runtime.active.put(v, work);
               totals[0]++;
+            }
+            var active = runtime.active.get(v);
+            if (active != null) {
+              previous.put(v, active);
+              stages.put(v, active.stage);
             }
           }
           h.assertTrue(sum == 640, "violation at tick " + tick + " total=" + sum);
@@ -104,6 +128,9 @@ public final class Traffic {
                 ms[0] > 0 && totals[2] >= 10 && totals[1] == totals[2] * 64,
                 "throughput " + totals[2] + " deliveries " + totals[1] + " items");
             try {
+              h.assertTrue(
+                  reasons.size() - 1 == totals[3], "cada interrupção precisa de uma causa");
+              Files.write(Path.of("reasons.csv"), reasons);
               Files.write(Path.of("traffic.csv"), rows);
               Files.write(Path.of("spikes.csv"), spikes);
               Files.writeString(

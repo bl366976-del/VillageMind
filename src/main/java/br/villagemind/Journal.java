@@ -44,7 +44,8 @@ public final class Journal {
     APOLOGY,
     DISCOVERY,
     SHARED,
-    COMFORT
+    COMFORT,
+    LESSON
   }
 
   record Fact(
@@ -190,6 +191,9 @@ public final class Journal {
   }
 
   int version = 2, jobs;
+  int lessons, practiceAtLesson = -1;
+  long nextLesson;
+  String lastMentor = "";
   long nextInitiative, lastCompany = -24000, comfortedAt = -24000;
   String lastJob = "";
   Map<UUID, String> outcomes = new LinkedHashMap<>();
@@ -246,6 +250,13 @@ public final class Journal {
         || j.partners.size() > 48
         || j.siblings.size() > 48
         || j.skills == null
+        || j.skills.containsValue(null)
+        || j.lessons < 0
+        || j.lessons > 8
+        || j.practiceAtLesson < -1
+        || j.practiceAtLesson > 100
+        || j.lastMentor == null
+        || j.lastMentor.length() > 80
         || j.outcomes == null
         || j.outcomes.size() > 8
         || j.outcomes.containsValue(null)

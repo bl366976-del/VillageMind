@@ -9,6 +9,9 @@ record Order(Action action, Goods goods, int amount, boolean field) {
     FETCH,
     STORE,
     BUILD,
+    PROJECT,
+    ESTIMATE,
+    EXPERIENCE,
     REPAIR,
     FOLLOW,
     HOME,
@@ -116,6 +119,15 @@ record Order(Action action, Goods goods, int amount, boolean field) {
             + " meu pedido")) return of(Action.STATUS);
     if (s.matches("me siga|vem comigo|venha comigo( ate minha base)?|me acompanhe|follow me"))
       return of(Action.FOLLOW);
+    if (s.matches("orcamento|quanto custa (a|uma) casa|quantas tabuas faltam|house estimate"))
+      return of(Action.ESTIMATE);
+    if (s.matches("carreira|carpintaria|qual sua experiencia|carpentry"))
+      return of(Action.EXPERIENCE);
+    if (s.matches(
+        "(construa (uma )?(pequena casa|casa pequena|casa)|repare a casa) (usando a |com a |com"
+            + " )serraria( e corte)?|build a house with the sawmill( and logging)?"))
+      return new Order(
+          Action.PROJECT, Goods.PLANK, 0, s.endsWith(" e corte") || s.endsWith(" and logging"));
     if (s.matches("(construa|faca) uma (pequena casa|casa pequena|casa)|build a small house"))
       return of(Action.BUILD);
     if (s.matches("(repare|conserte) a casa|repair the house")) return of(Action.REPAIR);

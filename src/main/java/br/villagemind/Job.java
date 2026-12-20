@@ -29,7 +29,11 @@ final class Job {
   };
   int bypassed, firstRetriesLeft;
   int boards;
+  Carpentry project;
   boolean columns;
+  boolean loadingLogs;
+  boolean clearingAccess;
+  int pickupRetries;
   List<Integer> deferred = new ArrayList<>();
   transient int scouting;
   int delivered, cursor, placed;
@@ -44,7 +48,8 @@ final class Job {
     this.owner = owner;
     this.order = order;
     // Earlier saved orders keep the layer-by-layer meaning of their cursor.
-    columns = order.goods() == Order.Goods.LOG;
+    if (order.action() == PROJECT) project = new Carpentry();
+    columns = order.goods() == Order.Goods.LOG || project != null;
     expires = now + (order.action() == FOLLOW ? 2400 : 12000);
   }
 
@@ -59,6 +64,9 @@ final class Job {
         || job.delivered < 0
         || job.delivered > job.order.amount()
         || job.drops.size() > 64
+        || job.pickupRetries < 0
+        || job.pickupRetries > 3
+        || job.clearingAccess && (!job.columns || job.drops.isEmpty())
         || job.cursor < 0
         || job.cursor > 125
         || job.stage == null) throw new IllegalArgumentException("pedido inválido");
@@ -66,7 +74,10 @@ final class Job {
       job.deferred = new ArrayList<>();
       job.waitingSince = -1;
     }
-    if (job.columns && job.order.goods() != Order.Goods.LOG)
+    if ((job.order.action() == PROJECT) != (job.project != null))
+      throw new IllegalArgumentException("plano ausente ou fora de contexto");
+    if (job.project != null) job.project.validate(job);
+    if (job.columns && job.order.goods() != Order.Goods.LOG && job.project == null)
       throw new IllegalArgumentException("colunas inválidas");
     if (job.firstRetriesLeft < 0
         || job.firstRetriesLeft > job.deferred.size()
@@ -93,7 +104,12 @@ final class Job {
     }
   }
 
+  boolean construction() {
+    return order.action() == BUILD || order.action() == REPAIR || order.action() == PROJECT;
+  }
+
   String progress() {
+    if (project != null) return stage + project.progress(this);
     return stage
         + (bypassed > 0 ? " · desvios " + bypassed : "")
         + (order.amount() > 0
@@ -227,6 +243,7 @@ final class Job {
       case FETCH, STORE -> haul(p, v, shop, now);
       case CRAFT -> craft(p, v, shop, now);
       case SAW -> Sawmill.step(this, p, v, shop, now);
+      case PROJECT -> project.step(this, p, v, shop, now);
       case BUILD, REPAIR -> build(p, v, shop, now);
       case WHEAT -> plant(p, v, shop, now);
       default -> finish("Tarefa inválida.");
@@ -259,7 +276,7 @@ final class Job {
     }
   }
 
-  private void awaitSupply(ServerPlayer p, Villager v, Item item, long now) {
+  void awaitSupply(ServerPlayer p, Villager v, Item item, long now) {
     String label =
         switch (net.minecraft.core.registries.BuiltInRegistries.ITEM.getKey(item).toString()) {
           case "minecraft:stick" -> "gravetos";
@@ -325,7 +342,23 @@ final class Job {
       finish("Marque o destino antes de retirar itens.");
       return;
     }
-    if (bag.countItem(type) > 0) {
+    int carried = bag.countItem(type);
+    // Only combine logs from the current harvest. Deliver existing stock immediately.
+    if (loadingLogs
+        && type == Items.OAK_LOG
+        && carried > 0
+        && carried < Math.min(64, need)
+        && shop.pos(CORTE) != null
+        && !shop.loggingPaused
+        && VillageMind.options.harvest()
+        && (!retrying || !deferred.isEmpty() || !drops.isEmpty())
+        && (!drops.isEmpty() || Work.tool(v, CORTE))
+        && bag.canAddItem(new ItemStack(type))) {
+      gather(p, v, shop, now, CORTE, type, Math.min(64, need) - carried);
+      return;
+    }
+    if (carried > 0) {
+      loadingLogs = false;
       waitingSince = -1;
       seekingBlock = false;
       ready = 0;
@@ -380,26 +413,59 @@ final class Job {
       } else finish("Faltam recursos na área autorizada.");
       return;
     }
+    gather(p, v, shop, now, mark, type, need);
+  }
+
+  void gather(
+      ServerPlayer p,
+      Villager v,
+      Workshop shop,
+      long now,
+      Workshop.Mark mark,
+      Item type,
+      int need) {
+    var bag = v.getInventory();
     var w = p.level();
     if (mark == CORTE && shop.loggingPaused) {
       finish("Corte suspenso até identificar sua base.");
       return;
     }
     stage = "Coletando em " + mark;
-    while (!drops.isEmpty()) {
+    while (!drops.isEmpty() && !clearingAccess) {
       var entity = w.getEntity(drops.getFirst());
       if (!(entity instanceof ItemEntity drop) || drop.getItem().getItem() != type) {
         drops.removeFirst();
+        pickupRetries = 0;
         continue;
       }
       if (!Work.withinReach(v, drop)) {
         stage = "Indo recolher o material";
         route.approach(v, drop, now);
+        // The next requested log can be the ceiling above a fallen item.
+        // Keep its UUID, clear just one authorized log and retry the pickup.
+        if (columns
+            && pickupRetries < 3
+            && now - route.since >= 85
+            && need > pendingLogs(w)
+            && Work.tool(v, CORTE)
+            && (project == null || !project.atCutLimit())
+            && (!retrying || !deferred.isEmpty())) {
+          route.release(v);
+          route.failed = false;
+          clearingAccess = true;
+          pickupRetries++;
+        }
         return;
       }
       route.release(v);
+      pickupRetries = 0;
       if (Work.pickup(v, drop, type, need) == 0) finish("Sem espaço para coletar.");
+      else if (project == null && mark == CORTE) loadingLogs = true;
       if (!drop.isAlive()) drops.removeFirst();
+      return;
+    }
+    if (project != null && project.atCutLimit()) {
+      finish("Limite de corte alcançado. Confira os itens no chão.");
       return;
     }
     if (!bag.canAddItem(new ItemStack(type))) {
@@ -414,14 +480,25 @@ final class Job {
     int area = side * side;
     int max = mark == CORTE ? 125 : area;
     // Experience reduces scouting time, never tool damage or breaking time.
-    if (scouting == 0)
-      scouting = 8 + Math.min(8, Journal.read(v).skills.getOrDefault(order.action().name(), 0) / 4);
+    if (scouting == 0) {
+      var journal = Journal.read(v);
+      scouting =
+          8
+              + (project != null
+                  ? Carpentry.rank(journal)
+                  : Math.min(8, journal.skills.getOrDefault(order.action().name(), 0) / 4));
+    }
     for (int n = 0; n < scouting; n++) {
       if (cursor >= max && !retrying) {
         retrying = true;
         firstRetriesLeft = columns ? deferred.size() : 0;
       }
       if (retrying && deferred.isEmpty()) {
+        if (clearingAccess) {
+          clearingAccess = false;
+          return;
+        }
+        if (loadingLogs && bag.countItem(type) > 0) return;
         finish("Área examinada. Faltou material acessível.");
         return;
       }
@@ -438,6 +515,12 @@ final class Job {
         if (seekingBlock) route.release(v);
         seekingBlock = false;
         ready = 0;
+        continue;
+      }
+      // A skipped trunk can strand the next drop on top of a solid column.
+      // Revisit the base before felling the upper section, even after a reload.
+      if (columns && height > 0 && lowerLog(w, at, height)) {
+        bypass(v);
         continue;
       }
       seekingBlock = true;
@@ -465,11 +548,29 @@ final class Job {
       }
       if (now < ready) return;
       drops.addAll(Work.harvest(p, v, shop, at, mark));
+      clearingAccess = false;
+      if (project != null && !w.getBlockState(at).is(Blocks.OAK_LOG)) project.felled++;
       ready = 0;
       seekingBlock = false;
       advanceCursor(false);
       return;
     }
+  }
+
+  private int pendingLogs(ServerLevel level) {
+    int count = 0;
+    for (UUID id : drops) {
+      if (level.getEntity(id) instanceof ItemEntity item && item.getItem().is(Items.OAK_LOG))
+        count += item.getItem().getCount();
+    }
+    return count;
+  }
+
+  private static boolean lowerLog(ServerLevel level, BlockPos at, int height) {
+    for (int down = 1; down <= height; down++) {
+      if (level.getBlockState(at.below(down)).is(Blocks.OAK_LOG)) return true;
+    }
+    return false;
   }
 
   void craft(ServerPlayer p, Villager v, Workshop shop, long now) {
@@ -539,44 +640,26 @@ final class Job {
   }
 
   void build(ServerPlayer p, Villager v, Workshop shop, long now) {
-    var base = shop.pos(OBRA);
-    var w = p.level();
-    var bag = v.getInventory();
-    if (base == null || !VillageMind.options.build()) {
-      finish("Obra indisponível.");
+    var site = BuildSite.inspect(p, v, shop, false);
+    if (site.problem() != null) {
+      finish(site.problem());
       return;
     }
-    for (int x = 0; x < 4; x++)
-      for (int z = 0; z < 4; z++) {
-        var floor = base.offset(x, -1, z);
-        if (!w.isLoaded(floor) || !w.getBlockState(floor).isFaceSturdy(w, floor, Direction.UP)) {
-          finish("Preciso de uma base plana e carregada.");
-          return;
-        }
-        for (int y = 0; y < 4; y++) {
-          var rel = new BlockPos(x, y, z);
-          var state = w.getBlockState(base.offset(rel));
-          if (!state.isAir()
-              && (state.getBlock() != Blocks.OAK_PLANKS || !Work.HOUSE.contains(rel))) {
-            finish("Lote ocupado. Preservei o que havia ali.");
-            return;
-          }
-        }
-      }
-    var missing =
-        Work.HOUSE.stream().map(base::offset).filter(pos -> w.getBlockState(pos).isAir()).toList();
-    if (missing.isEmpty()) {
+    if (site.missing() == 0) {
       complete("Estrutura conferida no terreno.");
       return;
     }
-    if (bag.countItem(Items.OAK_PLANKS) == 0) {
-      obtain(p, v, shop, Items.OAK_PLANKS, missing.size(), now);
+    if (v.getInventory().countItem(Items.OAK_PLANKS) == 0) {
+      obtain(p, v, shop, Items.OAK_PLANKS, site.missing(), now);
       return;
     }
-    stage = "Construindo · faltam " + missing.size();
-    var at = missing.getFirst();
-    if (!approach(v, at, now, true)) return;
-    if (Work.place(p, v, shop, at, false)) placed++;
+    placeNext(p, v, shop, now, site);
+  }
+
+  void placeNext(ServerPlayer p, Villager v, Workshop shop, long now, BuildSite site) {
+    stage = "Construindo · faltam " + site.missing();
+    if (!approach(v, site.first(), now, true)) return;
+    if (Work.place(p, v, shop, site.first(), false)) placed++;
     else finish("Posição protegida ou ocupada.");
   }
 }
