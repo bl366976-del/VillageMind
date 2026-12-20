@@ -22,7 +22,13 @@ final class Job {
   long expires, ready;
   long waitingSince = -1, nextStockCheck;
   boolean seekingBlock, retrying;
-  int bypassed;
+  // Center, then clockwise rings. Opening a corner first gives access to both
+  // sides of a stand instead of heading for the middle of its far wall.
+  private static final int[] COLUMN_ORDER = {
+    12, 6, 7, 8, 13, 18, 17, 16, 11, 0, 1, 2, 3, 4, 9, 14, 19, 24, 23, 22, 21, 20, 15, 10, 5
+  };
+  int bypassed, firstRetriesLeft;
+  boolean columns;
   List<Integer> deferred = new ArrayList<>();
   transient int scouting;
   int delivered, cursor, placed;
@@ -36,6 +42,8 @@ final class Job {
   Job(UUID owner, Order order, long now) {
     this.owner = owner;
     this.order = order;
+    // Earlier saved orders keep the layer-by-layer meaning of their cursor.
+    columns = order.goods() == Order.Goods.LOG;
     expires = now + (order.action() == FOLLOW ? 2400 : 12000);
   }
 
@@ -57,7 +65,11 @@ final class Job {
       job.deferred = new ArrayList<>();
       job.waitingSince = -1;
     }
-    if (job.deferred.size() > 12
+    if (job.columns && job.order.goods() != Order.Goods.LOG)
+      throw new IllegalArgumentException("colunas inválidas");
+    if (job.firstRetriesLeft < 0
+        || job.firstRetriesLeft > job.deferred.size()
+        || job.deferred.size() > 12
         || job.deferred.stream().anyMatch(i -> i == null || i < 0 || i >= 125))
       throw new IllegalArgumentException("rota inválida");
     job.route = new Route();
@@ -213,15 +225,29 @@ final class Job {
   }
 
   void bypass(Villager v) {
-    if (!retrying && deferred.size() < 12) deferred.add(cursor);
+    advanceCursor(true);
     route.release(v);
     route.failed = false;
-    if (!retrying) cursor++;
-    else deferred.removeFirst();
+
     seekingBlock = false;
     ready = 0;
     bypassed++;
     stage = "Caminho bloqueado. Vou tentar outro ponto.";
+  }
+
+  // Rotate a blocked column at most once while retrying. Other operations
+  // can open a new line of sight. Persist the budget across unloads.
+  private void advanceCursor(boolean blocked) {
+    if (!retrying) {
+      if (blocked && deferred.size() < 12) deferred.add(cursor);
+      cursor++;
+      return;
+    }
+    int point = deferred.removeFirst();
+    if (firstRetriesLeft > 0) {
+      firstRetriesLeft--;
+      if (blocked) deferred.add(point);
+    }
   }
 
   private void awaitSupply(ServerPlayer p, Villager v, Item item, long now) {
@@ -357,7 +383,7 @@ final class Job {
         drops.removeFirst();
         continue;
       }
-      if (!v.closerThan(drop, 2.25) || !v.hasLineOfSight(drop)) {
+      if (!Work.withinReach(v, drop)) {
         stage = "Indo recolher o material";
         route.approach(v, drop, now);
         return;
@@ -382,7 +408,10 @@ final class Job {
     if (scouting == 0)
       scouting = 8 + Math.min(8, Journal.read(v).skills.getOrDefault(order.action().name(), 0) / 4);
     for (int n = 0; n < scouting; n++) {
-      if (cursor >= max) retrying = true;
+      if (cursor >= max && !retrying) {
+        retrying = true;
+        firstRetriesLeft = columns ? deferred.size() : 0;
+      }
       if (retrying && deferred.isEmpty()) {
         finish("Área examinada. Faltou material acessível.");
         return;
@@ -392,11 +421,11 @@ final class Job {
         finish("Marca alterada durante a coleta.");
         return;
       }
-      int k = (index + area / 2) % area;
-      var at = shop.pos(mark).offset(k % side - side / 2, index / area, k / side - side / 2);
+      int height = columns ? index % 5 : index / area;
+      int k = columns ? COLUMN_ORDER[index / 5] : (index + area / 2) % area;
+      var at = shop.pos(mark).offset(k % side - side / 2, height, k / side - side / 2);
       if (!Work.match(w, at, mark) || !shop.permits(p, v, mark, at)) {
-        if (retrying) deferred.removeFirst();
-        else cursor++;
+        advanceCursor(false);
         if (seekingBlock) route.release(v);
         seekingBlock = false;
         ready = 0;
@@ -405,7 +434,7 @@ final class Job {
       seekingBlock = true;
       if (!approach(v, at, now, false)) {
         ready = 0;
-        if (!done && (route.failed || route.waypoint == null && now - route.since >= 25)) bypass(v);
+        if (!done && (route.failed || route.waypoint == null && now - route.since >= 65)) bypass(v);
         return;
       }
       if (ready == 0) {
@@ -429,8 +458,7 @@ final class Job {
       drops.addAll(Work.harvest(p, v, shop, at, mark));
       ready = 0;
       seekingBlock = false;
-      if (retrying) deferred.removeFirst();
-      else cursor++;
+      advanceCursor(false);
       return;
     }
   }

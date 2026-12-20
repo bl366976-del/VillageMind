@@ -9,6 +9,7 @@ import net.minecraft.world.level.ClipContext;
 import net.minecraft.world.phys.*;
 
 final class Route {
+  static final double PICKUP_RANGE = 2.25;
   BlockPos goal, waypoint;
   long since, replan;
   WalkTarget ours;
@@ -93,7 +94,7 @@ final class Route {
           var feet = at.offset(x, y, z);
           if (feet.equals(at) || feet.equals(v.blockPosition()) || !world.isLoaded(feet)) continue;
           var standing = Vec3.atBottomCenterOf(feet);
-          if (standing.distanceToSqr(other.position()) > 4.0) continue;
+          if (standing.distanceToSqr(other.position()) >= PICKUP_RANGE * PICKUP_RANGE) continue;
           if (!world.getBlockState(feet).isAir()
               || !world.getBlockState(feet.above()).isAir()
               || !world.getBlockState(feet.below()).isFaceSturdy(world, feet.below(), Direction.UP))
@@ -120,7 +121,7 @@ final class Route {
     var near = new HashSet<BlockPos>();
     for (int x = -3; x <= 3; x++)
       for (int z = -3; z <= 3; z++)
-        for (int y = -3; y <= 1; y++) {
+        for (int y = -4; y <= 1; y++) {
           var feet = at.offset(x, y, z);
           if (feet.equals(v.blockPosition())
               || feet.equals(at)
@@ -128,7 +129,7 @@ final class Route {
               || !world.isLoaded(feet)) continue;
           var eye = Vec3.atBottomCenterOf(feet).add(0, v.getEyeHeight(), 0);
           double squared = eye.distanceToSqr(aim(eye, at));
-          if (squared > 9.0
+          if (squared > 12.25
               || !world.getBlockState(feet.below()).isFaceSturdy(world, feet.below(), Direction.UP))
             continue;
           if (!world.getBlockState(feet).isAir()

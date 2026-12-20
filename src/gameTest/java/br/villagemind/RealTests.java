@@ -532,31 +532,42 @@ public class RealTests {
     s.w.setBlockAndUpdate(outside, Blocks.OAK_LOG.defaultBlockState());
     s.mark(CORTE, center);
     s.v.setItemSlot(EquipmentSlot.OFFHAND, new ItemStack(Items.IRON_AXE));
-    h.assertTrue(s.p.getInventory().countItem(Items.OAK_LOG) == 0
-        && s.v.getInventory().countItem(Items.OAK_LOG) == 0
-        && s.bin().countItem(Items.OAK_LOG) == 0, "sem toras iniciais em inventários");
+    h.assertTrue(
+        s.p.getInventory().countItem(Items.OAK_LOG) == 0
+            && s.v.getInventory().countItem(Items.OAK_LOG) == 0
+            && s.bin().countItem(Items.OAK_LOG) == 0,
+        "sem toras iniciais em inventários");
     var start = s.v.position();
     double[] max = {0};
     s.select();
     s.command("falar pegue 64 toras de carvalho");
     h.assertTrue(Journal.target(s.v).hasAttached(Job.KEY), "pedido de corte aceito");
     h.onEachTick(() -> max[0] = Math.max(max[0], s.v.position().distanceTo(start)));
-    h.succeedWhen(() -> {
-      int delivered = s.p.getInventory().countItem(Items.OAK_LOG);
-      int onTree = (int) stand.stream().filter(pos -> s.w.getBlockState(pos).is(Blocks.OAK_LOG)).count();
-      var j = Journal.read(s.v);
-      h.assertTrue(delivered == 64
-          && onTree == stand.size() - 64
-          && s.v.getInventory().countItem(Items.OAK_LOG) == 0
-          && s.bin().countItem(Items.OAK_LOG) == 0
-          && s.w.getBlockState(outside).is(Blocks.OAK_LOG)
-          && s.v.getOffhandItem().getDamageValue() == 64
-          && max[0] > 3
-          && !Journal.target(s.v).hasAttached(Job.KEY)
-          && j.jobs == 1,
-          "do corte à entrega: " + delivered + " entregues, " + onTree
-              + " blocos restantes, alcance " + max[0] + "; " + j.lastJob);
-    });
+    h.succeedWhen(
+        () -> {
+          int delivered = s.p.getInventory().countItem(Items.OAK_LOG);
+          int onTree =
+              (int) stand.stream().filter(pos -> s.w.getBlockState(pos).is(Blocks.OAK_LOG)).count();
+          var j = Journal.read(s.v);
+          h.assertTrue(
+              delivered == 64
+                  && onTree == stand.size() - 64
+                  && s.v.getInventory().countItem(Items.OAK_LOG) == 0
+                  && s.bin().countItem(Items.OAK_LOG) == 0
+                  && s.w.getBlockState(outside).is(Blocks.OAK_LOG)
+                  && s.v.getOffhandItem().getDamageValue() == 64
+                  && max[0] > 3
+                  && !Journal.target(s.v).hasAttached(Job.KEY)
+                  && j.jobs == 1,
+              "do corte à entrega: "
+                  + delivered
+                  + " entregues, "
+                  + onTree
+                  + " blocos restantes, alcance "
+                  + max[0]
+                  + "; "
+                  + j.lastJob);
+        });
   }
 
   @GameTest
@@ -1013,6 +1024,45 @@ public class RealTests {
     s.step(fix);
     h.assertTrue(
         fix.success && fix.placed == 1 && s.v.getInventory().isEmpty(), "reparo de lacuna");
+    h.succeed();
+  }
+
+  @GameTest
+  public void logClearance(GameTestHelper h) {
+    var s = scene(h);
+    var at = s.barrel.east();
+    s.v.snapTo(at.getX() - .1, at.getY(), at.getZ() - .8);
+    s.w.setBlockAndUpdate(at, Blocks.OAK_LOG.defaultBlockState());
+    s.w.setBlockAndUpdate(at.west(), Blocks.OAK_LOG.defaultBlockState());
+    s.w.setBlockAndUpdate(at.above(), Blocks.OAK_LOG.defaultBlockState());
+    s.v.setItemSlot(EquipmentSlot.OFFHAND, new ItemStack(Items.IRON_AXE));
+    s.mark(CORTE, at);
+    var drops = Work.harvest(s.p, s.v, s.shop, at, CORTE);
+    h.assertTrue(drops.size() == 1, "corte de quina");
+    var item = (ItemEntity) s.w.getEntity(drops.getFirst());
+    h.assertTrue(
+        item != null
+            && s.w.noCollision(item)
+            && new net.minecraft.world.phys.AABB(at).contains(item.position()),
+        "item dentro da célula livre");
+    h.succeed();
+  }
+
+  @GameTest
+  public void retryBudget(GameTestHelper h) {
+    var s = scene(h);
+    var job = s.job("corte 2 toras de carvalho");
+    job.retrying = true;
+    job.cursor = 125;
+    job.deferred.addAll(List.of(5, 10));
+    job.firstRetriesLeft = 2;
+    job.bypass(s.v);
+    job.persist(s.v);
+    job = Job.load(Journal.target(s.v).getAttached(Job.KEY));
+    h.assertTrue(
+        job.firstRetriesLeft == 1 && job.deferred.equals(List.of(10, 5)), "fila preservada");
+    for (int i = 0; i < 3; i++) job.bypass(s.v);
+    h.assertTrue(job.deferred.isEmpty() && job.firstRetriesLeft == 0, "revisitas limitadas");
     h.succeed();
   }
 }

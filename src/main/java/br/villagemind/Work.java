@@ -71,13 +71,14 @@ final class Work {
     // Keep cut logs at the exposed side of the block instead of flinging them
     // sideways into a neighboring trunk. They still fall, exist as entities,
     // and require normal navigation, visibility and inventory space to collect.
-    var cutFace = mark == CORTE ? Route.aim(v.getEyePosition(), at) : null;
+    var cutFace = mark == CORTE ? cutPoint(v, at) : null;
     var ids = new ArrayList<UUID>();
     for (var stack : drops) {
       if (stack.isEmpty()) continue;
-      var drop = cutFace == null
-          ? new ItemEntity(w, at.getX() + .5, at.getY() + .25, at.getZ() + .5, stack)
-          : new ItemEntity(w, cutFace.x, cutFace.y, cutFace.z, stack);
+      var drop =
+          cutFace == null
+              ? new ItemEntity(w, at.getX() + .5, at.getY() + .25, at.getZ() + .5, stack)
+              : new ItemEntity(w, cutFace.x, cutFace.y, cutFace.z, stack);
       if (cutFace != null) drop.setDeltaMovement(Vec3.ZERO);
       if (w.addFreshEntity(drop)) ids.add(drop.getUUID());
     }
@@ -85,12 +86,27 @@ final class Work {
     return ids;
   }
 
+  // An item spans a quarter block. Leave clearance on both axes, even at corners.
+  static Vec3 cutPoint(Villager v, BlockPos at) {
+    var eye = v.getEyePosition();
+    var p =
+        new Vec3(
+            Math.clamp(eye.x, at.getX() + .18, at.getX() + .82),
+            at.getY() + .25,
+            Math.clamp(eye.z, at.getZ() + .18, at.getZ() + .82));
+    if (Route.ray(v, eye, at, p)) return p;
+    return Vec3.atCenterOf(at);
+  }
+
+  static boolean withinReach(Villager v, ItemEntity e) {
+    return e.level() == v.level()
+        && e.isAlive()
+        && v.closerThan(e, Route.PICKUP_RANGE)
+        && v.hasLineOfSight(e);
+  }
+
   static int pickup(Villager v, ItemEntity e, Item type, int max) {
-    if (e.level() != v.level()
-        || !e.isAlive()
-        || !v.closerThan(e, 2.25)
-        || !v.hasLineOfSight(e)
-        || e.getItem().getItem() != type) return 0;
+    if (!withinReach(v, e) || e.getItem().getItem() != type) return 0;
     var stack = e.getItem();
     int n = Stock.insert(v.getInventory(), stack, Math.min(max, stack.getCount()));
     if (n == stack.getCount()) e.discard();
