@@ -1,0 +1,11 @@
+.gradle/
+.verification/
+build/
+run/
+logs/
+.idea/
+__pycache__/
+*.iml
+*.jfr
+*.env
+config/*.properties

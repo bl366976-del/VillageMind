@@ -1,0 +1,24 @@
+version='0.4.0'
+group='br.villagemind'
+base { archivesName='villagemind' }
+java { toolchain.languageVersion=JavaLanguageVersion.of(25); withSourcesJar() }
+tasks.withType(JavaCompile).configureEach { options.encoding='UTF-8'; options.compilerArgs += ['-proc:none'] }
+tasks.withType(Jar).configureEach { from 'LICENSE'; preserveFileTimestamps=false; reproducibleFileOrder=true }
+sourceSets {
+    gameTest { compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath }
+    bench { compileClasspath += sourceSets.main.compileClasspath }
+}
+['gameTest','bench'].each { part ->
+    tasks.register(part+'Jar',Jar) {
+        dependsOn part+'Classes'
+        archiveBaseName='villagemind-'+part
+        destinationDirectory=layout.buildDirectory.dir('verification')
+        from sourceSets[part].output
+    }
+}
+tasks.register('coreTest',JavaExec) {
+    dependsOn testClasses
+    classpath=sourceSets.test.runtimeClasspath
+    mainClass='br.villagemind.Tests'
+}
+test { dependsOn coreTest; failOnNoDiscoveredTests=false }

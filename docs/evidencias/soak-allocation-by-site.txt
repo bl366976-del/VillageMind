@@ -1,0 +1,30 @@
+
+                                                   Allocation by Site
+
+Method                                                                                              Allocation Pressure
+--------------------------------------------------------------------------------------------------- -------------------
+it.unimi.dsi.fastutil.objects.Object2LongOpenHashMap$EntryIterator.next()                                        72.10%
+java.util.Arrays.copyOf(byte[], int)                                                                              2.34%
+java.util.LinkedHashMap$LinkedKeySet.iterator()                                                                   1.38%
+net.minecraft.world.level.chunk.PalettedContainer.reencodeContents(BitStorage, Palette, Palette)                  1.27%
+java.lang.invoke.DirectMethodHandle.allocateInstance(Object)                                                      1.04%
+java.lang.StringUTF16.compress(char[], int, int)                                                                  1.03%
+java.util.stream.ReferencePipeline.map(Function)                                                                  0.87%
+net.minecraft.core.BlockPos.offset(int, int, int)                                                                 0.79%
+java.util.Arrays.copyOfRange(byte[], int, int)                                                                    0.71%
+com.google.gson.stream.JsonReader.nextQuotedValue(char)                                                           0.69%
+java.util.stream.StreamSupport.stream(Spliterator, boolean)                                                       0.66%
+net.minecraft.world.phys.shapes.Shapes.create(double, double, double, double, double, double)                     0.61%
+com.google.gson.stream.JsonReader.<init>(Reader)                                                                  0.60%
+java.util.stream.IntPipeline.mapToObj(IntFunction, int)                                                           0.53%
+java.util.Arrays.copyOf(Object[], int)                                                                            0.52%
+java.util.stream.ReferencePipeline.filter(Predicate)                                                              0.47%
+java.util.UUID.toString()                                                                                         0.46%
+java.util.stream.StreamSupport.intStream(Spliterator$OfInt, boolean)                                              0.43%
+java.util.Optional.ofNullable(Object)                                                                             0.40%
+java.util.ArrayList.spliterator()                                                                                 0.38%
+java.util.stream.ReferencePipeline$2.opWrapSink(int, Sink)                                                        0.38%
+net.minecraft.world.phys.shapes.VoxelShape.move(double, double, double)                                           0.36%
+it.unimi.dsi.fastutil.longs.LongOpenHashSet.<init>(int, float)                                                    0.35%
+net.minecraft.world.phys.shapes.CubeVoxelShape.getCoords(Direction$Axis)                                          0.33%
+com.google.common.collect.ImmutableList.asImmutableList(Object[], int)                                            0.29%

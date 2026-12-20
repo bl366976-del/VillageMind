@@ -1,0 +1,545 @@
+package br.villagemind;
+
+import static br.villagemind.Order.Action.*;
+import static br.villagemind.Workshop.Mark.*;
+
+import java.util.*;
+import net.fabricmc.fabric.api.attachment.v1.AttachmentType;
+import net.minecraft.core.*;
+import net.minecraft.server.level.*;
+import net.minecraft.world.entity.ai.memory.*;
+import net.minecraft.world.entity.item.ItemEntity;
+import net.minecraft.world.entity.npc.villager.Villager;
+import net.minecraft.world.item.*;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.gamerules.GameRules;
+import net.minecraft.world.phys.AABB;
+
+final class Job {
+  static final AttachmentType<String> KEY = Journal.key("job_v3");
+  UUID owner;
+  Order order;
+  long expires, ready;
+  long waitingSince = -1, nextStockCheck;
+  boolean seekingBlock, retrying;
+  int bypassed;
+  List<Integer> deferred = new ArrayList<>();
+  transient int scouting;
+  int delivered, cursor, placed;
+  boolean crafted, emptySource, homeAfter, returning, warned;
+  String stage = "Avaliando";
+  List<UUID> drops = new ArrayList<>();
+  transient Route route = new Route();
+  transient boolean done, success;
+  transient String lastSaved;
+
+  Job(UUID owner, Order order, long now) {
+    this.owner = owner;
+    this.order = order;
+    expires = now + (order.action() == FOLLOW ? 2400 : 12000);
+  }
+
+  static Job load(String text) {
+    var job = Journal.JSON.fromJson(text, Job.class);
+    if (job.owner == null
+        || job.order == null
+        || job.order.action() == null
+        || job.order.goods() == null
+        || job.order.amount() < 0
+        || job.order.amount() > 512
+        || job.delivered < 0
+        || job.delivered > job.order.amount()
+        || job.drops.size() > 64
+        || job.cursor < 0
+        || job.cursor > 125
+        || job.stage == null) throw new IllegalArgumentException("pedido inválido");
+    if (job.deferred == null) {
+      job.deferred = new ArrayList<>();
+      job.waitingSince = -1;
+    }
+    if (job.deferred.size() > 12
+        || job.deferred.stream().anyMatch(i -> i == null || i < 0 || i >= 125))
+      throw new IllegalArgumentException("rota inválida");
+    job.route = new Route();
+    job.lastSaved = text;
+    return job;
+  }
+
+  void persist(Villager v) {
+    var text = Journal.JSON.toJson(this);
+    if (!text.equals(lastSaved)) {
+      Journal.target(v).setAttached(KEY, text);
+      lastSaved = text;
+    }
+  }
+
+  String progress() {
+    return stage
+        + (bypassed > 0 ? " · desvios " + bypassed : "")
+        + (order.amount() > 0
+            ? " · " + delivered + "/" + order.amount() + " entregues"
+            : placed > 0 ? " · " + placed + " colocações" : "");
+  }
+
+  void finish(String reason) {
+    done = true;
+    stage = reason;
+  }
+
+  void complete(String result) {
+    if (homeAfter && !returning) {
+      returning = true;
+      stage = result + " Vou para casa.";
+      return;
+    }
+    success = true;
+    finish(result);
+  }
+
+  static boolean danger(Villager v) {
+    var brain = v.getBrain();
+    return brain.hasMemoryValue(MemoryModuleType.HURT_BY)
+        || brain.hasMemoryValue(MemoryModuleType.NEAREST_HOSTILE);
+  }
+
+  static boolean busy(Villager v) {
+    return v.isBaby()
+        || v.isNoAi()
+        || v.isPassenger()
+        || v.isSleeping()
+        || v.getTradingPlayer() != null
+        || danger(v)
+        || v.level().isDarkOutside();
+  }
+
+  boolean approach(Villager v, BlockPos pos, long now, boolean building) {
+    if (pos == null || !v.level().isLoaded(pos)) {
+      finish("Local sem marca ou descarregado.");
+      return false;
+    }
+    if (Route.reach(v, pos) && (!building || !v.getBoundingBox().intersects(new AABB(pos)))) {
+      route.release(v);
+      return true;
+    }
+    route.walk(v, pos, now, null);
+    return false;
+  }
+
+  void step(ServerPlayer p, Villager v, Workshop shop, long now) {
+    if (done) return;
+    if (now >= expires) {
+      finish("Prazo encerrado.");
+      return;
+    }
+    if (route.failed && seekingBlock) {
+      bypass(v);
+      return;
+    }
+    if (route.failed) {
+      finish(
+          drops.isEmpty()
+              ? "O caminho está bloqueado."
+              : "Não consegui alcançar o material no chão.");
+      return;
+    }
+    if (order.action() == FOLLOW && p != null && p.level() == v.level() && v.closerThan(p, 16)) {
+      if (danger(v) && !warned)
+        VillageMind.say(p, Journal.name(v) + ": Cuidado! Vou procurar abrigo.");
+      warned = danger(v);
+    }
+    if (p == null
+        || !owner.equals(p.getUUID())
+        || p.isSpectator()
+        || !p.isAlive()
+        || p.level() != v.level()
+        || !v.closerThan(p, VillageMind.options.range())
+        || busy(v)) {
+      route.release(v);
+      ready = 0;
+      stage = "Pausa por distância, perigo, descanso ou comércio";
+      return;
+    }
+    if (returning || order.action() == HOME) {
+      var home = v.getBrain().getMemory(MemoryModuleType.HOME).orElse(null);
+      if (home == null
+          || !home.dimension().equals(v.level().dimension())
+          || !v.level().isLoaded(home.pos())
+          || !v.level().getBlockState(home.pos()).is(net.minecraft.tags.BlockTags.BEDS)) {
+        finish("Não encontrei minha cama nesta região.");
+        return;
+      }
+      stage = "Voltando para casa";
+      if (approach(v, home.pos(), now, false)) complete("Cheguei perto da minha cama.");
+      return;
+    }
+    if (order.action() == FOLLOW) {
+      if (v.closerThan(p, 3) && v.hasLineOfSight(p)) {
+        route.release(v);
+        stage = "Ao seu lado";
+      } else {
+        stage = "Acompanhando";
+        route.approach(v, p, now);
+      }
+      return;
+    }
+    if (!VillageMind.options.work()
+        || !shop.owns(p)
+        || !p.getAbilities().mayBuild
+        || !p.level().getGameRules().get(GameRules.MOB_GRIEFING)) {
+      finish("Permissão revogada.");
+      return;
+    }
+    if (waitingSince >= 0 && order.action() == WHEAT && !VillageMind.options.harvest()) {
+      finish("Plantio desativado.");
+      return;
+    }
+    if (waitingSince >= 0) {
+      if (now - waitingSince >= 1200) {
+        finish("O estoque não foi reposto a tempo.");
+        return;
+      }
+      if (now < nextStockCheck) {
+        if (!stage.startsWith("Aguardando")) stage = "Aguardando nova verificação do estoque";
+        return;
+      }
+    }
+    switch (order.action()) {
+      case FETCH, STORE -> haul(p, v, shop, now);
+      case CRAFT -> craft(p, v, shop, now);
+      case BUILD, REPAIR -> build(p, v, shop, now);
+      case WHEAT -> plant(p, v, shop, now);
+      default -> finish("Tarefa inválida.");
+    }
+  }
+
+  void bypass(Villager v) {
+    if (!retrying && deferred.size() < 12) deferred.add(cursor);
+    route.release(v);
+    route.failed = false;
+    if (!retrying) cursor++;
+    else deferred.removeFirst();
+    seekingBlock = false;
+    ready = 0;
+    bypassed++;
+    stage = "Caminho bloqueado. Vou tentar outro ponto.";
+  }
+
+  private void awaitSupply(ServerPlayer p, Villager v, Item item, long now) {
+    String label =
+        switch (net.minecraft.core.registries.BuiltInRegistries.ITEM.getKey(item).toString()) {
+          case "minecraft:stick" -> "gravetos";
+          case "minecraft:oak_planks" -> "tábuas de carvalho";
+          case "minecraft:cobblestone" -> "pedregulhos";
+          case "minecraft:wheat_seeds" -> "sementes de trigo";
+          case "minecraft:stone" -> "pedras";
+          case "minecraft:oak_log" -> "toras de carvalho";
+          case "minecraft:carrot" -> "cenouras";
+          default -> item.toString();
+        };
+    stage = "Aguardando reposição de " + label + " na origem";
+    if (waitingSince < 0) {
+      waitingSince = now;
+      VillageMind.say(p, Journal.name(v) + ": " + stage + ". Posso esperar até um minuto.");
+    }
+    nextStockCheck = now + 60;
+  }
+
+  void obtain(ServerPlayer p, Villager v, Workshop shop, Item item, int count, long now) {
+    stage = "Buscando insumos";
+    if (!approach(v, shop.pos(ORIGEM), now, false)) return;
+    var bin = shop.bin(p, v, ORIGEM);
+    if (bin == null) {
+      finish("Não tenho acesso ao estoque.");
+      return;
+    }
+    if (bin.countItem(item) == 0) {
+      awaitSupply(p, v, item, now);
+      return;
+    }
+    waitingSince = -1;
+    if (Stock.move(bin, v.getInventory(), item, count) == 0) finish("Falta espaço na mochila.");
+  }
+
+  boolean close(ServerPlayer p, Villager v, long now) {
+    if (v.closerThan(p, 3) && v.hasLineOfSight(p)) {
+      route.release(v);
+      return true;
+    }
+    stage = "Voltando para entregar";
+    route.approach(v, p, now);
+    return false;
+  }
+
+  void haul(ServerPlayer p, Villager v, Workshop shop, long now) {
+    Item type =
+        switch (order.goods()) {
+          case LOG -> Items.OAK_LOG;
+          case PLANK -> Items.OAK_PLANKS;
+          case STONE -> Items.STONE;
+          case COBBLE -> Items.COBBLESTONE;
+          case CARROT -> Items.CARROT;
+          default -> Items.AIR;
+        };
+    var bag = v.getInventory();
+    int need = order.amount() - delivered;
+    if (type == Items.AIR || need <= 0) {
+      finish("Quantidade ou material inválido.");
+      return;
+    }
+    if (order.action() == STORE && shop.pos(DESTINO) == null) {
+      finish("Marque o destino antes de retirar itens.");
+      return;
+    }
+    if (bag.countItem(type) > 0) {
+      waitingSince = -1;
+      seekingBlock = false;
+      ready = 0;
+      int moved;
+      if (order.action() == STORE) {
+        stage = "Levando ao destino";
+        if (!approach(v, shop.pos(DESTINO), now, false)) return;
+        var dst = shop.bin(p, v, DESTINO);
+        if (dst == null) {
+          finish("Destino protegido ou indisponível.");
+          return;
+        }
+        moved = Stock.move(bag, dst, type, need);
+      } else {
+        if (!close(p, v, now)) return;
+        moved = Stock.move(bag, p.getInventory(), type, need);
+      }
+      delivered += moved;
+      if (delivered == order.amount()) complete("Entrega conferida.");
+      else if (moved == 0) finish("Destino cheio. O restante ficou comigo.");
+      return;
+    }
+    if (!order.field() && !emptySource && shop.pos(ORIGEM) != null) {
+      stage = "Conferindo o estoque";
+      if (!approach(v, shop.pos(ORIGEM), now, false)) return;
+      var bin = shop.bin(p, v, ORIGEM);
+      if (bin == null) {
+        finish("Estoque protegido ou indisponível.");
+        return;
+      }
+      if (Stock.move(bin, bag, type, need) > 0) {
+        waitingSince = -1;
+        return;
+      }
+      if (bin.countItem(type) > 0) {
+        finish("Falta espaço na mochila.");
+        return;
+      }
+      emptySource = true;
+    }
+    var mark =
+        switch (order.goods()) {
+          case LOG -> CORTE;
+          case COBBLE -> PEDREIRA;
+          case CARROT -> HORTA;
+          default -> null;
+        };
+    if (mark == null || shop.pos(mark) == null || !VillageMind.options.harvest()) {
+      if (!order.field() && shop.pos(ORIGEM) != null) {
+        emptySource = false;
+        awaitSupply(p, v, type, now);
+      } else finish("Faltam recursos na área autorizada.");
+      return;
+    }
+    var w = p.level();
+    if (mark == CORTE && shop.loggingPaused) {
+      finish("Corte suspenso até identificar sua base.");
+      return;
+    }
+    stage = "Coletando em " + mark;
+    while (!drops.isEmpty()) {
+      var entity = w.getEntity(drops.getFirst());
+      if (!(entity instanceof ItemEntity drop) || drop.getItem().getItem() != type) {
+        drops.removeFirst();
+        continue;
+      }
+      if (!v.closerThan(drop, 2.25) || !v.hasLineOfSight(drop)) {
+        stage = "Indo recolher o material";
+        route.approach(v, drop, now);
+        return;
+      }
+      route.release(v);
+      if (Work.pickup(v, drop, type, need) == 0) finish("Sem espaço para coletar.");
+      if (!drop.isAlive()) drops.removeFirst();
+      return;
+    }
+    if (!bag.canAddItem(new ItemStack(type))) {
+      finish("Sem espaço para coletar.");
+      return;
+    }
+    if (!Work.tool(v, mark)) {
+      finish("Preciso da ferramenta adequada. Use /aldeao equipar.");
+      return;
+    }
+    int side = mark == PEDREIRA ? 3 : 5;
+    int area = side * side;
+    int max = mark == CORTE ? 125 : area;
+    // Experience reduces scouting time, never tool damage or breaking time.
+    if (scouting == 0)
+      scouting = 8 + Math.min(8, Journal.read(v).skills.getOrDefault(order.action().name(), 0) / 4);
+    for (int n = 0; n < scouting; n++) {
+      if (cursor >= max) retrying = true;
+      if (retrying && deferred.isEmpty()) {
+        finish("Área examinada. Faltou material acessível.");
+        return;
+      }
+      int index = retrying ? deferred.getFirst() : cursor;
+      if (index >= max) {
+        finish("Marca alterada durante a coleta.");
+        return;
+      }
+      int k = (index + area / 2) % area;
+      var at = shop.pos(mark).offset(k % side - side / 2, index / area, k / side - side / 2);
+      if (!Work.match(w, at, mark) || !shop.permits(p, v, mark, at)) {
+        if (retrying) deferred.removeFirst();
+        else cursor++;
+        if (seekingBlock) route.release(v);
+        seekingBlock = false;
+        ready = 0;
+        continue;
+      }
+      seekingBlock = true;
+      if (!approach(v, at, now, false)) {
+        ready = 0;
+        if (!done && (route.failed || route.waypoint == null && now - route.since >= 25)) bypass(v);
+        return;
+      }
+      if (ready == 0) {
+        var state = w.getBlockState(at);
+        ready =
+            now
+                + Math.max(
+                    5,
+                    (long)
+                        Math.ceil(
+                            30
+                                * state.getDestroySpeed(w, at)
+                                / Math.max(1, v.getOffhandItem().getDestroySpeed(state))));
+        v.swing(
+            net.minecraft.world.InteractionHand.OFF_HAND,
+            net.minecraft.world.item.component.SwingAnimation.DEFAULT,
+            true);
+        return;
+      }
+      if (now < ready) return;
+      drops.addAll(Work.harvest(p, v, shop, at, mark));
+      ready = 0;
+      seekingBlock = false;
+      if (retrying) deferred.removeFirst();
+      else cursor++;
+      return;
+    }
+  }
+
+  void craft(ServerPlayer p, Villager v, Workshop shop, long now) {
+    var bag = v.getInventory();
+    var plan = Work.ToolPlan.of(order.goods());
+    if (crafted) {
+      if (!close(p, v, now)) return;
+      if (Stock.move(bag, p.getInventory(), plan.product, 1) == 1) {
+        delivered = 1;
+        complete("Ferramenta fabricada e entregue.");
+      } else finish("Não consegui entregar a ferramenta.");
+      return;
+    }
+    if (shop.pos(BANCADA) == null) {
+      finish("Preciso de uma bancada marcada.");
+      return;
+    }
+    if (bag.countItem(plan.product) > 0) {
+      finish("Já carrego uma ferramenta desse tipo.");
+      return;
+    }
+    if (bag.countItem(Items.COBBLESTONE) < plan.stone) {
+      obtain(p, v, shop, Items.COBBLESTONE, plan.stone - bag.countItem(Items.COBBLESTONE), now);
+      return;
+    }
+    if (bag.countItem(Items.STICK) < 2) {
+      obtain(p, v, shop, Items.STICK, 2 - bag.countItem(Items.STICK), now);
+      return;
+    }
+    stage = "Na bancada";
+    if (!approach(v, shop.pos(BANCADA), now, false)) return;
+    crafted = Work.craft(p, v, shop, plan);
+    if (!crafted) finish("Bancada, receita ou espaço indisponível.");
+  }
+
+  void plant(ServerPlayer p, Villager v, Workshop shop, long now) {
+    var center = shop.pos(HORTA);
+    var w = p.level();
+    if (center == null || !VillageMind.options.harvest()) {
+      finish("Horta indisponível.");
+      return;
+    }
+    while (cursor < 25) {
+      var at = center.offset(cursor % 5 - 2, 0, cursor / 5 - 2);
+      if (!w.isLoaded(at)
+          || !w.getBlockState(at).isAir()
+          || w.getBlockState(at.below()).getBlock() != Blocks.FARMLAND) {
+        cursor++;
+        continue;
+      }
+      if (v.getInventory().countItem(Items.WHEAT_SEEDS) == 0) {
+        obtain(p, v, shop, Items.WHEAT_SEEDS, 1, now);
+        return;
+      }
+      stage = "Plantando trigo";
+      if (!approach(v, at, now, false)) return;
+      if (Work.place(p, v, shop, at, true)) placed++;
+      else {
+        finish("Plantio impedido no canteiro.");
+        return;
+      }
+      cursor++;
+      return;
+    }
+    if (placed > 0) complete("Plantio conferido.");
+    else finish("Não encontrei terra arada livre.");
+  }
+
+  void build(ServerPlayer p, Villager v, Workshop shop, long now) {
+    var base = shop.pos(OBRA);
+    var w = p.level();
+    var bag = v.getInventory();
+    if (base == null || !VillageMind.options.build()) {
+      finish("Obra indisponível.");
+      return;
+    }
+    for (int x = 0; x < 4; x++)
+      for (int z = 0; z < 4; z++) {
+        var floor = base.offset(x, -1, z);
+        if (!w.isLoaded(floor) || !w.getBlockState(floor).isFaceSturdy(w, floor, Direction.UP)) {
+          finish("Preciso de uma base plana e carregada.");
+          return;
+        }
+        for (int y = 0; y < 4; y++) {
+          var rel = new BlockPos(x, y, z);
+          var state = w.getBlockState(base.offset(rel));
+          if (!state.isAir()
+              && (state.getBlock() != Blocks.OAK_PLANKS || !Work.HOUSE.contains(rel))) {
+            finish("Lote ocupado. Preservei o que havia ali.");
+            return;
+          }
+        }
+      }
+    var missing =
+        Work.HOUSE.stream().map(base::offset).filter(pos -> w.getBlockState(pos).isAir()).toList();
+    if (missing.isEmpty()) {
+      complete("Estrutura conferida no terreno.");
+      return;
+    }
+    if (bag.countItem(Items.OAK_PLANKS) == 0) {
+      obtain(p, v, shop, Items.OAK_PLANKS, missing.size(), now);
+      return;
+    }
+    stage = "Construindo · faltam " + missing.size();
+    var at = missing.getFirst();
+    if (!approach(v, at, now, true)) return;
+    if (Work.place(p, v, shop, at, false)) placed++;
+    else finish("Posição protegida ou ocupada.");
+  }
+}

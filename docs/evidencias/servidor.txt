@@ -1,0 +1,87 @@
+check0/write
+[09:00:17] [main/INFO]: Loading Minecraft 26.4.1 with Fabric Loader 0.20.1
+	- villagemind 0.4.0
+[09:00:24] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+com.mojang.authlib.exceptions.MinecraftClientException: Services are unavailable
+[09:00:24] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+com.mojang.authlib.exceptions.MinecraftClientException: Services are unavailable
+[09:00:28] [Server thread/WARN]: Diário recuperado 7b635d92-7251-4ec8-a986-64dd4a55a45d
+[09:00:28] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2245ms or 44 ticks behind
+[09:00:29] [Server thread/INFO]: All 36 required tests passed :)
+check1/write
+[09:00:33] [main/INFO]: Loading Minecraft 26.4.1 with Fabric Loader 0.20.1
+	- villagemind 0.4.0
+[09:00:39] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+com.mojang.authlib.exceptions.MinecraftClientException: Services are unavailable
+[09:00:39] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+com.mojang.authlib.exceptions.MinecraftClientException: Services are unavailable
+[09:00:44] [Server thread/WARN]: Diário recuperado 65724fd3-32f0-4d1e-92a4-2ff3615bdb58
+[09:00:44] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2443ms or 48 ticks behind
+[09:00:46] [Server thread/INFO]: All 36 required tests passed :)
+check2/write
+[09:00:49] [main/INFO]: Loading Minecraft 26.4.1 with Fabric Loader 0.20.1
+	- villagemind 0.4.0
+[09:00:55] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+com.mojang.authlib.exceptions.MinecraftClientException: Services are unavailable
+[09:00:55] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+com.mojang.authlib.exceptions.MinecraftClientException: Services are unavailable
+[09:00:59] [Server thread/WARN]: Diário recuperado fdcd74d8-6713-4abd-b3da-5eecd6be1c6e
+[09:01:00] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2365ms or 47 ticks behind
+[09:01:01] [Server thread/INFO]: All 36 required tests passed :)
+live/write
+[08:58:17] [main/INFO]: Loading Minecraft 26.4.1 with Fabric Loader 0.20.1
+	- villagemind 0.4.0
+[08:58:23] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+com.mojang.authlib.exceptions.MinecraftClientException: Services are unavailable
+[08:58:23] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+com.mojang.authlib.exceptions.MinecraftClientException: Services are unavailable
+[08:58:27] [Server thread/WARN]: Diário recuperado 067dc391-8dee-4be4-b529-56d30f82beae
+[08:58:27] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2713ms or 54 ticks behind
+[08:58:29] [Server thread/INFO]: All 36 required tests passed :)
+live/read
+[08:58:32] [main/INFO]: Loading Minecraft 26.4.1 with Fabric Loader 0.20.1
+	- villagemind 0.4.0
+[08:58:38] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+com.mojang.authlib.exceptions.MinecraftClientException: Services are unavailable
+[08:58:38] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+com.mojang.authlib.exceptions.MinecraftClientException: Services are unavailable
+[08:58:41] [Server thread/INFO]: All 1 required tests passed :)
+traffic/traffic
+[08:58:43] [main/INFO]: Loading Minecraft 26.4.1 with Fabric Loader 0.20.1
+	- villagemind 0.4.0
+[08:58:50] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+com.mojang.authlib.exceptions.MinecraftClientException: Services are unavailable
+[08:58:50] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+com.mojang.authlib.exceptions.MinecraftClientException: Services are unavailable
+[08:59:07] [Server thread/INFO]: All 1 required tests passed :)
+baseline/bench
+[08:59:10] [main/INFO]: Loading Minecraft 26.4.1 with Fabric Loader 0.20.1
+[08:59:18] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+com.mojang.authlib.exceptions.MinecraftClientException: Services are unavailable
+[08:59:18] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+com.mojang.authlib.exceptions.MinecraftClientException: Services are unavailable
+[08:59:25] [Server thread/INFO]: [STDOUT]: VM_BENCH 10,10,10010,1000,0.9984,0.9068,1.5395,2.1316,17.5921,307.5
+[08:59:27] [Server thread/INFO]: [STDOUT]: VM_BENCH 50,50,50050,1000,2.1798,1.9919,3.7977,4.9345,30.0376,765.5
+[08:59:31] [Server thread/INFO]: [STDOUT]: VM_BENCH 100,100,100100,1000,3.2129,2.9557,4.7864,6.1761,25.2954,490.3
+[08:59:40] [Server thread/INFO]: [STDOUT]: VM_BENCH 200,200,200200,1000,7.4777,6.9249,10.6630,18.4452,53.8340,661.8
+[08:59:40] [Server thread/INFO]: All 1 required tests passed :)
+withmod/bench
+[08:59:43] [main/INFO]: Loading Minecraft 26.4.1 with Fabric Loader 0.20.1
+	- villagemind 0.4.0
+[08:59:51] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+com.mojang.authlib.exceptions.MinecraftClientException: Services are unavailable
+[08:59:51] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+com.mojang.authlib.exceptions.MinecraftClientException: Services are unavailable
+[08:59:57] [Server thread/INFO]: [STDOUT]: VM_BENCH 10,10,10010,1000,1.0183,0.8872,1.6614,2.3741,19.0269,760.0
+[09:00:01] [Server thread/INFO]: [STDOUT]: VM_BENCH 50,50,50050,1000,2.3050,2.0797,3.5717,5.2636,38.2434,751.3
+[09:00:05] [Server thread/INFO]: [STDOUT]: VM_BENCH 100,100,100100,1000,3.2501,2.9382,4.9078,6.8026,75.8558,555.7
+[09:00:13] [Server thread/INFO]: [STDOUT]: VM_BENCH 200,200,200200,1000,6.6791,6.2767,8.5461,13.1163,37.4620,693.0
+[09:00:13] [Server thread/INFO]: All 1 required tests passed :)
+soak/soak
+[08:56:42] [main/INFO]: Loading Minecraft 26.4.1 with Fabric Loader 0.20.1
+	- villagemind 0.4.0
+[08:56:49] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+com.mojang.authlib.exceptions.MinecraftClientException: Services are unavailable
+[08:56:49] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+com.mojang.authlib.exceptions.MinecraftClientException: Services are unavailable
+[08:58:10] [Server thread/INFO]: All 1 required tests passed :)

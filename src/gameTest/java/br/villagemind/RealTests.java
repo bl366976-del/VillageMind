@@ -1,0 +1,973 @@
+package br.villagemind;
+
+import static br.villagemind.Workshop.Mark.*;
+
+import java.nio.file.*;
+import java.util.*;
+import net.fabricmc.fabric.api.event.player.UseEntityCallback;
+import net.fabricmc.fabric.api.gametest.v1.GameTest;
+import net.minecraft.core.*;
+import net.minecraft.gametest.framework.GameTestHelper;
+import net.minecraft.nbt.*;
+import net.minecraft.server.level.*;
+import net.minecraft.util.ProblemReporter;
+import net.minecraft.world.*;
+import net.minecraft.world.entity.*;
+import net.minecraft.world.entity.ai.attributes.Attributes;
+import net.minecraft.world.entity.ai.behavior.VillagerMakeLove;
+import net.minecraft.world.entity.ai.memory.MemoryModuleType;
+import net.minecraft.world.entity.item.ItemEntity;
+import net.minecraft.world.entity.npc.villager.Villager;
+import net.minecraft.world.item.*;
+import net.minecraft.world.level.block.*;
+import net.minecraft.world.level.gamerules.GameRules;
+import net.minecraft.world.level.storage.*;
+
+public class RealTests {
+  record Scene(ServerLevel w, ServerPlayer p, Villager v, Workshop shop, BlockPos barrel) {
+    void mark(Workshop.Mark m, BlockPos pos) {
+      shop.marks.put(m, pos.asLong());
+      shop.save(v);
+    }
+
+    void select() {
+      p.setShiftKeyDown(true);
+      UseEntityCallback.EVENT.invoker().interact(p, w, InteractionHand.MAIN_HAND, v, null);
+    }
+
+    void command(String text) {
+      var server = w.getServer();
+      server
+          .getCommands()
+          .performPrefixedCommand(
+              server
+                  .createCommandSourceStack()
+                  .withEntity(p)
+                  .withPosition(p.position())
+                  .withLevel(w),
+              "aldeao " + text);
+    }
+
+    Job job(String text) {
+      return new Job(p.getUUID(), Order.parse(text), w.getGameTime());
+    }
+
+    void step(Job job) {
+      job.step(p, v, shop, w.getGameTime());
+    }
+
+    Container bin() {
+      return (Container) w.getBlockEntity(barrel);
+    }
+  }
+
+  Scene scene(GameTestHelper h) {
+    var w = h.getLevel();
+    h.setTime(1000);
+    w.updateSkyBrightness();
+    for (int x = 0; x < 11; x++) for (int z = 0; z < 10; z++) h.setBlock(x, 1, z, Blocks.STONE);
+    var v = h.spawn(EntityTypes.VILLAGER, 1, 2, 1);
+    var p = h.makeMockServerPlayerInLevel();
+    p.snapTo(v.position().add(.7, 0, 0));
+    p.getAbilities().mayBuild = true;
+    var shop = new Workshop();
+    shop.owner = p.getUUID();
+    shop.dimension = w.dimension().identifier().toString();
+    var at = h.absolutePos(new BlockPos(1, 2, 2));
+    w.setBlockAndUpdate(at, Blocks.BARREL.defaultBlockState());
+    var s = new Scene(w, p, v, shop, at);
+    s.mark(ORIGEM, at);
+    return s;
+  }
+
+  @GameTest
+  public void incident(GameTestHelper h) {
+    var s = scene(h);
+    var peer = h.spawn(EntityTypes.VILLAGER, 2, 2, 1);
+    var now = s.w.getGameTime();
+    var id = UUID.randomUUID();
+    var dead = UUID.randomUUID();
+    var observed =
+        new Journal.Fact(
+            id,
+            Journal.Kind.DEATH,
+            null,
+            dead,
+            "João",
+            s.v.getUUID(),
+            s.v.getUUID(),
+            now,
+            "praça",
+            100,
+            90,
+            0);
+    var source =
+        new Journal.Fact(
+            id,
+            Journal.Kind.DEATH,
+            s.p.getUUID(),
+            dead,
+            "João",
+            peer.getUUID(),
+            peer.getUUID(),
+            now,
+            "praça",
+            100,
+            90,
+            0);
+    var wife = Journal.read(s.v);
+    wife.partners.put(dead, "João");
+    wife.accept(observed, s.v.getUUID(), now);
+    wife.save(s.v);
+    var witness = Journal.read(peer);
+    witness.accept(source, peer.getUUID(), now);
+    witness.save(peer);
+    s.v.gossip(s.w, peer, 5000);
+    var result = Journal.read(s.v);
+    var message = Conversation.news(result, s.p.getUUID());
+    h.assertTrue(
+        result.events.size() == 1
+            && message.contains("Vi a morte")
+            && message.contains("Disseram")
+            && result.bond(s.p.getUUID()).resentment > 0,
+        "distinção entre visão e relato " + message);
+    h.succeed();
+  }
+
+  @GameTest(maxTicks = 700)
+  public void initiative(GameTestHelper h) {
+    var s = scene(h);
+    // Keep the receiver in place so its own walk cannot satisfy the distance check.
+    // Isolate this household from concurrent GameTests with other hungry villagers.
+    for (int x = 0; x <= 10; x++)
+      for (int z = 0; z <= 9; z++)
+        if (x == 0 || x == 10 || z == 0 || z == 9)
+          for (int y = 2; y <= 4; y++) h.setBlock(x, y, z, Blocks.GLASS);
+    s.p.snapTo(s.v.position().add(1, 0, 4));
+    var peer = h.spawn(EntityTypes.VILLAGER, 7, 2, 1);
+    peer.getAttribute(Attributes.MOVEMENT_SPEED).setBaseValue(0);
+    var j = Journal.read(s.v);
+    Journal.link(j.children, peer);
+    j.save(s.v);
+    s.v.getInventory().addItem(new ItemStack(Items.BREAD, 5));
+    var start = s.v.position();
+    var state = VillageMind.state(s.p);
+    boolean[] visited = {false};
+    h.onEachTick(
+        () -> {
+          if (!state.community.status(s.v).isEmpty() && s.v.distanceToSqr(start) > 1)
+            visited[0] = true;
+        });
+    h.succeedWhen(
+        () ->
+            h.assertTrue(
+                visited[0]
+                    && peer.getInventory().countItem(Items.BREAD) == 1
+                    && s.v.getInventory().countItem(Items.BREAD) == 4
+                    && Journal.read(s.v).events.stream()
+                        .anyMatch(e -> e.kind() == Journal.Kind.SHARED),
+                "visita autônoma e partilha "
+                    + visited[0]
+                    + " "
+                    + state.community.status(s.v)
+                    + " "
+                    + s.v.getBrain().getActiveNonCoreActivity()
+                    + " distância="
+                    + s.v.distanceTo(peer)
+                    + " pão="
+                    + peer.getInventory().countItem(Items.BREAD)
+                    + " doador="
+                    + s.v.getInventory().countItem(Items.BREAD)));
+  }
+
+  @GameTest
+  public void dangerVisit(GameTestHelper h) {
+    var s = scene(h);
+    var peer = h.spawn(EntityTypes.VILLAGER, 6, 2, 1);
+    var j = Journal.read(s.v);
+    Journal.link(j.children, peer);
+    j.save(s.v);
+    s.v.getInventory().addItem(new ItemStack(Items.BREAD, 5));
+    var state = VillageMind.state(s.p);
+    var social = new Community();
+    var now = s.w.getGameTime();
+    social.consider(state, s.v, now);
+    h.assertTrue(
+        !social.status(s.v).isEmpty(),
+        "escolha de visita " + s.v.getBrain().getActiveNonCoreActivity());
+    s.v.getBrain().setMemory(MemoryModuleType.HURT_BY, s.w.damageSources().generic());
+    social.tick(state, now + 10, Long.MAX_VALUE);
+    h.assertTrue(
+        social.status(s.v).isEmpty() && peer.getInventory().countItem(Items.BREAD) == 0,
+        "perigo impede visita");
+    h.succeed();
+  }
+
+  @GameTest
+  public void support(GameTestHelper h) {
+    var s = scene(h);
+    var peer = h.spawn(EntityTypes.VILLAGER, 2, 2, 1);
+    var now = s.w.getGameTime();
+    var dead = UUID.randomUUID();
+    var fact =
+        new Journal.Fact(
+            UUID.randomUUID(),
+            Journal.Kind.DEATH,
+            null,
+            dead,
+            "João",
+            s.v.getUUID(),
+            s.v.getUUID(),
+            now,
+            "vila",
+            100,
+            90,
+            0);
+    var j = Journal.read(s.v);
+    Journal.link(j.children, peer);
+    j.partners.put(dead, "João");
+    j.accept(fact, s.v.getUUID(), now);
+    j.save(s.v);
+    var son = Journal.read(peer);
+    son.parents.put(dead, "João");
+    son.save(peer);
+    var state = VillageMind.state(s.p);
+    var social = new Community();
+    social.consider(state, s.v, now);
+    social.tick(state, now + 1, Long.MAX_VALUE);
+    h.assertTrue(Journal.read(peer).grief(now + 1).isPresent(), "familiar recebeu o relato");
+    h.assertTrue(
+        Journal.read(s.v).bond(peer.getUUID()).reported.equals(fact.id()), "entrega registrada");
+    h.succeed();
+  }
+
+  @GameTest
+  public void refilling(GameTestHelper h) {
+    var s = scene(h);
+    var job = s.job("pegue 20 pedras");
+    long now = s.w.getGameTime();
+    s.step(job);
+    h.assertTrue(!job.done && job.waitingSince == now, "aguarda estoque");
+    job.persist(s.v);
+    var resumed = Job.load(Journal.target(s.v).getAttached(Job.KEY));
+    s.bin().setItem(0, new ItemStack(Items.STONE, 31));
+    s.step(resumed);
+    h.assertTrue(s.bin().countItem(Items.STONE) == 31, "não consulta a cada tick");
+    resumed.step(s.p, s.v, s.shop, now + 60);
+    resumed.step(s.p, s.v, s.shop, now + 65);
+    h.assertTrue(
+        resumed.success
+            && s.p.getInventory().countItem(Items.STONE) == 20
+            && s.bin().countItem(Items.STONE) == 11,
+        "retomada com estoque real");
+    h.succeed();
+  }
+
+  @GameTest
+  public void timeout(GameTestHelper h) {
+    var s = scene(h);
+    var job = s.job("pegue 30 pedras");
+    s.step(job);
+    job.step(s.p, s.v, s.shop, s.w.getGameTime() + 1200);
+    h.assertTrue(
+        job.done && !job.success && job.delivered == 0 && job.stage.contains("tempo"),
+        "espera limitada");
+    h.succeed();
+  }
+
+  @GameTest
+  public void exclusion(GameTestHelper h) {
+    var s = scene(h);
+    var at = s.barrel;
+    s.mark(CORTE, at);
+    s.w.setBlockAndUpdate(at, Blocks.OAK_LOG.defaultBlockState());
+    s.v.setItemSlot(EquipmentSlot.OFFHAND, new ItemStack(Items.IRON_AXE));
+    s.select();
+    s.command("falar Não corte as árvores perto da minha base");
+    var paused = Workshop.get(s.v);
+    h.assertTrue(
+        paused.loggingPaused && Work.harvest(s.p, s.v, paused, at, CORTE).isEmpty(),
+        "pausa imediata");
+    var stranger = h.makeMockServerPlayerInLevel();
+    paused.protect(stranger, s.v, true);
+    h.assertTrue(paused.protectedBase == null, "terceiro não define o local");
+    paused.protect(s.p, s.v, true);
+    var saved = Workshop.get(s.v);
+    h.assertTrue(
+        !saved.loggingPaused
+            && saved.protectedTree(s.p.blockPosition().east(12))
+            && !saved.protectedTree(s.p.blockPosition().east(13)),
+        "raio persistente");
+    h.assertTrue(
+        Work.harvest(s.p, s.v, saved, at, CORTE).isEmpty()
+            && s.w.getBlockState(at).getBlock() == Blocks.OAK_LOG,
+        "não quebrar perto da base");
+    h.succeed();
+  }
+
+  @GameTest(maxTicks = 700)
+  public void detour(GameTestHelper h) {
+    var s = scene(h);
+    var center = h.absolutePos(new BlockPos(4, 2, 3));
+    s.mark(CORTE, center);
+    for (int x = -1; x <= 1; x++)
+      for (int y = 0; y <= 1; y++)
+        for (int z = -1; z <= 1; z++)
+          s.w.setBlockAndUpdate(center.offset(x, y, z), Blocks.GLASS.defaultBlockState());
+    s.w.setBlockAndUpdate(center, Blocks.OAK_LOG.defaultBlockState());
+    var spare = center.offset(-2, 0, 0);
+    s.w.setBlockAndUpdate(spare, Blocks.OAK_LOG.defaultBlockState());
+    s.v.setItemSlot(EquipmentSlot.OFFHAND, new ItemStack(Items.IRON_AXE));
+    s.select();
+    s.command("falar corte 1 tora de carvalho");
+    h.succeedWhen(
+        () ->
+            h.assertTrue(
+                s.p.getInventory().countItem(Items.OAK_LOG) == 1
+                    && s.w.getBlockState(spare).isAir()
+                    && s.w.getBlockState(center).getBlock() == Blocks.OAK_LOG
+                    && Journal.read(s.v).lastJob.contains("desvios"),
+                "rota alternativa " + Journal.read(s.v).lastJob));
+  }
+
+  @GameTest
+  public void betrayal(GameTestHelper h) {
+    var s = scene(h);
+    s.select();
+    s.command("falar pegue 3 pedras");
+    h.assertTrue(Journal.target(s.v).hasAttached(Job.KEY), "pedido antes do dano");
+    s.v.hurtServer(s.w, s.w.damageSources().playerAttack(s.p), 2);
+    var j = Journal.read(s.v);
+    h.assertTrue(
+        !Journal.target(s.v).hasAttached(Job.KEY)
+            && j.bond(s.p.getUUID()).resentment > 0
+            && j.outcome(s.p.getUUID()).contains("machucou")
+            && j.jobs == 0,
+        "fim do acordo após agressão");
+    h.succeed();
+  }
+
+  @GameTest
+  public void displacedStock(GameTestHelper h) {
+    var s = scene(h);
+    var job = s.job("pegue 6 pedras");
+    s.step(job);
+    s.w.setBlockAndUpdate(s.barrel, Blocks.STONE.defaultBlockState());
+    job.step(s.p, s.v, s.shop, s.w.getGameTime() + 60);
+    h.assertTrue(
+        job.done && !job.success && job.delivered == 0, "origem substituída durante espera");
+    h.succeed();
+  }
+
+  @GameTest
+  public void retry(GameTestHelper h) {
+    var s = scene(h);
+    var pos = s.barrel;
+    s.mark(CORTE, pos);
+    s.w.setBlockAndUpdate(pos, Blocks.OAK_LOG.defaultBlockState());
+    s.v.setItemSlot(EquipmentSlot.OFFHAND, new ItemStack(Items.IRON_AXE));
+    var job = s.job("corte 1 tora de carvalho");
+    job.seekingBlock = true;
+    job.route.failed = true;
+    s.step(job);
+    job.persist(s.v);
+    job = Job.load(Journal.target(s.v).getAttached(Job.KEY));
+    for (int i = 0; i < 30 && !job.done; i++)
+      job.step(s.p, s.v, s.shop, s.w.getGameTime() + i * 20);
+    h.assertTrue(
+        job.success
+            && job.bypassed == 1
+            && job.retrying
+            && s.p.getInventory().countItem(Items.OAK_LOG) == 1,
+        "revisita de ponto reaberto " + job.progress());
+    h.succeed();
+  }
+
+  @GameTest(maxTicks = 320)
+  public void landing(GameTestHelper h) {
+    var s = scene(h);
+    var ledge = h.absolutePos(new BlockPos(5, 2, 3));
+    s.w.setBlockAndUpdate(ledge, Blocks.STONE.defaultBlockState());
+    var drop =
+        new ItemEntity(
+            s.w,
+            ledge.getX() + .5,
+            ledge.getY() + 1,
+            ledge.getZ() + .5,
+            new ItemStack(Items.OAK_LOG));
+    drop.setDeltaMovement(net.minecraft.world.phys.Vec3.ZERO);
+    s.w.addFreshEntity(drop);
+    var route = new Route();
+    h.assertTrue(Work.pickup(s.v, drop, Items.OAK_LOG, 1) == 0, "não coletar à distância");
+    h.runAtTickTime(
+        4,
+        () -> {
+          long now = s.w.getGameTime();
+          route.approach(s.v, drop, now - 40);
+          route.approach(s.v, drop, now);
+          h.assertTrue(
+              route.waypoint != null
+                  && !route.waypoint.equals(drop.blockPosition())
+                  && route.waypoint.closerThan(drop.blockPosition(), 2.25),
+              "escolha de célula lateral "
+                  + route.waypoint
+                  + " alvo "
+                  + drop.blockPosition()
+                  + " solo "
+                  + s.v.onGround());
+        });
+    h.succeedWhen(
+        () -> {
+          h.assertTrue(h.getTick() > 4, "aguardar o primeiro caminho");
+          if (Work.pickup(s.v, drop, Items.OAK_LOG, 1) == 0)
+            route.approach(s.v, drop, s.w.getGameTime());
+          h.assertTrue(
+              !drop.isAlive() && s.v.getInventory().countItem(Items.OAK_LOG) == 1,
+              "coleta lateral efetiva");
+        });
+  }
+
+  @GameTest
+  public void legacy(GameTestHelper h) throws Exception {
+    var w = h.getLevel();
+    var v = EntityTypes.VILLAGER.create(w, EntitySpawnReason.LOAD);
+    try (var input = RealTests.class.getResourceAsStream("/fixture/villager-030.nbt")) {
+      if (input == null) throw new IllegalStateException("Falta a entidade de teste 0.3");
+      v.load(
+          TagValueInput.create(
+              ProblemReporter.DISCARDING,
+              w.registryAccess(),
+              NbtIo.readCompressed(input, NbtAccounter.defaultQuota())));
+    }
+    var j = Journal.read(v);
+    var job = Job.load(Journal.target(v).getAttached(Job.KEY));
+    h.assertTrue(
+        j.bond(new UUID(91, 15)).trust == 37
+            && j.outcomes.isEmpty()
+            && job.deferred.isEmpty()
+            && job.waitingSince == -1
+            && job.delivered == 2
+            && v.getInventory().countItem(Items.STONE) == 4,
+        "dados reais da versão anterior");
+    h.succeed();
+  }
+
+  @GameTest
+  public void clarify(GameTestHelper h) {
+    var s = scene(h);
+    s.select();
+    s.command("falar Você consegue me trazer uma pilha de madeiras, por favor?");
+    var state = VillageMind.state(s.p);
+    var talk = state.talks.get(s.p.getUUID());
+    h.assertTrue(
+        talk.pending != null && talk.pending.amount() == 64 && !state.active.containsKey(s.v),
+        "aguarda material");
+    h.runAtTickTime(
+        10,
+        () -> {
+          s.command("falar toras de carvalho por favor");
+          var job = state.active.get(s.v);
+          h.assertTrue(
+              job != null && job.order.goods() == Order.Goods.LOG && job.order.amount() == 64,
+              "retém quantidade e esclarece material");
+          s.command("cancelar");
+          h.succeed();
+        });
+  }
+
+  @GameTest
+  public void gift(GameTestHelper h) {
+    var s = scene(h);
+    s.select();
+    s.p.setItemInHand(InteractionHand.MAIN_HAND, new ItemStack(Items.BREAD, 3));
+    s.command("falar te trouxe um presente");
+    h.assertTrue(
+        s.p.getMainHandItem().getCount() == 2
+            && s.v.getInventory().countItem(Items.BREAD) == 1
+            && Journal.read(s.v).bond(s.p.getUUID()).friend(),
+        "pão e amizade");
+    h.succeed();
+  }
+
+  @GameTest(maxTicks = 600)
+  public void route(GameTestHelper h) {
+    var s = scene(h);
+    var pos = h.absolutePos(new BlockPos(8, 2, 2));
+    s.w.setBlockAndUpdate(pos, Blocks.BARREL.defaultBlockState());
+    s.mark(ORIGEM, pos);
+    var bin = (Container) s.w.getBlockEntity(pos);
+    bin.setItem(0, new ItemStack(Items.OAK_LOG, 64));
+    bin.setItem(1, new ItemStack(Items.OAK_LOG, 7));
+    var start = s.v.position();
+    double[] max = {0};
+    s.select();
+    s.command("falar pegue 64 toras de carvalho");
+    h.onEachTick(() -> max[0] = Math.max(max[0], s.v.position().distanceTo(start)));
+    h.succeedWhen(
+        () -> {
+          h.assertTrue(
+              s.p.getInventory().countItem(Items.OAK_LOG) == 64
+                  && bin.countItem(Items.OAK_LOG) == 7
+                  && max[0] > 3
+                  && Journal.read(s.v).jobs == 1,
+              "percurso e entrega: " + Journal.read(s.v).lastJob);
+        });
+  }
+
+  @GameTest
+  public void deposit(GameTestHelper h) {
+    var s = scene(h);
+    var dst = s.barrel.east();
+    s.w.setBlockAndUpdate(dst, Blocks.BARREL.defaultBlockState());
+    s.mark(DESTINO, dst);
+    s.bin().setItem(0, new ItemStack(Items.STONE, 41));
+    var j = s.job("coloque 32 pedras naquele baú");
+    s.step(j);
+    s.step(j);
+    h.assertTrue(
+        j.success
+            && s.bin().countItem(Items.STONE) == 9
+            && ((Container) s.w.getBlockEntity(dst)).countItem(Items.STONE) == 32,
+        "depósito");
+    h.succeed();
+  }
+
+  @GameTest
+  public void stock(GameTestHelper h) {
+    var a = new SimpleContainer(10);
+    var b = new SimpleContainer(1);
+    for (int i = 0; i < 10; i++) a.setItem(i, new ItemStack(Items.STONE, 64));
+    b.setItem(0, new ItemStack(Items.STONE, 60));
+    h.assertTrue(
+        Stock.move(a, b, Items.STONE, 512) == 4
+            && a.countItem(Items.STONE) == 636
+            && b.countItem(Items.STONE) == 64
+            && Stock.move(a, a, Items.STONE, 1) == 0,
+        "conservação");
+    h.succeed();
+  }
+
+  @GameTest
+  public void craft(GameTestHelper h) {
+    var s = scene(h);
+    var at = s.barrel.east();
+    s.mark(BANCADA, at);
+    s.w.setBlockAndUpdate(at, Blocks.CRAFTING_TABLE.defaultBlockState());
+    s.bin().setItem(0, new ItemStack(Items.COBBLESTONE, 3));
+    s.bin().setItem(1, new ItemStack(Items.STICK, 2));
+    var j = s.job("fabrique uma picareta de pedra");
+    for (int i = 0; i < 4; i++) s.step(j);
+    h.assertTrue(
+        j.success
+            && s.bin().isEmpty()
+            && s.v.getInventory().isEmpty()
+            && s.p.getInventory().countItem(Items.STONE_PICKAXE) == 1,
+        "fabricação real " + j.progress());
+    h.succeed();
+  }
+
+  @GameTest
+  public void tools(GameTestHelper h) {
+    var s = scene(h);
+    var at = s.barrel.east();
+    s.mark(BANCADA, at);
+    s.w.setBlockAndUpdate(at, Blocks.CRAFTING_TABLE.defaultBlockState());
+    var names = List.of("um machado", "uma enxada", "uma pá");
+    var products = List.of(Items.STONE_AXE, Items.STONE_HOE, Items.STONE_SHOVEL);
+    s.bin().setItem(0, new ItemStack(Items.COBBLESTONE, 6));
+    s.bin().setItem(1, new ItemStack(Items.STICK, 6));
+    for (int i = 0; i < 3; i++) {
+      var j = s.job("fabrique " + names.get(i) + " de pedra");
+      for (int k = 0; k < 4; k++) s.step(j);
+      h.assertTrue(
+          j.success && s.p.getInventory().countItem(products.get(i)) == 1,
+          "receita " + names.get(i) + " " + j.progress());
+    }
+    h.assertTrue(s.bin().isEmpty() && s.v.getInventory().isEmpty(), "consumo de ingredientes");
+    h.succeed();
+  }
+
+  @GameTest
+  public void mutualAid(GameTestHelper h) {
+    var s = scene(h);
+    var parent = h.spawn(EntityTypes.VILLAGER, 2, 2, 1);
+    var j = Journal.read(parent);
+    Journal.link(j.children, s.v);
+    j.save(parent);
+    parent.getInventory().addItem(new ItemStack(Items.BREAD, 5));
+    s.job("pegue 3 pedras").persist(parent);
+    Journal.meet(s.v, parent, 4000);
+    h.assertTrue(
+        s.v.getInventory().countItem(Items.BREAD) == 0
+            && parent.getInventory().countItem(Items.BREAD) == 5,
+        "sem partilha espontânea durante o serviço");
+    Journal.target(parent).removeAttached(Job.KEY);
+    s.v.gossip(s.w, parent, 5000);
+    h.assertTrue(
+        s.v.getInventory().countItem(Items.BREAD) == 1
+            && parent.getInventory().countItem(Items.BREAD) == 4
+            && Journal.read(s.v).bond(parent.getUUID()).gratitude > 0,
+        "partilha voluntária");
+    h.succeed();
+  }
+
+  @GameTest
+  public void panel(GameTestHelper h) {
+    var s = scene(h);
+    s.select();
+    var packet = Panel.packet(s.p, s.v, List.of("Olá, como você está?", "Estou bem."), null);
+    var wire =
+        new net.minecraft.network.RegistryFriendlyByteBuf(
+            io.netty.buffer.Unpooled.buffer(), s.w.registryAccess());
+    net.minecraft.server.dialog.MultiActionDialog dialog;
+    try {
+      var codec = net.minecraft.network.protocol.common.ClientboundShowDialogPacket.STREAM_CODEC;
+      codec.encode(wire, packet);
+      dialog = (net.minecraft.server.dialog.MultiActionDialog) codec.decode(wire).dialog().value();
+      h.assertTrue(
+          !wire.isReadable()
+              && dialog.actions().size() == 6
+              && dialog.common().inputs().size() == 1
+              && dialog.common().body().size() == 4,
+          "codificação do diálogo");
+    } finally {
+      wire.release();
+    }
+    var click =
+        dialog
+            .actions()
+            .getFirst()
+            .action()
+            .orElseThrow()
+            .createAction(
+                Map.of(
+                    "mensagem",
+                    net.minecraft.server.dialog.action.Action.ValueGetter.of(
+                        "te trouxe um presente")))
+            .orElseThrow();
+    var command = ((net.minecraft.network.chat.ClickEvent.RunCommand) click).command();
+    h.assertTrue(
+        command.equals("/aldeao responder te trouxe um presente"),
+        "substituição do painel " + command);
+    s.p.setItemInHand(InteractionHand.MAIN_HAND, new ItemStack(Items.BREAD, 1));
+    s.command(command.substring("/aldeao ".length()));
+    var talk = VillageMind.state(s.p).talks.get(s.p.getUUID());
+    h.assertTrue(
+        talk.chat(s.p, s.v, Journal.read(s.v), "lembra de mim?", s.w.getGameTime()).contains("pão"),
+        "lembrança contextual");
+    h.succeed();
+  }
+
+  @GameTest
+  public void restart(GameTestHelper h) throws Exception {
+    var file = Path.of("persisted-villager.nbt");
+    var id = new UUID(91, 15);
+    var w = h.getLevel();
+    h.setTime(1000);
+    w.updateSkyBrightness();
+    if ("read".equals(System.getProperty("vm.phase"))) {
+      var copy = EntityTypes.VILLAGER.create(w, EntitySpawnReason.LOAD);
+      copy.load(
+          TagValueInput.create(
+              ProblemReporter.DISCARDING,
+              w.registryAccess(),
+              NbtIo.readCompressed(file, NbtAccounter.defaultQuota())));
+      h.assertTrue(
+          Journal.read(copy).bond(id).trust == 37
+              && Journal.read(copy).outcome(id).equals("Retirei 2 de 6 pedras.")
+              && Workshop.get(copy).protectedBase != null
+              && copy.getInventory().countItem(Items.STONE) == 4
+              && Job.load(Journal.target(copy).getAttached(Job.KEY)).delivered == 2,
+          "memória, mochila e pedido após reinício");
+    } else {
+      var s = scene(h);
+      var j = Journal.read(s.v);
+      j.bond(id).trust = 37;
+      j.rememberWork(id, "Retirei 2 de 6 pedras.");
+      j.rememberWork(new UUID(1, 3), "Entrega de outra pessoa.");
+      s.shop.protectedBase = s.p.blockPosition().asLong();
+      s.shop.save(s.v);
+      j.save(s.v);
+      s.v.getInventory().addItem(new ItemStack(Items.STONE, 4));
+      var order = s.job("pegue 6 pedras");
+      order.delivered = 2;
+      order.persist(s.v);
+      var out = TagValueOutput.createWithContext(ProblemReporter.DISCARDING, w.registryAccess());
+      s.v.saveWithoutId(out);
+      NbtIo.writeCompressed(out.buildResult(), file);
+      j.jobs++;
+      j.save(s.v);
+      Journal.target(s.v).setAttached(Journal.DATA, "corrupt");
+      h.assertTrue(Journal.read(s.v).bond(id).trust == 37, "cópia de segurança");
+    }
+    h.succeed();
+  }
+
+  @GameTest
+  public void family(GameTestHelper h) throws Exception {
+    var s = scene(h);
+    var father = h.spawn(EntityTypes.VILLAGER, 2, 2, 1);
+    var other = h.spawn(EntityTypes.VILLAGER, 0, 2, 0);
+    other.snapTo(s.v.position().add(20, 0, 0));
+    var method =
+        VillagerMakeLove.class.getDeclaredMethod(
+            "breed", ServerLevel.class, Villager.class, Villager.class);
+    method.setAccessible(true);
+    var child =
+        (Villager)
+            ((Optional<?>) method.invoke(new VillagerMakeLove(), s.w, s.v, father)).orElseThrow();
+    h.assertTrue(
+        Journal.read(child).parents.size() == 2
+            && Journal.read(s.v).children.containsKey(child.getUUID()),
+        "parentesco");
+    father.hurtServer(s.w, s.w.damageSources().playerAttack(s.p), 1000);
+    h.assertTrue(
+        Journal.read(s.v).grief(s.w.getGameTime()).isPresent()
+            && Journal.read(other).events.isEmpty(),
+        "testemunha e distância");
+    other.snapTo(s.v.position().add(.5, 0, .5));
+    other.gossip(s.w, s.v, 5000);
+    h.assertTrue(
+        Journal.read(other).events.stream()
+            .anyMatch(f -> f.hops() == 1 && f.source().equals(s.v.getUUID())),
+        "rumor");
+    h.succeed();
+  }
+
+  @GameTest
+  public void deny(GameTestHelper h) {
+    var s = scene(h);
+    var at = s.barrel;
+    s.w.setBlockAndUpdate(at, Blocks.OAK_LOG.defaultBlockState());
+    s.mark(CORTE, at);
+    s.v.setItemSlot(EquipmentSlot.OFFHAND, new ItemStack(Items.IRON_AXE));
+    s.shop.owner = UUID.randomUUID();
+    h.assertTrue(
+        Work.harvest(s.p, s.v, s.shop, at, CORTE).isEmpty()
+            && s.w.getBlockState(at).getBlock() == Blocks.OAK_LOG,
+        "responsável incorreto");
+    s.shop.owner = s.p.getUUID();
+    s.mark(CORTE, at.offset(3, 0, 0));
+    h.assertTrue(Work.harvest(s.p, s.v, s.shop, at, CORTE).isEmpty(), "fora da área");
+    s.mark(CORTE, at);
+    var rules = s.w.getGameRules();
+    boolean old = rules.get(GameRules.MOB_GRIEFING);
+    try {
+      rules.set(GameRules.MOB_GRIEFING, false, s.w.getServer());
+      h.assertTrue(Work.harvest(s.p, s.v, s.shop, at, CORTE).isEmpty(), "gamerule");
+    } finally {
+      rules.set(GameRules.MOB_GRIEFING, old, s.w.getServer());
+    }
+    h.succeed();
+  }
+
+  @GameTest
+  public void wood(GameTestHelper h) {
+    harvest(h, true);
+  }
+
+  @GameTest
+  public void stone(GameTestHelper h) {
+    harvest(h, false);
+  }
+
+  void harvest(GameTestHelper h, boolean wood) {
+    var s = scene(h);
+    var pos = s.barrel;
+    var mark = wood ? CORTE : PEDREIRA;
+    s.mark(mark, pos);
+    s.w.setBlockAndUpdate(pos, (wood ? Blocks.OAK_LOG : Blocks.STONE).defaultBlockState());
+    h.assertTrue(Work.harvest(s.p, s.v, s.shop, pos, mark).isEmpty(), "ferramenta obrigatória");
+    s.v.setItemSlot(
+        EquipmentSlot.OFFHAND, new ItemStack(wood ? Items.IRON_AXE : Items.IRON_PICKAXE));
+    var drops = Work.harvest(s.p, s.v, s.shop, pos, mark);
+    h.assertTrue(
+        !drops.isEmpty()
+            && s.w.getBlockState(pos).isAir()
+            && s.v.getOffhandItem().getDamageValue() == 1,
+        "desgaste e quebra");
+    var drop = (ItemEntity) s.w.getEntity(drops.getFirst());
+    var material = wood ? Items.OAK_LOG : Items.COBBLESTONE;
+    h.assertTrue(
+        Work.pickup(s.v, drop, material, 1) == 1
+            && s.v.getInventory().countItem(material) == 1
+            && !drop.isAlive(),
+        "coleta de drop");
+    h.succeed();
+  }
+
+  @GameTest
+  public void wheat(GameTestHelper h) {
+    var s = scene(h);
+    var at = s.barrel.east();
+    s.w.setBlockAndUpdate(at.below(), Blocks.FARMLAND.defaultBlockState());
+    s.mark(HORTA, at);
+    s.bin().setItem(0, new ItemStack(Items.WHEAT_SEEDS, 2));
+    var job = s.job("faça uma plantação de trigo");
+    for (int i = 0; i < 3; i++) s.step(job);
+    h.assertTrue(
+        job.success
+            && s.w.getBlockState(at).getBlock() == Blocks.WHEAT
+            && s.bin().countItem(Items.WHEAT_SEEDS) == 1,
+        "plantio: " + job.progress());
+    h.succeed();
+  }
+
+  @GameTest
+  public void carrots(GameTestHelper h) {
+    var s = scene(h);
+    var pos = s.barrel;
+    s.w.setBlockAndUpdate(pos.below(), Blocks.FARMLAND.defaultBlockState());
+    s.mark(HORTA, pos);
+    var crop = (CropBlock) Blocks.CARROTS;
+    s.w.setBlockAndUpdate(pos, crop.defaultBlockState());
+    h.assertTrue(Work.harvest(s.p, s.v, s.shop, pos, HORTA).isEmpty(), "protege brotos");
+    s.w.setBlockAndUpdate(pos, crop.getStateForAge(crop.getMaxAge()));
+    var job = s.job("colha 1 cenoura");
+    s.step(job);
+    h.assertTrue(job.ready > 0 && s.w.getBlockState(pos).getBlock() == crop, "aguarda colheita");
+    for (int i = 0; i < 3; i++)
+      job.step(s.p, s.v, s.shop, job.ready == 0 ? s.w.getGameTime() + 10 : job.ready);
+    h.assertTrue(
+        job.success
+            && s.p.getInventory().countItem(Items.CARROT) == 1
+            && s.w.getBlockState(pos).isAir(),
+        "cenoura entregue " + job.progress());
+    h.succeed();
+  }
+
+  @GameTest
+  public void equipment(GameTestHelper h) {
+    var s = scene(h);
+    s.select();
+    s.p.setItemInHand(InteractionHand.MAIN_HAND, new ItemStack(Items.IRON_AXE));
+    s.command("equipar");
+    h.assertTrue(
+        s.p.getMainHandItem().isEmpty() && s.v.getOffhandItem().getItem() == Items.IRON_AXE,
+        "ferramenta física");
+    s.v.setItemSlot(EquipmentSlot.MAINHAND, new ItemStack(Items.DIAMOND_AXE));
+    s.command("equipar");
+    h.assertTrue(
+        s.p.getMainHandItem().getItem() == Items.IRON_AXE
+            && s.v.getOffhandItem().isEmpty()
+            && s.v.getMainHandItem().getItem() == Items.DIAMOND_AXE,
+        "não retirar exibição de troca");
+    h.succeed();
+  }
+
+  @GameTest
+  public void full(GameTestHelper h) {
+    var s = scene(h);
+    var at = s.barrel;
+    s.mark(CORTE, at);
+    s.w.setBlockAndUpdate(at, Blocks.OAK_LOG.defaultBlockState());
+    for (int i = 0; i < s.v.getInventory().getContainerSize(); i++)
+      s.v.getInventory().setItem(i, new ItemStack(Items.STONE, 64));
+    s.v.setItemSlot(EquipmentSlot.OFFHAND, new ItemStack(Items.IRON_AXE));
+    var j = s.job("corte 1 tora de carvalho");
+    s.step(j);
+    h.assertTrue(
+        j.done && !j.success && s.w.getBlockState(at).getBlock() == Blocks.OAK_LOG,
+        "inventário cheio bloqueia corte");
+    h.succeed();
+  }
+
+  @GameTest
+  public void home(GameTestHelper h) {
+    var s = scene(h);
+    var at = s.barrel.east();
+    var bed = Blocks.BED.red().defaultBlockState();
+    s.w.setBlockAndUpdate(at, bed);
+    s.w.setBlockAndUpdate(
+        at.relative(bed.getValue(BedBlock.FACING)),
+        bed.setValue(BedBlock.PART, net.minecraft.world.level.block.state.properties.BedPart.HEAD));
+    s.v.getBrain().setMemory(MemoryModuleType.HOME, GlobalPos.of(s.w.dimension(), at));
+    var job = s.job("pegue 1 pedra");
+    job.homeAfter = true;
+    s.v.getInventory().addItem(new ItemStack(Items.STONE));
+    s.step(job);
+    h.assertTrue(job.returning && !job.done && job.delivered == 1, "entrega antes do retorno");
+    s.step(job);
+    h.assertTrue(job.success && job.stage.contains("cama"), "retorno à cama " + job.progress());
+    h.succeed();
+  }
+
+  @GameTest
+  public void cancel(GameTestHelper h) {
+    var s = scene(h);
+    s.select();
+    s.command("falar pegue 64 toras de carvalho");
+    var stranger = h.makeMockServerPlayerInLevel();
+    stranger.snapTo(s.p.position());
+    var other = new Scene(s.w, stranger, s.v, s.shop, s.barrel);
+    other.select();
+    other.command("cancelar");
+    h.assertTrue(Journal.target(s.v).hasAttached(Job.KEY), "outro jogador não cancela");
+    s.command("cancelar");
+    h.assertTrue(
+        !Journal.target(s.v).hasAttached(Job.KEY)
+            && Journal.read(s.v).lastJob.contains("Cancelado"),
+        "cancelamento pelo dono");
+    h.succeed();
+  }
+
+  @GameTest
+  public void pause(GameTestHelper h) {
+    var s = scene(h);
+    s.v.getInventory().addItem(new ItemStack(Items.OAK_LOG, 64));
+    var job = s.job("pegue 64 toras de carvalho");
+    s.v.getBrain().setMemory(MemoryModuleType.HURT_BY, s.w.damageSources().generic());
+    s.step(job);
+    h.assertTrue(!job.done && job.delivered == 0, "pausa");
+    s.v.getBrain().eraseMemory(MemoryModuleType.HURT_BY);
+    s.step(job);
+    h.assertTrue(job.success && job.delivered == 64, "retomada");
+    h.succeed();
+  }
+
+  @GameTest(maxTicks = 2200)
+  public void house(GameTestHelper h) {
+    var s = scene(h);
+    var base = h.absolutePos(new BlockPos(3, 2, 3));
+    s.mark(OBRA, base);
+    s.bin().setItem(0, new ItemStack(Items.OAK_PLANKS, Work.HOUSE.size()));
+    s.select();
+    s.command("falar construa uma casa pequena");
+    h.succeedWhen(
+        () ->
+            h.assertTrue(
+                Journal.read(s.v).jobs == 1
+                    && s.bin().isEmpty()
+                    && s.v.getInventory().isEmpty()
+                    && Work.HOUSE.stream()
+                        .allMatch(
+                            r -> s.w.getBlockState(base.offset(r)).getBlock() == Blocks.OAK_PLANKS),
+                "obra: " + Journal.read(s.v).lastJob));
+  }
+
+  @GameTest
+  public void repair(GameTestHelper h) {
+    var s = scene(h);
+    var base = h.absolutePos(new BlockPos(1, 2, 3));
+    s.mark(OBRA, base);
+    for (var r : Work.HOUSE)
+      s.w.setBlockAndUpdate(base.offset(r), Blocks.OAK_PLANKS.defaultBlockState());
+    s.w.setBlockAndUpdate(base, Blocks.DIAMOND_BLOCK.defaultBlockState());
+    s.v.getInventory().addItem(new ItemStack(Items.OAK_PLANKS));
+    var blocked = s.job("repare a casa");
+    s.step(blocked);
+    h.assertTrue(
+        blocked.done
+            && !blocked.success
+            && s.w.getBlockState(base).getBlock() == Blocks.DIAMOND_BLOCK,
+        "proteção");
+    s.w.setBlockAndUpdate(base, Blocks.AIR.defaultBlockState());
+    s.w.setBlockAndUpdate(s.barrel, Blocks.AIR.defaultBlockState());
+    var fix = s.job("repare a casa");
+    s.step(fix);
+    s.step(fix);
+    h.assertTrue(
+        fix.success && fix.placed == 1 && s.v.getInventory().isEmpty(), "reparo de lacuna");
+    h.succeed();
+  }
+}

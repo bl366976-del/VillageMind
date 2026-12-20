@@ -1,0 +1,23 @@
+# Histórico
+
+## 0.4.0 · 19/12/2026 · versão de testes
+
+- Visitas espontâneas com rota até o interlocutor, escolha entre quatro intenções, interrupção por risco e preferência por familiares e amigos.
+- Luto com intensidade decrescente, consolo com vínculo e conhecimento compartilhado, reconciliação gradual e autoria de incidentes distinguida da observação da morte.
+- Resultados recentes por jogador, cancelamento do acordo após agressão, respostas sobre sentimentos e intenções. Diálogo com seis botões e entrada de texto.
+- Interpretação de pedidos corteses, pilhas, dúzias, desambiguação de madeira e uma área de exclusão de corte por oficina.
+- Retomada após reposição, busca de pontos alternativos e rota para recolher itens em desnível.
+- A partilha espontânea de pão durante encontros respeita pedidos em andamento. A carga estendida acompanha entregas e intervalos acima de 50 ms por 72.000 ticks.
+- Verificação de migração de NBT da 0.3.0, ida e volta do pacote de diálogo e novas regressões sociais e de trabalho.
+
+## 0.3.0 · 19/12/2026 · versão de testes
+
+- Portabilidade para 26.4.1, Fabric e Java 25. Gradle Wrapper, verificação por hashes e GameTests executáveis em servidor.
+- Reconstrução dos módulos experimentais da série 0.2 a partir da base disponível. Diário anexo à entidade, cópia anterior, relatos, família e confiança.
+- Diálogo nativo, comandos, intenções em português e parte em inglês. Integração optativa de classificação de assuntos.
+- Oficina, fila, entrega, depósito, ferramenta, corte, pedra, plantio, colheita, receitas de quatro ferramentas, abrigo, reparo e retorno ao lar.
+- Verificação de estoque compartilhado e carga com até 200 aldeões. O relatório desta distribuição corresponde à versão 0.4.0.
+
+## 0.1.0 · base anterior
+
+Projeto original para 1.21.11, regras de conversação, contatos e persistência em arquivo de propriedades. A migração recupera os campos indicados no manual técnico.

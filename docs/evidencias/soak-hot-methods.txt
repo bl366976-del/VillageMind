@@ -1,0 +1,30 @@
+
+                                           Java Methods that Execute the Most
+
+Method                                                                                                  Samples Percent
+------------------------------------------------------------------------------------------------------- ------- -------
+it.unimi.dsi.fastutil.objects.Object2LongOpenHashMap$MapIterator.nextEntry()                              1,893  24.28%
+net.minecraft.gametest.framework.GameTestInfo.tickInternal()                                              1,767  22.67%
+it.unimi.dsi.fastutil.longs.Long2ObjectOpenHashMap.get(long)                                                340   4.36%
+net.minecraft.world.level.chunk.LevelChunkSection.getBlockState(int, int, int)                              122   1.56%
+java.util.stream.Sink$ChainedReference.cancellationRequested()                                               98   1.26%
+net.minecraft.world.entity.ai.Brain.getRunningBehaviors()                                                    92   1.18%
+java.util.HashMap.getNode(Object)                                                                            89   1.14%
+it.unimi.dsi.fastutil.objects.Object2LongOpenHashMap$EntryIterator.next()                                    88   1.13%
+net.minecraft.world.entity.ai.Brain.startEachNonRunningBehavior(ServerLevel, LivingEntity)                   78   1.00%
+net.minecraft.advancements.triggers.InventoryChangeTrigger.lambda$trigger$0(...)                             75   0.96%
+net.minecraft.core.TypedInstance.is(HolderSet)                                                               68   0.87%
+java.lang.AbstractStringBuilder.ensureCapacitySameCoder(byte[], byte, int)                                   68   0.87%
+net.minecraft.server.level.ChunkHolder.getTickingChunk()                                                     57   0.73%
+com.google.gson.stream.JsonReader.nextQuotedValue(char)                                                      55   0.71%
+java.util.HashMap$HashIterator.nextNode()                                                                    54   0.69%
+java.util.stream.ReferencePipeline$3$1.accept(Object)                                                        52   0.67%
+net.minecraft.world.level.BlockCollisions.computeNext()                                                      51   0.65%
+java.util.ImmutableCollections$Set12.contains(Object)                                                        48   0.62%
+br.villagemind.Journal.encodedSize(String)                                                                   43   0.55%
+java.util.stream.ReferencePipeline$2$1.accept(Object)                                                        41   0.53%
+br.villagemind.Journal.save(Villager)                                                                        36   0.46%
+net.minecraft.world.level.chunk.HashMapPalette.idFor(Object, PaletteResize)                                  36   0.46%
+net.minecraft.world.level.Level.getChunk(int, int, ChunkStatus, boolean)                                     32   0.41%
+net.minecraft.world.entity.ai.behavior.declarative.BehaviorBuilder$PureMemory$1.tryTrigger(...)              30   0.38%
+java.lang.String.checkIndex(int, int)                                                                        29   0.37%
