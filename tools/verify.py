@@ -93,7 +93,7 @@ def launch(java, cp, folder, mods, selector, phase, benchmark=False):
     with (directory / (phase + ".log")).open("wb") as log:
         subprocess.run(params, stdout=log, stderr=subprocess.STDOUT, cwd=directory, check=True)
     tests = list(ET.parse(report).iter("testcase"))
-    if len(tests) != (36 if phase == "write" else 1) or any(len(t) for t in tests):
+    if len(tests) != (37 if phase == "write" else 1) or any(len(t) for t in tests):
         raise RuntimeError("Relatório ausente ou incompleto: " + str(report))
     print(folder, phase, len(tests), "OK", flush=True)
 

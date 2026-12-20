@@ -514,6 +514,51 @@ public class RealTests {
         });
   }
 
+  @GameTest(maxTicks = 12050)
+  public void harvestToDelivery(GameTestHelper h) {
+    var s = scene(h);
+    var center = h.absolutePos(new BlockPos(6, 2, 5));
+    var stand = new ArrayList<BlockPos>();
+    // Four layers around a walkable center, with walk lanes outside the perimeter.
+    for (int y = 0; y < 4; y++)
+      for (int z = -2; z <= 2; z++)
+        for (int x = -2; x <= 2; x++) {
+          if (Math.abs(x) != 2 && Math.abs(z) != 2) continue;
+          var pos = center.offset(x, y, z);
+          stand.add(pos);
+          s.w.setBlockAndUpdate(pos, Blocks.OAK_LOG.defaultBlockState());
+        }
+    var outside = center.offset(3, 0, 0);
+    s.w.setBlockAndUpdate(outside, Blocks.OAK_LOG.defaultBlockState());
+    s.mark(CORTE, center);
+    s.v.setItemSlot(EquipmentSlot.OFFHAND, new ItemStack(Items.IRON_AXE));
+    h.assertTrue(s.p.getInventory().countItem(Items.OAK_LOG) == 0
+        && s.v.getInventory().countItem(Items.OAK_LOG) == 0
+        && s.bin().countItem(Items.OAK_LOG) == 0, "sem toras iniciais em inventários");
+    var start = s.v.position();
+    double[] max = {0};
+    s.select();
+    s.command("falar pegue 64 toras de carvalho");
+    h.assertTrue(Journal.target(s.v).hasAttached(Job.KEY), "pedido de corte aceito");
+    h.onEachTick(() -> max[0] = Math.max(max[0], s.v.position().distanceTo(start)));
+    h.succeedWhen(() -> {
+      int delivered = s.p.getInventory().countItem(Items.OAK_LOG);
+      int onTree = (int) stand.stream().filter(pos -> s.w.getBlockState(pos).is(Blocks.OAK_LOG)).count();
+      var j = Journal.read(s.v);
+      h.assertTrue(delivered == 64
+          && onTree == stand.size() - 64
+          && s.v.getInventory().countItem(Items.OAK_LOG) == 0
+          && s.bin().countItem(Items.OAK_LOG) == 0
+          && s.w.getBlockState(outside).is(Blocks.OAK_LOG)
+          && s.v.getOffhandItem().getDamageValue() == 64
+          && max[0] > 3
+          && !Journal.target(s.v).hasAttached(Job.KEY)
+          && j.jobs == 1,
+          "do corte à entrega: " + delivered + " entregues, " + onTree
+              + " blocos restantes, alcance " + max[0] + "; " + j.lastJob);
+    });
+  }
+
   @GameTest
   public void deposit(GameTestHelper h) {
     var s = scene(h);

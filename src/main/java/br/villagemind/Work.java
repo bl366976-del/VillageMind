@@ -68,10 +68,17 @@ final class Work {
       return List.of();
     if (w.getBlockState(at) != state || !w.destroyBlock(at, false, v, 128)) return List.of();
     if (mark != HORTA) tool.hurtAndBreak(1, v, EquipmentSlot.OFFHAND);
+    // Keep cut logs at the exposed side of the block instead of flinging them
+    // sideways into a neighboring trunk. They still fall, exist as entities,
+    // and require normal navigation, visibility and inventory space to collect.
+    var cutFace = mark == CORTE ? Route.aim(v.getEyePosition(), at) : null;
     var ids = new ArrayList<UUID>();
     for (var stack : drops) {
       if (stack.isEmpty()) continue;
-      var drop = new ItemEntity(w, at.getX() + .5, at.getY() + .25, at.getZ() + .5, stack);
+      var drop = cutFace == null
+          ? new ItemEntity(w, at.getX() + .5, at.getY() + .25, at.getZ() + .5, stack)
+          : new ItemEntity(w, cutFace.x, cutFace.y, cutFace.z, stack);
+      if (cutFace != null) drop.setDeltaMovement(Vec3.ZERO);
       if (w.addFreshEntity(drop)) ids.add(drop.getUUID());
     }
     PlayerBlockBreakEvents.AFTER.invoker().afterBlockBreak(w, p, at, state, null);
