@@ -82,7 +82,15 @@ final class Sawmill {
   private static boolean process(ServerPlayer player, SimpleContainer bag) {
     var copy = new SimpleContainer(bag.getContainerSize());
     for (int i = 0; i < copy.getContainerSize(); i++) copy.setItem(i, bag.getItem(i).copy());
-    var log = copy.removeItemType(Items.OAK_LOG, 1);
+    if (!stageBatch(player, copy)) return false;
+    for (int i = 0; i < copy.getContainerSize(); i++) bag.setItem(i, copy.getItem(i));
+    bag.setChanged();
+    return true;
+  }
+
+  // Both planning and execution use the server recipe. Only call on a disposable copy.
+  static boolean stageBatch(ServerPlayer player, SimpleContainer staged) {
+    var log = staged.removeItemType(Items.OAK_LOG, 1);
     if (log.isEmpty()) return false;
     var input = CraftingInput.of(1, 1, List.of(log));
     var level = player.level();
@@ -93,9 +101,7 @@ final class Sawmill {
     if (!out.is(Items.OAK_PLANKS)
         || out.getCount() != 4
         || value.getRemainingItems(input).stream().anyMatch(stack -> !stack.isEmpty())
-        || Stock.insert(copy, out, 4) != 4) return false;
-    for (int i = 0; i < copy.getContainerSize(); i++) bag.setItem(i, copy.getItem(i));
-    bag.setChanged();
+        || Stock.insert(staged, out, 4) != 4) return false;
     return true;
   }
 }

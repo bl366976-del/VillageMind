@@ -1,1 +1,1 @@
-{"schemaVersion":1,"id":"vmtests","version":"0.6.0","name":"VillageMind GameTests","environment":"server","entrypoints":{"fabric-gametest":["br.villagemind.RealTests","br.villagemind.Traffic"]},"depends":{"villagemind":"*","fabric-gametest-api-v1":"*"}}
+{"schemaVersion":1,"id":"vmtests","version":"0.6.1","name":"VillageMind GameTests","environment":"server","entrypoints":{"fabric-gametest":["br.villagemind.RealTests","br.villagemind.Traffic"]},"depends":{"villagemind":"*","fabric-gametest-api-v1":"*"}}

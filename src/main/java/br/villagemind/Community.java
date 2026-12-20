@@ -13,6 +13,7 @@ final class Community {
     INFORM("Levando notícias para "),
     COMFORT("Indo consolar "),
     TEACH("Vou ensinar carpintaria a "),
+    LEARN("Vou aprender carpintaria com "),
     VISIT("Indo visitar ");
     final String text;
 
@@ -94,6 +95,28 @@ final class Community {
     return false;
   }
 
+  // A pupil must already know the teacher. Compare only eligible, visible offers.
+  private static Choice lesson(
+      Villager actor,
+      Journal journal,
+      Journal.Traits traits,
+      Villager peer,
+      boolean mayTeach,
+      boolean mayAsk,
+      long now) {
+    var other = Journal.read(peer);
+    if (mayTeach && Carpentry.canTeach(actor, journal, peer, other, now))
+      return new Choice(Goal.TEACH, 48 + traits.empathy() / 5 + traits.discipline() / 6);
+    if (!mayAsk
+        || now < other.nextInitiative
+        || !Carpentry.canTeach(peer, other, actor, journal, now)) return null;
+    var bond = journal.bonds.get(peer.getUUID());
+    int respect = bond == null ? 0 : Math.clamp(bond.respect, 0, 12);
+    int experienceGap = Carpentry.practice(other) - Carpentry.practice(journal) - journal.lessons;
+    int benefit = Math.min(18, experienceGap);
+    return new Choice(Goal.LEARN, 36 + traits.discipline() / 10 + benefit + respect);
+  }
+
   void consider(VillageMind state, Villager v, long now) {
     if (!available(v, state) || visits.containsKey(v) || reserved.containsKey(v) || !nearby(v))
       return;
@@ -122,17 +145,23 @@ final class Community {
     visible.sort(Comparator.comparingDouble(v::distanceToSqr));
     Visit best = null;
     double bestScore = 0;
+    boolean mayTeach = Carpentry.practice(j) >= 6 && Journal.target(v).hasAttached(Workshop.KEY);
+    boolean ready = Carpentry.readyToLearn(j, now);
     for (int i = 0; i < Math.min(visible.size(), 8); i++) {
       var peer = visible.get(i);
       boolean hungry =
           surplus && peer.wantsMoreFood() && peer.getInventory().countItem(Items.BREAD) == 0;
       var choice = choose(j, t, peer.getUUID(), hungry, surplus, now);
-      if (choice == null && Carpentry.practice(j) < 6) continue;
+      boolean mayAsk =
+          ready
+              && Carpentry.knowsTeacher(j, peer)
+              && Journal.target(peer).hasAttached(Workshop.KEY);
+      if (choice == null && !mayTeach && !mayAsk) continue;
       if (!v.hasLineOfSight(peer)) continue;
-      if ((choice == null || choice.goal == Goal.VISIT)
-          && Carpentry.practice(j) >= 6
-          && Carpentry.canTeach(v, j, peer, Journal.read(peer), now))
-        choice = new Choice(Goal.TEACH, 48 + t.empathy() / 5 + t.discipline() / 6);
+      if ((mayTeach || mayAsk) && (choice == null || choice.goal == Goal.VISIT)) {
+        var study = lesson(v, j, t, peer, mayTeach, mayAsk, now);
+        if (study != null) choice = study;
+      }
       if (choice == null) continue;
       double score = choice.score - v.distanceTo(peer) * (1 + t.caution() / 100.0);
       if (score > bestScore) {
@@ -174,6 +203,11 @@ final class Community {
     } else if (visit.goal == Goal.TEACH) {
       if (!Carpentry.canTeach(actor, donor, peer, receiver, now)) return false;
       Carpentry.teach(actor, donor, peer, receiver, now);
+    } else if (visit.goal == Goal.LEARN) {
+      if (!Carpentry.knowsTeacher(donor, peer)
+          || now < receiver.nextInitiative
+          || !Carpentry.canTeach(peer, receiver, actor, donor, now)) return false;
+      Carpentry.teach(peer, receiver, actor, donor, now);
     } else if (visit.goal == Goal.COMFORT) {
       // A loss is shared only after both have learned of the same death.
       var grief = receiver.grief(now);

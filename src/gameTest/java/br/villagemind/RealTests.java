@@ -1389,11 +1389,158 @@ public class RealTests {
         });
   }
 
+  @GameTest
+  public void quoteShortfall(GameTestHelper h) {
+    var s = project(h);
+    var bag = s.v.getInventory();
+    bag.setItem(0, new ItemStack(Items.OAK_PLANKS, 8));
+    bag.setItem(1, new ItemStack(Items.OAK_LOG, 4));
+    s.bin().setItem(0, new ItemStack(Items.OAK_PLANKS, 4));
+    s.bin().setItem(1, new ItemStack(Items.OAK_LOG, 2));
+    s.bin().setItem(2, new ItemStack(Items.SPRUCE_LOG, 32));
+    String quote = Carpentry.estimate(s.p, s.v, s.shop);
+    h.assertTrue(
+        quote.contains("4 tábuas e 2 toras")
+            && quote.contains("9 toras")
+            && quote.contains("Faltam 3 toras")
+            && bag.countItem(Items.OAK_LOG) == 4
+            && s.bin().countItem(Items.OAK_PLANKS) == 4
+            && s.bin().countItem(Items.SPRUCE_LOG) == 32
+            && !Journal.target(s.v).hasAttached(Job.KEY),
+        quote);
+    h.succeed();
+  }
+
+  @GameTest
+  public void privateQuote(GameTestHelper h) {
+    var s = project(h);
+    s.bin().setItem(0, new ItemStack(Items.OAK_PLANKS, 48));
+    var stranger = h.makeMockServerPlayerInLevel();
+    stranger.snapTo(s.p.position());
+    stranger.getAbilities().mayBuild = true;
+    var denial = Carpentry.estimate(stranger, s.v, s.shop);
+    h.assertTrue(denial.contains("oficina autorizada") && !denial.contains("48"), denial);
+    // Only the player stays at the desk. A worker too far from the bin cannot disclose its stock.
+    s.v.snapTo(s.v.position().add(0, 0, -4));
+    String before = Carpentry.estimate(s.p, s.v, s.shop);
+    s.bin().clearContent();
+    String after = Carpentry.estimate(s.p, s.v, s.shop);
+    h.assertTrue(
+        before.equals(after) && before.contains("só a mochila") && before.contains("12 toras"),
+        before);
+    h.succeed();
+  }
+
+  @GameTest
+  public void blockedQuote(GameTestHelper h) {
+    var s = project(h);
+    s.w.setBlockAndUpdate(s.barrel, Blocks.CHEST.defaultBlockState());
+    s.bin().setItem(0, new ItemStack(Items.OAK_PLANKS, 48));
+    s.w.setBlockAndUpdate(s.barrel.above(), Blocks.STONE.defaultBlockState());
+    String locked = Carpentry.estimate(s.p, s.v, s.shop);
+    h.assertTrue(locked.contains("só a mochila") && locked.contains("Faltam 12 toras"), locked);
+    s.w.setBlockAndUpdate(s.barrel.above(), Blocks.AIR.defaultBlockState());
+    String open = Carpentry.estimate(s.p, s.v, s.shop);
+    h.assertTrue(
+        open.contains("Material suficiente") && s.bin().countItem(Items.OAK_PLANKS) == 48, open);
+    h.succeed();
+  }
+
+  @GameTest
+  public void quoteRepair(GameTestHelper h) {
+    var s = project(h);
+    for (int i = 0; i < 47; i++)
+      s.w.setBlockAndUpdate(
+          s.shop.pos(OBRA).offset(Work.HOUSE.get(i)), Blocks.OAK_PLANKS.defaultBlockState());
+    s.bin().setItem(0, new ItemStack(Items.OAK_LOG, 1));
+    s.w.setBlockAndUpdate(s.shop.pos(SERRARIA), Blocks.AIR.defaultBlockState());
+    String first = Carpentry.estimate(s.p, s.v, s.shop);
+    h.assertTrue(
+        first.contains("requer 1 tábua.")
+            && first.contains("1 tora.")
+            && first.contains("serraria está indisponível"),
+        first);
+    s.bin().setItem(1, new ItemStack(Items.OAK_PLANKS, 2));
+    String second = Carpentry.estimate(s.p, s.v, s.shop);
+    h.assertTrue(
+        second.contains("1 tábua e 0 toras")
+            && second.contains("Dispensa serraria")
+            && s.bin().countItem(Items.OAK_PLANKS) == 2,
+        second);
+    h.succeed();
+  }
+
+  @GameTest
+  public void quoteOutputSpace(GameTestHelper h) {
+    var s = project(h);
+    var bag = s.v.getInventory();
+    for (int i = 1; i < bag.getContainerSize(); i++) bag.setItem(i, new ItemStack(Items.STONE, 64));
+    s.bin().setItem(0, new ItemStack(Items.OAK_LOG, 12));
+    String quote = Carpentry.estimate(s.p, s.v, s.shop);
+    var job = s.job("construa uma casa com a serraria");
+    s.step(job);
+    job.step(s.p, s.v, s.shop, s.w.getGameTime() + 50);
+    h.assertTrue(
+        quote.contains("espaço para as tábuas")
+            && job.done
+            && !job.success
+            && s.bin().countItem(Items.OAK_LOG) == 12
+            && bag.countItem(Items.OAK_LOG) == 0,
+        quote);
+    h.succeed();
+  }
+
+  @GameTest
+  public void sharedSupply(GameTestHelper h) {
+    var s = project(h);
+    var second = h.makeMockServerPlayerInLevel();
+    second.snapTo(s.p.position());
+    second.getAbilities().mayBuild = true;
+    var peer = h.spawn(EntityTypes.VILLAGER, 1, 2, 1);
+    var otherShop = Workshop.get(s.v);
+    otherShop.owner = second.getUUID();
+    otherShop.save(peer);
+    var other = new Scene(s.w, second, peer, otherShop, s.barrel);
+    s.bin().setItem(0, new ItemStack(Items.OAK_LOG, 12));
+    String quote = Carpentry.estimate(second, peer, otherShop);
+    h.assertTrue(quote.contains("Material suficiente"), quote);
+    var first = s.job("construa uma casa com a serraria");
+    var next = other.job("construa uma casa com a serraria");
+    s.step(first);
+    other.step(next);
+    long t = s.w.getGameTime() + 50;
+    first.step(s.p, s.v, s.shop, t);
+    next.step(second, peer, otherShop, t);
+    h.assertTrue(
+        s.v.getInventory().countItem(Items.OAK_LOG) == 12
+            && s.bin().isEmpty()
+            && peer.getInventory().isEmpty()
+            && next.waitingSince >= 0,
+        next.progress());
+    s.bin().setItem(0, new ItemStack(Items.OAK_PLANKS, 48));
+    next.step(second, peer, otherShop, t + 80);
+    h.assertTrue(
+        next.waitingSince < 0
+            && s.bin().isEmpty()
+            && peer.getInventory().countItem(Items.OAK_PLANKS) == 48
+            && s.v.getInventory().countItem(Items.OAK_LOG) == 12
+            && next.boards == 0,
+        next.progress());
+    h.succeed();
+  }
+
   @GameTest(maxTicks = 2600)
   public void mixedProject(GameTestHelper h) {
     var s = project(h);
     s.bin().setItem(0, new ItemStack(Items.OAK_PLANKS, 7));
     s.bin().setItem(1, new ItemStack(Items.OAK_LOG, 14));
+    var quote = Carpentry.estimate(s.p, s.v, s.shop);
+    h.assertTrue(
+        quote.contains("7 tábuas e 11 toras")
+            && quote.contains("Sobra prevista de 3 tábuas")
+            && s.bin().countItem(Items.OAK_LOG) == 14
+            && s.v.getInventory().isEmpty(),
+        quote);
     s.select();
     s.command("falar construa uma casa com a serraria");
     h.succeedWhen(
@@ -1519,6 +1666,75 @@ public class RealTests {
     h.assertTrue(
         j.done && !j.success && s.bin().countItem(Items.OAK_LOG) == 12,
         "lote alterado antes do consumo");
+    h.succeed();
+  }
+
+  private Villager instructor(GameTestHelper h, Scene s, int x, int skill, String name) {
+    var teacher = h.spawn(EntityTypes.VILLAGER, x, 2, 0);
+    teacher.setCustomName(net.minecraft.network.chat.Component.literal(name));
+    s.shop.save(teacher);
+    var tutor = Journal.read(teacher);
+    Journal.link(tutor.children, s.v);
+    tutor.skills.put("CARPENTRY", skill);
+    tutor.save(teacher);
+    var pupil = Journal.read(s.v);
+    Journal.link(pupil.parents, teacher);
+    pupil.save(s.v);
+    return teacher;
+  }
+
+  @GameTest
+  public void seekMentor(GameTestHelper h) {
+    var s = project(h);
+    var near = instructor(h, s, 1, 6, "Lia");
+    var expert = instructor(h, s, 2, 30, "Dora");
+    var social = new Community();
+    var state = VillageMind.state(s.p);
+    long now = s.w.getGameTime();
+    social.consider(state, s.v, now);
+    h.assertTrue(
+        social.status(s.v).equals("Vou aprender carpintaria com Dora"), social.status(s.v));
+    social.tick(state, now + 1, Long.MAX_VALUE);
+    var pupil = Journal.read(s.v);
+    h.assertTrue(
+        pupil.lessons == 1
+            && pupil.lastMentor.equals("Dora")
+            && Journal.read(expert).events.stream().anyMatch(e -> e.kind() == Journal.Kind.LESSON)
+            && Journal.read(near).events.isEmpty(),
+        "aula apenas com a escolhida");
+    long later = now + 25001;
+    social.consider(state, s.v, later);
+    h.assertTrue(!social.status(s.v).startsWith("Vou aprender"), "sem prática não há segunda aula");
+    social.cancel(s.v);
+    pupil.skills.put("CARPENTRY", 1);
+    pupil.bond(expert.getUUID()).fear = 60;
+    pupil.save(s.v);
+    social.consider(state, s.v, later);
+    h.assertTrue(social.status(s.v).equals("Vou aprender carpintaria com Lia"), social.status(s.v));
+    social.tick(state, later + 1, Long.MAX_VALUE);
+    var after = Journal.read(s.v);
+    h.assertTrue(after.lessons == 2 && after.lastMentor.equals("Lia"), "alternativa após medo");
+    h.succeed();
+  }
+
+  @GameTest
+  public void reconsiderLesson(GameTestHelper h) {
+    var s = project(h);
+    var teacher = instructor(h, s, 1, 12, "Ivo");
+    var social = new Community();
+    var state = VillageMind.state(s.p);
+    long now = s.w.getGameTime();
+    social.consider(state, s.v, now);
+    h.assertTrue(social.status(s.v).startsWith("Vou aprender"), "procurou o mestre");
+    s.w.setBlockAndUpdate(s.shop.pos(PROJETO), Blocks.AIR.defaultBlockState());
+    social.tick(state, now + 1, Long.MAX_VALUE);
+    h.assertTrue(
+        social.status(s.v).isEmpty()
+            && Journal.read(s.v).lessons == 0
+            && Journal.read(teacher).events.isEmpty(),
+        "mesa removida impede a aula");
+    social.consider(state, s.v, now + 2);
+    h.assertTrue(!social.status(s.v).startsWith("Vou aprender"), "mesa ausente");
     h.succeed();
   }
 

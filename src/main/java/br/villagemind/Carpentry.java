@@ -71,17 +71,27 @@ final class Carpentry {
         + (j.lessons == 0 ? "" : " Aprendi com " + j.lastMentor + ". Aulas: " + j.lessons + ".");
   }
 
+  static boolean readyToLearn(Journal pupil, long now) {
+    return VillageMind.options.projects()
+        && VillageMind.options.mentoring()
+        && pupil.version == 2
+        && pupil.lessons < 8
+        && practice(pupil) > pupil.practiceAtLesson
+        && now >= pupil.nextLesson;
+  }
+
+  static boolean knowsTeacher(Journal pupil, Villager teacher) {
+    var id = teacher.getUUID();
+    var bond = pupil.bonds.get(id);
+    return pupil.kin(id) || (bond != null && bond.friend());
+  }
+
   static boolean canTeach(
       Villager teacher, Journal mentor, Villager peer, Journal pupil, long now) {
-    if (!VillageMind.options.projects()
-        || !VillageMind.options.mentoring()
+    if (!readyToLearn(pupil, now)
         || mentor.version != 2
-        || pupil.version != 2
         || practice(mentor) < 6
-        || practice(pupil) + pupil.lessons >= practice(mentor)
-        || pupil.lessons >= 8
-        || practice(pupil) <= pupil.practiceAtLesson
-        || now < pupil.nextLesson) return false;
+        || practice(pupil) + pupil.lessons >= practice(mentor)) return false;
     var known = mentor.bonds.get(peer.getUUID());
     var trust = pupil.bonds.get(teacher.getUUID());
     if (!mentor.kin(peer.getUUID()) && (known == null || !known.friend())) return false;
@@ -130,18 +140,18 @@ final class Carpentry {
     var site = BuildSite.inspect(p, v, shop, true);
     if (site.problem() != null) return site.problem();
     if (site.missing() == 0) return "O abrigo está completo.";
-    int planks = Math.min(site.missing(), v.getInventory().countItem(Items.OAK_PLANKS));
-    int logs = (site.missing() - planks + 3) / 4;
-    return "Faltam "
-        + site.missing()
-        + " tábuas na obra. Tenho "
-        + planks
-        + " disponíveis. "
-        + "Para serrar o restante, preciso de "
-        + logs
-        + " toras. Sobra de "
-        + (logs * 4 + planks - site.missing())
-        + " tábuas. Ainda não descontei o barril.";
+    var origin = shop.pos(ORIGEM);
+    var bin =
+        origin != null && p.level().isLoaded(origin) && Route.clear(v, p.getEyePosition(), origin)
+            ? shop.bin(p, v, ORIGEM)
+            : null;
+    var bag = v.getInventory();
+    var plan = OakPlan.calculate(site.missing(), bag, bin);
+    String quote = plan.describe(site.missing(), origin != null, bin != null);
+    if (plan.batches() > 0 && !Sawmill.available(p, v, shop))
+      return quote + " A serraria está indisponível.";
+    String warning = plan.packingProblem(p, bag, bin);
+    return warning == null ? quote : quote + " " + warning;
   }
 
   boolean atCutLimit() {
@@ -210,33 +220,33 @@ final class Carpentry {
         job.finish("Sem acesso à origem.");
         return;
       }
-      int planks = Math.min(deficit, bin.countItem(Items.OAK_PLANKS));
-      int needed = (deficit - planks + 3) / 4;
-      int logs = Math.max(0, needed - bag.countItem(Items.OAK_LOG));
-      if (needed > 0 && !Sawmill.available(p, v, shop)) {
+      var plan = OakPlan.calculate(site.missing(), bag, bin);
+      if (plan.batches() > 0 && !Sawmill.available(p, v, shop)) {
         job.finish("Faltam tábuas e a serraria está indisponível.");
         return;
       }
-      if (logs > bin.countItem(Items.OAK_LOG) && !canCut(job, shop)) {
+      if (plan.shortLogs() > 0 && !canCut(job, shop)) {
         job.awaitSupply(p, v, Items.OAK_LOG, now);
         return;
       }
-      int take = Math.min(logs, bin.countItem(Items.OAK_LOG));
-      if (logs > take && !Work.tool(v, CORTE) && (!v.getOffhandItem().isEmpty() || !hasAxe(bin))) {
+      if (plan.shortLogs() > 0
+          && !Work.tool(v, CORTE)
+          && (!v.getOffhandItem().isEmpty() || !hasAxe(bin))) {
         job.finish("Preciso de um machado na mão auxiliar ou na origem com a mão livre.");
         return;
       }
-      if (!Stock.canPackOak(bin, bag, planks, take)) {
-        job.finish("Falta espaço para reservar os materiais da obra.");
+      var problem = plan.packingProblem(p, bag, bin);
+      if (problem != null) {
+        job.finish(problem);
         return;
       }
-      if (Stock.move(bin, bag, Items.OAK_PLANKS, planks) != planks
-          || Stock.move(bin, bag, Items.OAK_LOG, take) != take) {
+      if (Stock.move(bin, bag, Items.OAK_PLANKS, plan.takePlanks()) != plan.takePlanks()
+          || Stock.move(bin, bag, Items.OAK_LOG, plan.takeLogs()) != plan.takeLogs()) {
         job.finish("O estoque mudou durante a retirada. Confira a mochila.");
         return;
       }
       job.waitingSince = -1;
-      cutLimit = logs - take;
+      cutLimit = plan.shortLogs();
       if (cutLimit > 0 && v.getOffhandItem().isEmpty()) equipAxe(v, bin);
       checkedStock = true;
       return;
@@ -245,8 +255,8 @@ final class Carpentry {
       job.finish("Confira a serraria e sua autorização.");
       return;
     }
-    int needed = (deficit + 3) / 4;
-    int toCut = Math.max(0, needed - bag.countItem(Items.OAK_LOG));
+    var carried = OakPlan.calculate(site.missing(), bag, null);
+    int toCut = carried.shortLogs();
     if (!checkedStock) {
       cutLimit = canCut(job, shop) ? toCut : 0;
       checkedStock = true;
@@ -267,7 +277,7 @@ final class Carpentry {
       job.ready = 0;
       job.seekingBlock = false;
     }
-    Sawmill.saw(job, p, v, shop, now, job.boards + 4 * needed);
+    Sawmill.saw(job, p, v, shop, now, job.boards + 4 * carried.batches());
   }
 
   private static boolean canCut(Job job, Workshop shop) {
