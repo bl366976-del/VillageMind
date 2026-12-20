@@ -19,6 +19,8 @@ chmod +x gradlew
 python3 tools/verify.py --benchmark
 ```
 
+Antes de baixar dependências, o verificador exige o JDK 25 com javac e usa a mesma instalação para Gradle e o servidor. Se a checagem falhar, corrija JAVA_HOME e execute novamente. Para regredir somente a checagem, use `python3 -m unittest discover -s tools -p "test_verify.py" -v`.
+
 A primeira execução precisa de acesso aos repositórios oficiais. Para usar um Gradle 9.8.0 já instalado, passe `--gradle` seguido do caminho do executável. Retire `--benchmark` para executar só a compilação, verificações Java e os GameTests funcionais. A execução de testes usa pastas próprias em `.verification`. Reserve-as exclusivamente ao verificador. Ele reinstala os mods de teste ali, grava logs e mundos descartáveis e rejeita JARs extras.
 
 O verificador confere SHA-256 dos artefatos de `tools/artifacts.json`, extrai as bibliotecas do servidor e módulos da API, define o classpath da compilação e executa `clean build gameTestJar benchJar`. O caminho `server.gradle` usa o plugin Java do Gradle sobre os binários oficiais. A saída instalável fica em `build/libs/villagemind-0.4.0.jar`. Os ensaios usam KnotServer, Loader, Mixin e o módulo público Fabric GameTest 4.0.55+24b2efa96b. O programa lê os relatórios XML e exige a quantidade de casos prevista. A segunda JVM carrega o NBT escrito pela primeira. Os testes adicionais criam três processos com JFR, com os resultados em `.verification/traffic`, `.verification/baseline` e `.verification/withmod`. Exemplos de inspeção local

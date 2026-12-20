@@ -3,6 +3,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 from pathlib import Path
 import shutil
 import subprocess
@@ -13,6 +14,30 @@ import zipfile
 root = Path(__file__).resolve().parents[1]
 cache = root / ".verification"
 deps = cache / "deps"
+
+
+def require_jdk25(env):
+    """Use the same JDK for Gradle and the server, before fetching dependencies."""
+    java_name, javac_name = ("java.exe", "javac.exe") if os.name == "nt" else ("java", "javac")
+    java = str(Path(env["JAVA_HOME"]) / "bin" / java_name) if env.get("JAVA_HOME") else java_name
+    try:
+        result = subprocess.run([java, "-XshowSettings:properties", "-version"], env=env,
+                                capture_output=True, text=True, errors="replace", check=True, timeout=10)
+    except (OSError, subprocess.SubprocessError) as exc:
+        raise RuntimeError("Não foi possível iniciar o Java. Aponte JAVA_HOME para um JDK 25.") from exc
+    output = result.stdout + "\n" + result.stderr
+    version = re.search(r"(?m)^\s*java\.specification\.version\s*=\s*([0-9]+)\s*$", output)
+    home = re.search(r"(?m)^\s*java\.home\s*=\s*(.+?)\s*$", output)
+    if not version or version.group(1) != "25":
+        found = version.group(1) if version else "não identificado"
+        raise RuntimeError(f"O VillageMind requer JDK 25; Java detectado: {found}. Ajuste JAVA_HOME.")
+    if not home:
+        raise RuntimeError("O Java não informou sua instalação. Aponte JAVA_HOME para um JDK 25.")
+    jdk = Path(home.group(1))
+    if not jdk.is_absolute() or not (jdk / "bin" / javac_name).is_file():
+        raise RuntimeError("A instalação do Java não contém javac. Use um JDK 25, não apenas o JRE.")
+    env["JAVA_HOME"] = str(jdk)
+    return str(jdk / "bin" / java_name)
 
 
 def sha(path):
@@ -79,11 +104,15 @@ def main():
     parser.add_argument("--soak", action="store_true", help="Repetir logística por 72.000 ticks.")
     parser.add_argument("--gradle", help="Gradle 9.8.0 local. O padrão usa o wrapper.")
     args = parser.parse_args()
+    env = os.environ.copy()
+    try:
+        java = require_jdk25(env)
+    except RuntimeError as exc:
+        parser.error(str(exc))
     artifacts = [fetch(entry) for entry in json.loads((root / "tools/artifacts.json").read_text())]
     server, api, testapi, *loader = artifacts
     game = extract(server, ("META-INF/versions/", "META-INF/libraries/")) + loader
     modules = extract(api, ("META-INF/jars/",))
-    env = os.environ.copy()
     env["ORG_GRADLE_PROJECT_vmServerClasspath"] = os.pathsep.join(map(str, game + modules + [testapi]))
     gradle = args.gradle or str(root / ("gradlew.bat" if os.name == "nt" else "gradlew"))
     subprocess.run([gradle, "--offline", "--max-workers", "3", "clean", "build", "gameTestJar", "benchJar"],
@@ -91,7 +120,6 @@ def main():
     mod = root / "build/libs/villagemind-0.4.0.jar"
     tests = [mod, api, testapi, root / "build/verification/villagemind-gameTest-0.4.0.jar"]
     cp = os.pathsep.join(map(str, game))
-    java = str(Path(env["JAVA_HOME"]) / "bin" / ("java.exe" if os.name == "nt" else "java")) if env.get("JAVA_HOME") else "java"
     launch(java, cp, "live", tests, "vmtests:real_tests_*", "write")
     launch(java, cp, "live", tests, "vmtests:real_tests_restart", "read")
     if args.benchmark:
