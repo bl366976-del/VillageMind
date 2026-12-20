@@ -1,0 +1,29 @@
+Java Methods that Execute the Most
+
+Method                                                                                                  Samples Percent
+------------------------------------------------------------------------------------------------------- ------- -------
+it.unimi.dsi.fastutil.longs.Long2ObjectOpenHashMap.get(long)                                                186   6.76%
+java.util.HashMap.getNode(Object)                                                                           119   4.32%
+net.minecraft.world.entity.ai.Brain.getRunningBehaviors()                                                   106   3.85%
+net.minecraft.world.entity.ai.Brain.startEachNonRunningBehavior(ServerLevel, LivingEntity)                   85   3.09%
+net.minecraft.world.level.BlockCollisions.computeNext()                                                      75   2.72%
+java.util.TreeMap.successor(TreeMap$Entry)                                                                   60   2.18%
+java.util.stream.Sink$ChainedReference.cancellationRequested()                                               57   2.07%
+java.util.function.Predicate$$Lambda.0x0000000028f79980.test(Object)                                         52   1.89%
+net.minecraft.world.entity.ai.memory.NearestVisibleLivingEntities.findClosest(Predicate)                     37   1.34%
+java.util.HashMap$HashIterator.nextNode()                                                                    34   1.24%
+net.minecraft.util.ZeroBitStorage.unpack(int[])                                                              34   1.24%
+java.util.HashMap$HashIterator.<init>(HashMap)                                                               33   1.20%
+net.minecraft.world.entity.ai.behavior.declarative.BehaviorBuilder$PureMemory$1.tryTrigger(...)              32   1.16%
+it.unimi.dsi.fastutil.objects.ReferenceOpenHashSet.contains(Object)                                          31   1.13%
+net.minecraft.world.entity.ai.behavior.Behavior.hasRequiredMemories(LivingEntity)                            27   0.98%
+java.lang.invoke.DirectMethodHandle.allocateInstance(Object)                                                 25   0.91%
+java.util.stream.ReferencePipeline$2$1.accept(Object)                                                        25   0.91%
+java.util.stream.ReferencePipeline$3$1.accept(Object)                                                        23   0.84%
+net.minecraft.world.entity.ai.Brain.tickSensors(ServerLevel, LivingEntity)                                   23   0.84%
+net.minecraft.world.phys.shapes.VoxelShape.move(double, double, double)                                      22   0.80%
+net.minecraft.world.level.chunk.LevelChunkSection.getBlockState(int, int, int)                               21   0.76%
+java.util.stream.AbstractPipeline.copyIntoWithCancel(Sink, Spliterator)                                      21   0.76%
+net.minecraft.world.entity.ai.behavior.ShufflingList$$Lambda.0x0000000029410fe8.apply(Object)                19   0.69%
+java.util.stream.IntPipeline$1$1.accept(int)                                                                 18   0.65%
+net.minecraft.world.level.chunk.HashMapPalette.idFor(Object, PaletteResize)                                  18   0.65%

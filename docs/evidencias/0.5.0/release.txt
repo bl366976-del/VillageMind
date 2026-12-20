@@ -1,0 +1,157 @@
+Starting a Gradle Daemon, 1 incompatible and 6 stopped Daemons could not be reused, use --status for details
+> Task :clean
+> Task :compileJava
+> Task :processResources
+> Task :classes
+> Task :jar
+> Task :sourcesJar
+> Task :assemble
+
+> Task :compileBenchJava
+VillageMind/src/bench/java/br/bench/Populations.java:21: warning: [removal] makeMockServerPlayerInLevel() in GameTestHelper has been deprecated and marked for removal
+    var p = h.makeMockServerPlayerInLevel();
+             ^
+1 warning
+
+> Task :processBenchResources
+> Task :benchClasses
+> Task :benchJar
+
+> Task :compileGameTestJava
+VillageMind/src/gameTest/java/br/villagemind/RealTests.java:70: warning: [removal] makeMockServerPlayerInLevel() in GameTestHelper has been deprecated and marked for removal
+    var p = h.makeMockServerPlayerInLevel();
+             ^
+VillageMind/src/gameTest/java/br/villagemind/RealTests.java:291: warning: [removal] makeMockServerPlayerInLevel() in GameTestHelper has been deprecated and marked for removal
+    var stranger = h.makeMockServerPlayerInLevel();
+                    ^
+VillageMind/src/gameTest/java/br/villagemind/RealTests.java:956: warning: [removal] makeMockServerPlayerInLevel() in GameTestHelper has been deprecated and marked for removal
+    var stranger = h.makeMockServerPlayerInLevel();
+                    ^
+VillageMind/src/gameTest/java/br/villagemind/Traffic.java:25: warning: [removal] makeMockServerPlayerInLevel() in GameTestHelper has been deprecated and marked for removal
+    var player = h.makeMockServerPlayerInLevel();
+                  ^
+4 warnings
+
+> Task :processGameTestResources
+> Task :gameTestClasses
+> Task :gameTestJar
+> Task :compileTestJava
+> Task :processTestResources NO-SOURCE
+> Task :testClasses
+
+> Task :coreTest
+PASS 1 identidade estável
+PASS 2 acentos
+PASS 3 negação
+PASS 4 limite de palavra
+PASS 5 primeiro contato
+PASS 6 memória de contato
+PASS 7 isolamento de jogadores
+PASS 8 recusa por confiança
+PASS 9 aceitação por confiança
+PASS 10 parada
+PASS 11 perigo prioritário
+PASS 12 proteção de crianças
+PASS 13 sono
+PASS 14 comércio
+PASS 15 relação negativa
+PASS 16 reconciliação
+PASS 17 socialização bilateral
+PASS 18 limite de confiança
+PASS 19 limite de contatos
+PASS 20 persistência
+PASS 21 Unicode persistente
+PASS 22 schema desconhecido recusado
+22 testes aprovados
+PASS 1 luto da testemunha
+PASS 2 filho ainda não informado
+PASS 3 relato à família
+PASS 4 sem eco circular
+PASS 5 recusa motivada
+PASS 6 reações distintas
+PASS 7 intervalo de perdão
+PASS 8 lembrança após desculpas
+PASS 9 50 mil eventos limitados por relevância
+PASS 10 esquecimento seletivo e luto temporário
+PASS 11 limite social
+PASS 12 desambiguação
+PASS 13 destino
+PASS 14 quantidade
+PASS 15 inglês
+PASS 16 pegue 0 pedras
+PASS 17 pegue -9 pedras
+PASS 18 pegue 513 pedras
+PASS 19 pegue 2 pedras depois corte 3 toras
+PASS 20 pegue 2 bananas
+PASS 21 não corte 6 toras aqui
+PASS 22 mine 8 cenouras
+PASS 23 pegue 1,5 pedras
+PASS 24 descarta {"topic":"build"}
+PASS 25 descarta {"topic":"saude","execute":true}
+PASS 26 descarta /op User
+PASS 27 descarta {}
+PASS 28 assunto permitido
+PASS 29 endpoint indisponível
+PASS 30 restrição explícita de corte
+PASS 31 localização da base
+PASS 32 morte com autoria desconhecida
+PASS 33 rejeita identidade incompatível
+PASS 34 atualiza autoria sem criar segundo incidente
+PASS 35 testemunhou a morte, ouviu a autoria
+PASS 36 relato repetido sem punição duplicada
+PASS 37 testemunho não é herdado
+PASS 38 luto diminui com o tempo
+PASS 39 apoio ameniza o luto
+PASS 40 pouca disposição com estranho
+PASS 41 generosidade com vizinho
+PASS 42 reserva pessoal de alimentos
+PASS 43 prioridade à família
+PASS 44 visita espontânea
+PASS 45 limite de frequência de contato
+PASS 46 notícia antes de visita
+PASS 47 consolo após aviso
+PASS 48 segurança prevalece
+PASS 49 relato enviado sobrevive à gravação
+PASS 50 diário 0.3 sem os campos novos
+PASS 51 presente isolado não apaga dano
+PASS 52 conduta posterior à desculpa
+PASS 53 reparação limitada por dia
+PASS 54 histórico por contratante
+PASS 55 limite de resultados individuais
+PASS 56 tamanho NBT com par de substitutos
+PASS 57 recuperação do incidente correto
+PASS 58 gramática com pedido cortês
+PASS 59 meia pilha
+PASS 60 dúzia exata
+PASS 61 infinitivo de fabricação
+PASS 62 quantidade sem material específico
+PASS 63 narrativa não executa trabalho
+PASS 64 sinal com espaço
+PASS 65 negação preservada em pedido longo
+PASS 66 serraria com pedido natural
+PASS 67 lote máximo
+PASS 68 serraria em inglês
+PASS 69 rendimento inteiro
+PASS 70 limite da bancada
+PASS 71 negação na serraria
+PASS 72 retirada não é produção
+Novos testes 72 | total com legado 94
+
+> Task :test
+> Task :check
+> Task :build
+
+[Incubating] Problems report is available at: file://VillageMind/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 12s
+14 actionable tasks: 14 executed
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.8.0/userguide/configuration_cache_enabling.html
+live write 45 OK
+live read 1 OK
+live-2 write 45 OK
+live-2 read 1 OK
+live-3 write 45 OK
+live-3 read 1 OK
+traffic traffic 1 OK
+baseline bench 1 OK
+withmod bench 1 OK

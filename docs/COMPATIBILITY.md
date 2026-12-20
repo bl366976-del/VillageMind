@@ -1,0 +1,12 @@
+# Compatibilidade da versão 0.5.0
+
+| Componente | Evidência |
+|---|---|
+| Java Edition 26.4.1 com Loader 0.20.1 e Fabric API 0.169.5+26.4.1 | Compilação e GameTests em servidor com Java 25 |
+| Cliente Fabric e servidor integrado | Inspeção visual e interação manual pendentes |
+| Servidor dedicado com contas reais | Validar autenticação, reconexão e concorrência entre jogadores |
+| Dados de versões anteriores | Fixture de entidade e ensaio entre JVMs. Repetir com cópia do mundo completo |
+| Mods de otimização, proteção e renderização | Testar cada combinação com o adaptador de permissão correspondente |
+| Outros loaders e versões | Fora da matriz de compilação |
+
+A bancada registra um bloco e um item. Instale o mesmo JAR, o Loader e a API em todos os lados. Para retornar a 0.4.0, restaure a cópia feita antes da atualização. As duas injeções ficam em FamilyMixin e MeetingMixin. Confira os descritores sempre que mudar a versão.

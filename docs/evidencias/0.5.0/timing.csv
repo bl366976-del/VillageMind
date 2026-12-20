@@ -1,0 +1,2 @@
+samples,mean_ms,p50_ms,p95_ms,p99_ms,max_ms,steps,peak_queue_us
+6000,2.2779,1.7361,4.0464,8.7323,631.1873,11335,17897.7

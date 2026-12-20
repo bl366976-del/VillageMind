@@ -1,4 +1,4 @@
-# Engenharia · VillageMind 0.4.0
+# Engenharia · VillageMind 0.5.0
 
 ## Construir e repetir os ensaios
 
@@ -8,7 +8,7 @@ No PowerShell, dentro da pasta que contém gradlew.bat, execute
 
 ```powershell
 .\gradlew.bat --version
-py -3 tools\verify.py --benchmark
+py -3 tools\verify.py --repeat 3 --benchmark
 ```
 
 No Linux ou macOS
@@ -16,21 +16,21 @@ No Linux ou macOS
 ```sh
 chmod +x gradlew
 ./gradlew --version
-python3 tools/verify.py --benchmark
+python3 tools/verify.py --repeat 3 --benchmark
 ```
 
 Antes de baixar dependências, o verificador exige o JDK 25 com javac e usa a mesma instalação para Gradle e o servidor. Se a checagem falhar, corrija JAVA_HOME e execute novamente. Para regredir somente a checagem, use `python3 -m unittest discover -s tools -p "test_verify.py" -v`.
 
 A primeira execução precisa de acesso aos repositórios oficiais. Para usar um Gradle 9.8.0 já instalado, passe `--gradle` seguido do caminho do executável. Retire `--benchmark` para executar só a compilação, verificações Java e os GameTests funcionais. A execução de testes usa pastas próprias em `.verification`. Reserve-as exclusivamente ao verificador. Ele reinstala os mods de teste ali, grava logs e mundos descartáveis e rejeita JARs extras.
 
-O verificador confere SHA-256 dos artefatos de `tools/artifacts.json`, extrai as bibliotecas do servidor e módulos da API, define o classpath da compilação e executa `clean build gameTestJar benchJar`. O caminho `server.gradle` usa o plugin Java do Gradle sobre os binários oficiais. A saída instalável fica em `build/libs/villagemind-0.4.0.jar`. Os ensaios usam KnotServer, Loader, Mixin e o módulo público Fabric GameTest 4.0.55+24b2efa96b. O programa lê os relatórios XML e exige a quantidade de casos prevista. A segunda JVM carrega o NBT escrito pela primeira. Os testes adicionais criam três processos com JFR, com os resultados em `.verification/traffic`, `.verification/baseline` e `.verification/withmod`. Exemplos de inspeção local
+O verificador confere SHA-256 dos artefatos de `tools/artifacts.json`, extrai as bibliotecas do servidor e módulos da API, define o classpath da compilação e executa `clean build gameTestJar benchJar`. O caminho `server.gradle` usa o plugin Java do Gradle sobre os binários oficiais. A saída instalável fica em `build/libs/villagemind-0.5.0.jar`. Os ensaios usam KnotServer, Loader, Mixin e o módulo público Fabric GameTest 4.0.55+24b2efa96b. O programa lê os relatórios XML e exige a quantidade de casos prevista. A segunda JVM carrega o NBT escrito pela primeira. Os testes adicionais criam três processos com JFR, com os resultados em `.verification/0.5.0/traffic`, `.verification/0.5.0/baseline` e `.verification/0.5.0/withmod`. Exemplos de inspeção local
 
 ```sh
-jfr summary .verification/traffic/run.jfr
-jfr print --events jdk.ExecutionSample --stack-depth 30 .verification/traffic/run.jfr
+jfr summary .verification/0.5.0/traffic/run.jfr
+jfr print --events jdk.ExecutionSample --stack-depth 30 .verification/0.5.0/traffic/run.jfr
 ```
 
-Acrescente `--soak` a `python3 tools/verify.py` para executar a carga adicional de 72.000 ticks. Aceita também `--benchmark --soak` na mesma execução. O ensaio longo grava os arquivos em `.verification/soak`. A coluna sample de spikes.csv indica a ordem de leitura do tick anterior no histórico do servidor. O limite de registro é 50 ms.
+Acrescente `--soak` a `python3 tools/verify.py` para executar a carga adicional de 72.000 ticks. Aceita também `--benchmark --soak` na mesma execução. O ensaio longo grava os arquivos em `.verification/0.5.0/soak`. A coluna sample de spikes.csv indica a ordem de leitura do tick anterior no histórico do servidor. O limite de registro é 50 ms.
 
 A alternativa de desenvolvimento usa `build.gradle` com Fabric Loom 1.19.7. Em uma rede que permita a resolução Maven pela JVM, execute `./gradlew clean build` e `./gradlew runClient`, ou substitua o prefixo por `.\gradlew.bat` no Windows. A resolução de plugins pela JVM deste ambiente falhou. O POM do plugin foi conferido no Maven do Fabric por HTTP. A compilação e a execução verificadas usaram o caminho do servidor descrito acima. O Wrapper funcionou após pré-carregar o ZIP original do Gradle com o checksum configurado.
 
@@ -73,7 +73,14 @@ A seleção compara até oito candidatos próximos entre os adultos disponíveis
 
 Outlook descreve sinais do estado atual. O diário conserva um resultado por UUID, para até oito contratantes recentes. Uma agressão percebida do responsável encerra sua ordem. A lembrança de um encontro considera importância, idade, parentesco, confiança da fonte e mágoa. O formato de leitura de 0.3 continua aceito. A amostra de NBT em `src/gameTest/resources/fixture/` veio do teste de persistência real da versão anterior. A fila de visitas é temporária. O efeito dos contatos, as notícias, as relações e os períodos de espera permanecem nos dados da entidade.
 
-O reconhecimento de texto funciona localmente com uma gramática restrita. O pedido de madeira guarda a quantidade durante a próxima resposta. A proteção de corte usa suspensão imediata e confirmação de posição pelo responsável, com um centro por oficina e raio horizontal de 12 blocos. A verificação é aplicada na seleção e na quebra. Uma origem válida sem material pode disparar nova consulta após 60 ticks, até 1.200 ticks. Estoque protegido ou trocado por outro tipo de bloco encerra o pedido. Na coleta, um ponto sem posição de acesso é adiado após uma segunda avaliação. Até 12 posições têm uma tentativa extra, com fila persistida. O alvo móvel recebe busca por células alternativas visíveis após 35 ticks sem mudança de posição de bloco. As transferências continuam condicionadas à distância e à visão reais.
+O reconhecimento de texto funciona localmente com uma gramática restrita. O pedido de madeira guarda a quantidade durante a próxima resposta. A proteção de corte usa suspensão imediata e confirmação de posição pelo responsável, com um centro por oficina e raio horizontal de 12 blocos. A verificação é aplicada na seleção e na quebra. Uma origem válida sem material pode disparar nova consulta após 60 ticks, até 1.200 ticks. Estoque protegido ou trocado por outro tipo de bloco encerra o pedido. Na coleta, um ponto sem posição de acesso é adiado após uma segunda avaliação. A fila persistente guarda até 12 posições. Cada posição tem uma revisão extra e, nos novos cortes, uma segunda revisão se persistir o bloqueio. O alvo móvel recebe busca por células alternativas visíveis após 35 ticks sem mudança de posição de bloco. As transferências continuam condicionadas à distância e à visão reais.
+
+## Fluxo de produção 0.5.0
+
+- `Order` separa retirada e serragem e verifica o lote. `Job` guarda o cursor, as tentativas restantes, a quantidade produzida e a entregue. Uma ordem sem o campo `columns` mantém a interpretação antiga do cursor. O percurso novo visita colunas do centro até o perímetro para liberar espaço de trabalho. A fila rotativa termina mesmo quando nenhum caminho é viável.
+- `Work` confina o ponto de queda à face acessível sem impulso horizontal. A margem de 0,18 bloco acomoda metade da largura da entidade de item. A posição central serve de alternativa. A coleta exige proximidade e visão. `Route` inclui posições de apoio abaixo de toras altas. O alvo continua sujeito às verificações de alcance.
+- `Sawmill` registra bloco, item e evento de aba criativa. A cada lote, o servidor exige a estação marcada e autorizada. A mochila de trabalho é copiada. Uma tora é retirada da cópia e o gerenciador de receitas consulta a grade 1 × 1. Só quatro tábuas de carvalho sem restos e com espaço garantido permitem confirmar a cópia. A entrega soma as unidades que entraram no inventário do jogador. O bloco não guarda itens.
+- O comando de serragem depende de `work` e `sawmill`. Desligar a produção mantém o registro do bloco para preservar o mundo. As texturas e os modelos estão em `assets/villagemind`. A receita da estação, o saque e a etiqueta de ferramenta estão em `data`.
 
 ## Administração e orçamento
 
@@ -99,7 +106,7 @@ O jogador precisa ainda usar `/aldeao ia true` na conversa selecionada. `/aldeao
 
 ## Fronteiras desta versão
 
-A oficina precisa de marcação explícita. Há um único projeto, quatro receitas e um conjunto fechado de frases. Cavernas, fundição de ferro, contratação entre aldeões, oferta e demanda de vila, projetos conjuntos, autorreparo comunitário, expansão urbana, proibições além da zona de exclusão de corte e construção junto a rios não são suportados. Não há simulação completa de dezesseis emoções, necessidades fisiológicas próprias, casamento, genealogia retrospectiva ou conversação generativa livre. As mensagens de controle e respostas são predominantemente em português. A interface usa o diálogo nativo e não inclui um modelo 3D novo, narração própria, tela gráfica de configurações ou transcrição permanente.
+A oficina precisa de marcação explícita. Há um único projeto, quatro ferramentas de pedra e uma operação de serraria e um conjunto fechado de frases. Cavernas, fundição de ferro, contratação entre aldeões, oferta e demanda de vila, projetos conjuntos, autorreparo comunitário, expansão urbana, proibições além da zona de exclusão de corte e construção junto a rios não são suportados. Não há simulação completa de dezesseis emoções, necessidades fisiológicas próprias, casamento, genealogia retrospectiva ou conversação generativa livre. As mensagens de controle e respostas são predominantemente em português. A interface usa o diálogo nativo e não inclui um modelo 3D novo, narração própria, tela gráfica de configurações ou transcrição permanente.
 
 Há um único responsável por oficina, sem reserva global entre jogadores ou transação atômica entre salvamentos de chunks. Mudanças simultâneas do mundo, itens recolhidos por terceiros, inventário cheio e desconexões podem interromper um pedido. Ações já executadas não são desfeitas. Nenhum adaptador específico para mods de terrenos foi certificado. Mods que substituem a classe de aldeão, alteram breed/gossip, assumem a mão secundária ou controlam WALK_TARGET podem disputar esses pontos. NeoForge, Forge, outras versões do jogo, shaders e pacotes de otimização não foram homologados.
 
@@ -116,4 +123,4 @@ Há um único responsável por oficina, sem reserva global entre jogadores ou tr
 
 Código do projeto sob MIT, conforme LICENSE. Gradle Wrapper sob Apache-2.0, com texto em gradle/wrapper. Minecraft é de seus titulares e é baixado separadamente. Fabric Loader e API são projetos Apache-2.0, Loom é ferramenta de desenvolvimento sob MIT, Mixin é MIT e ASM usa licença BSD. As bibliotecas do jogo, Fabric e modelos de linguagem não estão no JAR. [Gradle](https://github.com/gradle/gradle) · [Fabric](https://github.com/FabricMC/fabric) · [Loader](https://github.com/FabricMC/fabric-loader) · [Loom](https://github.com/FabricMC/fabric-loom) · [Mixin](https://github.com/SpongePowered/Mixin) · [ASM](https://asm.ow2.io/).
 
-Antes de mudar a versão, atualize a matriz de dependências e hashes, revise as duas injeções e os codecs, mantenha testes de leitura de dados antigos e repita a validação. Para uma distribuição posterior, publique somente o JAR principal, declare a dependência de Fabric API e a versão exata do jogo. O projeto permanece local.
+Antes de mudar a versão, atualize a matriz de dependências e hashes, revise as duas injeções e os codecs, mantenha testes de leitura de dados antigos e repita a validação. Para uma distribuição posterior, publique somente o JAR principal, declare a dependência de Fabric API e a versão exata do jogo. O repositório de trabalho deve permanecer privado até autorização de distribuição.

@@ -1,5 +1,13 @@
 # Histórico
 
+## 0.5.0 · 19/12/2026 · versão de testes
+
+- Corrige perdas no corte junto a bordas e revisita colunas bloqueadas com limite persistido. Mantém a leitura dos pedidos antigos.
+- Acrescenta Bancada de serraria, receita, saque, etiqueta de machado, modelos, três texturas originais e localização pt-BR e en-US.
+- Acrescenta produção de tábuas em lotes, validação da receita ativa, espera por material, retomada e entrega física. A estação é opcional por configuração.
+- Amplia os GameTests e permite repetir as rodadas com `--repeat`. Isola diretórios por versão e usa extração temporária para as dependências.
+- Instalar no cliente e no servidor. Manter uma cópia do mundo anterior.
+
 ## 0.4.0 · 19/12/2026 · versão de testes
 
 - Visitas espontâneas com rota até o interlocutor, escolha entre quatro intenções, interrupção por risco e preferência por familiares e amigos.

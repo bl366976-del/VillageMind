@@ -1,13 +1,28 @@
 # VillageMind — Advanced Villager Intelligence
-## 0.4.0 · versão de testes para Minecraft Java 26.4.1
+## 0.5.0 · versão de testes para Minecraft Java 26.4.1
 
 VillageMind usa os aldeões do mundo. Cada um guarda seus encontros, parentes e trabalhos. Quem recebe uma notícia sabe se viu o fato ou se alguém contou. A confiança e o luto influenciam a disposição para ajudar. Um adulto pode trabalhar na sua oficina, transportar recursos, plantar trigo, preparar ferramentas e construir um abrigo.
 
-### Atualizar a partir da 0.3.0
+### Atualizar a partir da 0.4.0
 
-Feche a sessão, faça uma cópia do mundo e substitua o JAR antigo na pasta de mods. Use a mesma versão do jogo, do Loader e da API. As marcas, vínculos e pedidos existentes usam as mesmas chaves de dados. O campo novo `autonomy` vale `true` quando ausente. Para desligar as visitas e a partilha adicional, acrescente `autonomy=false` ao arquivo de configuração e reinicie. A cópia original do mundo é a forma de voltar para a versão anterior.
+Feche o jogo e o servidor. Guarde uma cópia do mundo anterior à atualização. Substitua o mod em todos os clientes e no servidor. Esta versão registra um bloco e um item próprios. Para voltar, restaure a cópia com a versão antiga. Trabalhos antigos conservam a ordem anterior de varredura. O valor padrão de `sawmill` é `true`.
 
-### O que experimentar na 0.4.0
+### Da árvore à serraria
+
+1. Para conferir o corte, use uma área de teste plana e livre de construções. Marque uma tora de carvalho central com `/aldeao oficina corte`. Coloque um machado em bom estado no barril de origem e selecione o mesmo adulto para os dois pontos. Veja os comandos em **Primeira oficina**. Use uma mochila sem toras e um barril sem toras para observar o corte.
+2. Peça **pegue 64 toras de carvalho**. A nova busca começa pelo centro, sobe por coluna e percorre o terreno em espiral. O aldeão precisa de passagem e visão. Para repetir o cenário controlado, use um perímetro quadrado de 5 × 5 com 16 colunas de quatro toras e remova a tora central depois de marcar a área. Deixe os corredores livres. Consulte a montagem exata em `RealTests.harvestToDelivery`.
+3. Monte uma **Bancada de serraria** na grade 3 × 3. Na primeira linha use três barras de ferro. Na segunda, coloque uma bancada de trabalho entre duas tábuas. Na terceira, coloque uma tábua em cada canto e deixe o centro livre. No criativo procure em Blocos funcionais.
+4. Feche o painel de conversa. Como operador, olhe para a bancada de serraria a até seis blocos e digite `/aldeao oficina serraria`. Deposite 16 das toras de carvalho na origem autorizada.
+5. Diga **serre 64 tábuas de carvalho**. Cada tora consumida rende quatro tábuas, com intervalo mínimo de 20 ticks por operação. Deixe um espaço livre no seu inventário para receber a entrega. O aldeão busca as toras disponíveis na própria mochila ou no estoque. Corte e serragem são pedidos separados.
+6. Para um abrigo, reponha 48 tábuas entregues no estoque e marque a fundação com `/aldeao oficina obra`. Peça **construa uma casa pequena**. Veja as dimensões em **Marcas e pedidos**.
+
+A serraria aceita de 4 a 64 tábuas em múltiplos de quatro. **Pegue** pede material existente. **Serre** pede produção. Se o serviço parar, confira a mochila do aldeão e o resultado antes de abrir outro pedido. Para desligar a produção na serraria, defina `sawmill=false` e reinicie.
+
+![Prévia da bancada feita no Blender com as texturas do mod](docs/serraria.png)
+
+*Estudo do bloco no Blender. O cliente gráfico ainda precisa de inspeção.*
+
+### O que experimentar na 0.5.0
 
 | Diga ou faça | Comportamento esperado |
 |---|---|
@@ -28,7 +43,7 @@ Feche a sessão, faça uma cópia do mundo e substitua o JAR antigo na pasta de 
 
 1. Faça uma cópia do mundo. Para a primeira experiência, crie um mundo com comandos permitidos, de dia, perto de uma vila.
 2. Instale o perfil de **Minecraft Java 26.4.1** pelo [instalador Fabric](https://fabricmc.net/use/installer/) com **Loader 0.20.1** e Java 25. Execute o perfil uma vez e feche o jogo.
-3. Em **Win + R**, abra `%appdata%\.minecraft\mods`. Se seu launcher usar outra pasta, abra `mods` nessa instalação. Copie [Fabric API 0.169.5+26.4.1](https://maven.fabricmc.net/net/fabricmc/fabric-api/fabric-api/0.169.5+26.4.1/fabric-api-0.169.5+26.4.1.jar) e **villagemind-0.4.0.jar**. Há uma cópia do mod em `dist/` no ZIP. Use só uma cópia. Os arquivos de teste e o ZIP ficam fora da pasta de mods.
+3. Em **Win + R**, abra `%appdata%\.minecraft\mods`. Se seu launcher usar outra pasta, abra `mods` nessa instalação. Copie [Fabric API 0.169.5+26.4.1](https://maven.fabricmc.net/net/fabricmc/fabric-api/fabric-api/0.169.5+26.4.1/fabric-api-0.169.5+26.4.1.jar) e **villagemind-0.5.0.jar**. Há uma cópia do mod em `dist/` no ZIP. Use só uma cópia. Os arquivos de teste e o ZIP ficam fora da pasta de mods.
 4. Abra o perfil Fabric. Em um servidor dedicado de teste, instale os mesmos dois JARs em `mods/` do servidor e nos clientes. O servidor é responsável pelas regras e pelos dados.
 5. Aponte para um aldeão visível a menos de oito blocos e digite `/aldeao conversar`. Outra entrada é agachar e clicar com o botão direito com a mão principal vazia. O clique comum permite o comércio, sujeito à reação social. O cliente gráfico ainda precisa de validação manual.
 
@@ -67,13 +82,14 @@ Cada marca pertence à oficina do aldeão selecionado. Use `/aldeao oficina` seg
 | pedreira | Pedra comum, centro de 3 × 3 no mesmo nível com apoio sólido inferior | Mine 3 pedregulhos |
 | horta | Cenoura, trigo ou terra arada, centro de 5 × 5 no mesmo nível | Colha 20 cenouras / Plante trigo |
 | bancada | Bancada de trabalho real | Fabrique uma picareta de pedra |
+| serraria | Bancada de serraria | Serre 8 tábuas de carvalho |
 | obra | Bloco de fundação do canto noroeste de uma superfície firme 4 × 4 | Construa uma casa pequena / Repare a casa |
 
 - **Materiais.** Pedra é `minecraft:stone`, pedregulho é `minecraft:cobblestone`. Corte exige machado. Para obter pedregulho, escolha uma picareta que produza esse item. A coleta só toma os drops rastreados. Itens excedentes podem ficar no chão. A horta exige cenouras maduras ou terra arada livre e sementes de trigo na mochila ou na origem.
 - **Bancada.** Peça “fabrique um machado de pedra”, “fabrique uma enxada de pedra” ou “fabrique uma pá de pedra”. Cada ferramenta leva dois gravetos e, respectivamente, três, dois ou um pedregulho. A picareta usa três. A receita ativa do servidor deve aceitar a montagem. A ferramenta fabricada é entregue ao jogador.
 - **Abrigo.** Disponibilize 48 tábuas de carvalho, espaço livre de quatro blocos de altura acima da fundação e acesso pelos lados. O lote cresce em +X e +Z, com entrada para o norte, duas aberturas e teto plano. O reparo preenche lacunas do mesmo projeto. Cama, porta, vidros, iluminação e decoração ficam a cargo do jogador.
 - **Sequência.** Durante um serviço seu, peça “Quando terminar seu trabalho, volte para sua casa”. O aldeão usa a memória da própria cama na dimensão carregada. A chegada é confirmada ao alcance dela. O pedido também aceita “Volte para casa”.
-- **Interrupções.** Pontos de coleta inacessíveis podem ser adiados. A busca volta uma vez a até 12 pontos adiados. Um pedido por aldeão, até 512 unidades por solicitação e prazo de 12.000 ticks, incluindo pausas. Permaneça na mesma dimensão e dentro do alcance do perfil. Se a aproximação ficar bloqueada, libere espaço e consulte o resultado antes de repetir. Um pedido novo usa a quantidade solicitada novamente.
+- **Interrupções.** Pontos de coleta inacessíveis podem ser adiados. A busca guarda até 12 pontos adiados. Nas novas ordens de corte, cada ponto pode voltar à fila uma vez durante a revisão. Um pedido por aldeão, até 512 unidades por solicitação e prazo de 12.000 ticks, incluindo pausas. Permaneça na mesma dimensão e dentro do alcance do perfil. Se a aproximação ficar bloqueada, libere espaço e consulte o resultado antes de repetir. Um pedido novo usa a quantidade solicitada novamente.
 
 ### Ajustes
 
@@ -81,10 +97,12 @@ O arquivo `config/villagemind.properties` é criado no primeiro uso. Reinicie de
 
 ### English quick start
 
-Use Minecraft Java 26.4.1, Java 25, Fabric Loader 0.20.1 and Fabric API 0.169.5+26.4.1. Install both mod JARs and use a test world. Look at a villager and run `/aldeao conversar`. The dialog has English labels. The Plans and How do you feel? buttons show intent and mood. Some inputs work in English, including “hello”, “family”, “bring 64 oak logs”, “follow me”, “plant wheat”, “craft a stone axe” and “cancel”. Most replies are in Brazilian Portuguese. An operator must assign a workshop before physical work.
+Use Minecraft Java 26.4.1, Java 25, Fabric Loader 0.20.1 and Fabric API 0.169.5+26.4.1. Install VillageMind and Fabric API on the client and server and use a test world. Look at a villager and run `/aldeao conversar`. The dialog has English labels. The Plans and How do you feel? buttons show intent and mood. Some inputs work in English, including “hello”, “family”, “bring 64 oak logs”, “follow me”, “plant wheat”, “craft a stone axe”, “saw 8 oak planks” and “cancel”. Most replies are in Brazilian Portuguese. An operator must assign a workshop before physical work.
 
 ### Conteúdo do projeto
 
 - `docs/ENGENHARIA.md` descreve compilação, dados, permissões, integração opcional, compatibilidade e limites.
 - `docs/VALIDACAO.md` registra cenários, medições e pendências. `docs/evidencias/` contém as saídas das ferramentas.
 - `src/main` implementa o mod. As pastas `test`, `gameTest` e `bench` contêm testes separados. O pacote inclui Gradle Wrapper e `tools/verify.py`.
+
+- [Roteiro e catálogos](ROADMAP.md) · [Próximas tarefas](TODO.md) · [Limitações](docs/KNOWN_ISSUES.md) · [Histórico](CHANGELOG.md)
