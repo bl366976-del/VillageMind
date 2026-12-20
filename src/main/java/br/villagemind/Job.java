@@ -28,6 +28,7 @@ final class Job {
     12, 6, 7, 8, 13, 18, 17, 16, 11, 0, 1, 2, 3, 4, 9, 14, 19, 24, 23, 22, 21, 20, 15, 10, 5
   };
   int bypassed, firstRetriesLeft;
+  int boards;
   boolean columns;
   List<Integer> deferred = new ArrayList<>();
   transient int scouting;
@@ -72,6 +73,13 @@ final class Job {
         || job.deferred.size() > 12
         || job.deferred.stream().anyMatch(i -> i == null || i < 0 || i >= 125))
       throw new IllegalArgumentException("rota inválida");
+    if (job.order.action() == SAW
+        && (job.order.goods() != Order.Goods.PLANK
+            || !Sawmill.validQuantity(job.order.amount())
+            || job.boards < job.delivered
+            || job.boards > job.order.amount()
+            || job.boards % 4 != 0))
+      throw new IllegalArgumentException("progresso inválido na serraria");
     job.route = new Route();
     job.lastSaved = text;
     return job;
@@ -218,6 +226,7 @@ final class Job {
     switch (order.action()) {
       case FETCH, STORE -> haul(p, v, shop, now);
       case CRAFT -> craft(p, v, shop, now);
+      case SAW -> Sawmill.step(this, p, v, shop, now);
       case BUILD, REPAIR -> build(p, v, shop, now);
       case WHEAT -> plant(p, v, shop, now);
       default -> finish("Tarefa inválida.");

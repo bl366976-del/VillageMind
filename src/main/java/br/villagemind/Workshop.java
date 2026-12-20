@@ -20,7 +20,8 @@ final class Workshop {
     HORTA,
     BANCADA,
     OBRA,
-    PEDREIRA
+    PEDREIRA,
+    SERRARIA
   }
 
   static final AttachmentType<String> KEY = Journal.key("workshop");
@@ -95,6 +96,7 @@ final class Workshop {
                   || b == Blocks.CHEST && state.getValue(ChestBlock.TYPE) == ChestType.SINGLE;
           case CORTE -> b == Blocks.OAK_LOG;
           case HORTA -> b == Blocks.CARROTS || b == Blocks.FARMLAND || b == Blocks.WHEAT;
+          case SERRARIA -> b == Sawmill.BLOCK;
           case BANCADA -> b == Blocks.CRAFTING_TABLE;
           case PEDREIRA -> b == Blocks.STONE;
           case OBRA -> state.isFaceSturdy(p.level(), at, Direction.UP);

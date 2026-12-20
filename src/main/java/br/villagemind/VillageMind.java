@@ -98,6 +98,7 @@ public final class VillageMind implements ModInitializer {
   }
 
   public void onInitialize() {
+    Sawmill.register();
     Journal.register();
     Objects.requireNonNull(Workshop.KEY);
     Objects.requireNonNull(Job.KEY);

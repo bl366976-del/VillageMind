@@ -1027,6 +1027,151 @@ public class RealTests {
     h.succeed();
   }
 
+  private Scene mill(GameTestHelper h) {
+    var s = scene(h);
+    var pos = s.barrel.east();
+    s.w.setBlockAndUpdate(pos, Sawmill.BLOCK.defaultBlockState());
+    s.mark(SERRARIA, pos);
+    return s;
+  }
+
+  @GameTest
+  public void sawmillRecipe(GameTestHelper h) {
+    var s = mill(h);
+    var tab =
+        net.minecraft.resources.ResourceKey.create(
+            net.minecraft.core.registries.Registries.CREATIVE_MODE_TAB,
+            net.minecraft.resources.Identifier.withDefaultNamespace("functional_blocks"));
+    var params =
+        new net.minecraft.world.item.CreativeModeTab.ItemDisplayParameters(
+            s.w.enabledFeatures(), false, s.w.registryAccess());
+    var listed = new ArrayList<ItemStack>();
+    var searchable = new ArrayList<ItemStack>();
+    var output =
+        new net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTabOutput(
+            params, listed, searchable);
+    net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents.modifyOutputEvent(tab)
+        .invoker()
+        .modifyOutput(output);
+    h.assertTrue(
+        listed.stream().anyMatch(stack -> stack.is(Sawmill.BLOCK.asItem()))
+            && searchable.stream().anyMatch(stack -> stack.is(Sawmill.BLOCK.asItem())),
+        "aba funcional e busca");
+    var grid = new ArrayList<ItemStack>();
+    for (Item i :
+        List.of(
+            Items.IRON_INGOT,
+            Items.IRON_INGOT,
+            Items.IRON_INGOT,
+            Items.OAK_PLANKS,
+            Items.CRAFTING_TABLE,
+            Items.OAK_PLANKS,
+            Items.OAK_PLANKS,
+            Items.AIR,
+            Items.OAK_PLANKS)) grid.add(i == Items.AIR ? ItemStack.EMPTY : new ItemStack(i));
+    var input = net.minecraft.world.item.crafting.CraftingInput.of(3, 3, grid);
+    var recipe =
+        s.w
+            .recipeAccess()
+            .getRecipeFor(net.minecraft.world.item.crafting.RecipeType.CRAFTING, input, s.w);
+    h.assertTrue(
+        recipe.isPresent() && recipe.get().value().assemble(input).is(Sawmill.BLOCK.asItem()),
+        "receita registrada");
+    var at = s.shop.pos(SERRARIA);
+    var loot =
+        Block.getDrops(s.w.getBlockState(at), s.w, at, null, s.p, new ItemStack(Items.IRON_AXE));
+    h.assertTrue(
+        loot.size() == 1
+            && loot.getFirst().getCount() == 1
+            && loot.getFirst().is(Sawmill.BLOCK.asItem()),
+        "saque da bancada");
+    h.succeed();
+  }
+
+  @GameTest(maxTicks = 1500)
+  public void sawmillOrder(GameTestHelper h) {
+    var s = mill(h);
+    var remote = h.absolutePos(new BlockPos(7, 2, 4));
+    s.w.setBlockAndUpdate(remote, Sawmill.BLOCK.defaultBlockState());
+    s.mark(SERRARIA, remote);
+    s.bin().setItem(0, new ItemStack(Items.OAK_LOG, 17));
+    s.select();
+    s.command("falar serre 64 tábuas de carvalho");
+    h.assertTrue(Journal.target(s.v).hasAttached(Job.KEY), "aceite real");
+    h.succeedWhen(
+        () ->
+            h.assertTrue(
+                s.p.getInventory().countItem(Items.OAK_PLANKS) == 64
+                    && s.bin().countItem(Items.OAK_LOG) == 1
+                    && s.v.getInventory().isEmpty()
+                    && Journal.read(s.v).jobs == 1
+                    && !Journal.target(s.v).hasAttached(Job.KEY),
+                "serraria e entrega " + Journal.read(s.v).lastJob));
+  }
+
+  @GameTest
+  public void sawmillResume(GameTestHelper h) {
+    var s = mill(h);
+    s.bin().setItem(0, new ItemStack(Items.OAK_LOG, 2));
+    var j = s.job("serre 8 tábuas de carvalho");
+    long t = s.w.getGameTime();
+    for (int i = 0; i < 3; i++) j.step(s.p, s.v, s.shop, t + i * 20);
+    h.assertTrue(
+        j.boards == 4 && s.v.getInventory().countItem(Items.OAK_LOG) == 1, "primeira tábua");
+    j.persist(s.v);
+    j = Job.load(Journal.target(s.v).getAttached(Job.KEY));
+    for (int i = 3; i < 7 && !j.done; i++) j.step(s.p, s.v, s.shop, t + i * 20);
+    h.assertTrue(
+        j.success
+            && s.p.getInventory().countItem(Items.OAK_PLANKS) == 8
+            && s.v.getInventory().isEmpty(),
+        "retomada exata");
+    h.succeed();
+  }
+
+  @GameTest
+  public void sawmillFull(GameTestHelper h) {
+    var s = mill(h);
+    var bag = s.v.getInventory();
+    for (int i = 1; i < bag.getContainerSize(); i++) bag.setItem(i, new ItemStack(Items.STONE, 64));
+    bag.setItem(0, new ItemStack(Items.OAK_LOG, 2));
+    var j = s.job("serre 4 tábuas de carvalho");
+    s.step(j);
+    j.step(s.p, s.v, s.shop, s.w.getGameTime() + 20);
+    h.assertTrue(
+        j.done
+            && !j.success
+            && bag.countItem(Items.OAK_LOG) == 2
+            && bag.countItem(Items.OAK_PLANKS) == 0,
+        "mochila sem espaço");
+    h.succeed();
+  }
+
+  @GameTest
+  public void sawmillRemoved(GameTestHelper h) {
+    var s = mill(h);
+    s.bin().setItem(0, new ItemStack(Items.OAK_LOG, 1));
+    var j = s.job("serre 4 tábuas de carvalho");
+    s.step(j);
+    s.w.setBlockAndUpdate(s.shop.pos(SERRARIA), Blocks.STONE.defaultBlockState());
+    s.step(j);
+    h.assertTrue(
+        j.done && !j.success && s.v.getInventory().countItem(Items.OAK_LOG) == 1 && j.boards == 0,
+        "remoção durante o serviço");
+    h.succeed();
+  }
+
+  @GameTest
+  public void sawmillDenied(GameTestHelper h) {
+    var s = mill(h);
+    s.bin().setItem(0, new ItemStack(Items.OAK_LOG, 1));
+    s.shop.owner = UUID.randomUUID();
+    var j = s.job("serre 4 tábuas de carvalho");
+    s.step(j);
+    h.assertTrue(j.done && !j.success && s.bin().countItem(Items.OAK_LOG) == 1, "dono incorreto");
+    h.succeed();
+  }
+
   @GameTest
   public void logClearance(GameTestHelper h) {
     var s = scene(h);

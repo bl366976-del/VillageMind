@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "villagemind:block/sawmill_bottom",
+    "side": "villagemind:block/sawmill_side",
+    "top": "villagemind:block/sawmill_top"
+  }
+}

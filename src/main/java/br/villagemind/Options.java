@@ -9,6 +9,7 @@ record Options(
     boolean work,
     boolean harvest,
     boolean build,
+    boolean sawmill,
     int budget,
     int period,
     int range,
@@ -20,7 +21,13 @@ record Options(
         Files.createDirectories(path.getParent());
         Files.writeString(
             path,
-            "mode=equilibrado\nsocial=true\nautonomy=true\nwork=true\nharvest=true\nbuild=true\n");
+            "mode=equilibrado\n"
+                + "social=true\n"
+                + "autonomy=true\n"
+                + "work=true\n"
+                + "harvest=true\n"
+                + "build=true\n"
+                + "sawmill=true\n");
       }
       try (var in = Files.newInputStream(path)) {
         p.load(in);
@@ -49,6 +56,7 @@ record Options(
         flag(p, "work"),
         flag(p, "harvest"),
         flag(p, "build"),
+        flag(p, "sawmill"),
         limits[0],
         limits[1],
         limits[2],

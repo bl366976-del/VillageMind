@@ -13,6 +13,8 @@ record Order(Action action, Goods goods, int amount, boolean field) {
     FOLLOW,
     HOME,
     CRAFT,
+    SAW,
+    SAW_QUANTITY,
     WHEAT,
     STOP,
     STATUS,
@@ -43,6 +45,10 @@ record Order(Action action, Goods goods, int amount, boolean field) {
     return new Order(a, Goods.NONE, 0, false);
   }
 
+  private static final Pattern SAW_REQUEST =
+      Pattern.compile(
+          "(?:serre|fabrique|prepare|saw|craft) ([0-9]{1,5}) (?:tabuas? de carvalho|oak planks?)(?:"
+              + " para mim| pra mim| for me)?");
   static final Pattern DIRECT =
       Pattern.compile(
           "(pegue|pega|traga|traz|colha|corte|mine|extraia|coloque|guarde|deposite|fetch|bring|store|harvest|cut)"
@@ -61,6 +67,7 @@ record Order(Action action, Goods goods, int amount, boolean field) {
             switch (phrase.substring(0, split)) {
               case "trazer", "pegar", "buscar" -> "pegue";
               case "guardar", "depositar", "colocar" -> "guarde";
+              case "serrar" -> "serre";
               case "cortar" -> "corte";
               case "colher" -> "colha";
               case "minerar", "extrair" -> "mine";
@@ -124,6 +131,13 @@ record Order(Action action, Goods goods, int amount, boolean field) {
     if (s.matches("presente|te trouxe um presente|aceita um presente|gift")) return of(Action.GIFT);
     if (s.matches(".*\\b(familia|pais|filhos|irmaos|family)\\b.*")) return of(Action.FAMILY);
     if (s.matches(".*\\b(morte|morreu|aconteceu|noticias|news)\\b.*")) return of(Action.NEWS);
+    var saw = SAW_REQUEST.matcher(s);
+    if (saw.matches()) {
+      int count = Integer.parseInt(saw.group(1));
+      return Sawmill.validQuantity(count)
+          ? new Order(Action.SAW, Goods.PLANK, count, false)
+          : of(Action.SAW_QUANTITY);
+    }
     var m = DIRECT.matcher(s);
     if (!m.matches()) return of(Action.CHAT);
     int n = Integer.parseInt(m.group(2));

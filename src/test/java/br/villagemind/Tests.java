@@ -209,6 +209,14 @@ public class Tests {
     check(
         Order.parse("Não quero que você corte uma pilha de toras de carvalho").action() == DENY,
         "negação preservada em pedido longo");
+    var saw = Order.parse("Você pode serrar meia pilha de tábuas de carvalho para mim?");
+    check(saw.action() == SAW && saw.amount() == 32, "serraria com pedido natural");
+    check(Order.parse("fabrique 64 tábuas de carvalho").action() == SAW, "lote máximo");
+    check(Order.parse("saw 4 oak planks").action() == SAW, "serraria em inglês");
+    check(Order.parse("serre 3 tábuas de carvalho").action() == SAW_QUANTITY, "rendimento inteiro");
+    check(Order.parse("serre 68 tábuas de carvalho").action() == SAW_QUANTITY, "limite da bancada");
+    check(Order.parse("não serre 12 tábuas de carvalho").action() == DENY, "negação na serraria");
+    check(Order.parse("pegue 12 tábuas de carvalho").action() == FETCH, "retirada não é produção");
     System.out.println("Novos testes " + n + " | total com legado " + (n + 22));
   }
 }

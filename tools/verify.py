@@ -7,13 +7,15 @@ import re
 from pathlib import Path
 import shutil
 import subprocess
+import tempfile
 import urllib.request
 import xml.etree.ElementTree as ET
 import zipfile
 
 root = Path(__file__).resolve().parents[1]
-cache = root / ".verification"
-deps = cache / "deps"
+version = json.loads((root / "src/main/resources/fabric.mod.json").read_text(encoding="utf-8"))["version"]
+cache = root / ".verification" / version
+deps = root / ".verification/deps"
 
 
 def require_jdk25(env):
@@ -66,8 +68,16 @@ def extract(archive, folders):
             if name.startswith(folders) and name.endswith(".jar"):
                 dest = deps / "unpacked" / Path(name).name
                 dest.parent.mkdir(exist_ok=True)
-                with src.open(name) as inp, dest.open("wb") as out:
-                    shutil.copyfileobj(inp, out)
+                # Never truncate a library in use by an active test server.
+                with tempfile.NamedTemporaryFile(dir=dest.parent, delete=False) as tmp:
+                    part = Path(tmp.name)
+                try:
+                    with src.open(name) as inp, part.open("wb") as out:
+                        shutil.copyfileobj(inp, out)
+                    if not dest.exists() or sha(part) != sha(dest):
+                        part.replace(dest)
+                finally:
+                    part.unlink(missing_ok=True)
                 files.append(dest)
     return sorted(files)
 
@@ -93,13 +103,15 @@ def launch(java, cp, folder, mods, selector, phase, benchmark=False):
     with (directory / (phase + ".log")).open("wb") as log:
         subprocess.run(params, stdout=log, stderr=subprocess.STDOUT, cwd=directory, check=True)
     tests = list(ET.parse(report).iter("testcase"))
-    if len(tests) != (39 if phase == "write" else 1) or any(len(t) for t in tests):
+    if len(tests) != (45 if phase == "write" else 1) or any(len(t) for t in tests):
         raise RuntimeError("Relatório ausente ou incompleto: " + str(report))
     print(folder, phase, len(tests), "OK", flush=True)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--repeat", type=int, default=1, choices=range(1,11),
+                        help="Rodadas funcionais com escrita e leitura em JVMs distintas.")
     parser.add_argument("--benchmark", action="store_true")
     parser.add_argument("--soak", action="store_true", help="Repetir logística por 72.000 ticks.")
     parser.add_argument("--gradle", help="Gradle 9.8.0 local. O padrão usa o wrapper.")
@@ -117,14 +129,16 @@ def main():
     gradle = args.gradle or str(root / ("gradlew.bat" if os.name == "nt" else "gradlew"))
     subprocess.run([gradle, "--offline", "--max-workers", "3", "clean", "build", "gameTestJar", "benchJar"],
                    cwd=root, env=env, check=True)
-    mod = root / "build/libs/villagemind-0.4.0.jar"
-    tests = [mod, api, testapi, root / "build/verification/villagemind-gameTest-0.4.0.jar"]
+    mod = root / f"build/libs/villagemind-{version}.jar"
+    tests = [mod, api, testapi, root / f"build/verification/villagemind-gameTest-{version}.jar"]
     cp = os.pathsep.join(map(str, game))
-    launch(java, cp, "live", tests, "vmtests:real_tests_*", "write")
-    launch(java, cp, "live", tests, "vmtests:real_tests_restart", "read")
+    for number in range(args.repeat):
+        folder = "live" if number == 0 else f"live-{number + 1}"
+        launch(java, cp, folder, tests, "vmtests:real_tests_*", "write")
+        launch(java, cp, folder, tests, "vmtests:real_tests_restart", "read")
     if args.benchmark:
         launch(java, cp, "traffic", tests, "vmtests:traffic_*", "traffic", True)
-        bench = [api, testapi, root / "build/verification/villagemind-bench-0.4.0.jar"]
+        bench = [api, testapi, root / f"build/verification/villagemind-bench-{version}.jar"]
         launch(java, cp, "baseline", bench, "vmbench:*", "bench", True)
         launch(java, cp, "withmod", bench + [mod], "vmbench:*", "bench", True)
     if args.soak:

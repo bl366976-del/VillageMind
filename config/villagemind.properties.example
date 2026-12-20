@@ -4,6 +4,7 @@ autonomy=true
 work=true
 harvest=true
 build=true
+sawmill=true
 # Os quatro valores abaixo se aplicam a mode=personalizado
 agents=12
 period=5

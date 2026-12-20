@@ -73,6 +73,7 @@ final class Conversation {
                   ? j.outcome(pid)
                   : job.owner.equals(pid) ? job.progress() : "Estou ajudando outra pessoa.";
           case ASK -> "Você quer toras ou tábuas de carvalho?";
+          case SAW_QUANTITY -> "Cada tora rende quatro tábuas. Peça um múltiplo de 4, de 4 a 64.";
           case DENY ->
               "Não iniciei uma tarefa. Peça um material de cada vez, entre 1 e 512 unidades.";
           case PROTECT, BASE -> Workshop.get(v).protect(p, v, request.action() == BASE);
