@@ -1,4 +1,4 @@
-# Engenharia · VillageMind 0.5.0
+# Engenharia · VillageMind 0.6.0
 
 ## Construir e repetir os ensaios
 
@@ -23,14 +23,16 @@ Antes de baixar dependências, o verificador exige o JDK 25 com javac e usa a me
 
 A primeira execução precisa de acesso aos repositórios oficiais. Para usar um Gradle 9.8.0 já instalado, passe `--gradle` seguido do caminho do executável. Retire `--benchmark` para executar só a compilação, verificações Java e os GameTests funcionais. A execução de testes usa pastas próprias em `.verification`. Reserve-as exclusivamente ao verificador. Ele reinstala os mods de teste ali, grava logs e mundos descartáveis e rejeita JARs extras.
 
-O verificador confere SHA-256 dos artefatos de `tools/artifacts.json`, extrai as bibliotecas do servidor e módulos da API, define o classpath da compilação e executa `clean build gameTestJar benchJar`. O caminho `server.gradle` usa o plugin Java do Gradle sobre os binários oficiais. A saída instalável fica em `build/libs/villagemind-0.5.0.jar`. Os ensaios usam KnotServer, Loader, Mixin e o módulo público Fabric GameTest 4.0.55+24b2efa96b. O programa lê os relatórios XML e exige a quantidade de casos prevista. A segunda JVM carrega o NBT escrito pela primeira. Os testes adicionais criam três processos com JFR, com os resultados em `.verification/0.5.0/traffic`, `.verification/0.5.0/baseline` e `.verification/0.5.0/withmod`. Exemplos de inspeção local
+O verificador confere SHA-256 dos artefatos de `tools/artifacts.json`, extrai as bibliotecas do servidor e módulos da API, define o classpath da compilação e executa `clean build gameTestJar benchJar`. O caminho `server.gradle` usa o plugin Java do Gradle sobre os binários oficiais. A saída instalável fica em `build/libs/villagemind-0.6.0.jar`. Os ensaios usam KnotServer, Loader, Mixin e o módulo público Fabric GameTest 4.0.55+24b2efa96b. O programa lê os relatórios XML e exige a quantidade de casos prevista. A segunda JVM carrega o NBT escrito pela primeira. Os testes adicionais criam três processos com JFR, com os resultados em `.verification/0.6.0/traffic`, `.verification/0.6.0/baseline` e `.verification/0.6.0/withmod`. Exemplos de inspeção local
 
 ```sh
-jfr summary .verification/0.5.0/traffic/run.jfr
-jfr print --events jdk.ExecutionSample --stack-depth 30 .verification/0.5.0/traffic/run.jfr
+jfr summary .verification/0.6.0/traffic/run.jfr
+jfr print --events jdk.ExecutionSample --stack-depth 30 .verification/0.6.0/traffic/run.jfr
 ```
 
-Acrescente `--soak` a `python3 tools/verify.py` para executar a carga adicional de 72.000 ticks. Aceita também `--benchmark --soak` na mesma execução. O ensaio longo grava os arquivos em `.verification/0.5.0/soak`. A coluna sample de spikes.csv indica a ordem de leitura do tick anterior no histórico do servidor. O limite de registro é 50 ms.
+Acrescente `--soak` a `python3 tools/verify.py` para executar a carga adicional de 72.000 ticks. Aceita também `--benchmark --soak` na mesma execução. O ensaio longo grava os arquivos em `.verification/0.6.0/soak`. A coluna sample de spikes.csv indica a ordem de leitura do tick anterior no histórico do servidor. O limite de registro é 50 ms.
+
+Use `python3 tools/verify.py --repeat 3 --benchmark --soak --trace` para reproduzir a rodada completa. O último cenário gera `.verification/0.6.0/trace/forest.csv`. Cada linha registra posição relativa real, itens, desgaste do machado, duas máscaras hexadecimais e a etapa. Na área de corte o índice é 4(x−7) + 2(y−2) + (z−2). Na obra a posição relativa ao canto é x + 4z + 16y. Use a contagem de bits para obter toras em pé e blocos postos. O vídeo acompanha essa série num mapa ilustrado em velocidade dupla em relação a 20 ticks por segundo.
 
 A alternativa de desenvolvimento usa `build.gradle` com Fabric Loom 1.19.7. Em uma rede que permita a resolução Maven pela JVM, execute `./gradlew clean build` e `./gradlew runClient`, ou substitua o prefixo por `.\gradlew.bat` no Windows. A resolução de plugins pela JVM deste ambiente falhou. O POM do plugin foi conferido no Maven do Fabric por HTTP. A compilação e a execução verificadas usaram o caminho do servidor descrito acima. O Wrapper funcionou após pré-carregar o ZIP original do Gradle com o checksum configurado.
 
@@ -75,12 +77,24 @@ Outlook descreve sinais do estado atual. O diário conserva um resultado por UUI
 
 O reconhecimento de texto funciona localmente com uma gramática restrita. O pedido de madeira guarda a quantidade durante a próxima resposta. A proteção de corte usa suspensão imediata e confirmação de posição pelo responsável, com um centro por oficina e raio horizontal de 12 blocos. A verificação é aplicada na seleção e na quebra. Uma origem válida sem material pode disparar nova consulta após 60 ticks, até 1.200 ticks. Estoque protegido ou trocado por outro tipo de bloco encerra o pedido. Na coleta, um ponto sem posição de acesso é adiado após uma segunda avaliação. A fila persistente guarda até 12 posições. Cada posição tem uma revisão extra e, nos novos cortes, uma segunda revisão se persistir o bloqueio. O alvo móvel recebe busca por células alternativas visíveis após 35 ticks sem mudança de posição de bloco. As transferências continuam condicionadas à distância e à visão reais.
 
-## Fluxo de produção 0.5.0
+## Fluxo de produção 0.6.0
 
 - `Order` separa retirada e serragem e verifica o lote. `Job` guarda o cursor, as tentativas restantes, a quantidade produzida e a entregue. Uma ordem sem o campo `columns` mantém a interpretação antiga do cursor. O percurso novo visita colunas do centro até o perímetro para liberar espaço de trabalho. A fila rotativa termina mesmo quando nenhum caminho é viável.
 - `Work` confina o ponto de queda à face acessível sem impulso horizontal. A margem de 0,18 bloco acomoda metade da largura da entidade de item. A posição central serve de alternativa. A coleta exige proximidade e visão. `Route` inclui posições de apoio abaixo de toras altas. O alvo continua sujeito às verificações de alcance.
-- `Sawmill` registra bloco, item e evento de aba criativa. A cada lote, o servidor exige a estação marcada e autorizada. A mochila de trabalho é copiada. Uma tora é retirada da cópia e o gerenciador de receitas consulta a grade 1 × 1. Só quatro tábuas de carvalho sem restos e com espaço garantido permitem confirmar a cópia. A entrega soma as unidades que entraram no inventário do jogador. O bloco não guarda itens.
+- `Workstations` registra as duas estações, itens, interação da mesa e evento de aba criativa. `Sawmill` controla a produção. A cada lote, o servidor exige a estação marcada e autorizada. A mochila de trabalho é copiada. Uma tora é retirada da cópia e o gerenciador de receitas consulta a grade 1 × 1. Só quatro tábuas de carvalho sem restos e com espaço garantido permitem confirmar a cópia. A entrega soma as unidades que entraram no inventário do jogador. O bloco não guarda itens.
 - O comando de serragem depende de `work` e `sawmill`. Desligar a produção mantém o registro do bloco para preservar o mundo. As texturas e os modelos estão em `assets/villagemind`. A receita da estação, o saque e a etiqueta de ferramenta estão em `data`.
+
+## Projetos e prática profissional
+
+`Carpentry` guarda o número inicial de posições ausentes, a inspeção do estoque, o teto de extração e as toras efetivamente derrubadas. O pedido persiste em `job_v3` junto com o cursor, a serragem e a colocação. `BuildSite` examina os 16 apoios e 64 células do volume carregado. Verifica permissões no planejamento e antes de derrubar uma tora, além de validar o alvo da colocação. Um aumento inesperado no saldo de blocos em falta interrompe a obra.
+
+A mochila física representa a reserva de insumos. O plano prioriza tábuas, calcula o teto da divisão do saldo por quatro e subtrai as toras disponíveis. Verifica espaço com pilhas reais antes de retirar bens do barril. Os casos de 7 tábuas mais 14 toras e de 12 toras em pé estão em `mixedProject` e `forestToHouse`. O encaixe final consome somente as tábuas colocadas. Um erro no meio do serviço pode deixar materiais na mochila ou no chão.
+
+`PlotBook` mantém uma reserva por UUID na thread do servidor. A interseção considera dimensão, base e altura, inclusive o piso. O prazo de 240 ticks se renova durante a execução. A reserva é temporária e o retorno da entidade exige nova disputa pelo lote. Ela impede duas obras simultâneas do mod no mesmo espaço, sem bloquear outras ações do jogador.
+
+Quando o aldeão colhe diretamente para entregar, agrupa até 64 toras por viagem. Uma base bloqueada adia a parte alta do mesmo tronco. Se a aproximação a um item falhar por 85 ticks, o aldeão pode tentar abrir passagem cortando a próxima tora autorizada do próprio pedido. Cada tentativa conserva os UUIDs dos itens e desconta as unidades pendentes antes de decidir. O orçamento permite até três novas tentativas por item. O prazo normal da ordem continua valendo. A coleta continua exigindo distância inferior a 2,25 blocos e linha de visão.
+
+O diário registra no máximo 100 pontos práticos e oito aulas, com pontuação total limitada a 100. Níveis começam em 0, 1, 3, 6, 10, 20, 36 e 64. O estudo do lote leva de 40 a 12 ticks e o exame do terreno passa de 8 até 15 posições por chamada no projeto. A prática só aumenta após sucesso com produção ou colocação. A aula exige professor com seis pontos práticos, vantagem de experiência, amizade ou parentesco, acesso de ambos à mesa, medo inferior a 40 e ressentimento inferior a 20. O contato é verificado de novo na chegada. A lembrança da aula entra nos dois diários. O aluno guarda o nome do professor e ganha dois pontos de respeito pelo mentor. A próxima aula exige mais prática e intervalo mínimo de 24.000 ticks.
 
 ## Administração e orçamento
 
@@ -95,6 +109,8 @@ O reconhecimento de texto funciona localmente com uma gramática restrita. O ped
 Fila rotativa, admissão de até três vezes o limite por ciclo. O limite de tempo é verificado **depois** de cada etapa. Uma busca de caminho isolada pode ultrapassá-lo. Mesmo sem pedidos, uma fila rotativa avalia iniciativas locais em intervalos espaçados. Os episódios de nascimento, dano e morte entram por eventos. Ao descarregar a entidade ela sai da fila e pode ser reinserida quando carregada. Somente os ensaios fixam chunks de uma arena temporária. Perto de outras pessoas, as rotinas vanilla continuam independentes do alcance dos pedidos.
 
 `autonomy=false` desliga a escolha espontânea de visitas e a partilha extra de pão. `social=false` desliga essas ações e nascimentos, dano, notícias, encontros e veto social de troca. Interação direta e memória do jogador continuam. `work=false` bloqueia trabalhos da oficina. `harvest=false` bloqueia extração, plantio e colheita. `build=false` bloqueia construção e reparo. Companhia e retorno à cama são independentes da oficina.
+
+`projects=false` desativa orçamento, obra integrada e aulas. `mentoring=false` desativa aulas. `sawmill=false` desativa a transformação de toras. Os blocos continuam registrados. Para cortar na obra, o texto deve pedir corte explicitamente e a oficina deve ter uma área autorizada.
 
 O operador autoriza regiões por aldeão. Há validação de dimensão, fronteira, dono, permissão de construir, mayInteract, mobGriefing e estado do bloco. A quebra consulta ainda BLOCK_DROPS e PlayerBlockBreakEvents.BEFORE. Um integrador de territórios pode registrar um veto em `br.villagemind.WorkPermission.CHECK` com jogador, aldeão, posição e nome da marca. A integração é cooperativa. Não há detecção universal de terrenos privados. Em um servidor com proteção não integrada, mantenha `work=false` até validar o adaptador. O modo offline de linguagem também funciona com os trabalhos desativados.
 
@@ -111,6 +127,8 @@ A oficina precisa de marcação explícita. Há um único projeto, quatro ferram
 Há um único responsável por oficina, sem reserva global entre jogadores ou transação atômica entre salvamentos de chunks. Mudanças simultâneas do mundo, itens recolhidos por terceiros, inventário cheio e desconexões podem interromper um pedido. Ações já executadas não são desfeitas. Nenhum adaptador específico para mods de terrenos foi certificado. Mods que substituem a classe de aldeão, alteram breed/gossip, assumem a mão secundária ou controlam WALK_TARGET podem disputar esses pontos. NeoForge, Forge, outras versões do jogo, shaders e pacotes de otimização não foram homologados.
 
 ## Referências e escolhas
+
+- [MineColonies, sistema de pedidos](https://minecolonies.com/wiki/systems/request/) serviu de referência para separar necessidade e atendimento. Aqui o próprio aldeão executa uma cadeia limitada e só reserva o que já retirou fisicamente.
 
 - [Game AI Pro, capítulo 10](https://www.gameaipro.com/GameAIPro/GameAIPro_Chapter10_Building_Utility_Decisions_into_Your_Existing_Behavior_Tree.pdf) orientou a escolha por utilidade relativa. [Generative Agents](https://arxiv.org/abs/2304.03442) motivou a seleção de episódios por tempo e relevância. A implementação usa regras locais e dados limitados por entidade.
 

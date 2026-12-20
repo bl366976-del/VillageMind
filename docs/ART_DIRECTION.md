@@ -1,8 +1,10 @@
 # Direção visual
 
-## Estado em 0.5.0
+## Estado em 0.6.0
 
 As três faces originais da serraria usam madeira, veios, metal e rebites de cobre. A malha é um cubo. O estudo de iluminação está em serraria.png. Os aldeões mantêm a apresentação do jogo.
+
+A mesa de projetos usa planta azul, pergaminho e encaixes de madeira. Veja mesa.png. Recrie as faces executando `java art/DraftingTexture.java` da raiz com JDK 25.
 
 ## Ensaio proposto
 

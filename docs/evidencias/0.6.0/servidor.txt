@@ -1,0 +1,166 @@
+[live/read.log]
+[09:07:11] [main/INFO]: Loading Minecraft 26.4.1 with Fabric Loader 0.20.1
+	- fabric-api 0.169.5+26.4.1
+	- villagemind 0.6.0
+[09:07:20] [Minecraft Services Discovery/WARN]: Failed to connect
+Caused by: java.net.UnknownHostException: discovery.minecraftservices.com
+[09:07:20] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+[09:07:20] [Minecraft Services Discovery/WARN]: Failed to connect
+[09:07:20] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+[09:07:20] [Minecraft Services Discovery/WARN]: Failed to connect
+[09:07:23] [Server thread/INFO]: Will run tests matching vmtests:real_tests_restart (1 tests)
+[09:07:25] [Server thread/INFO]: All 1 required tests passed :)
+[09:07:26] [Server thread/INFO]: Game test server shutting down
+
+[live/write.log]
+[09:06:48] [main/INFO]: Loading Minecraft 26.4.1 with Fabric Loader 0.20.1
+	- fabric-api 0.169.5+26.4.1
+	- villagemind 0.6.0
+[09:06:57] [Minecraft Services Discovery/WARN]: Failed to connect
+Caused by: java.net.UnknownHostException: discovery.minecraftservices.com
+[09:06:57] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+[09:06:57] [Minecraft Services Discovery/WARN]: Failed to connect
+[09:06:57] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+[09:06:57] [Minecraft Services Discovery/WARN]: Failed to connect
+[09:06:59] [Server thread/INFO]: Will run tests matching vmtests:real_tests_* (60 tests)
+[09:07:01] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2172ms or 43 ticks behind
+[09:07:02] [Server thread/WARN]: Diário recuperado c8e17368-a723-453c-b29b-bda0c7af27e7
+[09:07:08] [Server thread/INFO]: All 60 required tests passed :)
+[09:07:10] [Server thread/INFO]: Game test server shutting down
+
+[live-2/read.log]
+[09:07:51] [main/INFO]: Loading Minecraft 26.4.1 with Fabric Loader 0.20.1
+	- fabric-api 0.169.5+26.4.1
+	- villagemind 0.6.0
+[09:07:58] [Minecraft Services Discovery/WARN]: Failed to connect
+Caused by: java.net.UnknownHostException: discovery.minecraftservices.com
+[09:07:58] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+[09:07:58] [Minecraft Services Discovery/WARN]: Failed to connect
+[09:07:58] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+[09:07:58] [Minecraft Services Discovery/WARN]: Failed to connect
+[09:08:00] [Server thread/INFO]: Will run tests matching vmtests:real_tests_restart (1 tests)
+[09:08:02] [Server thread/INFO]: All 1 required tests passed :)
+[09:08:03] [Server thread/INFO]: Game test server shutting down
+
+[live-2/write.log]
+[09:07:27] [main/INFO]: Loading Minecraft 26.4.1 with Fabric Loader 0.20.1
+	- fabric-api 0.169.5+26.4.1
+	- villagemind 0.6.0
+[09:07:35] [Minecraft Services Discovery/WARN]: Failed to connect
+Caused by: java.net.UnknownHostException: discovery.minecraftservices.com
+[09:07:35] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+[09:07:35] [Minecraft Services Discovery/WARN]: Failed to connect
+[09:07:35] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+[09:07:35] [Minecraft Services Discovery/WARN]: Failed to connect
+[09:07:37] [Server thread/INFO]: Will run tests matching vmtests:real_tests_* (60 tests)
+[09:07:39] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2063ms or 41 ticks behind
+[09:07:40] [Server thread/WARN]: Diário recuperado 919c2037-d5ec-4b2b-9ce3-7cad3c3a158d
+[09:07:48] [Server thread/INFO]: All 60 required tests passed :)
+[09:07:50] [Server thread/INFO]: Game test server shutting down
+
+[live-3/read.log]
+[09:08:25] [main/INFO]: Loading Minecraft 26.4.1 with Fabric Loader 0.20.1
+	- fabric-api 0.169.5+26.4.1
+	- villagemind 0.6.0
+[09:08:33] [Minecraft Services Discovery/WARN]: Failed to connect
+Caused by: java.net.UnknownHostException: discovery.minecraftservices.com
+[09:08:33] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+[09:08:33] [Minecraft Services Discovery/WARN]: Failed to connect
+[09:08:33] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+[09:08:33] [Minecraft Services Discovery/WARN]: Failed to connect
+[09:08:35] [Server thread/INFO]: Will run tests matching vmtests:real_tests_restart (1 tests)
+[09:08:37] [Server thread/INFO]: All 1 required tests passed :)
+[09:08:39] [Server thread/INFO]: Game test server shutting down
+
+[live-3/write.log]
+[09:08:04] [main/INFO]: Loading Minecraft 26.4.1 with Fabric Loader 0.20.1
+	- fabric-api 0.169.5+26.4.1
+	- villagemind 0.6.0
+[09:08:11] [main/WARN]: Failed to load eula.txt
+[09:08:11] [Minecraft Services Discovery/WARN]: Failed to connect
+Caused by: java.net.UnknownHostException: discovery.minecraftservices.com
+[09:08:11] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+[09:08:11] [Minecraft Services Discovery/WARN]: Failed to connect
+[09:08:11] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+[09:08:11] [Minecraft Services Discovery/WARN]: Failed to connect
+[09:08:13] [Server thread/INFO]: Will run tests matching vmtests:real_tests_* (60 tests)
+[09:08:16] [Server thread/WARN]: Diário recuperado 7ab1f317-7365-4e83-9823-f936b9599597
+[09:08:17] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 3209ms or 64 ticks behind
+[09:08:22] [Server thread/INFO]: All 60 required tests passed :)
+[09:08:24] [Server thread/INFO]: Game test server shutting down
+
+[traffic/traffic.log]
+[09:08:40] [main/INFO]: Loading Minecraft 26.4.1 with Fabric Loader 0.20.1
+	- fabric-api 0.169.5+26.4.1
+	- villagemind 0.6.0
+[09:08:50] [main/WARN]: Failed to load eula.txt
+[09:08:50] [Minecraft Services Discovery/WARN]: Failed to connect
+Caused by: java.net.UnknownHostException: discovery.minecraftservices.com
+[09:08:50] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+[09:08:50] [Minecraft Services Discovery/WARN]: Failed to connect
+[09:08:50] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+[09:08:50] [Minecraft Services Discovery/WARN]: Failed to connect
+[09:08:53] [Server thread/INFO]: Will run tests matching vmtests:traffic_* (1 tests)
+[09:09:11] [Server thread/INFO]: All 1 required tests passed :)
+[09:09:13] [Server thread/INFO]: Game test server shutting down
+
+[baseline/bench.log]
+[09:09:14] [main/INFO]: Loading Minecraft 26.4.1 with Fabric Loader 0.20.1
+	- fabric-api 0.169.5+26.4.1
+[09:09:23] [main/WARN]: Failed to load eula.txt
+[09:09:23] [Minecraft Services Discovery/WARN]: Failed to connect
+Caused by: java.net.UnknownHostException: discovery.minecraftservices.com
+[09:09:23] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+[09:09:23] [Minecraft Services Discovery/WARN]: Failed to connect
+[09:09:23] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+[09:09:23] [Minecraft Services Discovery/WARN]: Failed to connect
+[09:09:26] [Server thread/INFO]: Will run tests matching vmbench:* (1 tests)
+[09:09:58] [Server thread/INFO]: All 1 required tests passed :)
+[09:10:00] [Server thread/INFO]: Game test server shutting down
+
+[withmod/bench.log]
+[09:10:01] [main/INFO]: Loading Minecraft 26.4.1 with Fabric Loader 0.20.1
+	- fabric-api 0.169.5+26.4.1
+	- villagemind 0.6.0
+[09:10:10] [main/WARN]: Failed to load eula.txt
+[09:10:10] [Minecraft Services Discovery/WARN]: Failed to connect
+Caused by: java.net.UnknownHostException: discovery.minecraftservices.com
+[09:10:10] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+[09:10:10] [Minecraft Services Discovery/WARN]: Failed to connect
+[09:10:10] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+[09:10:10] [Minecraft Services Discovery/WARN]: Failed to connect
+[09:10:13] [Server thread/INFO]: Will run tests matching vmbench:* (1 tests)
+[09:10:44] [Server thread/INFO]: All 1 required tests passed :)
+[09:10:47] [Server thread/INFO]: Game test server shutting down
+
+[soak/soak.log]
+[09:10:48] [main/INFO]: Loading Minecraft 26.4.1 with Fabric Loader 0.20.1
+	- fabric-api 0.169.5+26.4.1
+	- villagemind 0.6.0
+[09:10:57] [main/WARN]: Failed to load eula.txt
+[09:10:57] [Minecraft Services Discovery/WARN]: Failed to connect
+Caused by: java.net.UnknownHostException: discovery.minecraftservices.com
+[09:10:57] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+[09:10:57] [Minecraft Services Discovery/WARN]: Failed to connect
+[09:10:57] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+[09:10:57] [Minecraft Services Discovery/WARN]: Failed to connect
+[09:11:00] [Server thread/INFO]: Will run tests matching vmtests:traffic_* (1 tests)
+[09:11:57] [Minecraft Services Discovery/WARN]: Failed to connect
+Caused by: java.net.UnknownHostException: discovery.minecraftservices.com
+[09:12:50] [Server thread/INFO]: All 1 required tests passed :)
+[09:12:53] [Server thread/INFO]: Game test server shutting down
+
+[trace/trace.log]
+[09:12:54] [main/INFO]: Loading Minecraft 26.4.1 with Fabric Loader 0.20.1
+	- fabric-api 0.169.5+26.4.1
+	- villagemind 0.6.0
+[09:13:02] [main/WARN]: Failed to load eula.txt
+[09:13:02] [Minecraft Services Discovery/WARN]: Failed to connect
+Caused by: java.net.UnknownHostException: discovery.minecraftservices.com
+[09:13:02] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+[09:13:02] [Minecraft Services Discovery/WARN]: Failed to connect
+[09:13:02] [Minecraft Services Discovery/WARN]: Services are unavailable, unable to fetch uri for AUTHENTICATION/getPublicKeys
+[09:13:02] [Minecraft Services Discovery/WARN]: Failed to connect
+[09:13:05] [Server thread/INFO]: Will run tests matching vmtests:real_tests_forest_to_house (1 tests)
+[09:13:10] [Server thread/INFO]: All 1 required tests passed :)
+[09:13:12] [Server thread/INFO]: Game test server shutting down

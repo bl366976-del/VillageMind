@@ -1,0 +1,29 @@
+Java Methods that Execute the Most
+
+Method                                                                                                  Samples Percent
+------------------------------------------------------------------------------------------------------- ------- -------
+it.unimi.dsi.fastutil.objects.Object2LongOpenHashMap$MapIterator.nextEntry()                                294  12.75%
+net.minecraft.gametest.framework.GameTestInfo.tickInternal()                                                223   9.67%
+it.unimi.dsi.fastutil.longs.Long2ObjectOpenHashMap.get(long)                                                 67   2.91%
+java.util.HashMap.getNode(Object)                                                                            31   1.34%
+net.minecraft.world.level.chunk.HashMapPalette.idFor(Object, PaletteResize)                                  31   1.34%
+net.minecraft.advancements.triggers.SimpleCriterionTrigger.trigger(ServerPlayer, Predicate)                  28   1.21%
+it.unimi.dsi.fastutil.objects.ReferenceOpenHashSet.contains(Object)                                          21   0.91%
+net.minecraft.core.TypedInstance.is(HolderSet)                                                               20   0.87%
+it.unimi.dsi.fastutil.objects.Object2LongOpenHashMap$EntryIterator.next()                                    18   0.78%
+net.minecraft.util.ZeroBitStorage.unpack(int[])                                                              16   0.69%
+java.lang.AbstractStringBuilder.ensureCapacitySameCoder(byte[], byte, int)                                   15   0.65%
+net.minecraft.world.level.chunk.LinearPalette.idFor(Object, PaletteResize)                                   15   0.65%
+java.lang.invoke.DirectMethodHandle.allocateInstance(Object)                                                 15   0.65%
+java.util.Objects.requireNonNull(Object)                                                                     14   0.61%
+net.minecraft.world.phys.shapes.IndirectMerger.<init>(DoubleList, DoubleList, boolean, boolean)              13   0.56%
+net.minecraft.server.level.ChunkMap.collectSpawningChunks(List)                                              12   0.52%
+java.util.zip.ZipFile$Source.getEntryPos(String, boolean, ZipCoder)                                          12   0.52%
+net.minecraft.world.phys.shapes.Shapes.createIndexMerger(int, DoubleList, DoubleList, boolean, boolean)      11   0.48%
+net.minecraft.world.entity.ai.Brain.startEachNonRunningBehavior(ServerLevel, LivingEntity)                   11   0.48%
+net.minecraft.world.entity.ai.Brain.getRunningBehaviors()                                                    11   0.48%
+java.util.stream.Sink$ChainedReference.cancellationRequested()                                               10   0.43%
+org.objectweb.asm.ClassReader.readCode(MethodVisitor, Context, int)                                          10   0.43%
+net.minecraft.world.level.chunk.ChunkAccess.getMinY()                                                        10   0.43%
+java.lang.String.checkIndex(int, int)                                                                        10   0.43%
+net.minecraft.world.phys.shapes.VoxelShape.get(Direction$Axis, int)                                          10   0.43%

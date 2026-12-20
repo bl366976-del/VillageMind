@@ -1,8 +1,10 @@
 # Profissões e educação
 
-## Estado em 0.5.0
+## Estado em 0.6.0
 
 A serraria usa uma estação própria. Os pedidos de ferramentas de pedra, horta, coleta e obra são tarefas. A estação não atribui uma profissão vanilla.
+
+Carpintaria é uma habilidade persistente com prática e aulas entre adultos compatíveis.
 
 ## Ensaio proposto
 

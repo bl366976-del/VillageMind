@@ -1,5 +1,12 @@
 # Histórico
 
+## 0.6.0 · 20/12/2026 · versão de testes
+
+- Mesa de projetos, orçamento de abrigo, retirada de insumos mistos, corte opcional, serragem e obra no mesmo pedido.
+- Reserva temporária de lote, revalidação do terreno, aprendizagem por prática, aulas entre adultos e lembrança do professor.
+- Entregas agrupadas no corte, adiamento da parte alta de troncos bloqueados e controle de espaço na mochila.
+- Registros de interrupções, trajetória da construção, ensaios de retomada e conferência do conteúdo do JAR.
+
 ## 0.5.0 · 19/12/2026 · versão de testes
 
 - Corrige perdas no corte junto a bordas e revisita colunas bloqueadas com limite persistido. Mantém a leitura dos pedidos antigos.

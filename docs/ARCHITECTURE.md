@@ -1,4 +1,4 @@
-# Arquitetura da versão 0.5.0
+# Arquitetura da versão 0.6.0
 
 ## Decisões de projeto
 
@@ -41,9 +41,21 @@ Outlook descreve sinais do estado atual. O diário conserva um resultado por UUI
 
 O reconhecimento de texto funciona localmente com uma gramática restrita. O pedido de madeira guarda a quantidade durante a próxima resposta. A proteção de corte usa suspensão imediata e confirmação de posição pelo responsável, com um centro por oficina e raio horizontal de 12 blocos. A verificação é aplicada na seleção e na quebra. Uma origem válida sem material pode disparar nova consulta após 60 ticks, até 1.200 ticks. Estoque protegido ou trocado por outro tipo de bloco encerra o pedido. Na coleta, um ponto sem posição de acesso é adiado após uma segunda avaliação. A fila persistente guarda até 12 posições. Cada posição tem uma revisão extra e, nos novos cortes, uma segunda revisão se persistir o bloqueio. O alvo móvel recebe busca por células alternativas visíveis após 35 ticks sem mudança de posição de bloco. As transferências continuam condicionadas à distância e à visão reais.
 
-## Fluxo de produção 0.5.0
+## Fluxo de produção 0.6.0
 
 - `Order` separa retirada e serragem e verifica o lote. `Job` guarda o cursor, as tentativas restantes, a quantidade produzida e a entregue. Uma ordem sem o campo `columns` mantém a interpretação antiga do cursor. O percurso novo visita colunas do centro até o perímetro para liberar espaço de trabalho. A fila rotativa termina mesmo quando nenhum caminho é viável.
 - `Work` confina o ponto de queda à face acessível sem impulso horizontal. A margem de 0,18 bloco acomoda metade da largura da entidade de item. A posição central serve de alternativa. A coleta exige proximidade e visão. `Route` inclui posições de apoio abaixo de toras altas. O alvo continua sujeito às verificações de alcance.
-- `Sawmill` registra bloco, item e evento de aba criativa. A cada lote, o servidor exige a estação marcada e autorizada. A mochila de trabalho é copiada. Uma tora é retirada da cópia e o gerenciador de receitas consulta a grade 1 × 1. Só quatro tábuas de carvalho sem restos e com espaço garantido permitem confirmar a cópia. A entrega soma as unidades que entraram no inventário do jogador. O bloco não guarda itens.
+- `Workstations` registra as duas estações, itens, interação da mesa e evento de aba criativa. `Sawmill` controla a produção. A cada lote, o servidor exige a estação marcada e autorizada. A mochila de trabalho é copiada. Uma tora é retirada da cópia e o gerenciador de receitas consulta a grade 1 × 1. Só quatro tábuas de carvalho sem restos e com espaço garantido permitem confirmar a cópia. A entrega soma as unidades que entraram no inventário do jogador. O bloco não guarda itens.
 - O comando de serragem depende de `work` e `sawmill`. Desligar a produção mantém o registro do bloco para preservar o mundo. As texturas e os modelos estão em `assets/villagemind`. A receita da estação, o saque e a etiqueta de ferramenta estão em `data`.
+
+## Projetos e prática profissional
+
+`Carpentry` guarda o número inicial de posições ausentes, a inspeção do estoque, o teto de extração e as toras efetivamente derrubadas. O pedido persiste em `job_v3` junto com o cursor, a serragem e a colocação. `BuildSite` examina os 16 apoios e 64 células do volume carregado. Verifica permissões no planejamento e antes de derrubar uma tora, além de validar o alvo da colocação. Um aumento inesperado no saldo de blocos em falta interrompe a obra.
+
+A mochila física representa a reserva de insumos. O plano prioriza tábuas, calcula o teto da divisão do saldo por quatro e subtrai as toras disponíveis. Verifica espaço com pilhas reais antes de retirar bens do barril. Os casos de 7 tábuas mais 14 toras e de 12 toras em pé estão em `mixedProject` e `forestToHouse`. O encaixe final consome somente as tábuas colocadas. Um erro no meio do serviço pode deixar materiais na mochila ou no chão.
+
+`PlotBook` mantém uma reserva por UUID na thread do servidor. A interseção considera dimensão, base e altura, inclusive o piso. O prazo de 240 ticks se renova durante a execução. A reserva é temporária e o retorno da entidade exige nova disputa pelo lote. Ela impede duas obras simultâneas do mod no mesmo espaço, sem bloquear outras ações do jogador.
+
+Quando o aldeão colhe diretamente para entregar, agrupa até 64 toras por viagem. Uma base bloqueada adia a parte alta do mesmo tronco. Se a aproximação a um item falhar por 85 ticks, o aldeão pode tentar abrir passagem cortando a próxima tora autorizada do próprio pedido. Cada tentativa conserva os UUIDs dos itens e desconta as unidades pendentes antes de decidir. O orçamento permite até três novas tentativas por item. O prazo normal da ordem continua valendo. A coleta continua exigindo distância inferior a 2,25 blocos e linha de visão.
+
+O diário registra no máximo 100 pontos práticos e oito aulas, com pontuação total limitada a 100. Níveis começam em 0, 1, 3, 6, 10, 20, 36 e 64. O estudo do lote leva de 40 a 12 ticks e o exame do terreno passa de 8 até 15 posições por chamada no projeto. A prática só aumenta após sucesso com produção ou colocação. A aula exige professor com seis pontos práticos, vantagem de experiência, amizade ou parentesco, acesso de ambos à mesa, medo inferior a 40 e ressentimento inferior a 20. O contato é verificado de novo na chegada. A lembrança da aula entra nos dois diários. O aluno guarda o nome do professor e ganha dois pontos de respeito pelo mentor. A próxima aula exige mais prática e intervalo mínimo de 24.000 ticks.

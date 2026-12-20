@@ -1,4 +1,4 @@
-# Compatibilidade da versão 0.5.0
+# Compatibilidade da versão 0.6.0
 
 | Componente | Evidência |
 |---|---|
@@ -9,4 +9,4 @@
 | Mods de otimização, proteção e renderização | Testar cada combinação com o adaptador de permissão correspondente |
 | Outros loaders e versões | Fora da matriz de compilação |
 
-A bancada registra um bloco e um item. Instale o mesmo JAR, o Loader e a API em todos os lados. Para retornar a 0.4.0, restaure a cópia feita antes da atualização. As duas injeções ficam em FamilyMixin e MeetingMixin. Confira os descritores sempre que mudar a versão.
+A serraria e a mesa registram dois blocos e seus itens. Instale o mesmo JAR, o Loader e a API em todos os lados. Para retornar a 0.5.0, restaure a cópia feita antes da atualização. As duas injeções ficam em FamilyMixin e MeetingMixin. Confira os descritores sempre que mudar a versão.

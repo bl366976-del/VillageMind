@@ -1,8 +1,10 @@
 # Materiais e prospecção
 
-## Estado em 0.5.0
+## Estado em 0.6.0
 
 O bloco e item novos compartilham o ID villagemind:sawmill. A produção usa minecraft:oak_log e minecraft:oak_planks. Pedra e pedregulho têm intenções distintas. Minérios adicionais estão no roteiro.
+
+A Mesa de projetos usa villagemind:drafting_table e permite calcular o saldo da obra.
 
 ## Ensaio proposto
 

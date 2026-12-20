@@ -3,9 +3,9 @@
 | Marco | Situação | Critério para avançar |
 |---|---|---|
 | Base Fabric e memória | Em teste no servidor | Repetir em cliente real, mundo de cópia e servidor com dois usuários |
-| Corte e serraria | 0.5.0 de testes | Confirmar o fluxo manual em árvores naturais de alturas variadas |
-| Cadeia produtiva | Etapas individuais | Reservar e transportar entre estações sem intervenção do jogador |
-| Educação e profissão | Planejado | Aprender uma receita por prática com custo comprovado |
+| Corte e serraria | 0.6.0 de testes | Confirmar o fluxo manual em árvores naturais de alturas variadas |
+| Cadeia produtiva | Obra integrada em arena | Testar várias oficinas e retomada de mundos completos |
+| Educação e profissão | Prática e mentoria em carpintaria | Aprender uma receita por prática com custo comprovado |
 | Sociedade e economia | Vínculos e partilha parciais | Confirmar contrato e remuneração sem duplicação |
 | Golems, guildas e exploração | Projeto | Ciclo verificável de aquisição, custo, execução e retorno |
 | Ecossistema, RPG e civilizações | Projeto | Validar limites por região e compatibilidade de mundos |

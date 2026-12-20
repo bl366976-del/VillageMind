@@ -16,6 +16,8 @@ Fila rotativa, admissão de até três vezes o limite por ciclo. O limite de tem
 
 `autonomy=false` desliga a escolha espontânea de visitas e a partilha extra de pão. `social=false` desliga essas ações e nascimentos, dano, notícias, encontros e veto social de troca. Interação direta e memória do jogador continuam. `work=false` bloqueia trabalhos da oficina. `harvest=false` bloqueia extração, plantio e colheita. `build=false` bloqueia construção e reparo. Companhia e retorno à cama são independentes da oficina.
 
+`projects=false` desativa orçamento, obra integrada e aulas. `mentoring=false` desativa aulas. `sawmill=false` desativa a transformação de toras. Os blocos continuam registrados. Para cortar na obra, o texto deve pedir corte explicitamente e a oficina deve ter uma área autorizada.
+
 O operador autoriza regiões por aldeão. Há validação de dimensão, fronteira, dono, permissão de construir, mayInteract, mobGriefing e estado do bloco. A quebra consulta ainda BLOCK_DROPS e PlayerBlockBreakEvents.BEFORE. Um integrador de territórios pode registrar um veto em `br.villagemind.WorkPermission.CHECK` com jogador, aldeão, posição e nome da marca. A integração é cooperativa. Não há detecção universal de terrenos privados. Em um servidor com proteção não integrada, mantenha `work=false` até validar o adaptador. O modo offline de linguagem também funciona com os trabalhos desativados.
 
 ## Linguagem opcional

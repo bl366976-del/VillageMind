@@ -1,44 +1,63 @@
-# Testes da versão 0.5.0 · 19 de dezembro de 2026
+# VillageMind 0.6.0 · testes de 20 de dezembro de 2026
 
-## Produto e ambiente
-
-O Gradle Wrapper 9.8.0 compilou o mod em Linux com Azul Zulu JDK 25.0.5.1. O caminho de servidor usa server.gradle e artefatos com hashes em tools/artifacts.json. A suíte executou Minecraft Java 26.4.1 no Fabric Loader 0.20.1 com Fabric API 0.169.5+26.4.1. A distribuição do Gradle estava em cache. Os arquivos de evidência desta versão estão exclusivamente em docs/evidencias/0.5.0.
+O Gradle Wrapper 9.8.0 compilou o mod em Linux com JDK 25 e o caminho de servidor `server.gradle`. Os artefatos do jogo e do Fabric têm hashes fixados em `tools/artifacts.json`. O servidor de GameTest executou Minecraft Java 26.4.1 com Fabric Loader 0.20.1 e Fabric API 0.169.5+26.4.1. Os registros desta rodada ficam em `docs/evidencias/0.6.0` no ZIP.
 
 | Verificação | Resultado | Evidência |
 |---|---|---|
-| Pré-requisitos Python | 5 de 5 | python.txt |
-| Gradle e código de domínio | 22 verificações herdadas e 72 complementares passaram | release.txt |
-| Servidor Fabric | 45 de 45 em cada uma de três rodadas | write-1.xml a write-3.xml |
-| Persistência entre JVMs | 1 de 1 por rodada | read-1.xml a read-3.xml |
-| População | As duas JVMs atingiram os critérios de população e atualizações | baseline.xml e withmod.xml |
-| Estoque compartilhado | Conferência a cada cinco ticks | traffic.xml e soak.xml |
+| Pré-requisitos e falhas no pacote | 8 de 8 em Python | python06.txt |
+| Gradle e lógica de domínio | 22 verificações anteriores e 81 complementares | finalpass.txt |
+| Servidor Fabric | 60 de 60 em cada uma de três rodadas | write-1.xml a write-3.xml |
+| Persistência em outra JVM | 1 de 1 em cada rodada | read-1.xml a read-3.xml |
+| Trajetória da construção | 1 cenário adicional gravado em 1726 amostras | trace.xml e forest.csv |
+| População em arena | 10, 50, 100 e 200 aldeões com e sem VillageMind | baseline.xml e withmod.xml |
+| Saldo do estoque compartilhado | 640 toras, conferência a cada cinco ticks | traffic.xml e soak.xml |
 
-## O que os ensaios verificam
+## Do pedido ao último bloco
 
-- **Corte e entrega**. O cenário começa sem toras nos três inventários. A cena marca o centro da área de teste e equipa o aldeão com machado de ferro. O pedido passa pela seleção e pelo comando. Para aprovar, o aldeão precisa se deslocar mais de três blocos, cortar as 64 toras do perímetro, preservar uma tora externa, gastar 64 pontos do machado, entregar exatamente 64, limpar a ordem e registrar um trabalho. A marca inicial e a ferramenta são preparadas pelo teste.
-- **Falha reproduzida e correção**. A investigação anterior registrou itens inalcançáveis. O diagnóstico encontrou queda por bordas. A primeira correção ainda deixou uma tora de pé em uma execução, arquivada em diagnostico-antes-da-espiral.xml. O corte agora percorre colunas em espiral, preserva a posição do item e usa um limite persistente de novas tentativas. Os testes logClearance e retryBudget cobrem a quina e a fila. Uma montagem inicial do teste de quina obstruía a visão e foi corrigida.
-- **Serraria**. A suíte monta a receita da estação, verifica o saque com machado e executa o evento de listagem do criativo e busca. Com 17 toras, o pedido de 64 tábuas deixa uma tora no barril e a mochila vazia. Outro teste salva e recarrega a ordem depois de quatro das oito tábuas. Há casos de mochila cheia, remoção da bancada e proprietário incorreto.
-- **Persistência**. Uma JVM grava o NBT de um aldeão. Outra cria a entidade e carrega o arquivo. O teste confere confiança 37, lembrança do trabalho, proteção da base, quatro pedras e duas unidades já entregues. A retomada específica da serraria é testada na mesma JVM.
-- **Regressões**. A suíte também cobre movimento, estoque, plantio, colheita, ferramentas, obra, reparo, pausa, cancelamento, recusa, família, contato social e painel. Parte dos testes chama diretamente as etapas, com participantes simulados.
-- **Ferramentas**. Uma execução de diagnóstico concorrente encontrou leitura incompleta de biblioteca. A extração passou a gravar em arquivo temporário e só substitui o destino após terminar. As rodadas de distribuição foram executadas sequencialmente.
+O jogador simulado selecionou o aldeão e enviou “construa uma casa com a serraria e corte”. O cenário preparou a oficina, uma fundação, doze blocos de tronco e um machado de ferro no barril. O teste exigiu 12 pontos de desgaste, ausência das 12 toras na área, mochila e barril vazios, 48 posições preenchidas por tábuas de carvalho, encerramento da ordem e um ponto de prática.
 
-## Integridade do JAR
+| Marco na execução registrada | Tick |
+|---|---:|
+| Primeiro corte | 500 |
+| Doze toras na mochila | 855 |
+| Primeiro lote de tábuas | 905 |
+| Todas as 48 tábuas na mochila | 1185 |
+| Primeiro bloco colocado | 1200 |
+| Último bloco colocado | 1720 |
+| Tarefa encerrada | 1725 |
 
-O arquivo foi aberto como ZIP, teve o CRC conferido e contém 41 classes Java 25, dois Mixins declarados, 12 chaves correspondentes nos dois idiomas, três PNGs 16 × 16, modelos, bloco, item, receita, saque, etiqueta de ferramenta e licença. O binário foi comparado byte a byte com as cópias usadas nos ensaios com o mod. A lista completa está em jar.txt.
+O vídeo desenha um mapa isométrico com a posição medida, a mochila, os cortes e a obra a cada dois ticks. O marcador verde representa o trabalhador. A câmera e a arte são ilustrativas. O vídeo tem trilha e efeitos sintetizados para destacar cada corte, lote e colocação. A velocidade de referência é o dobro de 20 ticks por segundo. O CSV preserva cada tick. Em todas as linhas, o desgaste confere com os cortes. A soma em tábuas equivalentes das toras em pé e na mochila, tábuas na mochila e blocos colocados ficou em até 48. A soma pode cair durante a coleta de itens no chão.
 
-SHA-256 de villagemind-0.5.0.jar
+## Casos adicionais
+
+- **Estoque misto.** Com 7 tábuas e 14 toras na origem, foram colocadas 48 tábuas. Restaram 3 toras no barril e 3 tábuas na mochila. O teste sem autorização de corte exigiu que a árvore e o machado fossem preservados até a reposição do estoque.
+- **Interrupções.** Os ensaios cobriram mochila cheia, perda da serraria, cancelamento, lote alterado, proibição territorial, pedidos parcialmente atendidos e sobreposição de lotes. A reserva foi testada diretamente com dois aldeões, inclusive expiração.
+- **Mentoria.** O ensaio preparou dois parentes adultos próximos à mesa com movimento limitado e professor com seis pontos práticos. O aluno registrou a aula e o nome do professor, atingiu Aprendiz e aumentou o respeito. O teste também verificou os limites de medo, prática e intervalo.
+- **Reabertura.** Uma segunda JVM carregou o NBT gravado pela primeira. Foram conferidos confiança 37, lembrança do pedido, área protegida, pedras e entregas parciais. Para a carpintaria foram recriados três estados com 0, 4 e 48 tábuas, toras restantes, nome da mentora e marca de projeto. A retomada após um lote também foi testada dentro da mesma JVM.
+- **Corte.** O pedido de 64 toras começou sem toras nos inventários. A aprovação exigiu deslocamento superior a três blocos, 64 cortes, desgaste de 64, uma tora externa preservada, entrega exata e encerramento registrado. Outros testes exercitaram desnível, item inacessível, tronco adiado e saldo insuficiente.
+- **Regressões.** A suíte cobre família, testemunhas, partilha, navegação, inventários, fabricação, plantio, colheita, reparos, painel e recusa. Parte dos casos chama diretamente as funções do servidor. Os participantes são simulados.
+
+## Falhas observadas antes da compilação final
+
+Os XML com prefixo `diagnostico-` registram execuções anteriores. Houve parada após entregar 49 toras e falhas de aproximação após cortar 28 e 37. A revisão agrupou o transporte e adiou toras sobre bases bloqueadas. A nova tentativa conserva o item rastreado e limita o corte ao saldo. O teste de aula excedeu a janela original de 20 ticks. O limite passou a 640 para cobrir a avaliação periódica de visitas, preservando as verificações de aprendizagem. A inspeção também localizou texturas fora do pacote. A rotina de verificação passou a abrir o JAR e conferir recursos das duas bancadas.
+
+## Integridade e reprodução
+
+As três rodadas funcionais registraram um aviso de atraso na execução de testes em conjunto, com 43, 41 e 64 ticks de atraso respectivamente. O teste de recuperação provoca a leitura de um diário corrompido de propósito. Os trechos de inicialização e os avisos estão em servidor.txt.
+
+O JAR contém 46 classes de Java 25, dois Mixins, 15 chaves correspondentes em cada idioma, seis PNGs 16 × 16, modelos, blocos, itens, receitas, saques, etiqueta de ferramenta e licença. Verificamos CRC, entradas únicas, JSON e igualdade byte a byte com as cópias nas JVMs que carregaram o mod. A lista está em jar.txt.
+
+SHA-256 de villagemind-0.6.0.jar
 
 ```text
-e3bc39d5de52e89ac872ca706af4ccd94d401821d5d4fe5c82b2070ab673adaa
+4c99b247c11c65a4a97342962c42783fdb3a729638e24410a44fd69b6afc8dd9
 ```
 
-## Reprodução
-
-Na raiz do projeto com JAVA_HOME configurado, use Python 3.11 ou posterior e execute
+Com o JDK 25 configurado em JAVA_HOME e Python 3.11 ou posterior, execute na pasta do projeto
 
 ```sh
 python3 -m unittest discover -s tools -v
-python3 tools/verify.py --repeat 3 --benchmark --soak
+python3 tools/verify.py --repeat 3 --benchmark --soak --trace
 ```
 
-Nesta entrega a fase longa foi iniciada separadamente pelo mesmo lançador sobre o JAR já compilado. A primeira execução depende de acesso às distribuições oficiais. O comando executa o build com Gradle e as JVMs de GameTest. O cliente Loom, a conta multijogador, mods externos, provedores de linguagem, FPS e estabilidade em uso contínuo num mundo real precisam de validação própria.
+A primeira montagem precisa das distribuições oficiais. Esta execução usou artefatos em cache. A validação em cliente gráfico, dois usuários autenticados, mundo completo atualizado e reiniciado, outros mods e provedores opcionais de linguagem continua pendente. Os resultados sustentam uma versão de testes de servidor. A nota final de distribuição depende dessas verificações.

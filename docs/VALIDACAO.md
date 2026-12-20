@@ -1,8 +1,8 @@
-# Validação · 0.5.0
+# Validação · 0.6.0
 
 - [Cenários, resultados, integridade e reprodução](TEST_RESULTS.md)
 - [Desempenho, perfis e concorrência](PERFORMANCE_REPORT.md)
-- [XML, CSV e resumos do JFR](evidencias/0.5.0/)
+- [XML, CSV e resumos do JFR](evidencias/0.6.0/)
 - [Limitações e pendências](KNOWN_ISSUES.md)
 - [Matriz de compatibilidade](COMPATIBILITY.md)
 

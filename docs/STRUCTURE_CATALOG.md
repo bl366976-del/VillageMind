@@ -1,8 +1,10 @@
 # Construção e manutenção
 
-## Estado em 0.5.0
+## Estado em 0.6.0
 
 O abrigo atual ocupa 4 × 4, tem quatro camadas, teto, vãos e custo de 48 tábuas. O reparo segue o mesmo gabarito.
+
+Uma ordem com serraria combina estoque, corte autorizado e colocação com reserva temporária de lote.
 
 ## Ensaio proposto
 

@@ -1,0 +1,29 @@
+Java Methods that Execute the Most
+
+Method                                                                                                  Samples Percent
+------------------------------------------------------------------------------------------------------- ------- -------
+it.unimi.dsi.fastutil.longs.Long2ObjectOpenHashMap.get(long)                                                255   7.18%
+net.minecraft.world.entity.ai.Brain.getRunningBehaviors()                                                   123   3.46%
+java.util.HashMap$HashIterator.nextNode()                                                                   102   2.87%
+net.minecraft.world.entity.ai.Brain.startEachNonRunningBehavior(ServerLevel, LivingEntity)                  101   2.85%
+java.util.LinkedHashMap.sequencedKeySet()                                                                    77   2.17%
+java.util.HashMap.getNode(Object)                                                                            69   1.94%
+java.util.stream.Sink$ChainedReference.cancellationRequested()                                               66   1.86%
+java.util.HashMap$HashIterator.<init>(HashMap)                                                               59   1.66%
+net.minecraft.util.ZeroBitStorage.get(int)                                                                   56   1.58%
+java.util.function.Predicate$$Lambda.0x0000000038f310e0.test(Object)                                         51   1.44%
+java.util.stream.ReferencePipeline$3$1.accept(Object)                                                        40   1.13%
+java.lang.invoke.DirectMethodHandle.allocateInstance(Object)                                                 39   1.10%
+net.minecraft.world.level.BlockCollisions.computeNext()                                                      38   1.07%
+java.util.stream.ReferencePipeline$2$1.accept(Object)                                                        36   1.01%
+net.minecraft.world.entity.ai.behavior.declarative.BehaviorBuilder$PureMemory$1.tryTrigger(...)              35   0.99%
+java.util.HashMap$Values.forEach(Consumer)                                                                   32   0.90%
+it.unimi.dsi.fastutil.objects.ReferenceOpenHashSet.contains(Object)                                          31   0.87%
+net.minecraft.world.level.chunk.HashMapPalette.idFor(Object, PaletteResize)                                  28   0.79%
+net.minecraft.world.entity.ai.behavior.ShufflingList$$Lambda.0x00000000393d9b00.apply(Object)                28   0.79%
+net.minecraft.world.entity.ai.Brain.tickSensors(ServerLevel, LivingEntity)                                   24   0.68%
+net.minecraft.world.phys.shapes.VoxelShape.move(double, double, double)                                      23   0.65%
+net.minecraft.world.level.chunk.LevelChunkSection.getBlockState(int, int, int)                               23   0.65%
+net.minecraft.world.entity.EntityEquipment.get(EquipmentSlot)                                                23   0.65%
+it.unimi.dsi.fastutil.objects.Object2BooleanOpenHashMap.find(Object)                                         23   0.65%
+net.minecraft.world.level.entity.EntityTypeTest$1.tryCast(Object)                                            22   0.62%
