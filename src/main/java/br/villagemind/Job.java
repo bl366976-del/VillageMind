@@ -14,6 +14,7 @@ import net.minecraft.world.item.*;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.gamerules.GameRules;
 import net.minecraft.world.phys.AABB;
+import net.minecraft.world.phys.Vec3;
 
 final class Job {
   static final AttachmentType<String> KEY = Journal.key("job_v3");
@@ -155,6 +156,7 @@ final class Job {
     }
     if (Route.reach(v, pos) && (!building || !v.getBoundingBox().intersects(new AABB(pos)))) {
       route.release(v);
+      v.getLookControl().setLookAt(Vec3.atCenterOf(pos));
       return true;
     }
     route.walk(v, pos, now, null);
@@ -211,10 +213,11 @@ final class Job {
     if (order.action() == FOLLOW) {
       if (v.closerThan(p, 3) && v.hasLineOfSight(p)) {
         route.release(v);
+        v.getLookControl().setLookAt(p, 25, 30);
         stage = "Ao seu lado";
       } else {
         stage = "Acompanhando";
-        route.approach(v, p, now);
+        route.follow(v, p, now);
       }
       return;
     }
@@ -376,6 +379,7 @@ final class Job {
         if (!close(p, v, now)) return;
         moved = Stock.move(bag, p.getInventory(), type, need);
       }
+      if (moved > 0) Gesture.show(v, Gesture.OFFER);
       delivered += moved;
       if (delivered == order.amount()) complete("Entrega conferida.");
       else if (moved == 0) finish("Destino cheio. O restante ficou comigo.");
@@ -579,6 +583,7 @@ final class Job {
     if (crafted) {
       if (!close(p, v, now)) return;
       if (Stock.move(bag, p.getInventory(), plan.product, 1) == 1) {
+        Gesture.show(v, Gesture.OFFER);
         delivered = 1;
         complete("Ferramenta fabricada e entregue.");
       } else finish("Não consegui entregar a ferramenta.");
@@ -603,6 +608,7 @@ final class Job {
     stage = "Na bancada";
     if (!approach(v, shop.pos(BANCADA), now, false)) return;
     crafted = Work.craft(p, v, shop, plan);
+    if (crafted) Gesture.show(v, Gesture.CRAFT);
     if (!crafted) finish("Bancada, receita ou espaço indisponível.");
   }
 

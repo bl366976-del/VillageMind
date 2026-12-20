@@ -131,6 +131,11 @@ final class Conversation {
             yield "Vou tentar. Você pode acompanhar o progresso ou cancelar.";
           }
         };
+    if (job == null && !v.isSleeping() && !Job.danger(v) && v.getTradingPlayer() == null) {
+      v.getLookControl().setLookAt(p, 35, 35);
+      boolean hello = Mind.intent(text) == Mind.Intent.GREET || n.equals("hello") || n.equals("hi");
+      Gesture.show(v, hello && b.resentment < 20 && b.fear < 40 ? Gesture.GREET : Gesture.SPEAK);
+    }
     j.save(v);
     c.history.add("Você: " + text);
     c.history.add(Journal.name(v) + ": " + answer);

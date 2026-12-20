@@ -25,6 +25,7 @@ final class Sawmill {
       if (!job.close(player, worker, now)) return;
       int sent =
           Stock.move(bag, player.getInventory(), Items.OAK_PLANKS, job.boards - job.delivered);
+      if (sent > 0) Gesture.show(worker, Gesture.OFFER);
       job.delivered += sent;
       if (job.delivered == job.boards) job.complete("Tábuas serradas e entregues.");
       else if (sent == 0) job.finish("Não consegui entregar o restante. Confira os inventários.");
@@ -72,6 +73,7 @@ final class Sawmill {
       return;
     }
     job.boards += 4;
+    Gesture.show(worker, Gesture.SAW);
     worker.swing(
         net.minecraft.world.InteractionHand.MAIN_HAND,
         net.minecraft.world.item.component.SwingAnimation.DEFAULT,

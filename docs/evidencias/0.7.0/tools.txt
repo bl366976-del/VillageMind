@@ -1,0 +1,20 @@
+test_archive (test_audit_evidence.EvidenceAuditTests.test_archive) ... ok
+test_current_archive (test_audit_evidence.EvidenceAuditTests.test_current_archive) ... ok
+test_inflated_stock_does_not_pass (test_audit_evidence.EvidenceAuditTests.test_inflated_stock_does_not_pass) ... ok
+test_missing_population (test_audit_evidence.EvidenceAuditTests.test_missing_population) ... ok
+test_skipped_case_does_not_pass (test_audit_evidence.EvidenceAuditTests.test_skipped_case_does_not_pass) ... ok
+test_fails_before_fetch_under_java_21 (test_verify.JdkPreflightTests.test_fails_before_fetch_under_java_21) ... ok
+test_java_home_with_spaces_and_missing_compiler (test_verify.JdkPreflightTests.test_java_home_with_spaces_and_missing_compiler) ... ok
+test_reports_missing_executable_and_timeout (test_verify.JdkPreflightTests.test_reports_missing_executable_and_timeout) ... ok
+test_unreadable_java_version_is_not_assumed_compatible (test_verify.JdkPreflightTests.test_unreadable_java_version_is_not_assumed_compatible) ... ok
+test_uses_matching_jdk_for_server_and_gradle (test_verify.JdkPreflightTests.test_uses_matching_jdk_for_server_and_gradle) ... ok
+test_corrupt_sawmill_side (test_verify.PackageTests.test_corrupt_sawmill_side) ... ok
+test_invalid_farmer_atlas (test_verify.PackageTests.test_invalid_farmer_atlas) ... ok
+test_missing_client_mixin (test_verify.PackageTests.test_missing_client_mixin) ... ok
+test_missing_desk_top (test_verify.PackageTests.test_missing_desk_top) ... ok
+test_missing_english_keys (test_verify.PackageTests.test_missing_english_keys) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.064s
+
+OK

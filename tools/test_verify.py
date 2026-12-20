@@ -82,6 +82,14 @@ class PackageTests(unittest.TestCase):
         with self.assertRaisesRegex(RuntimeError, "Textura inválida"):
             self.check_resources("assets/villagemind/textures/block/sawmill_side.png", b"")
 
+    def test_invalid_farmer_atlas(self):
+        with self.assertRaisesRegex(RuntimeError, "Atlas inválido"):
+            self.check_resources("assets/villagemind/textures/entity/resident/farmer.png", b"bad")
+
+    def test_missing_client_mixin(self):
+        with self.assertRaisesRegex(RuntimeError, "Renderizador"):
+            self.check_resources("villagemind.mixins.json", b"{}")
+
     def test_missing_english_keys(self):
         with self.assertRaisesRegex(RuntimeError, "traduções"):
             self.check_resources("assets/villagemind/lang/en_us.json", b"{}")

@@ -1,0 +1,17 @@
+[17:06:29] [main/INFO]: Loading Minecraft 26.4.1 with Fabric Loader 0.20.1
+	- fabric-api 0.169.5+26.4.1
+	- villagemind 0.7.0
+[17:06:37] [Render thread/ERROR]: Can't open the resource index file: assets/indexes/36.json
+[17:06:38] [Download-2/ERROR]: Failed to fetch user properties
+[17:06:38] [Render thread/INFO]: Using graphics backend OpenGL, using drivers: 4.5 (Core Profile) Mesa 25.0.7-2+deb13u1
+[17:06:38] [Render thread/ERROR]: Couldn't set icon
+[17:06:39] [Download-2/ERROR]: Failed to fetch Realms feature flags
+[17:06:44] [Render thread/INFO]: [STDOUT]: CHECK starting world net.minecraft.client.gui.screens.AccessibilityOnboardingScreen@69c6b828
+[17:06:53] [Server thread/INFO]: [STDOUT]: CHECK spawned group BlockPos{x=8, y=-60, z=6}
+[17:06:53] [Render thread/INFO]: [STDOUT]: CHECK renderer class net.minecraft.client.renderer.entity.VillagerRenderer (6.8, -60.0, 10.0) cue=0
+[17:06:53] [Render thread/INFO]: [STDOUT]: CHECK renderer class net.minecraft.client.renderer.entity.VillagerRenderer (8.5, -60.0625, 10.0) cue=0
+[17:06:53] [Render thread/INFO]: [STDOUT]: CHECK renderer class net.minecraft.client.renderer.entity.VillagerRenderer (10.2, -60.0, 10.0) cue=0
+[17:06:54] [Render thread/INFO]: [STDOUT]: CHECK renderer class net.minecraft.client.renderer.entity.VillagerRenderer (6.8, -60.0, 10.0) cue=0
+[17:06:54] [Render thread/INFO]: [STDOUT]: CHECK renderer class net.minecraft.client.renderer.entity.VillagerRenderer (8.5, -60.0625, 10.0) cue=0
+[17:06:54] [Render thread/INFO]: [STDOUT]: CHECK renderer class net.minecraft.client.renderer.entity.VillagerRenderer (10.2, -60.0, 10.0) cue=0
+[17:06:55] [Server thread/INFO]: Stopping server

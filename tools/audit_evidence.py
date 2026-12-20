@@ -33,12 +33,16 @@ def check_deliveries(path, duration):
     return rows
 
 
-def audit(root, expected_tests=60, *, legacy=True):
+def audit_suites(root, expected_tests):
     suites = [game_cases(root / f"write-{i}.xml") for i in range(1, 4)]
     require(all(suite == suites[0] and len(suite) == expected_tests for suite in suites),
             f"Esperados os mesmos {expected_tests} casos nas três rodadas")
     require(all(len(game_cases(root / f"read-{i}.xml")) == 1 for i in range(1, 4)),
             "Esperado um teste de leitura por rodada")
+
+
+def audit(root, expected_tests=60, *, legacy=True):
+    audit_suites(root, expected_tests)
     with (root / "forest.csv").open(newline="") as source:
         forest = list(csv.DictReader(source))
     require(bool(forest), "Trajetória vazia")
@@ -78,4 +82,6 @@ if __name__ == "__main__":
         forest, samples = audit(archive / version, count, legacy=version == "0.6.0")
         print(f"{version} · {3 * count} casos em três rodadas e 3 leituras, {forest} ticks de obra,"
               f" {samples} amostras de carga coerentes.")
+    audit_suites(archive / "0.7.0", 72)
+    print("0.7.0 · 72 casos em três rodadas e 3 leituras.")
     print("A auditoria verifica registros arquivados sem iniciar o jogo.")

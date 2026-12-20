@@ -81,6 +81,93 @@ public class RealTests {
   }
 
   @GameTest
+  public void greetingCue(GameTestHelper h) {
+    var s = scene(h);
+    s.select();
+    s.command("falar oi");
+    long now = s.w.getGameTime();
+    long signal = Gesture.read(s.v);
+    h.assertTrue(
+        Gesture.active(signal, now) == Gesture.GREET
+            && Gesture.active(signal, now + 22) == Gesture.IDLE,
+        "aceno temporário por diálogo");
+    s.v.getBrain().setMemory(MemoryModuleType.HURT_BY, s.w.damageSources().generic());
+    Gesture.show(s.v, Gesture.TEACH);
+    h.assertTrue(Gesture.read(s.v) == signal, "perigo impede nova aula");
+    h.succeed();
+  }
+
+  @GameTest
+  public void pace(GameTestHelper h) {
+    var s = scene(h);
+    var job = s.job("venha comigo");
+    var start = s.v.position();
+    s.p.snapTo(start.add(6, 0, 0));
+    s.step(job);
+    var brain = s.v.getBrain();
+    float walk = brain.getMemory(MemoryModuleType.WALK_TARGET).orElseThrow().getSpeedModifier();
+    s.p.setSprinting(true);
+    s.step(job);
+    float run = brain.getMemory(MemoryModuleType.WALK_TARGET).orElseThrow().getSpeedModifier();
+    s.p.snapTo(start.add(4, 0, 0));
+    s.step(job);
+    float slow = brain.getMemory(MemoryModuleType.WALK_TARGET).orElseThrow().getSpeedModifier();
+    h.assertTrue(slow < walk && walk < run, "ritmo de aproximação e corrida");
+    h.assertTrue(s.v.getLookControl().isLookingAtTarget(), "olhar durante a aproximação");
+    s.p.snapTo(start.add(2, 0, 0));
+    s.step(job);
+    h.assertTrue(
+        !brain.hasMemoryValue(MemoryModuleType.WALK_TARGET)
+            && s.v.getLookControl().isLookingAtTarget()
+            && start.equals(s.v.position()),
+        "parada, olhar e posição preservada");
+    h.succeed();
+  }
+
+  @GameTest(maxTicks = 350)
+  public void walkingTogether(GameTestHelper h) {
+    var s = scene(h);
+    var job = s.job("venha comigo");
+    var start = s.v.position();
+    s.p.snapTo(start.add(6, 0, 5));
+    s.p.setSprinting(true);
+    var last = new net.minecraft.world.phys.Vec3[] {start};
+    h.onEachTick(
+        () -> {
+          h.assertTrue(s.v.position().distanceToSqr(last[0]) < 2.25, "deslocamento contínuo");
+          last[0] = s.v.position();
+          if (h.getTick() % 5 == 0) s.step(job);
+        });
+    h.succeedWhen(
+        () ->
+            h.assertTrue(
+                s.v.position().distanceToSqr(start) > 22
+                    && s.v.closerThan(s.p, 3)
+                    && job.stage.equals("Ao seu lado"),
+                "chegada por navegação: " + job.stage));
+  }
+
+  @GameTest
+  public void placementCue(GameTestHelper h) {
+    var s = scene(h);
+    var at = s.barrel.east();
+    s.mark(OBRA, at);
+    s.v.getInventory().setItem(0, new ItemStack(Items.OAK_PLANKS, 1));
+    var target = at;
+    s.w.setBlockAndUpdate(target, Blocks.STONE.defaultBlockState());
+    h.assertTrue(
+        !Work.place(s.p, s.v, s.shop, target, false) && Gesture.read(s.v) == 0,
+        "sem gesto ao falhar");
+    s.w.setBlockAndUpdate(target, Blocks.AIR.defaultBlockState());
+    h.assertTrue(
+        Work.place(s.p, s.v, s.shop, target, false)
+            && Gesture.active(Gesture.read(s.v), s.w.getGameTime()) == Gesture.PLACE
+            && s.v.getInventory().isEmpty(),
+        "gesto só após consumir tábua e colocar bloco");
+    h.succeed();
+  }
+
+  @GameTest
   public void incident(GameTestHelper h) {
     var s = scene(h);
     var peer = h.spawn(EntityTypes.VILLAGER, 2, 2, 1);

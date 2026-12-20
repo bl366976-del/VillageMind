@@ -44,7 +44,7 @@ Base: 0.6.0, commit a15a7c55b2911f54c56c6e1de929c85d053f58e2. Escopo: `VillageMi
 | 36. TESTES E ACEITAÇÃO | G: Governança | — | Parcial | 68 casos por rodada, leitura em JVM separada | Completar cliente, migração, multijogador real e regressões. |
 | 37. DOCUMENTAÇÃO E ENTREGÁVEIS | G: Governança | — | Parcial | Guia 0.6.0 e manual, JAR e relatório 0.6.1 | Manter links, instruções e distinção entre simulação e gameplay. |
 | 38. APRIMORAMENTO SUPERIOR DA INTELIGÊNCIA DOS ALDEÕES | N: Núcleo | G | Parcial | Planejamento de cadeia e rota revisada | Memórias, aprendizado, prioridades e escolhas em mundo natural. |
-| 39. NOVO DESIGN PROFISSIONAL DOS VILLAGERS | V: Arte e cliente | N; cliente Fabric | Pendente | Render da bancada, não redesign dos aldeões | Testar silhouettes, animações e escala no jogo. |
+| 39. NOVO DESIGN PROFISSIONAL DOS VILLAGERS | V: Arte e cliente | N; cliente Fabric | Parcial | [0.7.0](TESTES-0.7.0.md) · 120 combinações, aceno e companhia no cliente | Avaliar armaduras, crianças, vilas naturais, packs e outros jogadores. |
 | 40. NOVOS BLOCOS, ITENS, MINÉRIOS E PROSPECÇÃO | P: Mineração e golems | B | Parcial | Duas bancadas, sem prospecção demonstrada | Adicionar blocos/itens/minérios em rodada com geração e migração. |
 | 41. NOVOS MOBS E CRIATURAS | E: Ecologia e vilas | N, B | Pendente | Nenhum novo mob comprovado | Validar spawn, IA, habitats e desempenho. |
 | 42. PLUGINS E FERRAMENTAS — RESPONSABILIDADES | G: Governança | — | Parcial | GitHub e verificador de servidor; ver inventário | Evidência, finalidade, autorização e custo por ferramenta. |

@@ -1,5 +1,12 @@
 # Histórico
 
+## 0.7.0 · 20/12/2026 · versão de testes
+
+- Oito rostos, quinze trajes e acessórios em camadas para os aldeões existentes. Aparência clássica configurável por cliente.
+- Passos, pose no ar, respiração, pálpebras e gestos acionados por conversa, aula, trabalho e transferência real de itens.
+- O companheiro acompanha mudanças de ritmo, desacelera na aproximação e olha para o jogador perto dele.
+- [Ensaios](docs/TESTES-0.7.0.md) com modelo de cliente, servidor Fabric e captura em mundo plano.
+
 ## 0.6.1 · 20/12/2026 · versão de testes
 
 - O aprendiz pode tomar a iniciativa de procurar um professor conhecido. O encontro exige uma nova conferência da mesa, do vínculo e das condições da aula.

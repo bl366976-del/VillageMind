@@ -1,4 +1,9 @@
-# Validação · 0.6.1
+# Validação · 0.7.0
+
+- [Cliente gráfico, servidor e limites](TESTES-0.7.0.md)
+- [Evidência desta compilação](evidencias/0.7.0/)
+
+## Histórico da 0.6.1
 
 - [Testes e desempenho](TESTES-0.6.1.md)
 - [Evidência desta compilação](evidencias/0.6.1/)
@@ -11,4 +16,4 @@
 - [Limitações e pendências](KNOWN_ISSUES.md)
 - [Matriz de compatibilidade](COMPATIBILITY.md)
 
-Use a versão em uma cópia do mundo. O status é de teste em servidor. A aprovação da distribuição depende das verificações de cliente e multiplayer da [fila de engenharia](../TODO.md).
+Use a versão em uma cópia do mundo. A versão passou por ensaios de servidor e uma cena controlada no cliente gráfico. A aprovação da distribuição depende das verificações de cliente e multiplayer da [fila de engenharia](../TODO.md).

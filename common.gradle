@@ -1,4 +1,4 @@
-version='0.6.1'
+version='0.7.0'
 group='br.villagemind'
 base { archivesName='villagemind' }
 java { toolchain.languageVersion=JavaLanguageVersion.of(25); withSourcesJar() }
@@ -22,3 +22,11 @@ tasks.register('coreTest',JavaExec) {
     mainClass='br.villagemind.Tests'
 }
 test { dependsOn coreTest; failOnNoDiscoveredTests=false }
+
+tasks.register('poseTest', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'br.villagemind.client.PoseChecks'
+    if (project.hasProperty('vmCapture')) args project.property('vmCapture')
+}
+test { dependsOn poseTest }

@@ -194,6 +194,7 @@ final class Community {
     var event = donor.relayTo(peer.getUUID(), now);
     if (visit.goal == Goal.SHARE) {
       if (!Journal.share(peer, actor, receiver, donor, now)) return false;
+      Gesture.show(actor, Gesture.OFFER);
       donor.note(actor, Journal.Kind.SHARED, peer.getUUID(), 42);
     } else if (visit.goal == Goal.INFORM) {
       if (event.isEmpty()) return false;
@@ -216,6 +217,10 @@ final class Community {
       receiver.comfortedAt = now;
       receiver.note(peer, Journal.Kind.COMFORT, actor.getUUID(), 55);
       donor.bond(peer.getUUID()).affinity = Math.min(100, donor.bond(peer.getUUID()).affinity + 2);
+    }
+    if (visit.goal == Goal.COMFORT || visit.goal == Goal.VISIT || visit.goal == Goal.INFORM) {
+      Gesture.show(actor, Gesture.SPEAK);
+      Gesture.show(peer, Gesture.LISTEN);
     }
     donor.lastCompany = receiver.lastCompany = now;
     donor.nextInitiative = now + 1200;

@@ -101,6 +101,7 @@ public final class VillageMind implements ModInitializer {
   public void onInitialize() {
     Workstations.register();
     Journal.register();
+    Gesture.register();
     Objects.requireNonNull(Workshop.KEY);
     Objects.requireNonNull(Job.KEY);
     options =

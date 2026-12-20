@@ -6,5 +6,5 @@
 - **Estoque compartilhado**. A mochila pertence ao aldeão. Quem assume a oficina pode utilizar o estoque existente. Reserve estações por responsável.
 - **Serraria**. O lote precisa de espaço e da receita ativa com rendimento exato de quatro tábuas sem restos. A perda da estação cancela a produção na verificação seguinte. Pedidos interrompidos podem deixar material no inventário do aldeão.
 - **Escala**. Os percentis dependem da arena e do processador. Há picos acima de 50 ms. O perfil econômico pode ser testado em máquinas com picos frequentes.
-- **Cliente e rede**. A busca criativa foi exercitada no evento do Fabric. Renderização, autenticação, conflitos com outros mods, multiplayer com contas distintas e tradução integral ainda precisam de validação.
+- **Cliente e rede**. A busca criativa foi exercitada no evento do Fabric. A cena automatizada usou o cliente gráfico em mundo plano. Armaduras, shaders, autenticação, conflitos com outros mods, multiplayer com contas distintas e tradução integral ainda precisam de validação.
 - **Ferramentas**. A API de jogador simulado emite avisos de remoção futura. O ambiente de ensaio registrou falha de DNS dos serviços Minecraft e avisos de acesso nativo durante a inicialização. Os testes usam jogador simulado local.

@@ -152,7 +152,9 @@ final class Work {
     var state = (wheat ? Blocks.WHEAT : Blocks.OAK_PLANKS).defaultBlockState();
     if (!w.setBlockAndUpdate(at, state)) return false;
     bag.removeItemType(item, 1);
-    return w.getBlockState(at).getBlock() == state.getBlock();
+    if (w.getBlockState(at).getBlock() != state.getBlock()) return false;
+    Gesture.show(v, wheat ? Gesture.PLANT : Gesture.PLACE);
+    return true;
   }
 
   // Tight bounding boxes matching the shaped crafting inputs. The server recipe

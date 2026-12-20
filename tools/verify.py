@@ -108,6 +108,15 @@ def verify_package(path):
             for folder in (f"{base}/items", f"{base}/blockstates",
                            "data/villagemind/recipe", "data/villagemind/loot_table/blocks"):
                 json.loads(jar.read(f"{folder}/{block}.json"))
+        professions = ("none nitwit farmer fisherman fletcher shepherd mason leatherworker "
+                       "butcher toolsmith weaponsmith armorer cartographer librarian cleric")
+        for profession in professions.split():
+            skin = jar.read(f"{base}/textures/entity/resident/{profession}.png")
+            if not skin.startswith(b"\x89PNG\r\n\x1a\n") or skin[16:24] != bytes.fromhex("0000008000000080"):
+                raise RuntimeError(f"Atlas inválido: {profession}")
+        mixins = json.loads(jar.read("villagemind.mixins.json"))
+        if "ResidentRenderMixin" not in mixins.get("client", []):
+            raise RuntimeError("Renderizador não registrado no cliente")
     print("JAR, estações, texturas e idiomas OK", flush=True)
 
 
@@ -132,7 +141,7 @@ def launch(java, cp, folder, mods, selector, phase, benchmark=False):
     with (directory / (phase + ".log")).open("wb") as log:
         subprocess.run(params, stdout=log, stderr=subprocess.STDOUT, cwd=directory, check=True)
     tests = list(ET.parse(report).iter("testcase"))
-    if len(tests) != (68 if phase == "write" else 1) or any(len(t) for t in tests):
+    if len(tests) != (72 if phase == "write" else 1) or any(len(t) for t in tests):
         raise RuntimeError("Relatório ausente ou incompleto: " + str(report))
     print(folder, phase, len(tests), "OK", flush=True)
 
@@ -152,10 +161,10 @@ def main():
     except RuntimeError as exc:
         parser.error(str(exc))
     artifacts = [fetch(entry) for entry in json.loads((root / "tools/artifacts.json").read_text())]
-    server, api, testapi, *loader = artifacts
+    server, client, api, testapi, *loader = artifacts
     game = extract(server, ("META-INF/versions/", "META-INF/libraries/")) + loader
     modules = extract(api, ("META-INF/jars/",))
-    env["ORG_GRADLE_PROJECT_vmServerClasspath"] = os.pathsep.join(map(str, game + modules + [testapi]))
+    env["ORG_GRADLE_PROJECT_vmServerClasspath"] = os.pathsep.join(map(str, [client] + game + modules + [testapi]))
     gradle = args.gradle or str(root / ("gradlew.bat" if os.name == "nt" else "gradlew"))
     subprocess.run([gradle, "--offline", "--max-workers", "3", "clean", "build", "gameTestJar", "benchJar"],
                    cwd=root, env=env, check=True)

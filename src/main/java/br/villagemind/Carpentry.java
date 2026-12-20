@@ -110,6 +110,8 @@ final class Carpentry {
   }
 
   static void teach(Villager teacher, Journal mentor, Villager peer, Journal pupil, long now) {
+    Gesture.show(teacher, Gesture.TEACH);
+    Gesture.show(peer, Gesture.LISTEN);
     pupil.practiceAtLesson = practice(pupil);
     pupil.lessons++;
     pupil.lastMentor = Journal.name(teacher);

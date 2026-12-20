@@ -1,4 +1,4 @@
-# Continuidade · VillageMind 0.6.1
+# Continuidade · VillageMind 0.7.0
 
 O ponto de partida para o próximo ciclo é a branch `main` do [repositório privado](https://github.com/bl366976-del/VillageMind). A migração encadeou nove revisões após o primeiro commit do proprietário, `5317e337`. Cada árvore Git foi comparada pelo identificador completo antes da criação do respectivo commit. Como o pai mudou, os commits têm novos identificadores. As mensagens registram os originais.
 
@@ -14,7 +14,7 @@ O ponto de partida para o próximo ciclo é a branch `main` do [repositório pri
 | `a15a7c55` | [`d0bfde1e`](https://github.com/bl366976-del/VillageMind/commit/d0bfde1e922e4ba0b2d3d0f93ef633e1035225b9) |
 | `5b29a211` | [`3a72c3da`](https://github.com/bl366976-del/VillageMind/commit/3a72c3da36c2b577915a902af948b78688bcfd49) |
 
-A [revalidação independente da 0.6.0](evidencias/0.6.0/revalidacao/) inclui a leitura em outra JVM. O relatório de compilação usa caminhos relativos para preservar a privacidade. Para a compilação atual, consulte [testes e limites da 0.6.1](TESTES-0.6.1.md).
+A [revalidação independente da 0.6.0](evidencias/0.6.0/revalidacao/) inclui a leitura em outra JVM. O relatório de compilação usa caminhos relativos para preservar a privacidade. A revisão de oficina está em [0.6.1](TESTES-0.6.1.md). A revisão de personagens está em [0.7.0](TESTES-0.7.0.md).
 
 ## Histórico local da 0.6.0
 
@@ -30,7 +30,7 @@ cd VillageMind-local
 git log --oneline -6
 ```
 
-Para desenvolver, abra uma branch a partir de main. Use o [manual de engenharia](ENGENHARIA.md) para compilar e verificar. O histórico antigo está em CONTINUIDADE-0.4.0.md e VALIDACAO-0.4.0.md. Os diretórios de evidência fora de 0.6.0 pertencem às rodadas anteriores.
+Para desenvolver, abra uma branch a partir de main. Use o [manual de engenharia](ENGENHARIA.md) para compilar e verificar. O histórico antigo está em CONTINUIDADE-0.4.0.md e VALIDACAO-0.4.0.md. Cada versão tem um diretório próprio de evidências.
 
 ## Próxima revisão
 

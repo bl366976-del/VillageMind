@@ -2,6 +2,7 @@ package br.villagemind;
 
 import java.util.*;
 import net.minecraft.core.*;
+import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.ai.memory.*;
 import net.minecraft.world.entity.npc.villager.Villager;
@@ -56,9 +57,31 @@ final class Route {
     walk(v, target.blockPosition(), now, target);
   }
 
+  void follow(Villager v, ServerPlayer player, long now) {
+    double gap = v.distanceToSqr(player);
+    float pace = gap >= 64 || player.isSprinting() && gap >= 25 ? .92f : gap >= 25 ? .72f : .53f;
+    // MoveToTargetSink caches its speed when it starts a path. Update an active
+    // path only while the brain still holds this request's own walk target.
+    if (ours != null
+        && ours.getSpeedModifier() != pace
+        && v.getBrain().getMemory(MemoryModuleType.WALK_TARGET).orElse(null) == ours
+        && !v.getNavigation().isDone()) {
+      v.getNavigation().setSpeedModifier(pace);
+    }
+    if (gap < 25 && v.hasLineOfSight(player)) v.getLookControl().setLookAt(player, 25, 30);
+    walk(v, player.blockPosition(), now, player, pace, true);
+  }
+
   void walk(Villager v, BlockPos target, long now, Entity entity) {
+    walk(v, target, now, entity, .57f, false);
+  }
+
+  private void walk(
+      Villager v, BlockPos target, long now, Entity entity, float pace, boolean following) {
     if (!target.equals(goal)) {
-      release(v);
+      // Keep the current navigation path while a moving companion changes cells.
+      if (!following) release(v);
+      replan = 0;
       goal = target;
       since = now;
     }
@@ -76,8 +99,12 @@ final class Route {
     var brain = v.getBrain();
     if (ours == null
         || brain.getMemory(MemoryModuleType.WALK_TARGET).orElse(null) != ours
+        || ours.getSpeedModifier() != pace
         || !ours.getTarget().currentBlockPosition().equals(waypoint)) {
-      ours = new WalkTarget(waypoint, .57f, 0);
+      ours =
+          following && now - since < 35
+              ? new WalkTarget(entity, pace, 2)
+              : new WalkTarget(waypoint, pace, 0);
       brain.setMemoryWithExpiry(MemoryModuleType.WALK_TARGET, ours, 35);
     }
   }

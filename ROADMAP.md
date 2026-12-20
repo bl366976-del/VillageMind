@@ -9,6 +9,7 @@
 | Sociedade e economia | Vínculos e partilha parciais | Confirmar contrato e remuneração sem duplicação |
 | Golems, guildas e exploração | Projeto | Ciclo verificável de aquisição, custo, execução e retorno |
 | Ecossistema, RPG e civilizações | Projeto | Validar limites por região e compatibilidade de mundos |
+| Personagens | Modelo 0.7.0 e acompanhamento em mundo plano | Testar curvas, escadas, água e acessórios com outros mods |
 | Apresentação e publicação | Pendente | Revisão de acessibilidade, desempenho e autorização do proprietário |
 
 ## Cadernos de projeto

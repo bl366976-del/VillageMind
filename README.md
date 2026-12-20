@@ -1,5 +1,5 @@
 # VillageMind — Advanced Villager Intelligence
-## 0.6.1 · versão de testes para Minecraft Java 26.4.1
+## 0.7.0 · versão de testes para Minecraft Java 26.4.1
 
 VillageMind usa os aldeões do mundo. Cada um guarda seus encontros, parentes e trabalhos. Quem recebe uma notícia sabe se viu o fato ou se alguém contou. A confiança e o luto influenciam a disposição para ajudar. Um adulto pode trabalhar na sua oficina, transportar recursos, plantar trigo, preparar ferramentas e construir um abrigo.
 
@@ -7,9 +7,15 @@ VillageMind usa os aldeões do mundo. Cada um guarda seus encontros, parentes e 
 
 1. Faça uma cópia do mundo. Para a primeira experiência, crie um mundo com comandos permitidos, de dia, perto de uma vila.
 2. Instale o perfil de **Minecraft Java 26.4.1** pelo [instalador Fabric](https://fabricmc.net/use/installer/) com **Loader 0.20.1** e Java 25. Execute o perfil uma vez e feche o jogo.
-3. Em **Win + R**, abra `%appdata%\.minecraft\mods`. Se seu launcher usar outra pasta, abra `mods` nessa instalação. Copie [Fabric API 0.169.5+26.4.1](https://maven.fabricmc.net/net/fabricmc/fabric-api/fabric-api/0.169.5+26.4.1/fabric-api-0.169.5+26.4.1.jar) e [villagemind-0.6.1.jar](dist/villagemind-0.6.1.jar). Há uma cópia do mod em `dist/` no ZIP. Use só uma cópia. Os arquivos de teste e o ZIP ficam fora da pasta de mods.
+3. Em **Win + R**, abra `%appdata%\.minecraft\mods`. Se seu launcher usar outra pasta, abra `mods` nessa instalação. Copie [Fabric API 0.169.5+26.4.1](https://maven.fabricmc.net/net/fabricmc/fabric-api/fabric-api/0.169.5+26.4.1/fabric-api-0.169.5+26.4.1.jar) e [villagemind-0.7.0.jar](dist/villagemind-0.7.0.jar). Há uma cópia do mod em `dist/` no ZIP. Use só uma cópia. Os arquivos de teste e o ZIP ficam fora da pasta de mods.
 4. Abra o perfil Fabric. Em um servidor dedicado de teste, instale os mesmos dois JARs em `mods/` do servidor e nos clientes. O servidor é responsável pelas regras e pelos dados.
 5. Aponte para um aldeão visível a menos de oito blocos e digite `/aldeao conversar`. Outra entrada é agachar e clicar com o botão direito com a mão principal vazia. O clique comum permite o comércio, sujeito à reação social. O cliente gráfico ainda precisa de validação manual.
+
+### Aldeões com aparência de jogador
+
+Desde a 0.7.0 os aldeões têm braços livres, olhos que piscam e roupas próprias para o ofício. O rosto acompanha a identidade mesmo quando muda a profissão. Para ver um aceno, encontre um aldeão disponível, use `/aldeao conversar` e diga **oi**. Um amigo que aceitar **venha comigo** tenta encurtar a distância enquanto você corre, desacelera na aproximação e olha para você ao chegar. Use **cancelar** para encerrar o pedido.
+
+Para atualizar da 0.6.1, faça backup e troque o JAR com o servidor e o cliente fechados. Instale esta versão nos dois. O primeiro carregamento do cliente cria `config/villagemind-visual.properties`. Para voltar à aparência clássica, coloque `classic=true` e reinicie o jogo. A escolha afeta só aquele cliente. Use `classic=false` para reativar os novos modelos.
 
 ### Primeiro encontro
 
@@ -138,7 +144,11 @@ O arquivo `config/villagemind.properties` é criado no primeiro uso. Reinicie de
 
 Use Minecraft Java 26.4.1, Java 25, Fabric Loader 0.20.1 and Fabric API 0.169.5+26.4.1. Install VillageMind and Fabric API on the client and server and use a test world. Look at a villager and run `/aldeao conversar`. The dialog has English labels. The Plans and How do you feel? buttons show intent and mood. Some inputs work in English, including “hello”, “family”, “bring 64 oak logs”, “follow me”, “plant wheat”, “craft a stone axe”, “saw 8 oak planks”, “house estimate”, “carpentry”, “build a house with the sawmill and logging” and “cancel”. Most replies are in Brazilian Portuguese. An operator must assign a workshop before physical work.
 
+Set `classic=true` in `config/villagemind-visual.properties` and restart the client to restore classic villagers. The default is `false`.
+
 ### Conteúdo do projeto
+
+- [Validação da 0.7.0](docs/TESTES-0.7.0.md) · [Modelos e animações](docs/ART_DIRECTION.md)
 
 - [Testes, desempenho e limites da 0.6.1](docs/TESTES-0.6.1.md) · [Histórico de desenvolvimento](docs/CONTINUIDADE.md)
 - [Guia ilustrado da 0.6.0](docs/Guia-0.6.0.pdf) para consulta pelo celular.

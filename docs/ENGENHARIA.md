@@ -1,4 +1,4 @@
-# Engenharia · VillageMind 0.6.1
+# Engenharia · VillageMind 0.7.0
 
 ## Construir e repetir os ensaios
 
@@ -23,16 +23,16 @@ Antes de baixar dependências, o verificador exige o JDK 25 com javac e usa a me
 
 A primeira execução precisa de acesso aos repositórios oficiais. Para usar um Gradle 9.8.0 já instalado, passe `--gradle` seguido do caminho do executável. Retire `--benchmark` para executar só a compilação, verificações Java e os GameTests funcionais. A execução de testes usa pastas próprias em `.verification`. Reserve-as exclusivamente ao verificador. Ele reinstala os mods de teste ali, grava logs e mundos descartáveis e rejeita JARs extras.
 
-O verificador confere SHA-256 dos artefatos de `tools/artifacts.json`, extrai as bibliotecas do servidor e módulos da API, define o classpath da compilação e executa `clean build gameTestJar benchJar`. O caminho `server.gradle` usa o plugin Java do Gradle sobre os binários oficiais. A saída instalável fica em `build/libs/villagemind-0.6.1.jar`. Os ensaios usam KnotServer, Loader, Mixin e o módulo público Fabric GameTest 4.0.55+24b2efa96b. O programa lê os relatórios XML e exige a quantidade de casos prevista. A segunda JVM carrega o NBT escrito pela primeira. Os testes adicionais criam três processos com JFR, com os resultados em `.verification/0.6.1/traffic`, `.verification/0.6.1/baseline` e `.verification/0.6.1/withmod`. Exemplos de inspeção local
+O verificador confere SHA-256 dos artefatos de `tools/artifacts.json`, extrai as bibliotecas do servidor e módulos da API, define o classpath da compilação e executa `clean build gameTestJar benchJar`. O caminho `server.gradle` usa o plugin Java do Gradle sobre os binários oficiais. A saída instalável fica em `build/libs/villagemind-0.7.0.jar`. Os ensaios usam KnotServer, Loader, Mixin e o módulo público Fabric GameTest 4.0.55+24b2efa96b. O programa lê os relatórios XML e exige a quantidade de casos prevista. A segunda JVM carrega o NBT escrito pela primeira. Os testes adicionais criam três processos com JFR, com os resultados em `.verification/0.7.0/traffic`, `.verification/0.7.0/baseline` e `.verification/0.7.0/withmod`. Exemplos de inspeção local
 
 ```sh
-jfr summary .verification/0.6.1/traffic/run.jfr
-jfr print --events jdk.ExecutionSample --stack-depth 30 .verification/0.6.1/traffic/run.jfr
+jfr summary .verification/0.7.0/traffic/run.jfr
+jfr print --events jdk.ExecutionSample --stack-depth 30 .verification/0.7.0/traffic/run.jfr
 ```
 
-Acrescente `--soak` a `python3 tools/verify.py` para executar a carga adicional de 72.000 ticks. Aceita também `--benchmark --soak` na mesma execução. O ensaio longo grava os arquivos em `.verification/0.6.1/soak`. A coluna sample de spikes.csv indica a ordem de leitura do tick anterior no histórico do servidor. O limite de registro é 50 ms.
+Acrescente `--soak` a `python3 tools/verify.py` para executar a carga adicional de 72.000 ticks. Aceita também `--benchmark --soak` na mesma execução. O ensaio longo grava os arquivos em `.verification/0.7.0/soak`. A coluna sample de spikes.csv indica a ordem de leitura do tick anterior no histórico do servidor. O limite de registro é 50 ms.
 
-Use `python3 tools/verify.py --repeat 3 --benchmark --soak --trace` para reproduzir a rodada completa. O último cenário gera `.verification/0.6.1/trace/forest.csv`. Cada linha registra posição relativa real, itens, desgaste do machado, duas máscaras hexadecimais e a etapa. Na área de corte o índice é 4(x−7) + 2(y−2) + (z−2). Na obra a posição relativa ao canto é x + 4z + 16y. Use a contagem de bits para obter toras em pé e blocos postos. O mapa animado acompanha essa série num mapa ilustrado em velocidade dupla em relação a 20 ticks por segundo.
+Use `python3 tools/verify.py --repeat 3 --benchmark --soak --trace` para reproduzir a rodada completa. O último cenário gera `.verification/0.7.0/trace/forest.csv`. Cada linha registra posição relativa real, itens, desgaste do machado, duas máscaras hexadecimais e a etapa. Na área de corte o índice é 4(x−7) + 2(y−2) + (z−2). Na obra a posição relativa ao canto é x + 4z + 16y. Use a contagem de bits para obter toras em pé e blocos postos. O mapa animado acompanha essa série num mapa ilustrado em velocidade dupla em relação a 20 ticks por segundo.
 
 A alternativa de desenvolvimento usa `build.gradle` com Fabric Loom 1.19.7. Em uma rede que permita a resolução Maven pela JVM, execute `./gradlew clean build` e `./gradlew runClient`, ou substitua o prefixo por `.\gradlew.bat` no Windows. A resolução de plugins pela JVM deste ambiente falhou. O POM do plugin foi conferido no Maven do Fabric por HTTP. A compilação e a execução verificadas usaram o caminho do servidor descrito acima. O Wrapper funcionou após pré-carregar o ZIP original do Gradle com o checksum configurado.
 
@@ -76,6 +76,10 @@ A seleção compara até oito candidatos próximos entre os adultos disponíveis
 Outlook descreve sinais do estado atual. O diário conserva um resultado por UUID, para até oito contratantes recentes. Uma agressão percebida do responsável encerra sua ordem. A lembrança de um encontro considera importância, idade, parentesco, confiança da fonte e mágoa. O formato de leitura de 0.3 continua aceito. A amostra de NBT em `src/gameTest/resources/fixture/` veio do teste de persistência real da versão anterior. A fila de visitas é temporária. O efeito dos contatos, as notícias, as relações e os períodos de espera permanecem nos dados da entidade.
 
 O reconhecimento de texto funciona localmente com uma gramática restrita. O pedido de madeira guarda a quantidade durante a próxima resposta. A proteção de corte usa suspensão imediata e confirmação de posição pelo responsável, com um centro por oficina e raio horizontal de 12 blocos. A verificação é aplicada na seleção e na quebra. Uma origem válida sem material pode disparar nova consulta após 60 ticks, até 1.200 ticks. Estoque protegido ou trocado por outro tipo de bloco encerra o pedido. Na coleta, um ponto sem posição de acesso é adiado após uma segunda avaliação. A fila persistente guarda até 12 posições. Cada posição tem uma revisão extra e, nos novos cortes, uma segunda revisão se persistir o bloqueio. O alvo móvel recebe busca por células alternativas visíveis após 35 ticks sem mudança de posição de bloco. As transferências continuam condicionadas à distância e à visão reais.
+
+## Cliente e servidor
+
+O verificador usa também o binário do cliente para compilar e exercitar o modelo. A execução de servidor usa o classpath dedicado. O Mixin de renderização fica na lista `client`. A tarefa `poseTest` roda com `test`. O parâmetro opcional `-PvmCapture=CAMINHO` exporta amostras de vértices para inspeção externa. Consulte [direção visual](ART_DIRECTION.md).
 
 ## Fluxo de produção 0.6.1
 
