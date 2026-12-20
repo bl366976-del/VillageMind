@@ -1,5 +1,7 @@
 # VillageMind: matriz do Prompt Mestre Ultimate
 
+Atualização da 0.6.1 em [testes e desempenho](TESTES-0.6.1.md). Os identificadores do histórico local e do GitHub estão em [continuidade](CONTINUIDADE.md).
+
 Base: 0.6.0, commit a15a7c55b2911f54c56c6e1de929c85d053f58e2. Escopo: `VillageMind_Master_Prompt_Ultimate(2).txt`, 43 seções. As seções de ferramentas são opções; as listas de conteúdo são candidatas sujeitas a balanceamento. O restante identifica requisitos ou marcos. “Parcial” significa que só a evidência indicada foi verificada; não equivale a feature pronta. Relatório-base: docs/TEST_RESULTS.md; evidências: docs/evidencias/0.6.0.
 
 | Seção | Entrega | Depende de | Status | Evidência atual | Aceite |
@@ -12,7 +14,7 @@ Base: 0.6.0, commit a15a7c55b2911f54c56c6e1de929c85d053f58e2. Escopo: `VillageMi
 | 06. AÇÕES REAIS | N: Núcleo | G | Parcial | Corte, serra, obra, cultivo e logística em servidor | Demonstrar cadeia completa com saldo e permissões em cliente/servidor. |
 | 07. SOCIEDADE E CONVERSAÇÃO | N: Núcleo | G | Parcial | Partilha, testemunhos e pedidos PT-BR | Validar reputação e diálogos contextualizados sem serviço remoto. |
 | 08. PROFISSÕES | B: Ofícios e blocos | N | Parcial | Carpintaria e base de trabalhos | Vincular estações e tarefas à progressão de cada profissão. |
-| 09. PROGRESSÃO E EDUCAÇÃO | B: Ofícios e blocos | N | Parcial | Oito níveis e mentoria de carpintaria | Verificar transferência, limites e persistência para cada trilha. |
+| 09. PROGRESSÃO E EDUCAÇÃO | B: Ofícios e blocos | N | Parcial | Oito níveis e busca ativa de professor conhecido | Verificar transferência, limites e persistência para cada trilha. |
 | 10. MEDICINA | B: Ofícios e blocos | N | Pendente | Nenhuma evidência de medicina jogável | Ciclo fictício tratamento, insumos e recuperação. |
 | 11. AGRICULTURA E ALIMENTAÇÃO | B: Ofícios e blocos | N | Parcial | Plantio e colheita em servidor | Completar preparo, alimentação, recursos e sazonalidade. |
 | 12. FERRARIA E EQUIPAMENTOS | B: Ofícios e blocos | N | Parcial | Ferramentas e desgaste real | Bancada de ferraria, melhorias e consumo verificável. |
@@ -38,9 +40,9 @@ Base: 0.6.0, commit a15a7c55b2911f54c56c6e1de929c85d053f58e2. Escopo: `VillageMi
 | 32. UI/UX | V: Arte e cliente | N; cliente Fabric | Parcial | Comandos e painel no servidor | Interface, busca criativa, mensagens PT-BR e acessibilidade. |
 | 33. DESEMPENHO E SEGURANÇA | G: Governança | — | Parcial | Arena controlada e testes de proprietário/território | Revisar picos, migração, permissões multiplayer e orçamento no hardware-alvo. |
 | 34. ARQUITETURA | G: Governança | — | Parcial | Módulos e persistência existentes | Revisar limites do núcleo, fontes de verdade e extensões offline. |
-| 35. IMPLEMENTAÇÃO E CONTINUIDADE | G: Governança | — | Parcial | Arquivo fonte com histórico, rotina ativa; remoto inacessível | Base recuperável e branch validada no repositório privado. |
-| 36. TESTES E ACEITAÇÃO | G: Governança | — | Parcial | 60/60 em três rodadas, testes separados entre JVMs | Completar cliente, migração, multijogador real e regressões. |
-| 37. DOCUMENTAÇÃO E ENTREGÁVEIS | G: Governança | — | Parcial | Guia, manual, ZIP, JAR e relatório 0.6.0 | Manter links, instruções e distinção entre simulação e gameplay. |
+| 35. IMPLEMENTAÇÃO E CONTINUIDADE | G: Governança | — | Parcial | Histórico migrado para a main privada com conferência de árvores | Base recuperável e branch validada no repositório privado. |
+| 36. TESTES E ACEITAÇÃO | G: Governança | — | Parcial | 68 casos por rodada, leitura em JVM separada | Completar cliente, migração, multijogador real e regressões. |
+| 37. DOCUMENTAÇÃO E ENTREGÁVEIS | G: Governança | — | Parcial | Guia 0.6.0 e manual, JAR e relatório 0.6.1 | Manter links, instruções e distinção entre simulação e gameplay. |
 | 38. APRIMORAMENTO SUPERIOR DA INTELIGÊNCIA DOS ALDEÕES | N: Núcleo | G | Parcial | Planejamento de cadeia e rota revisada | Memórias, aprendizado, prioridades e escolhas em mundo natural. |
 | 39. NOVO DESIGN PROFISSIONAL DOS VILLAGERS | V: Arte e cliente | N; cliente Fabric | Pendente | Render da bancada, não redesign dos aldeões | Testar silhouettes, animações e escala no jogo. |
 | 40. NOVOS BLOCOS, ITENS, MINÉRIOS E PROSPECÇÃO | P: Mineração e golems | B | Parcial | Duas bancadas, sem prospecção demonstrada | Adicionar blocos/itens/minérios em rodada com geração e migração. |
@@ -58,8 +60,8 @@ Base: 0.6.0, commit a15a7c55b2911f54c56c6e1de929c85d053f58e2. Escopo: `VillageMi
 
 | Estado | Ferramenta | Evidência ou finalidade |
 |---|---|---|
-| Usada | GitHub | Consulta do remoto autorizado: 404; escrita não confirmada. |
-| Usadas | Gradle, Minecraft GameTest, Java Flight Recorder | Evidência herdada da entrega Work 0.6.0, não reexecutada integralmente neste ciclo. |
+| Usada | GitHub | Histórico privado sincronizado e branch principal verificada. |
+| Usadas | Gradle, Minecraft GameTest, Java Flight Recorder | Ver resultados por versão nos relatórios de servidor e de desempenho. |
 | Consultado | Fabric Loom | POM 1.19.7 acessível; resolução completa ainda não demonstrada. |
 | Consultados | Fabric Metadata, Mojang | Metadados oficiais da combinação Loader 0.20.1 e jogo 26.4.1. |
 | Reservados | Consensus, Context7, Firecrawl, TinyFish, Wolfram | Pesquisa de IA, APIs e licenças, páginas interativas e balanceamento, conforme necessidade. |

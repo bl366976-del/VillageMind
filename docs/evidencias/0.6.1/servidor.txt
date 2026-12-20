@@ -1,0 +1,94 @@
+## live / read.log
+[15:01:27] [main/INFO]: Loading Minecraft 26.4.1 with Fabric Loader 0.20.1
+- fabric-api 0.169.5+26.4.1
+- villagemind 0.6.1
+Caused by: java.net.UnknownHostException: discovery.minecraftservices.com
+[15:01:37] [Server thread/INFO]: Will run tests matching vmtests:real_tests_restart (1 tests)
+[15:01:39] [Server thread/INFO]: All 1 required tests passed :)
+[15:01:40] [Server thread/INFO]: Game test server shutting down
+## live / write.log
+[15:01:06] [main/INFO]: Loading Minecraft 26.4.1 with Fabric Loader 0.20.1
+- fabric-api 0.169.5+26.4.1
+- villagemind 0.6.1
+Caused by: java.net.UnknownHostException: discovery.minecraftservices.com
+[15:01:16] [Server thread/INFO]: Will run tests matching vmtests:real_tests_* (68 tests)
+[15:01:19] [Server thread/WARN]: Diário recuperado f229331d-3d81-4f0d-9c19-17917beb8536
+[15:01:19] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2727ms or 54 ticks behind
+[15:01:24] [Server thread/INFO]: All 68 required tests passed :)
+[15:01:26] [Server thread/INFO]: Game test server shutting down
+## live-2 / read.log
+[15:02:00] [main/INFO]: Loading Minecraft 26.4.1 with Fabric Loader 0.20.1
+- fabric-api 0.169.5+26.4.1
+- villagemind 0.6.1
+Caused by: java.net.UnknownHostException: discovery.minecraftservices.com
+[15:02:09] [Server thread/INFO]: Will run tests matching vmtests:real_tests_restart (1 tests)
+[15:02:11] [Server thread/INFO]: All 1 required tests passed :)
+[15:02:13] [Server thread/INFO]: Game test server shutting down
+## live-2 / write.log
+[15:01:41] [main/INFO]: Loading Minecraft 26.4.1 with Fabric Loader 0.20.1
+- fabric-api 0.169.5+26.4.1
+- villagemind 0.6.1
+Caused by: java.net.UnknownHostException: discovery.minecraftservices.com
+[15:01:49] [Server thread/INFO]: Will run tests matching vmtests:real_tests_* (68 tests)
+[15:01:52] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2145ms or 42 ticks behind
+[15:01:52] [Server thread/WARN]: Diário recuperado b53903a3-e6ea-4772-a90c-57c8b26e3bc4
+[15:01:58] [Server thread/INFO]: All 68 required tests passed :)
+[15:02:00] [Server thread/INFO]: Game test server shutting down
+## live-3 / read.log
+[15:02:32] [main/INFO]: Loading Minecraft 26.4.1 with Fabric Loader 0.20.1
+- fabric-api 0.169.5+26.4.1
+- villagemind 0.6.1
+Caused by: java.net.UnknownHostException: discovery.minecraftservices.com
+[15:02:41] [Server thread/INFO]: Will run tests matching vmtests:real_tests_restart (1 tests)
+[15:02:43] [Server thread/INFO]: All 1 required tests passed :)
+[15:02:44] [Server thread/INFO]: Game test server shutting down
+## live-3 / write.log
+[15:02:13] [main/INFO]: Loading Minecraft 26.4.1 with Fabric Loader 0.20.1
+- fabric-api 0.169.5+26.4.1
+- villagemind 0.6.1
+Caused by: java.net.UnknownHostException: discovery.minecraftservices.com
+[15:02:22] [Server thread/INFO]: Will run tests matching vmtests:real_tests_* (68 tests)
+[15:02:25] [Server thread/WARN]: Diário recuperado 1a4379f9-2366-43bd-9f4e-c1ba0f91d0fa
+[15:02:25] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2944ms or 58 ticks behind
+[15:02:30] [Server thread/INFO]: All 68 required tests passed :)
+[15:02:32] [Server thread/INFO]: Game test server shutting down
+## trace / trace.log
+[15:04:31] [main/INFO]: Loading Minecraft 26.4.1 with Fabric Loader 0.20.1
+- fabric-api 0.169.5+26.4.1
+- villagemind 0.6.1
+Caused by: java.net.UnknownHostException: discovery.minecraftservices.com
+[15:04:41] [Server thread/INFO]: Will run tests matching vmtests:real_tests_forest_to_house (1 tests)
+[15:04:44] [Server thread/INFO]: All 1 required tests passed :)
+[15:04:46] [Server thread/INFO]: Game test server shutting down
+## baseline / bench.log
+[15:03:16] [main/INFO]: Loading Minecraft 26.4.1 with Fabric Loader 0.20.1
+- fabric-api 0.169.5+26.4.1
+Caused by: java.net.UnknownHostException: discovery.minecraftservices.com
+[15:03:26] [Server thread/INFO]: Will run tests matching vmbench:* (1 tests)
+[15:03:50] [Server thread/INFO]: All 1 required tests passed :)
+[15:03:53] [Server thread/INFO]: Game test server shutting down
+## withmod / bench.log
+[15:03:54] [main/INFO]: Loading Minecraft 26.4.1 with Fabric Loader 0.20.1
+- fabric-api 0.169.5+26.4.1
+- villagemind 0.6.1
+Caused by: java.net.UnknownHostException: discovery.minecraftservices.com
+[15:04:04] [Server thread/INFO]: Will run tests matching vmbench:* (1 tests)
+[15:04:28] [Server thread/INFO]: All 1 required tests passed :)
+[15:04:30] [Server thread/INFO]: Game test server shutting down
+## traffic / traffic.log
+[15:02:45] [main/INFO]: Loading Minecraft 26.4.1 with Fabric Loader 0.20.1
+- fabric-api 0.169.5+26.4.1
+- villagemind 0.6.1
+Caused by: java.net.UnknownHostException: discovery.minecraftservices.com
+[15:02:55] [Server thread/INFO]: Will run tests matching vmtests:traffic_* (1 tests)
+[15:03:13] [Server thread/INFO]: All 1 required tests passed :)
+[15:03:15] [Server thread/INFO]: Game test server shutting down
+## soak / soak.log
+[15:05:19] [main/INFO]: Loading Minecraft 26.4.1 with Fabric Loader 0.20.1
+- fabric-api 0.169.5+26.4.1
+- villagemind 0.6.1
+Caused by: java.net.UnknownHostException: discovery.minecraftservices.com
+[15:05:31] [Server thread/INFO]: Will run tests matching vmtests:traffic_* (1 tests)
+Caused by: java.net.UnknownHostException: discovery.minecraftservices.com
+[15:06:57] [Server thread/INFO]: All 1 required tests passed :)
+[15:06:59] [Server thread/INFO]: Game test server shutting down

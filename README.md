@@ -1,5 +1,5 @@
 # VillageMind — Advanced Villager Intelligence
-## 0.6.0 · versão de testes para Minecraft Java 26.4.1
+## 0.6.1 · versão de testes para Minecraft Java 26.4.1
 
 VillageMind usa os aldeões do mundo. Cada um guarda seus encontros, parentes e trabalhos. Quem recebe uma notícia sabe se viu o fato ou se alguém contou. A confiança e o luto influenciam a disposição para ajudar. Um adulto pode trabalhar na sua oficina, transportar recursos, plantar trigo, preparar ferramentas e construir um abrigo.
 
@@ -7,7 +7,7 @@ VillageMind usa os aldeões do mundo. Cada um guarda seus encontros, parentes e 
 
 1. Faça uma cópia do mundo. Para a primeira experiência, crie um mundo com comandos permitidos, de dia, perto de uma vila.
 2. Instale o perfil de **Minecraft Java 26.4.1** pelo [instalador Fabric](https://fabricmc.net/use/installer/) com **Loader 0.20.1** e Java 25. Execute o perfil uma vez e feche o jogo.
-3. Em **Win + R**, abra `%appdata%\.minecraft\mods`. Se seu launcher usar outra pasta, abra `mods` nessa instalação. Copie [Fabric API 0.169.5+26.4.1](https://maven.fabricmc.net/net/fabricmc/fabric-api/fabric-api/0.169.5+26.4.1/fabric-api-0.169.5+26.4.1.jar) e **villagemind-0.6.0.jar**. Há uma cópia do mod em `dist/` no ZIP. Use só uma cópia. Os arquivos de teste e o ZIP ficam fora da pasta de mods.
+3. Em **Win + R**, abra `%appdata%\.minecraft\mods`. Se seu launcher usar outra pasta, abra `mods` nessa instalação. Copie [Fabric API 0.169.5+26.4.1](https://maven.fabricmc.net/net/fabricmc/fabric-api/fabric-api/0.169.5+26.4.1/fabric-api-0.169.5+26.4.1.jar) e [villagemind-0.6.1.jar](dist/villagemind-0.6.1.jar). Há uma cópia do mod em `dist/` no ZIP. Use só uma cópia. Os arquivos de teste e o ZIP ficam fora da pasta de mods.
 4. Abra o perfil Fabric. Em um servidor dedicado de teste, instale os mesmos dois JARs em `mods/` do servidor e nos clientes. O servidor é responsável pelas regras e pelos dados.
 5. Aponte para um aldeão visível a menos de oito blocos e digite `/aldeao conversar`. Outra entrada é agachar e clicar com o botão direito com a mão principal vazia. O clique comum permite o comércio, sujeito à reação social. O cliente gráfico ainda precisa de validação manual.
 
@@ -26,6 +26,10 @@ Para oferecer pão, segure-o a menos de três blocos do adulto livre já selecio
 | `/aldeao equipar` | Entregar um machado ou picareta da mão principal ao adulto autorizado, livre e próximo. Use de mão vazia para recuperar a ferramenta. |
 | `/aldeao diagnostico` | Operadores consultam fila, ciclos e tempos acumulado e máximo do processamento. |
 
+### Atualizar a partir da 0.6.0
+
+Faça uma cópia do mundo e troque o JAR com o jogo e o servidor fechados. A 0.6.1 reutiliza os diários, as marcas e os pedidos da 0.6.0. O novo orçamento é recalculado em cada consulta. A validação com um mundo antigo completo está pendente.
+
 ### Atualizar a partir da 0.5.0
 
 Com o jogo e o servidor fechados, guarde uma cópia do mundo e substitua o JAR em ambos. A mesa de projetos acrescenta um bloco e um item. Para voltar, restaure a cópia anterior. Em arquivos de configuração antigos, as opções novas começam ativas.
@@ -37,7 +41,7 @@ Use um adulto livre durante o dia. Separe a área de trabalho das construções 
 1. Monte uma **Mesa de projetos** em uma bancada. Na primeira linha coloque papel, bolsa de tinta e papel. Preencha a segunda linha com tábuas. Na terceira, coloque uma tábua em cada canto. Monte também uma **Bancada de serraria** pela receita mais abaixo. No criativo as duas aparecem em Blocos funcionais.
 2. Como operador, selecione o aldeão com `/aldeao conversar` e feche a janela. Olhe para a mesa e digite `/aldeao oficina projeto`. Repita apontando para a serraria com `/aldeao oficina serraria` e para um barril com `/aldeao oficina origem`. Mantenha a seleção, a visibilidade e a proximidade de ambos. Deixe passagens de pelo menos dois blocos de altura.
 3. Prepare uma base sólida e plana de **4 × 4** com quatro blocos de ar por cima. Olhe para o bloco de chão no canto noroeste e use `/aldeao oficina obra`. O abrigo cresce para leste e sul, com a entrada para o norte.
-4. Perto da mesa marcada, com o aldeão à vista, clique nela com a mão principal vazia, sem agachar. Ou pergunte **quanto custa uma casa?** pelo painel. O orçamento conta as posições faltantes e desconta as tábuas na mochila. A consulta ao barril ocorre durante o serviço.
+4. Perto da mesa marcada, com o aldeão à vista, clique nela com a mão principal vazia, sem agachar. Ou pergunte **quanto custa uma casa?** pelo painel. O orçamento considera a mochila. Para incluir o barril ou baú simples de origem, deixe-o ao alcance e à vista de vocês dois, a até 3,5 blocos. O aldeão indica quando só conseguiu conferir a mochila. A consulta preserva os itens e deixa o corte desautorizado até um pedido explícito.
 5. Escolha um dos pedidos abaixo. Acompanhe com `/aldeao tarefa`. Mantenha a área carregada e permaneça perto do aldeão. Se a seleção expirar, fale com o mesmo adulto de novo.
 
 | Pedido pelo painel | O que preparar |
@@ -50,9 +54,15 @@ O machado fica com o trabalhador. Para recuperá-lo após o serviço, aproxime-s
 
 ![Mesa de projetos com as texturas do mod, renderizada no Blender](docs/mesa.png)
 
+### Como conferir a conta
+
+Em um lote vazio e com a mochila vazia, deixe na origem **7 tábuas e 14 toras de carvalho**. A previsão deve pedir 7 tábuas e 11 toras. As 11 toras rendem 44 tábuas. Ao concluir as 48 posições do abrigo, ficam 3 tábuas na mochila e 3 toras na origem. Se alguém mexer no estoque depois do orçamento, o aldeão refaz a conta na retirada. Um aviso sobre espaço inclui a produção de tábuas quando os insumos já estão disponíveis.
+
 ### Aprender com outro aldeão
 
 Pergunte **qual sua experiência?** ou use o botão **Carpintaria**. Cada serviço concluído com serragem ou colocação real rende um ponto. A eficiência melhora na avaliação do lote e na busca. Os custos de material e de ferramenta continuam iguais.
+
+O aprendiz pode procurar um professor por conta própria. Entre conhecidos disponíveis, pesam a experiência prática, o respeito e a distância. Um professor temido pode ser preterido. Pelo painel, veja a intenção durante a visita e pergunte pela experiência depois da aula.
 
 Após seis trabalhos práticos, um adulto pode ensinar um parente ou amigo com menos experiência. Deixe ambos livres, em segurança e ao alcance da mesa do professor. Ajuda alimentar, notícias e consolo podem ocupar a visita. O aprendiz guarda o nome do professor e ganha um ponto por aula, até oito aulas. Para repetir, precisa praticar e aguardar pelo menos 24.000 ticks. Medo e ressentimento podem impedir a aula.
 
@@ -71,7 +81,7 @@ A serraria aceita de 4 a 64 tábuas em múltiplos de quatro. **Pegue** pede mate
 
 *Estudo do bloco no Blender. O cliente gráfico ainda precisa de inspeção.*
 
-### O que experimentar na 0.6.0
+### O que experimentar na 0.6.1
 
 | Diga ou faça | Comportamento esperado |
 |---|---|
@@ -130,7 +140,8 @@ Use Minecraft Java 26.4.1, Java 25, Fabric Loader 0.20.1 and Fabric API 0.169.5+
 
 ### Conteúdo do projeto
 
-- [Guia ilustrado de instalação e carpintaria](docs/Guia-0.6.0.pdf) para consulta pelo celular.
+- [Testes, desempenho e limites da 0.6.1](docs/TESTES-0.6.1.md) · [Histórico de desenvolvimento](docs/CONTINUIDADE.md)
+- [Guia ilustrado da 0.6.0](docs/Guia-0.6.0.pdf) para consulta pelo celular.
 - `docs/ENGENHARIA.md` descreve compilação, dados, permissões, integração opcional, compatibilidade e limites.
 - `docs/VALIDACAO.md` registra cenários, medições e pendências. `docs/evidencias/` contém as saídas das ferramentas.
 - `src/main` implementa o mod. As pastas `test`, `gameTest` e `bench` contêm testes separados. O pacote inclui Gradle Wrapper e `tools/verify.py`.

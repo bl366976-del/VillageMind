@@ -1,4 +1,4 @@
-# Compatibilidade da versão 0.6.0
+# Compatibilidade da versão 0.6.1
 
 | Componente | Evidência |
 |---|---|

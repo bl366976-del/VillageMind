@@ -1,5 +1,12 @@
 # Histórico
 
+## 0.6.1 · 20/12/2026 · versão de testes
+
+- O aprendiz pode tomar a iniciativa de procurar um professor conhecido. O encontro exige uma nova conferência da mesa, do vínculo e das condições da aula.
+- Orçamento e retirada compartilham o cálculo de materiais. A previsão diferencia tábuas prontas, toras para serrar, falta e sobra. Se o recipiente estiver inacessível, o orçamento considera só a mochila.
+- Com insumos suficientes, o aldeão testa os lotes na cópia da mochila antes da retirada. Isso evita retirar toras que caberiam sozinhas, mas impediriam a entrada das tábuas.
+- Oito novos GameTests de servidor e conferência da previsão no cenário de obra mista. [Resultados](docs/TESTES-0.6.1.md).
+
 ## 0.6.0 · 20/12/2026 · versão de testes
 
 - Mesa de projetos, orçamento de abrigo, retirada de insumos mistos, corte opcional, serragem e obra no mesmo pedido.

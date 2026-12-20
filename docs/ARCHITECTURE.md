@@ -1,4 +1,4 @@
-# Arquitetura da versão 0.6.0
+# Arquitetura da versão 0.6.1
 
 ## Decisões de projeto
 
@@ -41,7 +41,7 @@ Outlook descreve sinais do estado atual. O diário conserva um resultado por UUI
 
 O reconhecimento de texto funciona localmente com uma gramática restrita. O pedido de madeira guarda a quantidade durante a próxima resposta. A proteção de corte usa suspensão imediata e confirmação de posição pelo responsável, com um centro por oficina e raio horizontal de 12 blocos. A verificação é aplicada na seleção e na quebra. Uma origem válida sem material pode disparar nova consulta após 60 ticks, até 1.200 ticks. Estoque protegido ou trocado por outro tipo de bloco encerra o pedido. Na coleta, um ponto sem posição de acesso é adiado após uma segunda avaliação. A fila persistente guarda até 12 posições. Cada posição tem uma revisão extra e, nos novos cortes, uma segunda revisão se persistir o bloqueio. O alvo móvel recebe busca por células alternativas visíveis após 35 ticks sem mudança de posição de bloco. As transferências continuam condicionadas à distância e à visão reais.
 
-## Fluxo de produção 0.6.0
+## Fluxo de produção 0.6.1
 
 - `Order` separa retirada e serragem e verifica o lote. `Job` guarda o cursor, as tentativas restantes, a quantidade produzida e a entregue. Uma ordem sem o campo `columns` mantém a interpretação antiga do cursor. O percurso novo visita colunas do centro até o perímetro para liberar espaço de trabalho. A fila rotativa termina mesmo quando nenhum caminho é viável.
 - `Work` confina o ponto de queda à face acessível sem impulso horizontal. A margem de 0,18 bloco acomoda metade da largura da entidade de item. A posição central serve de alternativa. A coleta exige proximidade e visão. `Route` inclui posições de apoio abaixo de toras altas. O alvo continua sujeito às verificações de alcance.
@@ -59,3 +59,9 @@ A mochila física representa a reserva de insumos. O plano prioriza tábuas, cal
 Quando o aldeão colhe diretamente para entregar, agrupa até 64 toras por viagem. Uma base bloqueada adia a parte alta do mesmo tronco. Se a aproximação a um item falhar por 85 ticks, o aldeão pode tentar abrir passagem cortando a próxima tora autorizada do próprio pedido. Cada tentativa conserva os UUIDs dos itens e desconta as unidades pendentes antes de decidir. O orçamento permite até três novas tentativas por item. O prazo normal da ordem continua valendo. A coleta continua exigindo distância inferior a 2,25 blocos e linha de visão.
 
 O diário registra no máximo 100 pontos práticos e oito aulas, com pontuação total limitada a 100. Níveis começam em 0, 1, 3, 6, 10, 20, 36 e 64. O estudo do lote leva de 40 a 12 ticks e o exame do terreno passa de 8 até 15 posições por chamada no projeto. A prática só aumenta após sucesso com produção ou colocação. A aula exige professor com seis pontos práticos, vantagem de experiência, amizade ou parentesco, acesso de ambos à mesa, medo inferior a 40 e ressentimento inferior a 20. O contato é verificado de novo na chegada. A lembrança da aula entra nos dois diários. O aluno guarda o nome do professor e ganha dois pontos de respeito pelo mentor. A próxima aula exige mais prática e intervalo mínimo de 24.000 ticks.
+
+## Decisões de carpintaria na 0.6.1
+
+O ciclo social continua limitado aos oito vizinhos mais próximos entre os adultos disponíveis no raio de dez blocos. A iniciativa de aprender exige parentesco ou amizade do ponto de vista do aluno, além das condições para o professor aceitar. Na escolha de cada par, a partilha, as notícias e o consolo têm precedência sobre uma aula. As opções entre pares competem por pontuação. O aluno parte de 36 pontos e soma disciplina dividida por dez, diferença de experiência limitada a 18 e respeito limitado a 12. A mesma penalidade de distância e cautela das visitas se aplica. A experiência alheia entra como informação de jogo para o par conhecido. Uma aula iniciada pelo professor continua possível. O primeiro encontro agendado reserva a dupla. O sistema reavalia os requisitos na chegada.
+
+`OakPlan` desconta as tábuas da mochila e da origem, arredonda para cima a divisão do restante por quatro e desconta as toras disponíveis. Um orçamento lê a origem apenas se o jogador tiver visibilidade e alcance e se `Workshop.bin` permitir a interação do aldeão. O limite de 3,5 blocos vale da posição dos olhos à superfície acessível ou ao centro. A execução exige que o aldeão chegue à origem e refaz o cálculo. Quando já há madeira suficiente, `Sawmill.stageBatch` confere a receita ativa e o espaço de até doze lotes numa cópia antes de retirar insumos. Durante a execução, cada conversão continua exigindo tempo, estoque e validação. Uma mudança posterior de receita, estação ou espaço ainda pode interromper a obra. O orçamento indica material disponível, sem prometer acesso futuro, reserva ou sucesso no trajeto.

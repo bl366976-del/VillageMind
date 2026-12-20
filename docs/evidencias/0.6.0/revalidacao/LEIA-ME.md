@@ -1,0 +1,2 @@
+# VillageMind 0.6.0: revalidação de servidor em 20/12/2026
+Build independente com Gradle 9.8.0 e Microsoft OpenJDK 25.0.5.1. 103 verificações Java, 60 GameTests e um GameTest de leitura em segunda JVM aprovados nesta rodada. O JAR recompilado é idêntico ao JAR entregue no Work (SHA-256 `4c99b247c11c65a4a97342962c42783fdb3a729638e24410a44fd69b6afc8dd9`). Foram validados os recursos empacotados das duas estações. Isto não valida renderização, desempenho no PC do usuário ou multijogador.
