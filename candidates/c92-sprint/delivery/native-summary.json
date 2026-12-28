@@ -1,0 +1,105 @@
+{
+  "candidate_sha256": "f16b4909a6d5e0d14c09d5c18bc9feaf97202d3bc719f567bf2de3f5e7b799b9",
+  "native": [
+    {
+      "report": "integrated-strike-validation/native-v1/aggregate64/report.xml",
+      "cases": 2,
+      "failures": 1,
+      "vanilla": 1,
+      "exit": 1,
+      "sha256": "89eedaad7e43baf496ca8d5350f78113b8b156d4d0f5230a7ed9e5f10718f301"
+    },
+    {
+      "report": "integrated-strike-validation/native-v1/exact-run1/result.xml",
+      "cases": 1,
+      "failures": 0,
+      "vanilla": 0,
+      "exit": 0,
+      "sha256": "38530980942c076f7748e5183beeb78725e2b827fec607f08870d62a1759f3b7"
+    },
+    {
+      "report": "integrated-strike-validation/native-v1/exact-run2/result.xml",
+      "cases": 1,
+      "failures": 0,
+      "vanilla": 0,
+      "exit": 0,
+      "sha256": "160b3cb32e5cba8e73be8a6fcbf9c572fe28de524f201c5b4edae2b7570c4a1b"
+    },
+    {
+      "report": "integrated-strike-validation/native-v1/strike-focal/report.xml",
+      "cases": 9,
+      "failures": 0,
+      "vanilla": 1,
+      "exit": 0,
+      "sha256": "b55b233f63849fbdcd555787ed37620b8da51986ac9c3f4c3a7770d5dacecaaa"
+    },
+    {
+      "report": "ration/regression/aid/report.xml",
+      "cases": 4,
+      "failures": 0,
+      "vanilla": 1,
+      "exit": 0,
+      "sha256": "4099cdb8eb89598f47a449097346e1754b75db991cc0ccad6b73da20b7c9a34a"
+    },
+    {
+      "report": "ration/regression/care/report.xml",
+      "cases": 5,
+      "failures": 0,
+      "vanilla": 1,
+      "exit": 0,
+      "sha256": "70f07059f23152facdba8d45738216038fb4cd3422d56cc1cdbf5398e644987f"
+    },
+    {
+      "report": "ration/regression/chronicle/report.xml",
+      "cases": 3,
+      "failures": 0,
+      "vanilla": 1,
+      "exit": 0,
+      "sha256": "648ce3800d482f23e193b0b1068f2fce0dbff54c452096e4f8738b2bcd3fca69"
+    },
+    {
+      "report": "ration/regression/mentoring/report.xml",
+      "cases": 3,
+      "failures": 0,
+      "vanilla": 1,
+      "exit": 0,
+      "sha256": "d066b73ccef0890cd543c6eebf0a596cb021c888bd93f4839f0d823e1177a206"
+    },
+    {
+      "report": "ration/regression/ration/report.xml",
+      "cases": 4,
+      "failures": 0,
+      "vanilla": 1,
+      "exit": 0,
+      "sha256": "e65ebb96fa6b1551fe2dc297afcba68346a84f9c3f40356bcbfc1204f3405ef6"
+    },
+    {
+      "report": "root-regression-integrated-v1/solar-music/report.xml",
+      "cases": 4,
+      "failures": 0,
+      "vanilla": 1,
+      "exit": 0,
+      "sha256": "b6af9bac7fa4ca0376799bae0ad6be9a2cb6e9acea43eb579c42e44d5c96ab5f"
+    },
+    {
+      "report": "root-regression-integrated-v1/validator/report.xml",
+      "cases": 6,
+      "failures": 0,
+      "vanilla": 1,
+      "exit": 0,
+      "sha256": "201bdec9d79965b657c83b026bd5b3fd22b98d3de8f34c0e2c4721a4fdce9370"
+    },
+    {
+      "report": "stress/proof-c92-n250/native/report.xml",
+      "cases": 2,
+      "failures": 0,
+      "vanilla": 1,
+      "exit": 0,
+      "sha256": "f16b96f2d5fe43e73f0a1418bb3543de6dbf7cb2bec20874d5f79442906e2c8b"
+    }
+  ],
+  "executions": 44,
+  "failures": 1,
+  "vanilla": 10,
+  "notes": "Exact integrated paths only; aggregate64 FAIL explicit; N250 gate memory79.25% fails scaling. Client visual status separately: Ice PASS, Solar dance RED, server feature PASS."
+}
