@@ -1,0 +1,90 @@
+﻿id,nome,malha,atlas,animacao,habilidade,teste_individual
+8,Golem de Tijolos,alterado,alterado,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+13,Golem de Ametista,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+14,Golem de Esmeralda,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+15,Golem de Diamante,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+18,Golem de Cristal genérico,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+19,Golem de Obsidiana,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+20,Golem de Obsidiana chorona,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+21,Golem de Redstone,alterado,alterado,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+22,Golem de Magma,alterado,alterado,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+23,Golem de Netherita,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+24,Golem de Mithril,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+25,Golem de Adamantita,alterado,alterado,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+26,Golem de Oricalco,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+27,Golem de Cristal de mana,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+28,Golem de Fogo elemental,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+29,Golem de Água elemental,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+30,Golem de Terra elemental,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+31,Golem de Vento elemental,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+32,Golem de Relâmpago elemental,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+33,Golem de Luz elemental,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+34,Golem de Sombras elemental,alterado,alterado,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+35,Golem de Celestial,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+36,Golem de Vazio,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+37,Golem de Híbrido,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+38,Golem de Ancestral,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+39,Golem de Lendário,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+40,Golem de Gelo elemental,alterado,alterado,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+41,Golem de Granito,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+42,Golem de Diorito,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+43,Golem de Andesito,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+44,Golem de Ardósia profunda,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+45,Golem de Basalto,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+46,Golem de Pedra-negra,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+47,Golem de Calcita,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+48,Golem de Tufo,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+49,Golem de Carvalho,alterado,alterado,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+50,Golem de Carvalho escuro,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+51,Golem de Bétula,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+52,Golem de Pinheiro,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+53,Golem de Acácia,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+54,Golem de Selva,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+55,Golem de Mangue,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+56,Golem de Cerejeira,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+57,Golem de Bambu,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+58,Golem de Carvalho pálido,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+59,Golem de Carmesim,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+60,Golem de Distorcida,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+61,Golem de Estanho,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+62,Golem de Prata,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+63,Golem de Zinco,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+64,Golem de Alumínio,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+65,Golem de Níquel,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+66,Golem de Chumbo,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+67,Golem de Cromo,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+68,Golem de Manganês,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+69,Golem de Bismuto,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+70,Golem de Platina,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+71,Golem de Cobalto,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+72,Golem de Titânio,alterado,alterado,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+73,Golem de Tungstênio,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+74,Golem de Aetherium,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+75,Golem de Draconium,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+76,Golem de Astralita,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+77,Golem de Nocturita,alterado,alterado,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+78,Golem de Luminium,igual,alterado,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+79,Golem de Arcanita,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+80,Golem de Celestium,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+81,Golem de Umbrium,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+82,Golem de Cristal solar,alterado,alterado,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+83,Golem de Cristal lunar,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+84,Golem de Cristal vital,alterado,alterado,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+85,Golem de Cristal elemental,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+86,Golem de Cristal de fogo,igual,alterado,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+87,Golem de Cristal de gelo,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+88,Golem de Cristal de vento,alterado,alterado,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+89,Golem de Cristal de terra,igual,alterado,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+90,Golem de Cristal elétrico,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+91,Golem de Cristal espiritual,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+92,Golem de Cristal do vazio,igual,alterado,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+93,Golem de Cristal celestial,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+94,Golem de Bronze,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+95,Golem de Aço reforçado,alterado,alterado,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+96,Golem de Aço negro,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+97,Golem de Liga de mithril,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+98,Golem de Liga arcana,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+99,Golem de Liga celestial,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+100,Golem de Liga dracônica,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+101,Golem de Liga de Redstone,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas
+102,Golem de Liga estrutural de golems,igual,igual,sistema compartilhado; ver relatório,não inferida por diff,ver provas nativas

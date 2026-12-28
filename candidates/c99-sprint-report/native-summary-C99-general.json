@@ -1,0 +1,61 @@
+{
+  "candidate_sha256": "bc46e8dc83c9d5984937f48285f6f20f0fbd67aa352afdf8cde6cb323524db8b",
+  "total": 40,
+  "passed": 40,
+  "suites": [
+    {
+      "suite": "focal",
+      "count": 6,
+      "exit": 0,
+      "report_sha256": "7ddf572e634339f156d1a74fe03d4c014f71834e6974fb51834ac0d7e29edd92"
+    },
+    {
+      "suite": "aggregate",
+      "count": 2,
+      "exit": 0,
+      "report_sha256": "ca605e1c13395e507b9ae5e7a44cec1c0c72556b4dfea8b37bec72acdee59929"
+    },
+    {
+      "suite": "news",
+      "count": 3,
+      "exit": 0,
+      "report_sha256": "8d80cf6e92081d344034133fccb5eeb07646b50fd51d57f6575744b944a1a723"
+    },
+    {
+      "suite": "reciprocity",
+      "count": 2,
+      "exit": 0,
+      "report_sha256": "f6460b89201be1217e72bf9566b21299d7d00c95b094dc3eb697819c13dfa198"
+    },
+    {
+      "suite": "wind",
+      "count": 4,
+      "exit": 0,
+      "report_sha256": "8d69861ea8899cb1f8fffa3452070352e7250f5dc11212145df39817b7217acf"
+    },
+    {
+      "suite": "fox",
+      "count": 8,
+      "exit": 0,
+      "report_sha256": "729ecaf819aa1a31acabd1fcee862e63c7f952584d32e87787c5594cb3109a2d"
+    },
+    {
+      "suite": "rules",
+      "count": 2,
+      "exit": 0,
+      "report_sha256": "a5d50626c5e9f0e10260824c6d747069132bf0f69f3e6beaa747e677be51d111"
+    },
+    {
+      "suite": "bee",
+      "count": 11,
+      "exit": 0,
+      "report_sha256": "00f31063746b9f74c7a5ecfd5fb4b1149ba355ad2f577aca493aa392310a7af3"
+    },
+    {
+      "suite": "historical_replays",
+      "count": 2,
+      "exit": 0,
+      "status_sha256": "4d1d0d4ff4664b109c1b763f7aa3d11ecf615dc03f4f6c8755c721bd40f03cf4"
+    }
+  ]
+}
