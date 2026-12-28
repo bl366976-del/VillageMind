@@ -1,0 +1,273 @@
+{
+  "candidate_sha256": "bc46e8dc83c9d5984937f48285f6f20f0fbd67aa352afdf8cde6cb323524db8b",
+  "configured_tick_rate": 20,
+  "capture_dimensions": [
+    768,
+    432
+  ],
+  "capture_sources": 896,
+  "capture_timespan": 47.168568444,
+  "output_fps": 30,
+  "distinct_source_frames": 883,
+  "output_frames": 1158,
+  "interpolation": false,
+  "synthetic_frames": false,
+  "audio": "actual native OpenAL samples aligned by measured waveform event matching; no music or post-added SFX",
+  "scenes": [
+    {
+      "scene": "RITUAL",
+      "duration": 25.366666666666667,
+      "native_frames": 589,
+      "native_capture_fps": 23.227,
+      "observed_server_ticks_per_wall_second": 19.698,
+      "distinct_raw_used": 577,
+      "output_frames": 761,
+      "proof": "nativePiglin=786e21d6-0bbc-4b92-8485-f01741b87fe0 movement=2.8199999999999896 boss=3dccb92c-4225-41f4-a5b6-d9eb366d0c2b dimensions=2.05,3.8,220.0 framesTicks=174"
+    },
+    {
+      "scene": "ATTACK1",
+      "duration": 1.8,
+      "native_frames": 44,
+      "native_capture_fps": 24.449,
+      "observed_server_ticks_per_wall_second": 20.048,
+      "distinct_raw_used": 44,
+      "output_frames": 54,
+      "proof": "actions=[1, 2, 3] completed=3 minPlayerHP=14.75"
+    },
+    {
+      "scene": "ATTACK2",
+      "duration": 1.6,
+      "native_frames": 40,
+      "native_capture_fps": 25.207,
+      "observed_server_ticks_per_wall_second": 19.997,
+      "distinct_raw_used": 40,
+      "output_frames": 48,
+      "proof": "actions=[1, 2, 3] completed=3 minPlayerHP=14.75"
+    },
+    {
+      "scene": "ATTACK3",
+      "duration": 2.2,
+      "native_frames": 49,
+      "native_capture_fps": 22.389,
+      "observed_server_ticks_per_wall_second": 20.154,
+      "distinct_raw_used": 49,
+      "output_frames": 66,
+      "proof": "actions=[1, 2, 3] completed=3 minPlayerHP=14.75"
+    },
+    {
+      "scene": "REWARD",
+      "duration": 3.966666666666667,
+      "native_frames": 93,
+      "native_capture_fps": 23.554,
+      "observed_server_ticks_per_wall_second": 19.726,
+      "distinct_raw_used": 93,
+      "output_frames": 119,
+      "proof": "exactDrop=1 nativePickup=true"
+    },
+    {
+      "scene": "SWORD",
+      "duration": 1.8666666666666667,
+      "native_frames": 44,
+      "native_capture_fps": 23.709,
+      "observed_server_ticks_per_wall_second": 20.008,
+      "distinct_raw_used": 44,
+      "output_frames": 56,
+      "proof": "enemyHP=12.128 charge=70"
+    },
+    {
+      "scene": "WARD",
+      "duration": 1.8,
+      "native_frames": 37,
+      "native_capture_fps": 20.718,
+      "observed_server_ticks_per_wall_second": 20.033,
+      "distinct_raw_used": 36,
+      "output_frames": 54,
+      "proof": "charge=30 resistance=99 fireResistance=99"
+    }
+  ],
+  "special_native_proof": {
+    "NATIVE_VISUAL_LEVITATION": "maxClearanceDmObserved=16 measuredActualYDelta=0.0 noServerFlight=true",
+    "BRUTE_SEQUENCE": "ownAxe=true inspectedOwn=true noticedRitualAxe=true actualHeldRemoved=true nativeNonLootToss=true physicalAdvance=true contactThenRitualHandVisual=true actor=786e21d6-0bbc-4b92-8485-f01741b87fe0",
+    "BOSS_CREATED": "uuid=3dccb92c-4225-41f4-a5b6-d9eb366d0c2b width,height,maxHP=2.05,3.8,220.0",
+    "NATIVE_VOICE": "maxVoiceAge=271 durationSeconds=13.597896 actualWitnessNear=true attackLock=true observedReturnToSilent=true"
+  },
+  "fixture": "Survival player actual final melee; boar & boss set to 1 HP immediately before fatal hit for compact demonstration. Native game configured to 20 TPS. Cinematic camera uses native render positions without moving gameplay entities. Armor and player HP restored between boss demonstrations.",
+  "audio_alignment": {
+    "offset_s": -22297.432099901,
+    "matches": [
+      {
+        "label": "ritual_portal",
+        "variant": "ritual_portal_2.ogg",
+        "score": 0.8880841617548003,
+        "event": 22314.536337882,
+        "wave_onset": 17.174333333333333,
+        "offset": -22297.362004548668
+      },
+      {
+        "label": "brute_inspect",
+        "variant": "brute_inspect_2.ogg",
+        "score": 0.9340326178565662,
+        "event": 22315.96416555,
+        "wave_onset": 18.561,
+        "offset": -22297.40316555
+      },
+      {
+        "label": "brute_toss",
+        "variant": "brute_toss_2.ogg",
+        "score": 0.9971126221494719,
+        "event": 22317.169071582,
+        "wave_onset": 19.745,
+        "offset": -22297.424071582
+      },
+      {
+        "label": "brute_grasp",
+        "variant": "brute_grasp_3.ogg",
+        "score": 0.8342644954976797,
+        "event": 22319.161993833,
+        "wave_onset": 21.73966666666667,
+        "offset": -22297.422327166332
+      },
+      {
+        "label": "ritual_pressure",
+        "variant": "ritual_pressure_1.ogg",
+        "score": 0.7995634258564913,
+        "event": 22319.381234763,
+        "wave_onset": 21.942333333333334,
+        "offset": -22297.43890142967
+      },
+      {
+        "label": "ritual_armor",
+        "variant": "ritual_armor_3.ogg",
+        "score": 0.9333010669905915,
+        "event": 22320.272189071,
+        "wave_onset": 22.838333333333335,
+        "offset": -22297.43385573767
+      },
+      {
+        "label": "orc_slam_charge",
+        "variant": "orc_slam_charge_1.ogg",
+        "score": 0.847599873596783,
+        "event": 22337.709766672,
+        "wave_onset": 40.31033333333333,
+        "offset": -22297.399433338665
+      },
+      {
+        "label": "solar_orc_effort_1",
+        "variant": "solar_orc_effort_3.ogg",
+        "score": 0.8615245139557158,
+        "event": 22338.464870675,
+        "wave_onset": 41.025,
+        "offset": -22297.439870675
+      },
+      {
+        "label": "orc_slam_impact",
+        "variant": "orc_slam_impact_2.ogg",
+        "score": 0.7474705291389219,
+        "event": 22338.717097184,
+        "wave_onset": 41.291666666666664,
+        "offset": -22297.42543051733
+      },
+      {
+        "label": "orc_sweep_charge",
+        "variant": "orc_sweep_charge_1.ogg",
+        "score": 0.872008416307355,
+        "event": 22340.822456244,
+        "wave_onset": 43.382333333333335,
+        "offset": -22297.440122910666
+      },
+      {
+        "label": "solar_orc_effort_2",
+        "variant": "solar_orc_effort_3.ogg",
+        "score": 0.8615814143563633,
+        "event": 22341.470600943,
+        "wave_onset": 44.022333333333336,
+        "offset": -22297.448267609667
+      },
+      {
+        "label": "orc_sweep_impact",
+        "variant": "orc_sweep_impact_2.ogg",
+        "score": 0.5691876904873779,
+        "event": 22341.719857879,
+        "wave_onset": 44.289,
+        "offset": -22297.430857879
+      },
+      {
+        "label": "orc_shock_charge",
+        "variant": "orc_shock_charge_1.ogg",
+        "score": 0.8990136470924684,
+        "event": 22343.721838037,
+        "wave_onset": 46.28366666666667,
+        "offset": -22297.438171370333
+      },
+      {
+        "label": "solar_orc_effort_3",
+        "variant": "solar_orc_effort_3.ogg",
+        "score": 0.6861066760910003,
+        "event": 22344.701410354,
+        "wave_onset": 47.211666666666666,
+        "offset": -22297.489743687333
+      },
+      {
+        "label": "orc_shock_impact",
+        "variant": "orc_shock_impact_3.ogg",
+        "score": 0.7272553278648674,
+        "event": 22344.922341923,
+        "wave_onset": 47.489,
+        "offset": -22297.433341923
+      },
+      {
+        "label": "sword_release",
+        "variant": "sword_release_2.ogg",
+        "score": 0.8169941932672098,
+        "event": 22351.428172213,
+        "wave_onset": 54.038333333333334,
+        "offset": -22297.389838879666
+      }
+    ],
+    "max_offset_error_s": 0.07009535233373754,
+    "clock_anchor_policy": "Short native SFX anchors only; voice decoded onset independently verified, not an estimated clock anchor",
+    "native_voice": {
+      "waveform_match": {
+        "label": "solar_orc_voice",
+        "variant": "solar_orc_voice_1.ogg",
+        "score": 0.9991879892641611,
+        "event": 22322.460342508,
+        "wave_onset": 25.089,
+        "offset": -22297.371342508
+      },
+      "asset_duration_s": 13.597896,
+      "recorded_scene_tail_s": 1.4025409839996428,
+      "all_line_in_scene": true,
+      "late_phrase_source_time_s": 11.866416666666666,
+      "late_phrase_native_time_s": 36.955416666666665,
+      "late_phrase_waveform_correlation": 0.9999550730685782,
+      "late_phrase_verified": true
+    },
+    "native_attack_efforts": {
+      "solar_orc_effort_1": {
+        "label": "solar_orc_effort_1",
+        "variant": "solar_orc_effort_3.ogg",
+        "score": 0.8615245139557158,
+        "event": 22338.464870675,
+        "wave_onset": 41.025,
+        "offset": -22297.439870675
+      },
+      "solar_orc_effort_2": {
+        "label": "solar_orc_effort_2",
+        "variant": "solar_orc_effort_3.ogg",
+        "score": 0.8615814143563633,
+        "event": 22341.470600943,
+        "wave_onset": 44.022333333333336,
+        "offset": -22297.448267609667
+      },
+      "solar_orc_effort_3": {
+        "label": "solar_orc_effort_3",
+        "variant": "solar_orc_effort_3.ogg",
+        "score": 0.6861066760910003,
+        "event": 22344.701410354,
+        "wave_onset": 47.211666666666666,
+        "offset": -22297.489743687333
+      }
+    }
+  }
+}
