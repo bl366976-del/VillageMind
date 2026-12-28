@@ -1,0 +1,85 @@
+{
+  "candidate_sha": "fd2bc43cdb6b8ba91de8474f6743ab389c1a711fdc3feb4ec71d20acb4b6160f",
+  "executions": 76,
+  "controls": 11,
+  "processes": 11,
+  "runs": [
+    {
+      "path": "native-lanes-v1/catalog",
+      "passed": 5,
+      "controls": 1,
+      "exit": 0,
+      "sha": "fd2bc43cdb6b8ba91de8474f6743ab389c1a711fdc3feb4ec71d20acb4b6160f"
+    },
+    {
+      "path": "native-lanes-v1/illager",
+      "passed": 20,
+      "controls": 1,
+      "exit": 0,
+      "sha": "fd2bc43cdb6b8ba91de8474f6743ab389c1a711fdc3feb4ec71d20acb4b6160f"
+    },
+    {
+      "path": "native-lanes-v1/social",
+      "passed": 4,
+      "controls": 1,
+      "exit": 0,
+      "sha": "fd2bc43cdb6b8ba91de8474f6743ab389c1a711fdc3feb4ec71d20acb4b6160f"
+    },
+    {
+      "path": "native-lanes-v1/worklearn",
+      "passed": 7,
+      "controls": 1,
+      "exit": 0,
+      "sha": "fd2bc43cdb6b8ba91de8474f6743ab389c1a711fdc3feb4ec71d20acb4b6160f"
+    },
+    {
+      "path": "qa/native-v1/hybrid",
+      "passed": 6,
+      "controls": 1,
+      "exit": 0,
+      "sha": "fd2bc43cdb6b8ba91de8474f6743ab389c1a711fdc3feb4ec71d20acb4b6160f"
+    },
+    {
+      "path": "qa/native-v1/illager",
+      "passed": 8,
+      "controls": 1,
+      "exit": 0,
+      "sha": "fd2bc43cdb6b8ba91de8474f6743ab389c1a711fdc3feb4ec71d20acb4b6160f"
+    },
+    {
+      "path": "qa/native-v1/integration",
+      "passed": 3,
+      "controls": 1,
+      "exit": 0,
+      "sha": "fd2bc43cdb6b8ba91de8474f6743ab389c1a711fdc3feb4ec71d20acb4b6160f"
+    },
+    {
+      "path": "qa/native-v1/regression",
+      "passed": 9,
+      "controls": 1,
+      "exit": 0,
+      "sha": "fd2bc43cdb6b8ba91de8474f6743ab389c1a711fdc3feb4ec71d20acb4b6160f"
+    },
+    {
+      "path": "qa/native-v1/resident",
+      "passed": 3,
+      "controls": 1,
+      "exit": 0,
+      "sha": "fd2bc43cdb6b8ba91de8474f6743ab389c1a711fdc3feb4ec71d20acb4b6160f"
+    },
+    {
+      "path": "qa/native-v1/slime",
+      "passed": 5,
+      "controls": 1,
+      "exit": 0,
+      "sha": "fd2bc43cdb6b8ba91de8474f6743ab389c1a711fdc3feb4ec71d20acb4b6160f"
+    },
+    {
+      "path": "qa/native-v1/social",
+      "passed": 6,
+      "controls": 1,
+      "exit": 0,
+      "sha": "fd2bc43cdb6b8ba91de8474f6743ab389c1a711fdc3feb4ec71d20acb4b6160f"
+    }
+  ]
+}
