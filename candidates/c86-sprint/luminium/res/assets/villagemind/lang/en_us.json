@@ -1,0 +1,5 @@
+{
+  "villagemind.luminium.torch.help": "Hold a torch and an offhand lantern to illuminate one truly dark, reachable floor tile.",
+  "villagemind.luminium.torch.none": "Luminium: no dark, safe, reachable floor tile.",
+  "villagemind.luminium.torch.success": "Luminium: path illuminated. One torch used."
+}

@@ -1,0 +1,1 @@
+{"required":true,"package":"br.villagemind.vce.hostile.mixin","compatibilityLevel":"JAVA_25","mixins":["ZombieShadeMixin"],"injectors":{"defaultRequire":1}}

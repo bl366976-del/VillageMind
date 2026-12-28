@@ -1,0 +1,38 @@
+{
+  "sha256": "bc5cb0fa4e19eea2bdd4b71606f2004d8f15df47af11304b8e395bcaf23575d6",
+  "suites": [
+    {
+      "lane": "luminium",
+      "cases": 5,
+      "exit": "0",
+      "xml_sha256": "7924906c8bd863a71c2ff562351bf3a69a6540f3746748034af3484a7624f95f"
+    },
+    {
+      "lane": "pip",
+      "cases": 4,
+      "exit": "0",
+      "xml_sha256": "1fd00a0afb4a9bd8169bcc5776068f61052dcb4ea8ce2a513fa96462544aaf52"
+    },
+    {
+      "lane": "quarry",
+      "cases": 11,
+      "exit": "0",
+      "xml_sha256": "0abd280cd272b2aa53f6a250bd692a36e11dac053be6e16e41148fa00d22f5b5"
+    },
+    {
+      "lane": "social",
+      "cases": 5,
+      "exit": "0",
+      "xml_sha256": "406dc67bf2b996772293637c0107a44923d6dac51a48b4da493094533a87661a"
+    },
+    {
+      "lane": "zombie",
+      "cases": 8,
+      "exit": "0",
+      "xml_sha256": "aee70f79aabaf4f805c1d749e8c65a337a14a53c06c28c84184995d571102a0c"
+    }
+  ],
+  "new_executions": 33,
+  "previous_regression_executions": 48,
+  "total": 81
+}
