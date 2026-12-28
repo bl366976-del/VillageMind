@@ -1,0 +1,206 @@
+{
+  "candidate_sha256": "21d194c665d3d361edeb2a75a5f7f841d53da684b8cce41c8ad4c3e05b79bb6c",
+  "native": [
+    {
+      "lane": "solar",
+      "kind": "native_regression",
+      "count": 5,
+      "failed": 0,
+      "exit": 0,
+      "xml": "native-regression-v1/solar/report.xml",
+      "sha": "166e481cd867909b245f5853a7eafe4262fc15a27adb19029345359f26805f8f"
+    },
+    {
+      "lane": "cargo",
+      "kind": "native_regression",
+      "count": 13,
+      "failed": 0,
+      "exit": 0,
+      "xml": "native-regression-v1/cargo/report.xml",
+      "sha": "06b563c25d84984088b91cd03efbcf064f8458e2b92fa9092af33d0cdeb15789"
+    },
+    {
+      "lane": "aid",
+      "kind": "native_regression",
+      "count": 4,
+      "failed": 0,
+      "exit": 0,
+      "xml": "native-regression-v1/aid/report.xml",
+      "sha": "b4582abffc249d33fa94c16c49cbadaec39e29dd737371a1867bf3e6b65825e9"
+    },
+    {
+      "lane": "orchard",
+      "kind": "native_regression",
+      "count": 8,
+      "failed": 0,
+      "exit": 0,
+      "xml": "native-regression-v1/orchard/report.xml",
+      "sha": "36ef8d4ade8386758e424e79298bd7050b9384879b34f9498cd90b5e6aa0818f"
+    },
+    {
+      "lane": "pipambient",
+      "kind": "native_regression",
+      "count": 4,
+      "failed": 0,
+      "exit": 0,
+      "xml": "native-regression-v1/pipambient/report.xml",
+      "sha": "f8f650e5abfaeac073bdc26c59ace0460d3c0e834e91729f08f6a0a3bd840a19"
+    },
+    {
+      "lane": "zombie",
+      "kind": "native_regression",
+      "count": 8,
+      "failed": 0,
+      "exit": 0,
+      "xml": "native-regression-v1/zombie/report.xml",
+      "sha": "7be80dc467429be9a5fed7aeb0fde5c20af8a491ea1f52a45bb7d0c9d6acec2c"
+    },
+    {
+      "lane": "care",
+      "kind": "native_regression",
+      "count": 5,
+      "failed": 0,
+      "exit": 0,
+      "xml": "native-regression-v1/care/report.xml",
+      "sha": "1f0dbf678d9f7edcd35f5ef80337e90ba76ee9a11af3cc29d58636b0ed9625b6"
+    },
+    {
+      "lane": "catalogroute",
+      "kind": "native_regression",
+      "count": 5,
+      "failed": 0,
+      "exit": 0,
+      "xml": "native-regression-v1/catalogroute/report.xml",
+      "sha": "4161fdcf2446db07d47708e70bf30b2a0b32f8d2c7077d5517c8a7af60466413"
+    },
+    {
+      "lane": "attention",
+      "kind": "native_regression",
+      "count": 5,
+      "failed": 0,
+      "exit": 0,
+      "xml": "native-regression-v1/attention/report.xml",
+      "sha": "094d01ec1e3ea9d52bb822c619e55745158c1b36b16937133728b372dbb43f34"
+    },
+    {
+      "lane": "slime",
+      "kind": "native_regression",
+      "count": 7,
+      "failed": 0,
+      "exit": 0,
+      "xml": "native-regression-v1/slime/report.xml",
+      "sha": "fdb83ae0556659e62c06ff2a2e3b1bb01b73772c40d3e393c50d155b05416f64"
+    },
+    {
+      "lane": "quarry",
+      "kind": "native_regression",
+      "count": 11,
+      "failed": 0,
+      "exit": 0,
+      "xml": "native-regression-v1/quarry/report.xml",
+      "sha": "66b689165cb85310022fa46d41a87bd04027c8f153e4a8f9227c27eb715f0281"
+    },
+    {
+      "lane": "chicken",
+      "kind": "new_or_regression",
+      "count": 10,
+      "failed": 0,
+      "exit": 0,
+      "xml": "chickens/qa/run-integrated-c89/report.xml",
+      "sha": "79c99f7c833cd6ea3b90a42a27415172d4cfb4073a3dcc65cb5fbe14a4ebb9a4"
+    },
+    {
+      "lane": "chicken_rules",
+      "kind": "new_or_regression",
+      "count": 2,
+      "failed": 0,
+      "exit": 0,
+      "xml": "chickens/rules/run-integrated-c89/report.xml",
+      "sha": "f46825432dae2ceb978cb07113c7a342fbb8cb157dde1d374760611aa9ce4fee"
+    },
+    {
+      "lane": "social",
+      "kind": "new_or_regression",
+      "count": 2,
+      "failed": 0,
+      "exit": 0,
+      "xml": "social/qa/proof/integrated-c89/report.xml",
+      "sha": "0d799cd45a053980958fe7d7a07016cf5c4c538efdd7c28758d64812508b8ca4"
+    },
+    {
+      "lane": "sign",
+      "kind": "new_or_regression",
+      "count": 3,
+      "failed": 0,
+      "exit": 0,
+      "xml": "social/sign_diag/proof/c89-v5/report.xml",
+      "sha": "637548550f97415432f23f121703e38fc91850fb3c2eb1316d0ff271475d3996"
+    },
+    {
+      "lane": "cache",
+      "kind": "new_or_regression",
+      "count": 3,
+      "failed": 0,
+      "exit": 0,
+      "xml": "qa/proof-integrated-c89.1/cache-native/report.xml",
+      "sha": "b403f12c1291622ee44ab6ce8f367ed14995244f0894bd152e319adea001140f"
+    },
+    {
+      "lane": "field-focal",
+      "kind": "P0",
+      "count": 11,
+      "failed": 0,
+      "exit": 0,
+      "xml": "p0_validation/results-final/runs/field-focal/report.xml",
+      "sha": "39e06d485dae39577abfec13615f0afee29ca47909f746755dd3ba50e56e40ed"
+    },
+    {
+      "lane": "historical-1",
+      "kind": "P0",
+      "count": 1,
+      "failed": 1,
+      "exit": 1,
+      "xml": "p0_validation/results-final/runs/historical-1/result.xml",
+      "sha": "6bcc283873735ecb59995af0a8d1f3c490cba92f5aee8edee586e83d81ffa323"
+    },
+    {
+      "lane": "historical-2",
+      "kind": "P0",
+      "count": 1,
+      "failed": 0,
+      "exit": 0,
+      "xml": "p0_validation/results-final/runs/historical-2/result.xml",
+      "sha": "87e3f535f8ac701687d22c3f78a045fae2633ce95d0719863ac1530bd2c0ee88"
+    },
+    {
+      "lane": "settling-focal",
+      "kind": "P0",
+      "count": 3,
+      "failed": 0,
+      "exit": 0,
+      "xml": "p0_validation/results-final/runs/settling-focal/report.xml",
+      "sha": "8fe04f666b7c14bb4561e6fd9c6bb65f9d147116e0b245d2a62400f5a5d8db2d"
+    },
+    {
+      "lane": "forest64_qa_v2",
+      "kind": "P0_additional",
+      "count": 2,
+      "failed": 1,
+      "exit": 1,
+      "xml": "forest64_qa_v2/native/report.xml",
+      "sha": "019505664bb892ac29de70686e8a3a0fab54dbb2d2aaa87b583256779f2fe4bc"
+    },
+    {
+      "lane": "mixed_house_qa_v2",
+      "kind": "P0_additional",
+      "count": 2,
+      "failed": 0,
+      "exit": 0,
+      "xml": "mixed_house_qa_v2/native/report.xml",
+      "sha": "43d322ecc3acc49e9ee9deba174ba0f82f8830b1302848ac5897bd00a6030aea"
+    }
+  ],
+  "count_observed": 115,
+  "failed_observed": 2,
+  "notes": "Explicit distinct reports only. Preserve failures. Native counts include repeated vanilla controls; not unique scenarios."
+}
