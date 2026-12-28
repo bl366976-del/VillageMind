@@ -1,0 +1,161 @@
+{
+  "candidate_sha256": "d8b0d25418e5fe6d35e954bb82dabec3c8cb6327420b927a6018bd9503477461",
+  "native": [
+    {
+      "lane": "aid",
+      "suite": "native-lanes-v1",
+      "cases": 4,
+      "failed": 0,
+      "exit": 0,
+      "sha": "2b4ac3c3b3dd5202a2d9e13b8ea2ca41d1a21aac597facf029ea6415f68129d9"
+    },
+    {
+      "lane": "cargo",
+      "suite": "native-lanes-v1",
+      "cases": 13,
+      "failed": 0,
+      "exit": 0,
+      "sha": "692e334991bbd2a0ad2ad1223b322e780b745ab5a15a05c712f38f29ed6291fa"
+    },
+    {
+      "lane": "slime",
+      "suite": "native-lanes-v1",
+      "cases": 7,
+      "failed": 0,
+      "exit": 0,
+      "sha": "7a9fe8112f0ade5a8007e0448635b02ff3da4990c2bb199336603d2e83386606"
+    },
+    {
+      "lane": "solar",
+      "suite": "native-lanes-v1",
+      "cases": 5,
+      "failed": 0,
+      "exit": 0,
+      "sha": "e1c01bf9ff57cd11800c23b758cc72de6ef3e038b1894f84b6ea40b3ca7fb600"
+    },
+    {
+      "lane": "ability",
+      "suite": "regression-v1",
+      "cases": 11,
+      "failed": 0,
+      "exit": 0,
+      "sha": "6a783d22b702c0c4cfe3b3960e2a03254384263235fb801b586004797604a635"
+    },
+    {
+      "lane": "care",
+      "suite": "regression-v1",
+      "cases": 5,
+      "failed": 0,
+      "exit": 0,
+      "sha": "a9d80d2402c55901d9eb10b925492c1ca2b9cbf896714f5b874d351b3935803f"
+    },
+    {
+      "lane": "catalogroute",
+      "suite": "regression-v1",
+      "cases": 5,
+      "failed": 0,
+      "exit": 0,
+      "sha": "c07decf32619d515b781ca6b97074a55e6f9c008885e9d55a938d2402c66cdb1"
+    },
+    {
+      "lane": "luminium",
+      "suite": "regression-v1",
+      "cases": 5,
+      "failed": 0,
+      "exit": 0,
+      "sha": "59eec045e4b4a0387cafd71264b99acd2764bc8f45a5bcf5559d52867ea88c8e"
+    },
+    {
+      "lane": "mason",
+      "suite": "regression-v1",
+      "cases": 7,
+      "failed": 0,
+      "exit": 0,
+      "sha": "615644418606af87856bc67bf5fc94c62e167b2a21e45a3640f714f774c5484b"
+    },
+    {
+      "lane": "mend",
+      "suite": "regression-v1",
+      "cases": 10,
+      "failed": 0,
+      "exit": 0,
+      "sha": "834f49a93846e90bd9225c12e627cec0449bed9e8655f82868d222a9ea823d98"
+    },
+    {
+      "lane": "pig",
+      "suite": "regression-v1",
+      "cases": 10,
+      "failed": 0,
+      "exit": 0,
+      "sha": "27608a6e1bf6f02a9622f839071cd7f451d2a9d6f3b831d40adb6189f40304d9"
+    },
+    {
+      "lane": "pip",
+      "suite": "regression-v1",
+      "cases": 4,
+      "failed": 0,
+      "exit": 0,
+      "sha": "8afbb362241191908008f6777e98de18216ad359589fba6461c5bc669f0f8d99"
+    },
+    {
+      "lane": "pipambient",
+      "suite": "regression-v1",
+      "cases": 4,
+      "failed": 0,
+      "exit": 0,
+      "sha": "3510b99d58c2274bd46ddde4f99a3f760832f38d19384c5de0034787f7cee39b"
+    },
+    {
+      "lane": "quarry",
+      "suite": "regression-v1",
+      "cases": 11,
+      "failed": 0,
+      "exit": 0,
+      "sha": "baed0e3e29fac84bbba2e74c00903c44f606ec8b7b2f4fb22bbd9160599c18d8"
+    },
+    {
+      "lane": "sign",
+      "suite": "regression-v1",
+      "cases": 3,
+      "failed": 1,
+      "exit": 1,
+      "sha": "1ec88fb4fca6d877e548c162357296abf20a985baa1691cb6ff8c23b5e3f4fe2"
+    },
+    {
+      "lane": "social",
+      "suite": "regression-v1",
+      "cases": 5,
+      "failed": 0,
+      "exit": 0,
+      "sha": "455d816b3b3c71c74c79d45a838ab0053fcfc3e2cfa5031a59b510e9156947bc"
+    },
+    {
+      "lane": "zombie",
+      "suite": "regression-v1",
+      "cases": 8,
+      "failed": 0,
+      "exit": 0,
+      "sha": "a34b3cf00663acf1dbc0bd47d8a067c6c161d8212df49d3d746451f398bcc28a"
+    },
+    {
+      "lane": "zopt",
+      "suite": "regression-v1",
+      "cases": 4,
+      "failed": 0,
+      "exit": 0,
+      "sha": "c9f874d80ab9230a0759d2e6ffcbe79f6d9ca71c908f3c5f4bdc955536bf2ca0"
+    },
+    {
+      "lane": "sign-v5",
+      "suite": "sign-validation-v2",
+      "cases": 3,
+      "failed": 0,
+      "exit": 0,
+      "sha": "4b891aefb521d4321fd2aba4fe6318839a7fcc94e4a3cac76b05435107fb0736"
+    }
+  ],
+  "executions": 124,
+  "failed_executions": 1,
+  "new_lane_executions": 29,
+  "notes": "Executions include repeated vanilla always_pass; not number of unique cases. Client proof separately."
+}
