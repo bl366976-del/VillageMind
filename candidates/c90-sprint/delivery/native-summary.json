@@ -1,0 +1,251 @@
+{
+  "candidate_sha256": "f8a1d7be71b6cb7a8fa0d8a829932d6082bc74f690e5906f9babb4b5fd2127da",
+  "native": [
+    {
+      "lane": "independent",
+      "kind": "root_regression",
+      "cases": 9,
+      "failed": 0,
+      "exit": 0,
+      "xml": "root-regression-v1/independent/report.xml",
+      "sha256": "698699f086993179a15eb8f6a32bb153c4bb7e79a303dffd506283af64947338"
+    },
+    {
+      "lane": "hybrid",
+      "kind": "root_regression",
+      "cases": 6,
+      "failed": 0,
+      "exit": 0,
+      "xml": "root-regression-v1/hybrid/report.xml",
+      "sha256": "cb72e3113fbb1cc42e4a9536989bd9693b6d6537b9b57f09a762e756fda6da20"
+    },
+    {
+      "lane": "inspector",
+      "kind": "root_regression",
+      "cases": 4,
+      "failed": 0,
+      "exit": 0,
+      "xml": "root-regression-v1/inspector/report.xml",
+      "sha256": "0e8b486f1b5fee6075f326bf7f353ed8b46239cecbb94a739cbca0a058674d7e"
+    },
+    {
+      "lane": "golemlearning",
+      "kind": "root_regression",
+      "cases": 3,
+      "failed": 0,
+      "exit": 0,
+      "xml": "root-regression-v1/golemlearning/report.xml",
+      "sha256": "dd86f946b045b529c1837b421c12a27df294e035d27f22dc136f35af8e77b5eb"
+    },
+    {
+      "lane": "catalogroute",
+      "kind": "root_regression",
+      "cases": 5,
+      "failed": 0,
+      "exit": 0,
+      "xml": "root-regression-v1/catalogroute/report.xml",
+      "sha256": "b69ae45fe9a5a3b273affe7c075a83e91b7690a8d4d37189d361c82144d85fd5"
+    },
+    {
+      "lane": "illager",
+      "kind": "root_regression",
+      "cases": 12,
+      "failed": 0,
+      "exit": 0,
+      "xml": "root-regression-v1/illager/report.xml",
+      "sha256": "32c08523aed0b115cd9855cdf00692c978b9e3d1034cfb3094a91b1d30ddc3eb"
+    },
+    {
+      "lane": "field-focal",
+      "kind": "P0_or_reserve",
+      "cases": 11,
+      "failed": 0,
+      "exit": 0,
+      "xml": "integrated-validation/field-focal/report.xml",
+      "sha256": "c25ffbda0c750024ab5f4b828f4043b8c9203145d088d789ae54d4923e64f37c"
+    },
+    {
+      "lane": "historical-1",
+      "kind": "P0_or_reserve",
+      "cases": 1,
+      "failed": 0,
+      "exit": 0,
+      "xml": "integrated-validation/historical-1/result.xml",
+      "sha256": "b205e0dbe7244562c864cde10eddd150f30bc09d0eb1c421426b55226743de20"
+    },
+    {
+      "lane": "historical-2",
+      "kind": "P0_or_reserve",
+      "cases": 1,
+      "failed": 1,
+      "exit": 1,
+      "xml": "integrated-validation/historical-2/result.xml",
+      "sha256": "e93a49da699c09fce201dc3c21de61ba5d8bd4c73be1b8081b97f5cc7d1a9c20"
+    },
+    {
+      "lane": "pickup-focal",
+      "kind": "P0_or_reserve",
+      "cases": 8,
+      "failed": 0,
+      "exit": 0,
+      "xml": "integrated-validation/pickup-focal/report.xml",
+      "sha256": "686de095a57477ad03fc9cc0ca6c3b5b2fed431c15c677a68d2f75bddfe2114c"
+    },
+    {
+      "lane": "reserve-server",
+      "kind": "P0_or_reserve",
+      "cases": 4,
+      "failed": 0,
+      "exit": 0,
+      "xml": "integrated-validation/reserve-server/report.xml",
+      "sha256": "fdc840fc62407ae7539ecd832bcd2cf1f71e0d3229e137642fe87a71bc279eda"
+    },
+    {
+      "lane": "settling-focal",
+      "kind": "P0_or_reserve",
+      "cases": 3,
+      "failed": 0,
+      "exit": 0,
+      "xml": "integrated-validation/settling-focal/report.xml",
+      "sha256": "18f5d40db9ad5e3d1f94d8bc2baee509f17d08f066e4a27586f31b5b7afc174c"
+    },
+    {
+      "lane": "solar",
+      "kind": "Foley_initial",
+      "cases": 5,
+      "failed": 1,
+      "exit": 1,
+      "xml": "qa/special_audio/native-integrated-c90.1/solar/report.xml",
+      "sha256": "49f8888b6e2072c7c44de87abfb57b1a0ae0899c1459d1dd2fbd216bc3ff7135"
+    },
+    {
+      "lane": "cargo",
+      "kind": "Foley_initial",
+      "cases": 14,
+      "failed": 0,
+      "exit": 0,
+      "xml": "qa/special_audio/native-integrated-c90.1/cargo/report.xml",
+      "sha256": "029ebfeef382712ad3b467d9ed44c78bb477871ee4fafe38ac931e63d0c35f55"
+    },
+    {
+      "lane": "oak",
+      "kind": "Foley_initial",
+      "cases": 8,
+      "failed": 0,
+      "exit": 0,
+      "xml": "qa/special_audio/native-integrated-c90.1/oak/report.xml",
+      "sha256": "99d996b447081994a797d8801650c2539dfb56426342460c1b36305cdf2ea70d"
+    },
+    {
+      "lane": "redstone",
+      "kind": "Foley_initial",
+      "cases": 6,
+      "failed": 0,
+      "exit": 0,
+      "xml": "qa/special_audio/native-integrated-c90.1/redstone/report.xml",
+      "sha256": "14805431424ec498bea6ea799b46a9bbcf9e2017a16b9e00c57aaa30d36ef6b6"
+    },
+    {
+      "lane": "luminium",
+      "kind": "Foley_initial",
+      "cases": 6,
+      "failed": 0,
+      "exit": 0,
+      "xml": "qa/special_audio/native-integrated-c90.1/luminium/report.xml",
+      "sha256": "a7f2a5f4f651500969b764ac9c0d1709d215510338f8abbf408219aa72656706"
+    },
+    {
+      "lane": "mason",
+      "kind": "Foley_initial",
+      "cases": 10,
+      "failed": 0,
+      "exit": 0,
+      "xml": "qa/special_audio/native-integrated-c90.1/mason/report.xml",
+      "sha256": "47f2c5a407f72720f07287aa78f17a55325a00fa2dab106e66b80d3eb5f14adb"
+    },
+    {
+      "lane": "solar-repeat",
+      "kind": "Foley_repeat",
+      "cases": 5,
+      "failed": 0,
+      "exit": 0,
+      "xml": "qa/special_audio/native-integrated-c90.1/solar-repeat/report.xml",
+      "sha256": "75f6bb2516c8c990c2ec262d15321e95d42abfe538a3d9e3fc75f2b3d374bc3b"
+    },
+    {
+      "lane": "integrated-mentoring",
+      "kind": "social_fauna",
+      "cases": 3,
+      "failed": 0,
+      "exit": 0,
+      "xml": "mentoring/qa/proof/integrated-mentoring/report.xml",
+      "sha256": "af225b961327a758458016c4b692d0695d448b8fded07150ca774c35eef60ba7"
+    },
+    {
+      "lane": "integrated-aid",
+      "kind": "social_fauna",
+      "cases": 4,
+      "failed": 0,
+      "exit": 0,
+      "xml": "mentoring/qa/proof/integrated-aid/report.xml",
+      "sha256": "6113ce51c4767e11546dc9ee3ebb0f1537d06f6a52da98799ab902c79f66347b"
+    },
+    {
+      "lane": "integrated-pip",
+      "kind": "social_fauna",
+      "cases": 4,
+      "failed": 0,
+      "exit": 0,
+      "xml": "mentoring/qa/proof/integrated-pip/report.xml",
+      "sha256": "cce032f83c289d07cbee4f7475945daad9faa921a3170d8011dbe40f1b7c4d4b"
+    },
+    {
+      "lane": "integrated-sign",
+      "kind": "social_fauna",
+      "cases": 3,
+      "failed": 0,
+      "exit": 0,
+      "xml": "mentoring/qa/proof/integrated-sign/report.xml",
+      "sha256": "97ccccafe0e60f5d93f99c9d785fb45df01e9d3e53188a1d127fd9c16550bf5d"
+    },
+    {
+      "lane": "integrated-social",
+      "kind": "social_fauna",
+      "cases": 2,
+      "failed": 0,
+      "exit": 0,
+      "xml": "mentoring/qa/proof/integrated-social/report.xml",
+      "sha256": "7073f431f85cc3e8da5182fbeb18e718c4bd578cd4175e46c8a60d33b544c50a"
+    },
+    {
+      "lane": "run-integrated-c90",
+      "kind": "social_fauna",
+      "cases": 14,
+      "failed": 0,
+      "exit": 0,
+      "xml": "rabbit/qa/run-integrated-c90/report.xml",
+      "sha256": "daaad9d3a6426f66f1fc2a43b9b9562ceb5c8b12a6a4f0c4174d5e79a7e96a15"
+    },
+    {
+      "lane": "chicken_rules",
+      "kind": "fauna_prior",
+      "cases": 2,
+      "failed": 0,
+      "exit": 0,
+      "xml": "fauna_regression/chicken_rules/report.xml",
+      "sha256": "016b814528918dc9cb0a7f424f827afbea099f49e85388fa8b473ce25df2698f"
+    },
+    {
+      "lane": "chicken",
+      "kind": "fauna_prior",
+      "cases": 10,
+      "failed": 0,
+      "exit": 0,
+      "xml": "fauna_regression/chicken/report.xml",
+      "sha256": "111486056321004fd1f6a3831dd798c2f1693d6336cbd38db89dfd8078adb0ec"
+    }
+  ],
+  "executions_observed": 163,
+  "failed_observed": 2,
+  "note": "Counts identify concrete distinct XML only; all initial failures are retained; repeated vanilla controls included."
+}
