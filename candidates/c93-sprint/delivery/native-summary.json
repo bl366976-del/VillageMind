@@ -1,0 +1,862 @@
+{
+  "exact_sha": "c42fc9c7bc06e6bdb65e9c3c2342a03d2159c30005e375c010f49bc412544b43",
+  "by_group": {
+    "p0": {
+      "native_suites": 5,
+      "case_executions": 21,
+      "passed": 19,
+      "failed": 2,
+      "vanilla": 3,
+      "distinct_mod_names_passed": 16
+    },
+    "resident": {
+      "native_suites": 6,
+      "case_executions": 23,
+      "passed": 23,
+      "failed": 0,
+      "vanilla": 6,
+      "distinct_mod_names_passed": 17
+    },
+    "fauna": {
+      "native_suites": 3,
+      "case_executions": 37,
+      "passed": 37,
+      "failed": 0,
+      "vanilla": 3,
+      "distinct_mod_names_passed": 34
+    },
+    "temper": {
+      "native_suites": 1,
+      "case_executions": 11,
+      "passed": 11,
+      "failed": 0,
+      "vanilla": 1,
+      "distinct_mod_names_passed": 10
+    },
+    "root": {
+      "native_suites": 5,
+      "case_executions": 25,
+      "passed": 25,
+      "failed": 0,
+      "vanilla": 5,
+      "distinct_mod_names_passed": 20
+    }
+  },
+  "total": {
+    "native_suites": 20,
+    "case_executions": 117,
+    "passed": 115,
+    "failed": 2,
+    "vanilla": 18,
+    "distinct_mod_names_passed": 97
+  },
+  "failed": [
+    {
+      "path": "c93/integrated-p0/native-v1/aggregate64-independent/report.xml",
+      "exit": 1,
+      "failures": [
+        {
+          "name": "vmc89forest64:forest64aggregate_qa_aggregate64real_logs_to256new_house_blocks",
+          "class": "vmc89forest64:arena",
+          "failure": [
+            "(8020474, 4, 8348205) lot 4 native job ended early at observed tick 2505; placed 34/48; native stage=O caminho está bloqueado.; done=true; success=false on tick 6002"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "c93/integrated-p0/native-v1/exact-run1/result.xml",
+      "exit": 1,
+      "failures": [
+        {
+          "name": "vmforestdiagnostic:forest_trace_exact_covered_forest",
+          "class": "vmforestdiagnostic:exact_arena",
+          "failure": [
+            "(4100870, 4, 12265501) da floresta à obra Não consegui alcançar o material no chão. · corte 6/12 · serradas 0 · colocadas 0 on tick 3602"
+          ]
+        }
+      ]
+    }
+  ],
+  "receipts": {
+    "p0": [
+      {
+        "path": "c93/integrated-p0/native-v1/aggregate64-independent/report.xml",
+        "sha256": "5787bdba50f3184e0db9021438819cfd19b656804660ad11a7beb0cf5e10dcb2",
+        "exit": 1,
+        "cases": [
+          {
+            "name": "minecraft:always_pass",
+            "class": "minecraft:empty",
+            "failure": []
+          },
+          {
+            "name": "vmc89forest64:forest64aggregate_qa_aggregate64real_logs_to256new_house_blocks",
+            "class": "vmc89forest64:arena",
+            "failure": [
+              "(8020474, 4, 8348205) lot 4 native job ended early at observed tick 2505; placed 34/48; native stage=O caminho está bloqueado.; done=true; success=false on tick 6002"
+            ]
+          }
+        ],
+        "count": 2,
+        "passed": 1
+      },
+      {
+        "path": "c93/integrated-p0/native-v1/build-alias/report.xml",
+        "sha256": "20a95e7167b0e789bb36a8583e0a5952190dae1696420deef62bc94fb2211e3a",
+        "exit": 0,
+        "cases": [
+          {
+            "name": "minecraft:always_pass",
+            "class": "minecraft:empty",
+            "failure": []
+          },
+          {
+            "name": "vmc93buildalias:build_alias_qa_actual_reachable_old_native_sink_replaced",
+            "class": "vmc93buildalias:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc93buildalias:build_alias_qa_actual_reachable_old_vantage_cannot_return_foreign_cell",
+            "class": "vmc93buildalias:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc93buildalias:build_alias_qa_actual_permission_veto_retains_sink",
+            "class": "vmc93buildalias:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc93buildalias:build_alias_qa_actual_foreign_lookalike_retains_sink",
+            "class": "vmc93buildalias:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc93buildalias:build_alias_qa_actual_urgency_retains_sink",
+            "class": "vmc93buildalias:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc93buildalias:build_alias_qa_actual_callback_revocation_retains_sink",
+            "class": "vmc93buildalias:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc93buildalias:build_alias_qa_actual_permission_veto_retains_vantage",
+            "class": "vmc93buildalias:arena",
+            "failure": []
+          }
+        ],
+        "count": 8,
+        "passed": 8
+      },
+      {
+        "path": "c93/integrated-p0/native-v1/exact-run1/result.xml",
+        "sha256": "5d637df72ebd1a20eb21d64f36f9e72d7a193d4d8f69b217f683407f8f56a9e3",
+        "exit": 1,
+        "cases": [
+          {
+            "name": "vmforestdiagnostic:forest_trace_exact_covered_forest",
+            "class": "vmforestdiagnostic:exact_arena",
+            "failure": [
+              "(4100870, 4, 12265501) da floresta à obra Não consegui alcançar o material no chão. · corte 6/12 · serradas 0 · colocadas 0 on tick 3602"
+            ]
+          }
+        ],
+        "count": 1,
+        "passed": 0
+      },
+      {
+        "path": "c93/integrated-p0/native-v1/exact-run2/result.xml",
+        "sha256": "108adabd89fb4e0d5bcd2529eb68821d4d0a36721d72a00cde13a4138ed7c1af",
+        "exit": 0,
+        "cases": [
+          {
+            "name": "vmforestdiagnostic:forest_trace_exact_covered_forest",
+            "class": "vmforestdiagnostic:exact_arena",
+            "failure": []
+          }
+        ],
+        "count": 1,
+        "passed": 1
+      },
+      {
+        "path": "c93/integrated-p0/native-v1/strike-v4/report.xml",
+        "sha256": "642ff70642acc0a1491c7b2f79f6188615e0aca164769e214bbc41982ff87bcf",
+        "exit": 0,
+        "cases": [
+          {
+            "name": "minecraft:always_pass",
+            "class": "minecraft:empty",
+            "failure": []
+          },
+          {
+            "name": "vmc91strikestance:strike_stance_qa_actual_strike_permission_veto_does_not_defer",
+            "class": "vmc91strikestance:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc91strikestance:strike_stance_qa_actual_strike_callback_revocation_does_not_defer",
+            "class": "vmc91strikestance:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc91strikestance:strike_stance_qa_actual_strike_changed_tool_does_not_defer",
+            "class": "vmc91strikestance:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc91strikestance:strike_stance_qa_actual_strike_defers_idle_then_real_cut",
+            "class": "vmc91strikestance:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc91strikestance:strike_stance_qa_actual_strike_urgency_does_not_defer",
+            "class": "vmc91strikestance:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc91strikestance:strike_stance_qa_actual_native_crack_clear_does_not_defer",
+            "class": "vmc91strikestance:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc91strikestance:strike_stance_qa_actual_foreign_target_not_cleared_by_strike",
+            "class": "vmc91strikestance:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc91strikestance:strike_deadline_qa_genuine_exact_strike_deadline_before_harvest",
+            "class": "vmc91strikestance:arena",
+            "failure": []
+          }
+        ],
+        "count": 9,
+        "passed": 9
+      }
+    ],
+    "resident": [
+      {
+        "path": "c93/lesson_memory/regression/aid/report.xml",
+        "sha256": "8a8194650791f241631110d9a1fe50599a455c84baba75ebf0118d23857a9b41",
+        "exit": 0,
+        "cases": [
+          {
+            "name": "minecraft:always_pass",
+            "class": "minecraft:empty",
+            "failure": []
+          },
+          {
+            "name": "vmc88aid:recovery_aid_qa_recovery_permission_stock_capacity_team_and_real_command_then_stale_route_cancellation",
+            "class": "vmc88aid:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc88aid:recovery_aid_qa_real_trusted_recovery_donation_ordinary_meal_and_exclusive_reservation",
+            "class": "vmc88aid:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc88aid:recovery_aid_qa_injured_giver_own_survival_transaction_precedes_cooperative_recovery",
+            "class": "vmc88aid:arena",
+            "failure": []
+          }
+        ],
+        "count": 4,
+        "passed": 4
+      },
+      {
+        "path": "c93/lesson_memory/regression/care/report.xml",
+        "sha256": "36355c71e97d8e85d2af4a8dca51b7487db9bee89d68e088b6e98d05694c010b",
+        "exit": 0,
+        "cases": [
+          {
+            "name": "minecraft:always_pass",
+            "class": "minecraft:empty",
+            "failure": []
+          },
+          {
+            "name": "vmc84care:community_care_qa_actual_parent_feeds_verified_child_not_nearest_unrelated_baby",
+            "class": "vmc84care:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc84care:community_care_qa_visible_wounded_hungry_friend_wins_eligible_aid_and_real_transfer",
+            "class": "vmc84care:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc84care:community_care_qa_stale_aid_replans_and_no_food_or_wrong_team_never_reserves",
+            "class": "vmc84care:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc84care:community_care_qa_stale_one_sided_kinship_does_not_block_real_neighbor_aid",
+            "class": "vmc84care:arena",
+            "failure": []
+          }
+        ],
+        "count": 5,
+        "passed": 5
+      },
+      {
+        "path": "c93/lesson_memory/regression/chronicle/report.xml",
+        "sha256": "bad943f72df5b448b7cfdd34b3c9a4ebb75bc2e1045f1031ebd487a6e9cefee3",
+        "exit": 0,
+        "cases": [
+          {
+            "name": "minecraft:always_pass",
+            "class": "minecraft:empty",
+            "failure": []
+          },
+          {
+            "name": "vmc91chronicle:chronicle_native_qa_no_migration_no_repair_no_diary_allocation_from_authorized_inspection",
+            "class": "vmc91chronicle:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc91chronicle:chronicle_native_qa_actual_lesson_and_genuine_received_death_report_are_read_only_and_private",
+            "class": "vmc91chronicle:arena",
+            "failure": []
+          }
+        ],
+        "count": 3,
+        "passed": 3
+      },
+      {
+        "path": "c93/lesson_memory/regression/lesson/report.xml",
+        "sha256": "2bbd079f04df86c10fd29711b627834d92e5776657d07b3b79980d7a38159ff0",
+        "exit": 0,
+        "cases": [
+          {
+            "name": "minecraft:always_pass",
+            "class": "minecraft:empty",
+            "failure": []
+          },
+          {
+            "name": "vmc93lesson:lesson_memory_qa_hidden_loss_canceled_by_fixture_never_creates_failure_memory",
+            "class": "vmc93lesson:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc93lesson:lesson_memory_qa_two_actual_desk_losses_survive_reload_and_rerank_restored_mentors",
+            "class": "vmc93lesson:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc93lesson:lesson_memory_qa_permission_revocation_is_not_failure_and_sole_restored_teacher_clears_real_loss",
+            "class": "vmc93lesson:arena",
+            "failure": []
+          }
+        ],
+        "count": 4,
+        "passed": 4
+      },
+      {
+        "path": "c93/lesson_memory/regression/mentoring/report.xml",
+        "sha256": "674d86c34915613b85f5d63a22eef5f888c5c7e9a2171d1056b1932c9222530b",
+        "exit": 0,
+        "cases": [
+          {
+            "name": "minecraft:always_pass",
+            "class": "minecraft:empty",
+            "failure": []
+          },
+          {
+            "name": "vmc90lesson:lesson_replan_qa_lesson_authority_and_explicit_teams_are_real_eligibility_gates",
+            "class": "vmc90lesson:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc90lesson:lesson_replan_qa_visible_lost_desk_releases_and_replans_to_alternative_actual_mentor",
+            "class": "vmc90lesson:arena",
+            "failure": []
+          }
+        ],
+        "count": 3,
+        "passed": 3
+      },
+      {
+        "path": "c93/lesson_memory/regression/ration/report.xml",
+        "sha256": "43f29cef9ccb5d359901901d1ea825c2a5796ff40b7f15ab05a0e72f14b067a5",
+        "exit": 0,
+        "cases": [
+          {
+            "name": "minecraft:always_pass",
+            "class": "minecraft:empty",
+            "failure": []
+          },
+          {
+            "name": "vmc92ration:ordinary_ration_qa_parent_recognizes_real_ordinary_scarcity_and_feeds_only_one_plain_ration",
+            "class": "vmc92ration:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc92ration:ordinary_ration_qa_adult_sharing_rechecks_plain_reserve_capacity_and_actual_transaction",
+            "class": "vmc92ration:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc92ration:ordinary_ration_qa_ordinary_native_meeting_cannot_bypass_reserve_or_team_authority",
+            "class": "vmc92ration:arena",
+            "failure": []
+          }
+        ],
+        "count": 4,
+        "passed": 4
+      }
+    ],
+    "fauna": [
+      {
+        "path": "c93/delivery/provenance-fauna/bee/report.xml",
+        "sha256": "60dea88bf9ad5cd5a9306e0a1d9d84151c3cb8f126324d5c091fcb81e5f89a33",
+        "exit": 0,
+        "cases": [
+          {
+            "name": "vmc92beeqa:bee_flower_qa_all_native_goals_remain",
+            "class": "vmc92beeqa:arena",
+            "failure": []
+          },
+          {
+            "name": "minecraft:always_pass",
+            "class": "minecraft:empty",
+            "failure": []
+          },
+          {
+            "name": "vmc92beeqa:bee_flower_qa_aborted_native_pollination_does_not_transmit",
+            "class": "vmc92beeqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc92beeqa:bee_flower_qa_invisible_reporter_cannot_transmit",
+            "class": "vmc92beeqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc92beeqa:bee_flower_qa_receiver_with_native_existing_flower_not_overwritten",
+            "class": "vmc92beeqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc92beeqa:bee_flower_qa_young_receiver_cannot_learn_adult_hint",
+            "class": "vmc92beeqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc92beeqa:bee_flower_qa_removed_flower_cancels_hint_without_false_revisit",
+            "class": "vmc92beeqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc92beeqa:bee_flower_qa_hidden_donor_and_flower_cannot_transmit",
+            "class": "vmc92beeqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc92beeqa:bee_flower_qa_pending_hint_not_persisted_as_independent_native_knowledge",
+            "class": "vmc92beeqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc92beeqa:bee_flower_qa_no_donor_no_invented_remote_flower",
+            "class": "vmc92beeqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc92beeqa:bee_flower_qa_true_native_collection_guides_physical_second_bee",
+            "class": "vmc92beeqa:arena",
+            "failure": []
+          }
+        ],
+        "count": 11,
+        "passed": 11
+      },
+      {
+        "path": "c93/delivery/provenance-fauna/polar/report.xml",
+        "sha256": "905ab7cde44a852d6e1bbdeacd0e8eaffd35ff830a5a1f93b2591c8686e214bf",
+        "exit": 0,
+        "cases": [
+          {
+            "name": "vmc91polarqa:polar_cub_qa_registry_preserves_native_family_combat_and_panic",
+            "class": "vmc91polarqa:arena",
+            "failure": []
+          },
+          {
+            "name": "minecraft:always_pass",
+            "class": "minecraft:empty",
+            "failure": []
+          },
+          {
+            "name": "vmc91polarqa:polar_cub_qa_hidden_cub_during_path_cancels_no_false_arrival",
+            "class": "vmc91polarqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc91polarqa:polar_cub_qa_adult_physically_approaches_visible_isolated_cub",
+            "class": "vmc91polarqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc91polarqa:polar_cub_qa_actual_threat_leaves_native_combat_priority",
+            "class": "vmc91polarqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc91polarqa:polar_cub_qa_full_native_goals_allow_real_care",
+            "class": "vmc91polarqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc91polarqa:polar_cub_qa_cub_with_another_adult_not_crowded",
+            "class": "vmc91polarqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc91polarqa:polar_cub_qa_hidden_cub_no_memory_or_path",
+            "class": "vmc91polarqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc91polarqa:polar_cub_qa_no_cub_does_not_invent_family",
+            "class": "vmc91polarqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc91polarqa:polar_cub_qa_baby_cannot_act_as_adult_caretaker",
+            "class": "vmc91polarqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc91polarqa:polar_cub_qa_actual_care_memory_survives_nbt_without_absent_cub_pursuit",
+            "class": "vmc91polarqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc91polarqa:polar_cub_qa_one_actual_lease_per_cub_prevents_crowd",
+            "class": "vmc91polarqa:arena",
+            "failure": []
+          }
+        ],
+        "count": 12,
+        "passed": 12
+      },
+      {
+        "path": "c93/delivery/provenance-fauna/rabbit/report.xml",
+        "sha256": "43e331665553ada3ced5feb3738db5436c04c66e1801944df4c13b0441b819bc",
+        "exit": 0,
+        "cases": [
+          {
+            "name": "vmc90rabbitqa:rabbit_cover_qa_native_registry_preserves_existing_avoidance",
+            "class": "vmc90rabbitqa:arena",
+            "failure": []
+          },
+          {
+            "name": "minecraft:always_pass",
+            "class": "minecraft:empty",
+            "failure": []
+          },
+          {
+            "name": "vmc90rabbitqa:rabbit_cover_qa_removed_cover_cancels_path_without_fake_result",
+            "class": "vmc90rabbitqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc90rabbitqa:rabbit_cover_qa_hidden_relocated_fox_cannot_refresh_memory",
+            "class": "vmc90rabbitqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc90rabbitqa:rabbit_cover_qa_physical_refuge_from_visible_fox",
+            "class": "vmc90rabbitqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc90rabbitqa:rabbit_cover_qa_full_native_rabbit_goals_remain_with_cover",
+            "class": "vmc90rabbitqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc90rabbitqa:rabbit_cover_qa_actual_native_threat_keeps_panic_above_cover",
+            "class": "vmc90rabbitqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc90rabbitqa:rabbit_cover_qa_open_ground_no_invented_refuge",
+            "class": "vmc90rabbitqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc90rabbitqa:rabbit_cover_qa_transparent_glass_is_not_cover",
+            "class": "vmc90rabbitqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc90rabbitqa:rabbit_cover_qa_hidden_fox_never_creates_evidence_or_motion",
+            "class": "vmc90rabbitqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc90rabbitqa:rabbit_cover_qa_invisible_fox_never_creates_evidence",
+            "class": "vmc90rabbitqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc90rabbitqa:rabbit_cover_qa_existing_wolf_avoidance_not_duplicated",
+            "class": "vmc90rabbitqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc90rabbitqa:rabbit_cover_qa_visible_refuge_across_trench_no_unsafe_path",
+            "class": "vmc90rabbitqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc90rabbitqa:rabbit_cover_qa_real_cover_memory_persists_without_absent_fox_pursuit",
+            "class": "vmc90rabbitqa:arena",
+            "failure": []
+          }
+        ],
+        "count": 14,
+        "passed": 14
+      }
+    ],
+    "temper": [
+      {
+        "path": "c93/solar_temper/qa/native-integrated-v3/report.xml",
+        "sha256": "170c3e5f231677a47fae4abf91003858cac810a89c312a9405f3e6befaf5b532",
+        "exit": 0,
+        "cases": [
+          {
+            "name": "minecraft:always_pass",
+            "class": "minecraft:empty",
+            "failure": []
+          },
+          {
+            "name": "vmc91solartemper:solar_temper_qa_partial_charge_rejected_without_payment",
+            "class": "vmc91solartemper:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc91solartemper:solar_temper_qa_incompatible_max_damage_rejected_without_payment",
+            "class": "vmc91solartemper:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc91solartemper:solar_temper_qa_permission_callback_held_swap_aborts_without_debit",
+            "class": "vmc91solartemper:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc91solartemper:solar_temper_qa_callback_revoked_at_actual_commit_no_debit",
+            "class": "vmc91solartemper:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc91solartemper:solar_temper_qa_callback_cancels_attached_job_no_debit",
+            "class": "vmc91solartemper:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc91solartemper:solar_temper_qa_recursive_permission_callback_cannot_duplicate_payment",
+            "class": "vmc91solartemper:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc91solartemper:solar_temper_qa_real_native_ward_after_paid_upgrade_keeps_existing_cost",
+            "class": "vmc91solartemper:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc91solartemper:solar_temper_qa_ordinary_frontier_temper_still_uses_only_one_kit",
+            "class": "vmc91solartemper:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc91solartemper:solar_temper_qa_actual_native_reload_mid_temper_cancels_without_payment",
+            "class": "vmc91solartemper:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc91solartemper:solar_temper_qa_three_actual_solar_tempering_payments_fourth_denied",
+            "class": "vmc91solartemper:arena",
+            "failure": []
+          }
+        ],
+        "count": 11,
+        "passed": 11
+      }
+    ],
+    "root": [
+      {
+        "path": "c93/root-regression-v1/nocturita/report.xml",
+        "sha256": "0bb1ca1336fb4dd547d1935d5d9ba0d1ea03aea8bda6142640d8f954807cfaa3",
+        "exit": 0,
+        "cases": [
+          {
+            "name": "minecraft:always_pass",
+            "class": "minecraft:empty",
+            "failure": []
+          },
+          {
+            "name": "vmc93nocturiteqa:nocturite_qa_daylight_no_waste",
+            "class": "vmc93nocturiteqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc93nocturiteqa:nocturite_qa_actual_darkness_paid_native_sight",
+            "class": "vmc93nocturiteqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc93nocturiteqa:nocturite_qa_dark_existing_effect_and_owner_permission",
+            "class": "vmc93nocturiteqa:arena",
+            "failure": []
+          }
+        ],
+        "count": 4,
+        "passed": 4
+      },
+      {
+        "path": "c93/root-regression-v1/solar/report.xml",
+        "sha256": "6730f227423dcb41c82832068472a888be964e19798c21668bbdc953e15bed14",
+        "exit": 0,
+        "cases": [
+          {
+            "name": "minecraft:always_pass",
+            "class": "minecraft:empty",
+            "failure": []
+          },
+          {
+            "name": "vmc88solarqa:solar_qa_no_need_no_charge_and_wrong_owner",
+            "class": "vmc88solarqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc88solarqa:solar_qa_genuine_sun_charge_owner_thaw_and_native_reload",
+            "class": "vmc88solarqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc88solarqa:solar_qa_visible_adult_villager_can_receive_warmth",
+            "class": "vmc88solarqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc88solarqa:solar_qa_roof_blocks_charge_then_real_sun_recharges",
+            "class": "vmc88solarqa:arena",
+            "failure": []
+          }
+        ],
+        "count": 5,
+        "passed": 5
+      },
+      {
+        "path": "c93/root-regression-v1/solar-music/report.xml",
+        "sha256": "39970c7ea071707cf74599cb1eb0bac0d296a8643706b4fe197c676e79c18d15",
+        "exit": 0,
+        "cases": [
+          {
+            "name": "vmc92solarqa:solar_music_qa_all_native_song_metadata_unique_variants_and_lines",
+            "class": "vmc92solarqa:arena",
+            "failure": []
+          },
+          {
+            "name": "minecraft:always_pass",
+            "class": "minecraft:empty",
+            "failure": []
+          },
+          {
+            "name": "vmc92solarqa:solar_music_qa_wall_occlusion_and_intro_deny_real_music",
+            "class": "vmc92solarqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc92solarqa:solar_music_qa_actual_two_original_songs_history_and_combat_stop",
+            "class": "vmc92solarqa:arena",
+            "failure": []
+          }
+        ],
+        "count": 4,
+        "passed": 4
+      },
+      {
+        "path": "c93/root-regression-v1/validator/report.xml",
+        "sha256": "9ead14bf5fe708a2545cf798801f9eea12a2bbf2aac1b8dd5d22844b0e45e0d5",
+        "exit": 0,
+        "cases": [
+          {
+            "name": "vmc82coreqa:vce_native_qa_bounded_mixed_serialization",
+            "class": "vmc82coreqa:arena",
+            "failure": []
+          },
+          {
+            "name": "minecraft:always_pass",
+            "class": "minecraft:empty",
+            "failure": []
+          },
+          {
+            "name": "vmc82coreqa:vce_native_qa_native_false_observation_denied",
+            "class": "vmc82coreqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc82coreqa:vce_native_qa_native_context_isolation",
+            "class": "vmc82coreqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc82coreqa:vce_native_qa_native_persistence_roundtrip",
+            "class": "vmc82coreqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc82coreqa:vce_native_qa_native_action_key_grammar_and_malformed_persistence",
+            "class": "vmc82coreqa:arena",
+            "failure": []
+          }
+        ],
+        "count": 6,
+        "passed": 6
+      },
+      {
+        "path": "c93/root-regression-v1/vital/report.xml",
+        "sha256": "24413e487bada68ddcf3e3d992854e48b584aa7b1ee5538030133d4eed55eea4",
+        "exit": 0,
+        "cases": [
+          {
+            "name": "minecraft:always_pass",
+            "class": "minecraft:empty",
+            "failure": []
+          },
+          {
+            "name": "vmc91vitalqa:vital_qa_adult_triage_paid_real_healing",
+            "class": "vmc91vitalqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc91vitalqa:vital_qa_owner_priority_and_no_second_heal",
+            "class": "vmc91vitalqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc91vitalqa:vital_qa_actual_heal_refusal_refunds_reserved_apple_energy",
+            "class": "vmc91vitalqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc91vitalqa:vital_qa_hidden_and_child_not_treated",
+            "class": "vmc91vitalqa:arena",
+            "failure": []
+          },
+          {
+            "name": "vmc91vitalqa:vital_qa_finite_charge_native_reload_and_absent_owner",
+            "class": "vmc91vitalqa:arena",
+            "failure": []
+          }
+        ],
+        "count": 6,
+        "passed": 6
+      }
+    ]
+  }
+}
