@@ -1,0 +1,1 @@
+{"required":true,"minVersion":"0.8","package":"br.villagemind.lighting.mixin","compatibilityLevel":"JAVA_25","mixins":["LightingLearningMixin"],"injectors":{"defaultRequire":1}}

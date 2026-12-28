@@ -1,0 +1,122 @@
+{
+  "golem.gem.step": {
+    "subtitle": "subtitles.villagemind.golem.gem.step",
+    "sounds": [
+      {
+        "name": "villagemind:golem/c85/gem_1",
+        "volume": 1,
+        "pitch": 1
+      },
+      {
+        "name": "villagemind:golem/c85/gem_2",
+        "volume": 1,
+        "pitch": 1
+      },
+      {
+        "name": "villagemind:golem/c85/gem_3",
+        "volume": 1,
+        "pitch": 1
+      }
+    ]
+  },
+  "golem.glass.step": {
+    "subtitle": "subtitles.villagemind.golem.glass.step",
+    "sounds": [
+      {
+        "name": "villagemind:golem/c85/glass_1",
+        "volume": 1,
+        "pitch": 1
+      },
+      {
+        "name": "villagemind:golem/c85/glass_2",
+        "volume": 1,
+        "pitch": 1
+      },
+      {
+        "name": "villagemind:golem/c85/glass_3",
+        "volume": 1,
+        "pitch": 1
+      }
+    ]
+  },
+  "golem.logic.step": {
+    "subtitle": "subtitles.villagemind.golem.logic.step",
+    "sounds": [
+      {
+        "name": "villagemind:golem/c85/logic_1",
+        "volume": 1,
+        "pitch": 1
+      },
+      {
+        "name": "villagemind:golem/c85/logic_2",
+        "volume": 1,
+        "pitch": 1
+      },
+      {
+        "name": "villagemind:golem/c85/logic_3",
+        "volume": 1,
+        "pitch": 1
+      }
+    ]
+  },
+  "golem.magma.step": {
+    "subtitle": "subtitles.villagemind.golem.magma.step",
+    "sounds": [
+      {
+        "name": "villagemind:golem/c85/magma_1",
+        "volume": 1,
+        "pitch": 1
+      },
+      {
+        "name": "villagemind:golem/c85/magma_2",
+        "volume": 1,
+        "pitch": 1
+      },
+      {
+        "name": "villagemind:golem/c85/magma_3",
+        "volume": 1,
+        "pitch": 1
+      }
+    ]
+  },
+  "golem.fungus.step": {
+    "subtitle": "subtitles.villagemind.golem.fungus.step",
+    "sounds": [
+      {
+        "name": "villagemind:golem/c85/fungus_1",
+        "volume": 1,
+        "pitch": 1
+      },
+      {
+        "name": "villagemind:golem/c85/fungus_2",
+        "volume": 1,
+        "pitch": 1
+      },
+      {
+        "name": "villagemind:golem/c85/fungus_3",
+        "volume": 1,
+        "pitch": 1
+      }
+    ]
+  },
+  "golem.gold.step": {
+    "subtitle": "subtitles.villagemind.golem.gold.step",
+    "sounds": [
+      {
+        "name": "villagemind:golem/c85/gold_1",
+        "volume": 1,
+        "pitch": 1
+      },
+      {
+        "name": "villagemind:golem/c85/gold_2",
+        "volume": 1,
+        "pitch": 1
+      },
+      {
+        "name": "villagemind:golem/c85/gold_3",
+        "volume": 1,
+        "pitch": 1
+      }
+    ]
+  }
+}

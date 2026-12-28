@@ -1,0 +1,39 @@
+{
+  "sha256": "81aa9c9e75dd00d93e02d5220ade9034461567e5613867ac348e10d582dba2dc",
+  "suites": [
+    {
+      "lane": "sheepfix",
+      "cases": 2,
+      "exit": "0",
+      "xml_sha256": "52743676d04813c092c5532a5646239d8da0f5cd2a3519f9a224636e709e4625"
+    },
+    {
+      "lane": "lighting",
+      "cases": 6,
+      "exit": "0",
+      "xml_sha256": "c0afdbd99d37d226fe06244ef7e0f5b9dfcf955e356c59ce8bf7f36dcb961a54"
+    },
+    {
+      "lane": "audio",
+      "cases": 4,
+      "exit": "0",
+      "xml_sha256": "6beb3ff9f0f9f23faf71f238042ed468b6c1df25871d67c289ec77f361ab3025"
+    },
+    {
+      "lane": "cow",
+      "cases": 11,
+      "exit": "0",
+      "xml_sha256": "5b6f0e3fbcae44d8d86b20127a9c884966ce3159e4d2eafa9cb731e7a94c38cd"
+    },
+    {
+      "lane": "native-c85-integrated-v4-final",
+      "cases": 3,
+      "exit": "0",
+      "xml_sha256": "ab12f884f5906e3c279f857637ad825b49b13dec77a80763c0c06ffe2e9cb70a"
+    }
+  ],
+  "new_executions": 26,
+  "previous_regression_executions": 34,
+  "total": 60,
+  "prior_red_preserved": "native-lanes-v1/resident: 2/3, V3 timing-sensitive fixture; V4 exact same product 3/3"
+}
