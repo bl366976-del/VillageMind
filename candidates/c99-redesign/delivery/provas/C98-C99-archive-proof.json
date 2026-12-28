@@ -1,0 +1,38 @@
+{
+  "version": "0.14.99-regente-redesign.1",
+  "base_sha256": "895d9d199ec4a45122db4b2916d127b6fddf13a768de4af5191b448c18911a2a",
+  "sha256": "bc46e8dc83c9d5984937f48285f6f20f0fbd67aa352afdf8cde6cb323524db8b",
+  "unchanged": 5562,
+  "changed": [
+    "assets/villagemind/textures/entity/solar_orc.png",
+    "br/villagemind/client/SolarOrcGeometry.class",
+    "br/villagemind/client/SolarOrcModel.class",
+    "br/villagemind/client/SolarOrcRenderer$Brush.class",
+    "br/villagemind/client/SolarOrcRenderer.class",
+    "br/villagemind/client/SolarRitualRenderer$Brush.class",
+    "br/villagemind/client/SolarRitualRenderer$Fragment.class",
+    "br/villagemind/client/SolarRitualRenderer$State.class",
+    "br/villagemind/client/SolarRitualRenderer.class",
+    "fabric.mod.json"
+  ],
+  "added": [
+    "br/villagemind/client/SolarOrcBodyAct$Pose.class",
+    "br/villagemind/client/SolarOrcBodyAct.class",
+    "br/villagemind/client/SolarRitualRenderer$Assembly.class"
+  ],
+  "removed": [],
+  "source_map": {
+    "br/villagemind/client/SolarOrcGeometry.class": "overlay",
+    "assets/villagemind/textures/entity/solar_orc.png": "res",
+    "br/villagemind/client/SolarOrcBodyAct.class": "overlay",
+    "br/villagemind/client/SolarOrcBodyAct$Pose.class": "overlay",
+    "br/villagemind/client/SolarOrcModel.class": "overlay",
+    "br/villagemind/client/SolarRitualRenderer$Fragment.class": "classes",
+    "br/villagemind/client/SolarRitualRenderer$Assembly.class": "classes",
+    "br/villagemind/client/SolarRitualRenderer$State.class": "classes",
+    "br/villagemind/client/SolarRitualRenderer.class": "classes",
+    "br/villagemind/client/SolarRitualRenderer$Brush.class": "classes",
+    "br/villagemind/client/SolarOrcRenderer$Brush.class": "overlay",
+    "br/villagemind/client/SolarOrcRenderer.class": "overlay"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "candidate_sha256": "bc46e8dc83c9d5984937f48285f6f20f0fbd67aa352afdf8cde6cb323524db8b",
+  "exit": 0,
+  "all_native_scene_pass": true,
+  "scenes": [
+    "C71_NATIVE_VISUAL_LEVITATION maxClearanceDmObserved=16 measuredActualYDelta=0.0 noServerFlight=true",
+    "C71_BRUTE_SEQUENCE ownAxe=true inspectedOwn=true noticedRitualAxe=true actualHeldRemoved=true nativeNonLootToss=true physicalAdvance=true contactThenRitualHandVisual=true actor=786e21d6-0bbc-4b92-8485-f01741b87fe0",
+    "C71_BOSS_CREATED uuid=3dccb92c-4225-41f4-a5b6-d9eb366d0c2b width,height,maxHP=2.05,3.8,220.0",
+    "C71_NATIVE_PASS RITUAL nativePiglin=786e21d6-0bbc-4b92-8485-f01741b87fe0 movement=2.8199999999999896 boss=3dccb92c-4225-41f4-a5b6-d9eb366d0c2b dimensions=2.05,3.8,220.0 framesTicks=174",
+    "C71_NATIVE_PASS BATTLE actions=[1, 2, 3] completed=3 minPlayerHP=14.75",
+    "C71_NATIVE_PASS REWARD exactDrop=1 nativePickup=true",
+    "C71_NATIVE_PASS SWORD enemyHP=12.128 charge=70",
+    "C71_NATIVE_PASS WARD charge=30 resistance=99 fireResistance=99"
+  ],
+  "raw_log_sha256": "f7547a6ce0a6e93064786bcb0bcf4dff33d7986fa6e595311ddc9f89e16b92c0"
+}

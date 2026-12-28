@@ -1,0 +1,44 @@
+{
+  "candidate_sha256": "bc46e8dc83c9d5984937f48285f6f20f0fbd67aa352afdf8cde6cb323524db8b",
+  "fixture_sha256": "391475bc12735acab3df365356f7c6219aae90ee6cb0584df7ec61fb18dac04a",
+  "capture": [
+    960,
+    540
+  ],
+  "native_frames": 1085,
+  "native_mean_fps": 39.61609410035683,
+  "same_camera": "fixed full body 3/4 front vector(4.1,.65,+7.4), rear(4.1,.65,-7.4), aim y1.95; FOV46; same studio floor/time/weather and 960x540",
+  "reference_native_png_matches_raw": true,
+  "speech_excerpt": true,
+  "correlations": [
+    {
+      "source_offset_s": 0.35,
+      "correlation": 0.9999996703845087,
+      "drift_ms": 0.0
+    },
+    {
+      "source_offset_s": 3.2,
+      "correlation": 0.9999999589333047,
+      "drift_ms": 0.0
+    },
+    {
+      "source_offset_s": 8.2,
+      "correlation": 0.9999998990054998,
+      "drift_ms": 0.0
+    },
+    {
+      "source_offset_s": 17.35,
+      "correlation": 0.9999998125706476,
+      "drift_ms": 0.0
+    }
+  ],
+  "native_actual_full_source_sha256": "997269710a62a01839b8f39a7fb615b121245ee1662858f0b2ebfd833d5c8f7e",
+  "actual_voice_event_count": 1,
+  "native_pose_sha256": "6e843f5a4a77d0d88ed2fae245786b2d636734cc57f1b2b62be93f8844e8e8a7",
+  "output_frames": 824,
+  "output_distinct_frames": 793,
+  "output_fps": 30,
+  "output_duration_s": 27.466666666666665,
+  "interpolation": false,
+  "video_sha256": "39db6a4ce66aa7af724cb056242d5d10854dc1f46e2a6cf296e9eaadafdc70d4"
+}
