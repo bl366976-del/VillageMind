@@ -1,0 +1,102 @@
+{
+  "golem.generic.guard.commit": {
+    "subtitle": "subtitles.villagemind.golem.generic.guard.commit",
+    "sounds": [
+      {
+        "name": "villagemind:golem/c87/guard_1",
+        "volume": 1,
+        "pitch": 1
+      },
+      {
+        "name": "villagemind:golem/c87/guard_2",
+        "volume": 1,
+        "pitch": 1
+      },
+      {
+        "name": "villagemind:golem/c87/guard_3",
+        "volume": 1,
+        "pitch": 1
+      }
+    ]
+  },
+  "golem.generic.scout.commit": {
+    "subtitle": "subtitles.villagemind.golem.generic.scout.commit",
+    "sounds": [
+      {
+        "name": "villagemind:golem/c87/scout_1",
+        "volume": 1,
+        "pitch": 1
+      },
+      {
+        "name": "villagemind:golem/c87/scout_2",
+        "volume": 1,
+        "pitch": 1
+      },
+      {
+        "name": "villagemind:golem/c87/scout_3",
+        "volume": 1,
+        "pitch": 1
+      }
+    ]
+  },
+  "golem.generic.work.commit": {
+    "subtitle": "subtitles.villagemind.golem.generic.work.commit",
+    "sounds": [
+      {
+        "name": "villagemind:golem/c87/work_1",
+        "volume": 1,
+        "pitch": 1
+      },
+      {
+        "name": "villagemind:golem/c87/work_2",
+        "volume": 1,
+        "pitch": 1
+      },
+      {
+        "name": "villagemind:golem/c87/work_3",
+        "volume": 1,
+        "pitch": 1
+      }
+    ]
+  },
+  "golem.generic.heal.commit": {
+    "subtitle": "subtitles.villagemind.golem.generic.heal.commit",
+    "sounds": [
+      {
+        "name": "villagemind:golem/c87/heal_1",
+        "volume": 1,
+        "pitch": 1
+      },
+      {
+        "name": "villagemind:golem/c87/heal_2",
+        "volume": 1,
+        "pitch": 1
+      },
+      {
+        "name": "villagemind:golem/c87/heal_3",
+        "volume": 1,
+        "pitch": 1
+      }
+    ]
+  },
+  "golem.generic.repair.commit": {
+    "subtitle": "subtitles.villagemind.golem.generic.repair.commit",
+    "sounds": [
+      {
+        "name": "villagemind:golem/c87/repair_1",
+        "volume": 1,
+        "pitch": 1
+      },
+      {
+        "name": "villagemind:golem/c87/repair_2",
+        "volume": 1,
+        "pitch": 1
+      },
+      {
+        "name": "villagemind:golem/c87/repair_3",
+        "volume": 1,
+        "pitch": 1
+      }
+    ]
+  }
+}

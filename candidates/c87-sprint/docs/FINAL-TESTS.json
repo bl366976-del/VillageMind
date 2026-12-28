@@ -1,0 +1,44 @@
+{
+  "sha256": "c4f53dffd12a4d6a3f5e0101e11a0061b8872ede211d6e6984ccda387123b584",
+  "suites": [
+    {
+      "lane": "abilityaudio",
+      "cases": 11,
+      "exit": "0",
+      "xml_sha256": "3a47925d829d39b92506072026441f61d54b826cc0efa1d8ac521a89a269dddd"
+    },
+    {
+      "lane": "ambient",
+      "cases": 4,
+      "exit": "0",
+      "xml_sha256": "16bf837d4a37ca151694f4b149b5ea5faf7ee05ce859222622d95c2834355c17"
+    },
+    {
+      "lane": "mason",
+      "cases": 7,
+      "exit": "0",
+      "xml_sha256": "8f639d791a575ca9d06e7c0dd2ce058844091ab5af121ec8c826280c650429e7"
+    },
+    {
+      "lane": "pig",
+      "cases": 10,
+      "exit": "0",
+      "xml_sha256": "885db7a972e1318b21e76f8d96e6ee5aea19cf216e6c1a4e061a03053539ce77"
+    },
+    {
+      "lane": "repair",
+      "cases": 10,
+      "exit": "0",
+      "xml_sha256": "e0272d686bbb03bff9bdd3aaf26512d795969e70acc512aa7711b6f646453859"
+    },
+    {
+      "lane": "zombieopt",
+      "cases": 11,
+      "exit": "0",
+      "xml_sha256": "61854e778f126c6c3a33d64eef9985528ba45c43c955e2beb45d4b9f4fcfcbb6"
+    }
+  ],
+  "new_executions": 53,
+  "previous_regression_executions": 46,
+  "total": 99
+}

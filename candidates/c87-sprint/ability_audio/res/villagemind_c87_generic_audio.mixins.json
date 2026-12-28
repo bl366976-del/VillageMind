@@ -1,0 +1,1 @@
+{"required":true,"package":"br.villagemind.catalog.mixin","compatibilityLevel":"JAVA_25","mixins":["GenericAbilityAudioMixin"],"injectors":{"defaultRequire":1}}
