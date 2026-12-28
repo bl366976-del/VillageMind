@@ -1,0 +1,92 @@
+{
+  "candidate_sha256": "f50e9c6b60f262659599ef99643e46c128d55a7dec5097a4f88fffa3f9dc1d66",
+  "native_wave_sha256": "1d229fab1fe7e3e2ccfa79ba3272edfacdeb23fb47bf6c4d96f704421fcde28d",
+  "capture_log_sha256": "2dbf4876d9e9231e79ba1e710f821f71c5b05a1b9e09e4ddd0285a9348c9d195",
+  "farewell_ogg_sha256": "485da2c50f7870ba5e897e7a44f7fd27680f16ee504ac0e99553fdf72a303dd6",
+  "source_duration_s": 3.85,
+  "source_last_audible_s": 3.5159166666666666,
+  "native_wave_duration_s": 62.61333333333334,
+  "timebase_offset_s": -21037.255262467166,
+  "independent_anchors": [
+    {
+      "mark": "RITUAL/BRUTE_INSPECT",
+      "variant": "brute_inspect_2.ogg",
+      "score": 0.9957135492802971,
+      "native_wave_s": 18.049,
+      "event_monotonic_s": 21055.305650023,
+      "offset_s": -21037.256650023002
+    },
+    {
+      "mark": "RITUAL/BRUTE_TOSS",
+      "variant": "brute_toss_1.ogg",
+      "score": 0.9972874189563159,
+      "native_wave_s": 19.265,
+      "event_monotonic_s": 21056.529807399,
+      "offset_s": -21037.264807399002
+    },
+    {
+      "mark": "RITUAL/BRUTE_GRASP",
+      "variant": "brute_grasp_3.ogg",
+      "score": 0.8130649101377724,
+      "native_wave_s": 21.323666666666668,
+      "event_monotonic_s": 21058.577541578,
+      "offset_s": -21037.253874911334
+    },
+    {
+      "mark": "SWORD/CAST",
+      "variant": "sword_release_3.ogg",
+      "score": 0.7997652695400108,
+      "native_wave_s": 53.483666666666664,
+      "event_monotonic_s": 21090.692659032,
+      "offset_s": -21037.208992365333
+    }
+  ],
+  "anchor_max_offset_error_ms": 46.27010183321545,
+  "reward_marks_monotonic_s": {
+    "intro": 21085.782844735,
+    "death": 21085.946504454,
+    "drop": 21085.992956722,
+    "end": 21089.673664354
+  },
+  "farewell_full_wave_correlation": 0.9928478725094805,
+  "farewell_wave_onset_s": 48.74766666666667,
+  "farewell_monotonic_estimate_s": 21086.002929133832,
+  "farewell_offset_from_death_ms": 56.42467983125243,
+  "farewell_offset_from_drop_ms": 9.972411833587103,
+  "native_whole_asset_available": true,
+  "native_whole_asset_wave_verified": true,
+  "segment_matches": [
+    {
+      "name": "first",
+      "source_start_s": 0.0,
+      "source_end_s": 1.0,
+      "native_wave_s": 48.74766666666667,
+      "expected_wave_s": 48.74766666666667,
+      "shift_ms": 0.0,
+      "correlation": 0.9999439117556923
+    },
+    {
+      "name": "middle",
+      "source_start_s": 1.0,
+      "source_end_s": 2.0,
+      "native_wave_s": 49.74766666666667,
+      "expected_wave_s": 49.74766666666667,
+      "shift_ms": 0.0,
+      "correlation": 0.994753537946602
+    },
+    {
+      "name": "tail",
+      "source_start_s": 2.2159166666666668,
+      "source_end_s": 3.5159166666666666,
+      "native_wave_s": 50.96358333333333,
+      "expected_wave_s": 50.96358333333333,
+      "shift_ms": 0.0,
+      "correlation": 0.9998856257705558
+    }
+  ],
+  "raw_wave_tail_after_asset_s": 10.015666666666668,
+  "selected_reward_end_minus_asset_end_s": -0.1792647798320104,
+  "selected_reward_end_minus_last_audible_s": 0.15481855349935358,
+  "selected_reward_contains_all_audible_estimate": true,
+  "scope": "Actual OpenAL captured native PCM and exact original farewell OGG only; normalized waveform alignment and late audible tail; selected reward video scene may omit tail, no generated audio or voice reconstruction."
+}

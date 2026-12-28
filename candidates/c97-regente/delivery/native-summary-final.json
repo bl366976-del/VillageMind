@@ -1,0 +1,434 @@
+{
+  "jar_sha256": "f50e9c6b60f262659599ef99643e46c128d55a7dec5097a4f88fffa3f9dc1d66",
+  "suites": [
+    {
+      "suite": "ritual_legado",
+      "path": "c96/qa-regente-legacy-exact-v2/ritual/report.xml",
+      "report_sha256": "8cc4c905c217f9ae049c669e0e0a58c4c09139122b891f3363048fcef87ccb6e",
+      "exit": 0,
+      "total": 20,
+      "cases": [
+        {
+          "name": "minecraft:always_pass",
+          "classname": "minecraft:empty",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc70qa:solar_encounter_qa_direct_boss_no_reward",
+          "classname": "vmc70qa:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc70qa:solar_encounter_qa_earned_sword_save_no_replay",
+          "classname": "vmc70qa:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc70qa:solar_encounter_qa_native_voice_pending_and_consumed_reload",
+          "classname": "vmc70qa:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc70qa:solar_encounter_qa_ritual_legacy_approach_skips_new_acting",
+          "classname": "vmc70qa:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc70qa:solar_encounter_qa_discard_no_ritual",
+          "classname": "vmc70qa:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc70qa:solar_encounter_qa_generic_kill_no_ritual",
+          "classname": "vmc70qa:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc70qa:solar_encounter_qa_ritual_save_reload_no_duplicate",
+          "classname": "vmc70qa:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc70qa:solar_encounter_qa_brute_native_weapon_choice",
+          "classname": "vmc70qa:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc70qa:solar_encounter_qa_brute_reload_before_discard",
+          "classname": "vmc70qa:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc70qa:solar_encounter_qa_brute_reload_after_discard",
+          "classname": "vmc70qa:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc70qa:solar_encounter_qa_ritual_lift_open_space",
+          "classname": "vmc70qa:arena_tall",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc70qa:solar_encounter_qa_ritual_lift_low_roof",
+          "classname": "vmc70qa:arena_tall",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc70qa:solar_encounter_qa_ritual_c70migration_mid_transform",
+          "classname": "vmc70qa:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc70qa:solar_encounter_qa_ritual_c71resume_mid_transform",
+          "classname": "vmc70qa:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc70qa:solar_encounter_qa_ritual_v4migration_mid_transform",
+          "classname": "vmc70qa:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc70qa:solar_encounter_qa_ritual_early_legacy_pressure_guard",
+          "classname": "vmc70qa:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc70qa:solar_encounter_qa_blocked_arena_no_boss",
+          "classname": "vmc70qa:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc70qa:solar_encounter_qa_three_native_attacks_and_saved_cooldown",
+          "classname": "vmc70qa:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc70qa:solar_encounter_qa_complete_encounter",
+          "classname": "vmc70qa:arena",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "suite": "espada",
+      "path": "c96/qa-regente-legacy-exact-v2/sword/report.xml",
+      "report_sha256": "42dfb27f64dd3aa3b88e8bf5dc4c7f8598be96ccb6fe5dc1ea15b2723a4b5da1",
+      "exit": 0,
+      "total": 14,
+      "cases": [
+        {
+          "name": "minecraft:always_pass",
+          "classname": "minecraft:empty",
+          "status": "PASS"
+        },
+        {
+          "name": "vmsunswordqa:sun_sword_qa_arc_native_and_persistence",
+          "classname": "vmsunswordqa:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmsunswordqa:sun_sword_qa_native_veto",
+          "classname": "vmsunswordqa:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmsunswordqa:sun_sword_qa_geometry_mutation",
+          "classname": "vmsunswordqa:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmsunswordqa:sun_sword_qa_no_reentry",
+          "classname": "vmsunswordqa:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmsunswordqa:sun_sword_qa_blocked_no_spend",
+          "classname": "vmsunswordqa:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmsunswordqa:sun_sword_qa_mantle",
+          "classname": "vmsunswordqa:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmsunswordqa:sun_sword_qa_multi_native",
+          "classname": "vmsunswordqa:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmsunswordqa:sun_sword_qa_blocked_visual_never_spawns",
+          "classname": "vmsunswordqa:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmsunswordqa:sun_sword_qa_ward_visual_ends_on_status_removal",
+          "classname": "vmsunswordqa:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmsunswordqa:sun_sword_qa_arc_visual_native_lifecycle",
+          "classname": "vmsunswordqa:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmsunswordqa:sun_sword_qa_native_melee_recharge",
+          "classname": "vmsunswordqa:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmsunswordqa:sun_sword_qa_daylight_and_roof",
+          "classname": "vmsunswordqa:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmsunswordqa:sun_sword_qa_ward_visual_follows_and_expires",
+          "classname": "vmsunswordqa:arena",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "suite": "testemunha",
+      "path": "c97/integrated_guardian/final-exact-v2/native-guardian/report.xml",
+      "report_sha256": "4595ce508617dad202ff877d977b3aa31b2e61c57dba6f1258881edd2ac2b2fb",
+      "exit": 0,
+      "total": 6,
+      "cases": [
+        {
+          "name": "minecraft:always_pass",
+          "classname": "minecraft:empty",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc95solarguardian:guardian_witness_qa_unbound_environmental_death_no_invented_witness",
+          "classname": "vmc95solarguardian:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc95solarguardian:guardian_witness_qa_administrative_death_no_ritual",
+          "classname": "vmc95solarguardian:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc95solarguardian:guardian_witness_qa_absent_bound_owner_no_nearest_witness_substitution",
+          "classname": "vmc95solarguardian:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc95solarguardian:guardian_witness_qa_true_player_killer_still_native_opponent",
+          "classname": "vmc95solarguardian:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc95solarguardian:guardian_witness_qa_bound_environment_real_ritual_calm_after_native_reload",
+          "classname": "vmc95solarguardian:arena",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "suite": "defesa",
+      "path": "c97/integrated_guardian/final-exact-v2/native-defense/report.xml",
+      "report_sha256": "0c5e91031149ae06a235f341d288bd781270a6270b571a752dfc10bb90eb6ca1",
+      "exit": 0,
+      "total": 9,
+      "cases": [
+        {
+          "name": "minecraft:always_pass",
+          "classname": "minecraft:empty",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc96defense:guardian_defense_qa_target_changes_during_windup_cancel_without_damage",
+          "classname": "vmc96defense:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc96defense:guardian_defense_qa_actual_villager_threat_one_native_sweep_no_splash_reentry",
+          "classname": "vmc96defense:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc96defense:guardian_defense_qa_actual_witness_threat_native_sweep",
+          "classname": "vmc96defense:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc96defense:guardian_defense_qa_fabric_permission_veto_no_damage",
+          "classname": "vmc96defense:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc96defense:guardian_defense_qa_target_revoked_by_permission_callback_no_damage",
+          "classname": "vmc96defense:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc96defense:guardian_defense_qa_unrelated_player_target_never_punished",
+          "classname": "vmc96defense:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc96defense:guardian_defense_qa_neutral_species_never_punished",
+          "classname": "vmc96defense:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc96defense:guardian_defense_qa_occluded_threat_never_punished",
+          "classname": "vmc96defense:arena",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "suite": "juramento",
+      "path": "c96/solar_full_voice/qa_v3_interrupt_flag/proof-integrated-C97.2/report.xml",
+      "report_sha256": "68677e116a2b7f38e668c17a519b35cb6b27e0ec54d978f690f618be7fa6a520",
+      "exit": 0,
+      "total": 4,
+      "cases": [
+        {
+          "name": "minecraft:always_pass",
+          "classname": "minecraft:empty",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc96full:solar_full_voice_qa_actual_villager_threat_interrupts_full_oath_and_native_single_defense_sweep",
+          "classname": "vmc96full:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc96full:solar_full_voice_qa_actual_direct_player_killer_legacy272and_legitimate_final_reward_subtitle",
+          "classname": "vmc96full:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc96full:solar_full_voice_qa_actual_bound_peaceful_ritual_full_oath1472and_no_replay_after_native_reload",
+          "classname": "vmc96full:arena",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "suite": "canon",
+      "path": "c96/solar_full_voice/qa_canon_dynamic/proof-integrated-C97.2/report.xml",
+      "report_sha256": "c8f012b0b865eb606308af884892b374c58d5e1eb01b84d64833e46f8301c29e",
+      "exit": 0,
+      "total": 3,
+      "cases": [
+        {
+          "name": "minecraft:always_pass",
+          "classname": "minecraft:empty",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc96canon:solar_canon_qa_final_subtitle_only_after_actual_eligible_reward_and_not_administrative_death",
+          "classname": "vmc96canon:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc96canon:solar_canon_qa_actual_peaceful_environmental_successor_only_addresses_real_returning_witness",
+          "classname": "vmc96canon:arena",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "suite": "musica",
+      "path": "c96/solar_music2/qa/run-integrated-c97-2/report.xml",
+      "report_sha256": "f3e9af9272b76f3a29fbcbbfac21aa7108e4bcb0481b2614b6b7866756ed80c1",
+      "exit": 0,
+      "total": 7,
+      "cases": [
+        {
+          "name": "vmc96solarmusicqa:solar_music_qa_every_actual_song_has_canonical_distinct_metadata",
+          "classname": "vmc96solarmusicqa:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "minecraft:always_pass",
+          "classname": "minecraft:empty",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc96solarmusicqa:solar_music_qa_actual_combat_participant_stops_approach",
+          "classname": "vmc96solarmusicqa:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc96solarmusicqa:solar_music_qa_eject_during_actual_approach_cancels",
+          "classname": "vmc96solarmusicqa:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc96solarmusicqa:solar_music_qa_first_discovery_pause_and_reload_native_history",
+          "classname": "vmc96solarmusicqa:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc96solarmusicqa:solar_music_qa_visible_source_across_trench_no_pretended_examination",
+          "classname": "vmc96solarmusicqa:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc96solarmusicqa:solar_music_qa_far_actual_original_source_native_walk_then_discovery",
+          "classname": "vmc96solarmusicqa:arena",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "suite": "musica_regressao",
+      "path": "c96/solar_music2/qa/run-integrated-c97-2-c92/report.xml",
+      "report_sha256": "99aa0e02bc83f96b591997a9aa2e4af65180ad8557c7c3f7b86f891e6331808f",
+      "exit": 0,
+      "total": 4,
+      "cases": [
+        {
+          "name": "vmc92solarqa:solar_music_qa_all_native_song_metadata_unique_variants_and_lines",
+          "classname": "vmc92solarqa:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "minecraft:always_pass",
+          "classname": "minecraft:empty",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc92solarqa:solar_music_qa_wall_occlusion_and_intro_deny_real_music",
+          "classname": "vmc92solarqa:arena",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc92solarqa:solar_music_qa_actual_two_original_songs_history_and_combat_stop",
+          "classname": "vmc92solarqa:arena",
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "suite": "crianca",
+      "path": "c95/solar_child/qa/run-integrated-c97-2/report.xml",
+      "report_sha256": "624ed2527effeb2a6425f6fc77b86ba263d8511a0dbaf135a105743c67653a62",
+      "exit": 0,
+      "total": 2,
+      "cases": [
+        {
+          "name": "minecraft:always_pass",
+          "classname": "minecraft:empty",
+          "status": "PASS"
+        },
+        {
+          "name": "vmc95child:solar_child_qa_real_baby_visibility_peaceful_recognition_persistence_and_threat_interrupt",
+          "classname": "vmc95child:arena",
+          "status": "PASS"
+        }
+      ]
+    }
+  ],
+  "total": 69,
+  "vanilla_controls": 9,
+  "passed": 69
+}

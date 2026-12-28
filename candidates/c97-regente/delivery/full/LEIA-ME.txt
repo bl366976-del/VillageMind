@@ -1,0 +1,8 @@
+VillageMind – montagem offline do JAR completo, sem versão base.
+Baixe todas as 4 partes e o manifesto para a mesma pasta, mais Montar.jar.
+No Windows execute Montar.bat; ou java -jar Montar.jar; alternativa python Montar.py.
+O programa só reconstrói o JAR e confere SHA-256; nunca instala automaticamente nem sobrescreve.
+Resultado: villagemind-0.14.97-regente.2.jar
+SHA-256 f50e9c6b60f262659599ef99643e46c128d55a7dec5097a4f88fffa3f9dc1d66
+Use Minecraft/Java/Fabric compatíveis com o mod. Faça backup dos mundos antes de substituir o mod.
+Se o GitHub estiver publico, Baixar-Montar.bat baixa as partes oficiais, confere todos os SHA-256 e monta o JAR em uma pasta nova. Nao executa codigo baixado, nao solicita credenciais nem altera mods do Minecraft.

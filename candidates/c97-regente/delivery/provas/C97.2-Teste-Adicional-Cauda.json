@@ -1,0 +1,294 @@
+{
+  "candidate_sha256": "f50e9c6b60f262659599ef99643e46c128d55a7dec5097a4f88fffa3f9dc1d66",
+  "fixture_sha256": "5e4ab42f533595aeeb3f641eeea6fd3c8de6b5a6228543fd3221256db9a63c1b",
+  "source_sha256": "997269710a62a01839b8f39a7fb615b121245ee1662858f0b2ebfd833d5c8f7e",
+  "source_exact_duration_s": 73.6,
+  "actual_audio_start_minus_accepted_estimate_ms": 588.5704006666663,
+  "one_event_started": 1,
+  "actual_openal_playing_samples": 74,
+  "last_playing_cursor_tick": 1460.5052,
+  "native_qa_sprint_command": "tick sprint 100t",
+  "natural_tail_samples": [],
+  "natural_tail_end_observed": false,
+  "actual_native_sprint_tps": 19,
+  "strict_tail_branch_verified": false,
+  "native_nine_phase_poses": [
+    {
+      "line": 1,
+      "render_samples": 350,
+      "mouth_range": [
+        0.0,
+        0.9949655
+      ],
+      "jaw_range": [
+        0.015,
+        0.31348965
+      ],
+      "earL_range": [
+        -0.345,
+        -0.13999999
+      ]
+    },
+    {
+      "line": 2,
+      "render_samples": 422,
+      "mouth_range": [
+        0.0,
+        0.9857654
+      ],
+      "jaw_range": [
+        0.015,
+        0.31072962
+      ],
+      "earL_range": [
+        -0.32983392,
+        -0.30503604
+      ]
+    },
+    {
+      "line": 3,
+      "render_samples": 1146,
+      "mouth_range": [
+        0.0,
+        0.99882436
+      ],
+      "jaw_range": [
+        0.015,
+        0.31464732
+      ],
+      "earL_range": [
+        -0.30501705,
+        -0.2734603
+      ]
+    },
+    {
+      "line": 4,
+      "render_samples": 1532,
+      "mouth_range": [
+        0.0,
+        0.9846904
+      ],
+      "jaw_range": [
+        0.015,
+        0.31040713
+      ],
+      "earL_range": [
+        -0.2733572,
+        -0.1865902
+      ]
+    },
+    {
+      "line": 5,
+      "render_samples": 1482,
+      "mouth_range": [
+        0.0,
+        0.9741996
+      ],
+      "jaw_range": [
+        0.015,
+        0.3072599
+      ],
+      "earL_range": [
+        -0.18648511,
+        -0.14326267
+      ]
+    },
+    {
+      "line": 6,
+      "render_samples": 740,
+      "mouth_range": [
+        0.0,
+        0.9899338
+      ],
+      "jaw_range": [
+        0.015,
+        0.31198013
+      ],
+      "earL_range": [
+        -0.14306793,
+        -0.107999995
+      ]
+    },
+    {
+      "line": 7,
+      "render_samples": 732,
+      "mouth_range": [
+        0.0,
+        0.9859995
+      ],
+      "jaw_range": [
+        0.015,
+        0.31079987
+      ],
+      "earL_range": [
+        -0.20895085,
+        -0.122812554
+      ]
+    },
+    {
+      "line": 8,
+      "render_samples": 464,
+      "mouth_range": [
+        0.0,
+        0.97660184
+      ],
+      "jaw_range": [
+        0.015,
+        0.30798054
+      ],
+      "earL_range": [
+        -0.30742913,
+        -0.21028468
+      ]
+    },
+    {
+      "line": 9,
+      "render_samples": 460,
+      "mouth_range": [
+        0.0,
+        0.98037165
+      ],
+      "jaw_range": [
+        0.015,
+        0.3091115
+      ],
+      "earL_range": [
+        -0.322,
+        -0.24002835
+      ]
+    }
+  ],
+  "native_pause_poses": [
+    {
+      "gap_after_line": 1,
+      "render_samples": 46,
+      "mouth_min": 0.0,
+      "jaw_min": 0.015,
+      "jaw_max": 0.01875329
+    },
+    {
+      "gap_after_line": 2,
+      "render_samples": 42,
+      "mouth_min": 0.0,
+      "jaw_min": 0.015,
+      "jaw_max": 0.015
+    },
+    {
+      "gap_after_line": 3,
+      "render_samples": 108,
+      "mouth_min": 0.0,
+      "jaw_min": 0.015,
+      "jaw_max": 0.015
+    },
+    {
+      "gap_after_line": 4,
+      "render_samples": 36,
+      "mouth_min": 0.0,
+      "jaw_min": 0.015,
+      "jaw_max": 0.015
+    },
+    {
+      "gap_after_line": 5,
+      "render_samples": 102,
+      "mouth_min": 0.0,
+      "jaw_min": 0.015,
+      "jaw_max": 0.015
+    },
+    {
+      "gap_after_line": 6,
+      "render_samples": 42,
+      "mouth_min": 0.0,
+      "jaw_min": 0.015,
+      "jaw_max": 0.026471265
+    },
+    {
+      "gap_after_line": 7,
+      "render_samples": 44,
+      "mouth_min": 0.0,
+      "jaw_min": 0.015,
+      "jaw_max": 0.015
+    },
+    {
+      "gap_after_line": 8,
+      "render_samples": 34,
+      "mouth_min": 0.0,
+      "jaw_min": 0.015,
+      "jaw_max": 0.015
+    }
+  ],
+  "native_closed_after_end": true,
+  "pcm_correlations": [
+    {
+      "line": 1,
+      "source_offset_s": 0.35,
+      "native_offset_s": 0.35,
+      "score": 0.9999996750602819,
+      "drift_ms": 0.0
+    },
+    {
+      "line": 2,
+      "source_offset_s": 3.1810833333333335,
+      "native_offset_s": 3.1810833333333335,
+      "score": 0.9999999672216389,
+      "drift_ms": 0.0
+    },
+    {
+      "line": 3,
+      "source_offset_s": 8.132291666666667,
+      "native_offset_s": 8.132291666666667,
+      "score": 0.9999997905905735,
+      "drift_ms": 0.0
+    },
+    {
+      "line": 4,
+      "source_offset_s": 17.3473125,
+      "native_offset_s": 17.3473125,
+      "score": 0.9999999274512299,
+      "drift_ms": 0.0
+    },
+    {
+      "line": 5,
+      "source_offset_s": 27.268833333333333,
+      "native_offset_s": 27.268833333333333,
+      "score": 0.9999999703152245,
+      "drift_ms": 0.0
+    },
+    {
+      "line": 6,
+      "source_offset_s": 37.35104166666667,
+      "native_offset_s": 37.35104166666667,
+      "score": 0.9999999619464975,
+      "drift_ms": 0.0
+    },
+    {
+      "line": 7,
+      "source_offset_s": 45.16897916666667,
+      "native_offset_s": 45.16897916666667,
+      "score": 0.999999671700364,
+      "drift_ms": 0.0
+    },
+    {
+      "line": 8,
+      "source_offset_s": 57.73866666666667,
+      "native_offset_s": 57.73866666666667,
+      "score": 0.9999995878657327,
+      "drift_ms": 0.0
+    },
+    {
+      "line": 9,
+      "source_offset_s": 65.7739375,
+      "native_offset_s": 65.7739375,
+      "score": 0.999999711103069,
+      "drift_ms": 0.0
+    }
+  ],
+  "tail": {
+    "source_offset_s": 71.5,
+    "score": 0.99999995063611,
+    "drift_ms": 0.0
+  },
+  "focused_tail_frame_count": 330,
+  "native_wave_sha256": "0f5c1d225a7fc0659e4178127e2e9bb126c0f411bdd0c952e8833d1a1b0c2da3",
+  "native_pose_sha256": "e83b135cb04f96f780e4a16528247d59edf4b07cabc1bb8bb66af055fdd4fbb1",
+  "fixture_scope": "Accelerated QA attempt: actual vanilla tick sprint100t at authoritative age1380, engine completed 19TPS so no acceleration observed; strict natural-tail branch did not manifest, real native staged peaceful completion, no fabricated entity age or direct sound playback, no normal gameplay timing claim."
+}
