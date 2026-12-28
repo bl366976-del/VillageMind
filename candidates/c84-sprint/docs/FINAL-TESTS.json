@@ -1,0 +1,32 @@
+{
+  "sha256": "f215f5fe0525818b4804c18261ce350a7c70c148ec556bf3bcbc04fdbb2ba2aa",
+  "suites": [
+    {
+      "lane": "animal",
+      "cases": 11,
+      "exit": "0",
+      "xml_sha256": "96524991e50ee8cb197ec64e574b8f55bdcc623c61af5704309c266d4aad1bfd"
+    },
+    {
+      "lane": "community",
+      "cases": 5,
+      "exit": "0",
+      "xml_sha256": "909cae76692e353f9a1d0534d61d42e9d4f772ad7db2608b8e70ffd15105b5aa"
+    },
+    {
+      "lane": "profession",
+      "cases": 6,
+      "exit": "0",
+      "xml_sha256": "dbdec82a87b09c7a33c31aca3c0bac0bad6db753c5c6c0d18eb426bea1af8d43"
+    },
+    {
+      "lane": "sound",
+      "cases": 3,
+      "exit": "0",
+      "xml_sha256": "f9efa4ebc9c7c84b18c5a845871061696550fe6694bfc3cd4bbb9a1e9d2aad3a"
+    }
+  ],
+  "new_executions": 25,
+  "previous_regression_executions": 44,
+  "total": 69
+}
