@@ -1,0 +1,93 @@
+{
+  "candidate_sha": "6ebebf9e477276f176adee2759f09655d2c83756b4606bf47186683d81fdc18e",
+  "executions": 67,
+  "controls": 12,
+  "unique_mod_tests": 55,
+  "processes": 12,
+  "runs": [
+    {
+      "path": "native-lanes-v2/core",
+      "passed": 5,
+      "vanilla": 1,
+      "exit": 0,
+      "sha": "6ebebf9e477276f176adee2759f09655d2c83756b4606bf47186683d81fdc18e"
+    },
+    {
+      "path": "native-lanes-v2/golem",
+      "passed": 3,
+      "vanilla": 1,
+      "exit": 0,
+      "sha": "6ebebf9e477276f176adee2759f09655d2c83756b4606bf47186683d81fdc18e"
+    },
+    {
+      "path": "native-lanes-v2/illager",
+      "passed": 12,
+      "vanilla": 1,
+      "exit": 0,
+      "sha": "6ebebf9e477276f176adee2759f09655d2c83756b4606bf47186683d81fdc18e"
+    },
+    {
+      "path": "native-lanes-v2/inspector",
+      "passed": 4,
+      "vanilla": 1,
+      "exit": 0,
+      "sha": "6ebebf9e477276f176adee2759f09655d2c83756b4606bf47186683d81fdc18e"
+    },
+    {
+      "path": "native-lanes-v2/resident",
+      "passed": 3,
+      "vanilla": 1,
+      "exit": 0,
+      "sha": "6ebebf9e477276f176adee2759f09655d2c83756b4606bf47186683d81fdc18e"
+    },
+    {
+      "path": "native-lanes-v2/slime",
+      "passed": 3,
+      "vanilla": 1,
+      "exit": 0,
+      "sha": "6ebebf9e477276f176adee2759f09655d2c83756b4606bf47186683d81fdc18e"
+    },
+    {
+      "path": "qa/regression-v2/hybrid",
+      "passed": 6,
+      "vanilla": 1,
+      "exit": 0,
+      "sha": "6ebebf9e477276f176adee2759f09655d2c83756b4606bf47186683d81fdc18e"
+    },
+    {
+      "path": "qa/regression-v2/illager",
+      "passed": 8,
+      "vanilla": 1,
+      "exit": 0,
+      "sha": "6ebebf9e477276f176adee2759f09655d2c83756b4606bf47186683d81fdc18e"
+    },
+    {
+      "path": "qa/regression-v2/regression",
+      "passed": 9,
+      "vanilla": 1,
+      "exit": 0,
+      "sha": "6ebebf9e477276f176adee2759f09655d2c83756b4606bf47186683d81fdc18e"
+    },
+    {
+      "path": "qa/regression-v2/slime",
+      "passed": 5,
+      "vanilla": 1,
+      "exit": 0,
+      "sha": "6ebebf9e477276f176adee2759f09655d2c83756b4606bf47186683d81fdc18e"
+    },
+    {
+      "path": "qa/extra-v2/integration",
+      "passed": 3,
+      "vanilla": 1,
+      "exit": 0,
+      "sha": "6ebebf9e477276f176adee2759f09655d2c83756b4606bf47186683d81fdc18e"
+    },
+    {
+      "path": "qa/extra-v2/social",
+      "passed": 6,
+      "vanilla": 1,
+      "exit": 0,
+      "sha": "6ebebf9e477276f176adee2759f09655d2c83756b4606bf47186683d81fdc18e"
+    }
+  ]
+}

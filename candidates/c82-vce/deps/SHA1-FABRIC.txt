@@ -1,0 +1,4 @@
+7c7f9831e9f27b303d5d08decb5f4258a9f03296  loader.jar
+593ef52db83c79b428c8a14de4cfa5af4eb0f8d8  api.jar
+99474203d4296bbebebfe1209089ef9fc1e6be2e  gametest.jar
+98e86d4209a18ecd50f138ceb35be757489bc34a  client-gametest.jar

@@ -1,0 +1,2 @@
+# Repositório e base
+Consulta autorizada em 28/12/2026: repositório privado bl366976-del/VillageMind, branch main, commit efc6d39f8d4c03ada2844c3fe64ee6ea0857df1f (20/12; 0.7.0). A branch principal é anterior às versões experimentais posteriores. Não misturar fontes C82 com o checkout antigo nem afirmar que esse main compila uma versão C81/C82. Base validada da entrega: JAR C81.3 preservado na Biblioteca, com fontes incrementais e referências históricas. Registrar C82 em candidato separado, sem substituir main.
