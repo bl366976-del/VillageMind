@@ -1,0 +1,128 @@
+{
+  "candidate_sha256": "d272bc45c2bd507eeaf1685a7b4a61a569ff69b7c9c72621100db80455fb472e",
+  "native": [
+    {
+      "lane": "cargo",
+      "cases": 14,
+      "failed": 0,
+      "exit": 0,
+      "xml": "root-regression-v1/cargo/report.xml",
+      "sha256": "948c9c78e3e98d3805c8bc72afdb86414de5e2de966ba510429fbc4827fa4c49"
+    },
+    {
+      "lane": "hybrid",
+      "cases": 6,
+      "failed": 0,
+      "exit": 0,
+      "xml": "root-regression-v1/hybrid/report.xml",
+      "sha256": "bf909515183d0b20b94387e88d050eeab8d6091dea5643e68a3cebbb5ce441ed"
+    },
+    {
+      "lane": "redstone",
+      "cases": 6,
+      "failed": 0,
+      "exit": 0,
+      "xml": "root-regression-v1/redstone/report.xml",
+      "sha256": "55d60dcee982b648d4f4188bfe661e2f20b0a06e42fb758009dae22dbe22b83b"
+    },
+    {
+      "lane": "slime",
+      "cases": 7,
+      "failed": 0,
+      "exit": 0,
+      "xml": "root-regression-v1/slime/report.xml",
+      "sha256": "5482371f094d608795b7493d87342212df7d681ebe5733e641d3b71be7ccffea"
+    },
+    {
+      "lane": "solar",
+      "cases": 5,
+      "failed": 0,
+      "exit": 0,
+      "xml": "root-regression-v1/solar/report.xml",
+      "sha256": "bc564324380cd6ab4971922dac5ae29d8d6f1eca56c4a7ef0e9d8ba187cb2c3d"
+    },
+    {
+      "lane": "vital",
+      "cases": 6,
+      "failed": 0,
+      "exit": 0,
+      "xml": "root-regression-v1/vital/report.xml",
+      "sha256": "92f2b259e860270e6dbf6619686d025732f373c5bde3e7ea44cf7d4be3622a1b"
+    },
+    {
+      "lane": "run-integrated-c91",
+      "cases": 12,
+      "failed": 0,
+      "exit": 0,
+      "xml": "polar/qa/run-integrated-c91/report.xml",
+      "sha256": "38f4471d4021e7ec1037d1dadad58e8318a93988f6b3f63c860ac2432b5d2e88"
+    },
+    {
+      "lane": "integrated-inspector",
+      "cases": 4,
+      "failed": 0,
+      "exit": 0,
+      "xml": "chronicle/qa/proof/integrated-inspector/report.xml",
+      "sha256": "abd9d61b76088d97b13c90b4802292e78f2126d601889558a7a0c08f3b25bae4"
+    },
+    {
+      "lane": "integrated-mentoring",
+      "cases": 3,
+      "failed": 0,
+      "exit": 0,
+      "xml": "chronicle/qa/proof/integrated-mentoring/report.xml",
+      "sha256": "b1c122c0d034f36e76bc9ff59a0ae95c459383bee0d97e6d0e5498c8f48690e8"
+    },
+    {
+      "lane": "integrated-chronicle",
+      "cases": 3,
+      "failed": 0,
+      "exit": 0,
+      "xml": "chronicle/qa/proof/integrated-chronicle/report.xml",
+      "sha256": "8800164418914c743ce3ba1209ba435908e8720e87158633d36097c7534ffeed"
+    },
+    {
+      "lane": "integrated-aid",
+      "cases": 4,
+      "failed": 0,
+      "exit": 0,
+      "xml": "chronicle/qa/proof/integrated-aid/report.xml",
+      "sha256": "b4a8d3f5915b7f476573a78fcc07fc38b2dde94b7d70d185261134fa0147b9b5"
+    },
+    {
+      "lane": "integrated-sign",
+      "cases": 3,
+      "failed": 0,
+      "exit": 0,
+      "xml": "chronicle/qa/proof/integrated-sign/report.xml",
+      "sha256": "303cbd20648e6e06d7fdb10a607afb199a387fd54889700f567e1a7d564e5364"
+    },
+    {
+      "lane": "integrated-social",
+      "cases": 2,
+      "failed": 0,
+      "exit": 0,
+      "xml": "chronicle/qa/proof/integrated-social/report.xml",
+      "sha256": "ade70f57c64aeaa666a55fd08ca1891a8981051fffeba696a0f12a00373f1de7"
+    },
+    {
+      "lane": "rabbit",
+      "cases": 14,
+      "failed": 0,
+      "exit": 0,
+      "xml": "prior-native/rabbit/report.xml",
+      "sha256": "1b9018d0705bae9fe558b6ceaf532c3433c47cbc22a0a52d307881a91675a16a"
+    },
+    {
+      "lane": "records",
+      "cases": 4,
+      "failed": 0,
+      "exit": 0,
+      "xml": "prior-native/records/report.xml",
+      "sha256": "6d4e9af6e020a581ea2e4689c8bd352dd4cf203a5f50c2b71cafd2cece2a7c44"
+    }
+  ],
+  "executions_observed": 93,
+  "failed_observed": 0,
+  "notes": "Actual distinct integrated report paths only, controls repeated, N250 previous C90 proof separately."
+}
