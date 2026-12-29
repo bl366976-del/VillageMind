@@ -1,0 +1,24 @@
+[
+  {
+    "take": "ancestral",
+    "asr_model": "Systran/faster-whisper-tiny multilingual int8 CPU",
+    "transcript": "Finalmente, a língua dos homens é minha, que o céu se testemu em um nascimento do regente solar, o machado suzuja, assim como gole em proteger, ele também em proteger",
+    "median_f0_estimate_hz": 115.10857563489142,
+    "audible_voice_confirmed_by_machine_only": true,
+    "native_integration": false,
+    "ogg_decode_samples": 222402,
+    "frame_count": 279,
+    "true_peak_dbfs_estimate": -1.0679302834528686
+  },
+  {
+    "take": "solar",
+    "asr_model": "Systran/faster-whisper-tiny multilingual int8 CPU",
+    "transcript": "Finalmente, a língua dos homens é minha, que os céus testemam em um nascimento do regente solar, o machado susturra, assim como gole em proteger, ele também protegeré.",
+    "median_f0_estimate_hz": 101.69491525423729,
+    "audible_voice_confirmed_by_machine_only": true,
+    "native_integration": false,
+    "ogg_decode_samples": 224363,
+    "frame_count": 281,
+    "true_peak_dbfs_estimate": -1.043385400129425
+  }
+]
