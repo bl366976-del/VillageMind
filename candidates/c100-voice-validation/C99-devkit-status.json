@@ -1,0 +1,11 @@
+{
+  "base": "0.14.99-regente-redesign.1",
+  "jar_sha256": "bc46e8dc83c9d5984937f48285f6f20f0fbd67aa352afdf8cde6cb323524db8b",
+  "artifact_count": 13,
+  "unpacked_entries": 5575,
+  "source_snapshot_entries": 1021,
+  "runtime_ready": true,
+  "downloaded_dependencies": 80,
+  "java": "openjdk version \"25.0.5.1\" 2026-11-17 LTS",
+  "compile_smoke": "SolarOrcGeometry.java passed"
+}

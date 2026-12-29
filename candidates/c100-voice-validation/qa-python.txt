@@ -1,0 +1,11 @@
+test_bounds (test_envelopes.Tests.test_bounds) ... ok
+test_empty (test_envelopes.Tests.test_empty) ... ok
+test_no_audio (test_envelopes.Tests.test_no_audio) ... ok
+test_short (test_envelopes.Tests.test_short) ... ok
+test_silence (test_envelopes.Tests.test_silence) ... ok
+test_traversal (test_envelopes.Tests.test_traversal) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.004s
+
+OK

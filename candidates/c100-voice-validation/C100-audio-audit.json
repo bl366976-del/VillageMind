@@ -1,0 +1,1135 @@
+{
+  "commit": "2ca9248fb15131de5adabb06f2ca3b5c7000e35b",
+  "zip_sha256": "664fbead409665841c2f3c0c908bb748e914b024c6be8e2e3deb5c8b32f2b678",
+  "audio_count": 66,
+  "decode_pass": 66,
+  "duration_total": 359.967424,
+  "clips": [
+    {
+      "name": "eclipse.ogg",
+      "sha256": "6b7a754110a1809803d5ff097f252794dc45f910e65abf59bd3a1da672e9a038",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "1.544146"
+      }
+    },
+    {
+      "name": "lance.ogg",
+      "sha256": "0af5004e1595cf8e968aa29a5482cf3dd36a4529ef66a518d7a603b09df34b22",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "1.892438"
+      }
+    },
+    {
+      "name": "circle.ogg",
+      "sha256": "95906365521895c4cc63f75ad4e06f25b9b6a77e2b1783612b7f11d61980a063",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "1.462875"
+      }
+    },
+    {
+      "name": "divine.ogg",
+      "sha256": "0957c52957be44c574d679500609a1c143c2798eb863eae6d5405fa4e1ea63b8",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "2.681917"
+      }
+    },
+    {
+      "name": "promise.ogg",
+      "sha256": "1890cdc9990fd21fdd7a0d665a2afd883e7b471a951838e40eefebf8974516b7",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "1.683458"
+      }
+    },
+    {
+      "name": "mercy.ogg",
+      "sha256": "03a35f9699243792baf97fa4599abdf06a195f8daaca58ad0c0fad96d024986f",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "5.965000"
+      }
+    },
+    {
+      "name": "truce.ogg",
+      "sha256": "d4c59fc80457dac9ccab68a83890511e4c7e4ae55620f43e77504ea2436f6b05",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "4.455708"
+      }
+    },
+    {
+      "name": "old_friend.ogg",
+      "sha256": "4a52a89461ca4a08a85677678ded7573ddc7c3324af3f084aa8cb78e34d970a3",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "3.227583"
+      }
+    },
+    {
+      "name": "blessing.ogg",
+      "sha256": "8864edc0287f80cf4f27f6474b4d601c0c2f3251377aff09d95c56914b7b2d53",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "6.257792"
+      }
+    },
+    {
+      "name": "honour.ogg",
+      "sha256": "b39c53fbca68dcd036a0fe5e1e111983ed793ad83d8da5704d403de3d00b0572",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "6.960917"
+      }
+    },
+    {
+      "name": "shield.ogg",
+      "sha256": "86f285ba2ec623558b18eb5e9e55252bd36e05e710e57253533210cb9a2111d3",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "6.835750"
+      }
+    },
+    {
+      "name": "victor.ogg",
+      "sha256": "ffac62ddb7d1148fa2fa78bbc4063e2315d1e5822d3beed9f530d46e1237c94f",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "6.336521"
+      }
+    },
+    {
+      "name": "brother.ogg",
+      "sha256": "a7f9b1b64c30f8be677e35cd09a658d435bfbf9cd5a14e277e38ddf0293d5fdb",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "6.989208"
+      }
+    },
+    {
+      "name": "creator.ogg",
+      "sha256": "fd622f4c62c65f38c0f80581d0e6d5651c0aec6572e525203824d5a565fb92fa",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "15.514938"
+      }
+    },
+    {
+      "name": "sunset.ogg",
+      "sha256": "48b03fe74fbc7a773f3d7de3233d10da69b447a6ad774a403d922d2d14f74660",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "5.860500"
+      }
+    },
+    {
+      "name": "dawn.ogg",
+      "sha256": "2bfe6ec0c496be0960c3b73db2279b11932c7836765045f7f39bd61fd58ae225",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "6.002375"
+      }
+    },
+    {
+      "name": "alone.ogg",
+      "sha256": "45e7c28b0a352afb94a4c29c92d9bdbef958d552f905a2c50e151653aebf8a4f",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "3.215979"
+      }
+    },
+    {
+      "name": "alone_end.ogg",
+      "sha256": "ec1051860e90486fbca6ae65004c159bddb3b913222664a995c805eb35da082b",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "3.831313"
+      }
+    },
+    {
+      "name": "resolve.ogg",
+      "sha256": "544e0d1ed93c953ba6e023c42c45a25c2bceb9d8d1f4cdba84465f72a9f94950",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "4.365354"
+      }
+    },
+    {
+      "name": "villagemind_solar_music_line_music_aldeia_que_respira.ogg",
+      "sha256": "03dde2dcb785e9c263f646be5f85606308f67035a8e7ad3d77011d1afc6c10f3",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "3.297250"
+      }
+    },
+    {
+      "name": "villagemind_solar_music_line_music_juramento_solar.ogg",
+      "sha256": "db4019a4dd596367c10db04900615fe5e7b1a44f14b9da8546d0d0974e0f3872",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "5.001375"
+      }
+    },
+    {
+      "name": "villagemind_solar_music_line_music_disc_13.ogg",
+      "sha256": "2cbd882e6c51ee6ebb1469660f935fdde2afbafba9ffdc5760058b9e4f1f165d",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "2.333625"
+      }
+    },
+    {
+      "name": "villagemind_solar_music_line_music_disc_cat.ogg",
+      "sha256": "6c1e6ceb085411245e635e6f54a8e7da5f4ea2aa85469bd2ec2c3a6efecb4b43",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "2.937333"
+      }
+    },
+    {
+      "name": "villagemind_solar_music_line_music_disc_blocks.ogg",
+      "sha256": "24e29472fbdadc2d9782b64f74fd90375e33c34329502f8e06179cb8473a6d5e",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "3.596563"
+      }
+    },
+    {
+      "name": "villagemind_solar_music_line_music_disc_chirp.ogg",
+      "sha256": "9764e8d6c6fca92f68ad9d4af04e46a0d89cd7c39743b9c9ac5e51beeba78529",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "1.915667"
+      }
+    },
+    {
+      "name": "villagemind_solar_music_line_music_disc_far.ogg",
+      "sha256": "2739959f1ed365191d1003ef5e70671389812a68f7ade9e45206bb03c2ac446d",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "2.472938"
+      }
+    },
+    {
+      "name": "villagemind_solar_music_line_music_disc_mall.ogg",
+      "sha256": "7ed12f205ae54f2088c6906022515090acfef799d681f0fddb0e32c111665c80",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "3.134708"
+      }
+    },
+    {
+      "name": "villagemind_solar_music_line_music_disc_mellohi.ogg",
+      "sha256": "bd077f94434a1176c0e1af6fa73ef2ed43bd3f8d86814d4c67bae094729f06e5",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "2.902500"
+      }
+    },
+    {
+      "name": "villagemind_solar_music_line_music_disc_stal.ogg",
+      "sha256": "479e0f566781d0c7ba805b624430f46b148661dd333f6f8883d2c48ddfaa45e2",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "3.399188"
+      }
+    },
+    {
+      "name": "villagemind_solar_music_line_music_disc_strad.ogg",
+      "sha256": "6712d3dcb887e95614e0df2bd2a7e4b53656e05fad510cc2084f46ebde20874d",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "3.750042"
+      }
+    },
+    {
+      "name": "villagemind_solar_music_line_music_disc_ward.ogg",
+      "sha256": "58bc4f7144435cd6a86d90e367a9cad7fcd8ad97dc1dd513527c33634a5df6bb",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "3.459792"
+      }
+    },
+    {
+      "name": "villagemind_solar_music_line_music_disc_11.ogg",
+      "sha256": "7fc41ecf4ba5485ac5ae543b4c885c73ec064e65966b9a94faab2dce5a44619f",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "4.107396"
+      }
+    },
+    {
+      "name": "villagemind_solar_music_line_music_disc_wait.ogg",
+      "sha256": "16fa6a348d65f53672c4d845ef37cf8b4f14a2096750d55e33bf3429b9a40bcb",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "1.637021"
+      }
+    },
+    {
+      "name": "villagemind_solar_music_line_music_disc_pigstep.ogg",
+      "sha256": "c5b309eb0c2da46bebde3522cedfad383a92fbcad5a47327b86a4d8ebb50b9bf",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "4.002917"
+      }
+    },
+    {
+      "name": "villagemind_solar_music_line_music_disc_otherside.ogg",
+      "sha256": "bcaf415b6328d8d6cc75cc84d9ee717930ca0c0d217b2fab25837a0717e12dfe",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "3.007000"
+      }
+    },
+    {
+      "name": "villagemind_solar_music_line_music_disc_5.ogg",
+      "sha256": "54b018525dc12bab5d12206b0a977cd48c9ad9fdbdfcc2f045cf4a8142b0858f",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "3.181146"
+      }
+    },
+    {
+      "name": "villagemind_solar_music_line_music_disc_relic.ogg",
+      "sha256": "de4348c70f6a94bfcee147994b7d224e18f31708529c8ef0622ad35f987df4f4",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "3.552667"
+      }
+    },
+    {
+      "name": "villagemind_solar_music_line_music_disc_creator.ogg",
+      "sha256": "02c9f7f268aa94b48e16e6a19e569f7618de4561518226fc7ddb43649f6776d5",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "3.123104"
+      }
+    },
+    {
+      "name": "villagemind_solar_music_line_music_disc_creator_music_box.ogg",
+      "sha256": "196a25bf5f47a72d042ba45eac6c7c45b6825050c4f01cbfd67f4fb382e89bce",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "3.622333"
+      }
+    },
+    {
+      "name": "villagemind_solar_music_line_music_disc_precipice.ogg",
+      "sha256": "1172bff4e245d315a3e5ea9534f6a6653d2f8ed13985fbb237a86898775c5789",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "3.761646"
+      }
+    },
+    {
+      "name": "villagemind_solar_music_line_music_disc_tears.ogg",
+      "sha256": "fd631fef473e120de56526edab56d4872da033c2e0eda9c668e052d1fb18251d",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "3.773250"
+      }
+    },
+    {
+      "name": "villagemind_solar_music_line_music_disc_lava_chicken.ogg",
+      "sha256": "f412df754fcb27553c2f641d6da10641e258ef4f88bd3521b8c129a9089f68c7",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "3.689438"
+      }
+    },
+    {
+      "name": "villagemind_solar_music_line_music_disc_bounce.ogg",
+      "sha256": "fcac5ffd6168b9ca625553ec32bafc79e3f9614e72dd620571ba6a7fa082e7b1",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "4.086729"
+      }
+    },
+    {
+      "name": "villagemind_solar_music_line_music_disc_flurry.ogg",
+      "sha256": "9b0b3c79e6a984a9e79235894a08e582d1aad5bbbbd393557534659d6a6f389f",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "3.866125"
+      }
+    },
+    {
+      "name": "villagemind_solar_music_line_unknown.ogg",
+      "sha256": "a7ce6965bdd520fb46539e5785a1dbd12abfa3faea6770e92243089278327b1c",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "3.991313"
+      }
+    },
+    {
+      "name": "villagemind_solar_music_first.ogg",
+      "sha256": "306514f2145a7ab86acd3151d80baaf6f826f96116b3786991309f6e881ed101",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "6.696438"
+      }
+    },
+    {
+      "name": "villagemind_solar_music_first_second.ogg",
+      "sha256": "6e6f6de3c420294b7191050d37c145cd29a39673aa1748df9e755ea1c6772d4c",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "7.555563"
+      }
+    },
+    {
+      "name": "villagemind_solar_legacy_creator1.ogg",
+      "sha256": "381353bee4819f8860a9d0ec0c0f2500e6b406d9bcc866ad7a80e9c8fb792eb1",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "2.809625"
+      }
+    },
+    {
+      "name": "villagemind_solar_legacy_creator2.ogg",
+      "sha256": "8c0e4cea5445f69875cd49cecd130d2c5595ed3701bd69065fd1ebe28aadaaa1",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "10.353563"
+      }
+    },
+    {
+      "name": "villagemind_solar_legacy_creator3.ogg",
+      "sha256": "15208c3aebba0f71963a72e519e39da63fe60e6042e3a15d12d0f095201bc61f",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "12.670479"
+      }
+    },
+    {
+      "name": "villagemind_solar_legacy_artisan.ogg",
+      "sha256": "12f8723e5afcf8ea42775bbf11a842f428b65029117dc22e89922de914384edc",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "14.493250"
+      }
+    },
+    {
+      "name": "villagemind_solar_legacy_traveller.ogg",
+      "sha256": "223d1a2b74726dfc6335402dc74f7c4751db660f899a1a404b2ddbb11023ec96",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "8.670125"
+      }
+    },
+    {
+      "name": "villagemind_solar_legacy_absent.ogg",
+      "sha256": "ce0e2299722b16c0877c422add45e58d591fef8dc8958689075909e82d2ecad1",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "8.365729"
+      }
+    },
+    {
+      "name": "villagemind_solar_legacy_monster.ogg",
+      "sha256": "ad25a2694921bb8402f49439b9331f14b622aa9e3ab03bb1efe2306c3bf906ff",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "7.265313"
+      }
+    },
+    {
+      "name": "villagemind_solar_legacy_illager.ogg",
+      "sha256": "f09821f6b935b35fdd5e2b414ecdc0f2ec4a46d6865b87fb0412bc6fe68a6e28",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "15.749667"
+      }
+    },
+    {
+      "name": "villagemind_solar_legacy_cause.ogg",
+      "sha256": "8de83d6a138bc7187cb141d974d4086975e3e57242a43456762a7922eaf5fb42",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "9.459604"
+      }
+    },
+    {
+      "name": "villagemind_solar_legacy_warning.ogg",
+      "sha256": "966126ea1412bf4487efc9773c8ee7bca1bc6228b6f1b9150ff3b391f8c8ca54",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "9.317750"
+      }
+    },
+    {
+      "name": "villagemind_solar_legacy_stand.ogg",
+      "sha256": "764413eb0b075e292ce028b0c63be924010719dc59e48c2d40e35ccb3f282d54",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "4.318917"
+      }
+    },
+    {
+      "name": "villagemind_solar_legacy_betrayal.ogg",
+      "sha256": "02ceca8f9f52268c10329a4cef83c4e9bf02081df174e1a9d4d27a865305b80c",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "5.314833"
+      }
+    },
+    {
+      "name": "villagemind_solar_legacy_peace.ogg",
+      "sha256": "8f375c93f0c3b8180b5ed7b96f22ac6ae32ef892d1342e78a7c413831f7139b2",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "8.981063"
+      }
+    },
+    {
+      "name": "villagemind_solar_legacy_forge.ogg",
+      "sha256": "d578eb4314520492b03ba3b73afcb60942f422ad4d7b736cec5931d3d59b0684",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "6.510667"
+      }
+    },
+    {
+      "name": "villagemind_solar_legacy_memorial.ogg",
+      "sha256": "72874557b7c707fe099f2aa0b5d4323f17badbfa44433628da8cac0cd887b292",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "4.235104"
+      }
+    },
+    {
+      "name": "villagemind_solar_legacy_dawn.ogg",
+      "sha256": "2ede57b63782e2e161388e20d746cef8d31af076889cc74a5452552da5b0d3e5",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "5.245188"
+      }
+    },
+    {
+      "name": "villagemind_solar_legacy_flower.ogg",
+      "sha256": "e7eafa6cc75048a48aa304747ef2648d7a093e8eb19d7ab323610bd36a254894",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "11.372708"
+      }
+    },
+    {
+      "name": "villagemind_solar_legacy_nether.ogg",
+      "sha256": "fc5ebc0e52c5d5ca2e2015e482fe5383d1905a0bda438ad86dc62d6e0aa781c2",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "11.732625"
+      }
+    },
+    {
+      "name": "villagemind_solar_legacy_kin.ogg",
+      "sha256": "d1aca4598fa80ee3f29d4f4e890dc9a2c758c6dda541005962395e8ad7283899",
+      "decode_pass": true,
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "vorbis",
+          "sample_rate": "48000",
+          "channels": 1
+        }
+      ],
+      "format": {
+        "duration": "6.162375"
+      }
+    }
+  ],
+  "non_audio_files": [
+    "LEIA-ME.md"
+  ],
+  "scope": "asset decode only; not Minecraft integration"
+}
