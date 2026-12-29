@@ -1,0 +1,8 @@
+# VillageMind C99 - servidor Java 25 / G1
+# Argumentos adicionais opcionais ao launcher; não duplicar parâmetros existentes.
+# Mantém o heap máximo configurado e todo o JAR do mod.
+-XX:+UnlockExperimentalVMOptions
+-XX:G1MaxNewSizePercent=25
+# Remover ambos para voltar ao padrão. Não substituir Xmx / Xms automaticamente.
+# Teste nativo comparativo usou -Xms1200m -Xmx1200m -XX:ActiveProcessorCount=2 -XX:+UseG1GC.
+# Não garante redução do RSS, FPS de cliente ou desempenho em outras populações.
