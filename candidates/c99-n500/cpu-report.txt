@@ -1,0 +1,163 @@
+window_start=2026-12-29T21:11:11.241934134Z
+window_end=2026-12-29T21:11:25.155059087Z
+seconds=13.913
+sampled_events=1209
+server_samples=1179
+
+Threads
+observations	share_pct	name
+1179	97.519	Server thread
+24	1.985	Worker-Main-1
+3	0.248	IO-Worker-4
+1	0.083	IO-Worker-6
+1	0.083	IO-Worker-3
+1	0.083	JFR Periodic Tasks
+
+Server top frame
+observations	share_pct	name
+103	8.736	it.unimi.dsi.fastutil.longs.Long2ObjectOpenHashMap.get
+72	6.107	net.minecraft.world.level.BlockCollisions.computeNext
+44	3.732	net.minecraft.world.level.chunk.LevelChunkSection.getBlockState
+36	3.053	net.minecraft.server.level.ServerChunkCache.getChunk
+36	3.053	net.minecraft.world.entity.ai.Brain.getRunningBehaviors
+30	2.545	java.util.HashMap.getNode
+24	2.036	net.minecraft.world.entity.ai.Brain.startEachNonRunningBehavior
+22	1.866	it.unimi.dsi.fastutil.objects.ReferenceOpenHashSet.contains
+22	1.866	net.minecraft.world.entity.ai.attributes.AttributeMap.getValue
+18	1.527	java.util.stream.ReferencePipeline$7$1FlatMap.cancellationRequested
+18	1.527	java.util.ArrayList.addAll
+17	1.442	net.minecraft.world.entity.ai.behavior.declarative.BehaviorBuilder$PureMemory$1.tryTrigger
+14	1.187	java.util.HashMap$HashIterator.<init>
+13	1.103	java.util.stream.ReferencePipeline$2$1.accept
+13	1.103	net.minecraft.world.entity.ai.control.BodyRotationControl.rotateHeadIfNecessary
+11	0.933	it.unimi.dsi.fastutil.longs.LongAVLTreeSet$Entry.next
+11	0.933	net.minecraft.world.entity.Entity.lambda$checkInsideBlocks$0
+10	0.848	com.google.common.collect.Iterators$1.hasNext
+10	0.848	net.minecraft.world.entity.LivingEntity.baseTick
+10	0.848	it.unimi.dsi.fastutil.doubles.DoubleArrayList.getDouble
+10	0.848	net.minecraft.util.AbortableIterationConsumer.lambda$forConsumer$0
+9	0.763	net.minecraft.world.entity.ai.control.JumpControl.tick
+9	0.763	net.minecraft.network.syncher.SynchedEntityData.getItem
+9	0.763	net.minecraft.world.level.pathfinder.PathTypeCache.compute
+8	0.679	java.util.stream.ReferencePipeline$3$1.accept
+8	0.679	java.lang.Math.clamp
+8	0.679	net.minecraft.world.entity.ai.Brain.tickSensors
+8	0.679	net.minecraft.world.entity.ai.control.StandardLookControl.clampHeadRotationToBody
+8	0.679	net.minecraft.world.entity.ai.navigation.PathNavigation.tick
+7	0.594	net.minecraft.world.level.entity.EntitySection.getEntities
+7	0.594	it.unimi.dsi.fastutil.longs.LongOpenHashSet.add
+7	0.594	java.util.Optional.ifPresent
+7	0.594	net.minecraft.world.entity.Entity.applyEffectsFromBlocks
+7	0.594	java.util.stream.Sink$ChainedReference.<init>
+7	0.594	net.minecraft.world.level.block.state.BlockBehaviour$BlockStateBase.getCollisionShape
+7	0.594	java.util.stream.Sink$ChainedReference.cancellationRequested
+6	0.509	it.unimi.dsi.fastutil.longs.LongAVLTreeSet.locateKey
+6	0.509	java.util.stream.AbstractPipeline.copyIntoWithCancel
+6	0.509	net.minecraft.world.level.gameevent.GameEventDispatcher.post
+6	0.509	java.util.HashMap.computeIfAbsent
+
+Server inclusive (one count per method per stack; overlapping)
+observations	share_pct	name
+1174	99.576	net.minecraft.gametest.framework.GameTestServer.tickServer
+1174	99.576	net.minecraft.server.MinecraftServer.tickServer
+1173	99.491	net.minecraft.server.MinecraftServer.tickChildren
+1171	99.321	net.minecraft.server.MinecraftServer.runServer
+1171	99.321	java.lang.Thread.runWith
+1171	99.321	net.minecraft.server.MinecraftServer.lambda$spin$0
+1171	99.321	net.minecraft.server.MinecraftServer$$Lambda.0x0000000025f90000.run
+1171	99.321	net.minecraft.server.MinecraftServer.processPacketsAndTick
+1167	98.982	java.lang.Thread.run
+1152	97.710	net.minecraft.server.level.ServerLevel.tick
+1097	93.045	net.minecraft.server.level.ServerLevel.lambda$tick$0
+1096	92.960	net.minecraft.world.level.entity.EntityTickList.forEach
+1096	92.960	net.minecraft.server.level.ServerLevel$$Lambda.0x0000000026287cf8.accept
+1089	92.366	net.minecraft.server.level.ServerLevel.tickNonPassenger
+1089	92.366	net.minecraft.server.level.ServerLevel$$Lambda.0x0000000026443518.accept
+1088	92.282	net.minecraft.world.level.Level.guardEntityTick
+1075	91.179	net.minecraft.world.entity.Mob.tick
+1052	89.228	net.minecraft.world.entity.LivingEntity.tick
+953	80.831	net.minecraft.world.entity.Mob.aiStep
+946	80.237	net.minecraft.world.entity.LivingEntity.aiStep
+677	57.422	net.minecraft.world.entity.AgeableMob.aiStep
+558	47.328	net.minecraft.world.entity.Mob.serverAiStep
+503	42.663	net.minecraft.world.entity.npc.villager.Villager.tick
+358	30.365	net.minecraft.world.entity.ai.Brain.tick
+358	30.365	net.minecraft.world.entity.npc.villager.Villager.customServerAiStep
+266	22.561	net.minecraft.world.entity.ai.Brain.startEachNonRunningBehavior
+259	21.968	net.minecraft.world.entity.LivingEntity.travel
+253	21.459	net.minecraft.world.entity.LivingEntity.travelInAir
+243	20.611	net.minecraft.world.entity.LivingEntity.handleRelativeFrictionAndCalculateMovement
+239	20.271	net.minecraft.world.entity.Entity.move
+214	18.151	java.util.stream.AbstractPipeline.evaluate
+214	18.151	java.util.stream.AbstractPipeline.wrapAndCopyInto
+208	17.642	java.util.stream.AbstractPipeline.copyInto
+194	16.455	java.util.stream.AbstractPipeline.copyIntoWithCancel
+188	15.946	net.minecraft.world.entity.ai.behavior.OneShot.tryStart
+186	15.776	net.minecraft.world.entity.ai.behavior.declarative.BehaviorBuilder$1.trigger
+183	15.522	java.util.stream.ReferencePipeline.forEachWithCancel
+181	15.352	br.villagemind.catalog.CatalogGolem.tick
+166	14.080	java.util.stream.MatchOps$MatchOp.evaluateSequential
+163	13.825	net.minecraft.world.level.ChunkPos$2.tryAdvance
+163	13.825	java.util.stream.ReferencePipeline$7$1FlatMap.accept
+152	12.892	java.util.stream.ReduceOps$ReduceOp.evaluateSequential
+149	12.638	java.util.stream.ReferencePipeline.allMatch
+146	12.383	net.minecraft.world.entity.monster.zombie.Zombie.tick
+143	12.129	java.util.stream.IntPipeline.forEachWithCancel
+139	11.790	java.util.stream.ReferencePipeline.collect
+138	11.705	net.minecraft.world.entity.Entity.collide
+137	11.620	net.minecraft.world.entity.ai.behavior.AcquirePoi$$Lambda.0x0000000026454000.trigger
+137	11.620	net.minecraft.world.entity.ai.behavior.AcquirePoi.lambda$create$3
+134	11.366	com.google.common.collect.AbstractIterator.hasNext
+133	11.281	com.google.common.collect.AbstractIterator.tryToComputeNext
+132	11.196	net.minecraft.world.entity.monster.cubemob.AbstractCubeMob.tick
+131	11.111	java.util.stream.ReferencePipeline$3$1.accept
+131	11.111	net.minecraft.world.entity.ai.goal.GoalSelector.tick
+126	10.687	net.minecraft.world.entity.monster.Monster.aiStep
+125	10.602	net.minecraft.world.level.BlockCollisions.computeNext
+125	10.602	java.util.stream.IntPipeline$1$1.accept
+117	9.924	java.util.stream.Streams$RangeIntSpliterator.tryAdvance
+107	9.075	net.minecraft.world.entity.Entity.collideBoundingBox
+103	8.736	it.unimi.dsi.fastutil.longs.Long2ObjectOpenHashMap.get
+
+Nearest VillageMind frame
+observations	share_pct	name
+827	70.144	no VillageMind frame
+154	13.062	product: br.villagemind.catalog.CatalogGolem.tick
+73	6.192	product: br.villagemind.RpgSlime.tick
+44	3.732	product: br.villagemind.ExpandedSlime.tick
+9	0.763	QA fixture: br.villagemind.qa.stress.StressPopulationQA.capture
+9	0.763	product: br.villagemind.awareness.EnvironmentContext.scan
+7	0.594	QA fixture: br.villagemind.qa.stress.StressPopulationQA.gc
+5	0.424	product: br.villagemind.awareness.WorldAwareness.profile
+5	0.424	product: br.villagemind.catalog.CatalogGolem$FollowBoundOwner.redirect$baj000$villagemind$vm$plan
+4	0.339	product: br.villagemind.catalog.audio.CatalogContactAudio.emit
+3	0.254	product: br.villagemind.RpgSlime$Follow.tick
+3	0.254	product: br.villagemind.ExpandedSlime$Follow.tick
+2	0.170	product: br.villagemind.vce.VceMemory.loaded
+2	0.170	QA fixture: br.villagemind.qa.stress.StressPopulationQA.active
+2	0.170	product: br.villagemind.awareness.EnvironmentContext.classifyBlock
+2	0.170	product: br.villagemind.catalog.audio.CatalogContactAudio.event
+1	0.085	product: br.villagemind.slime.audio.GelLandingAudio.sound
+1	0.085	product: br.villagemind.vce.hostile.ZombieShadeGoal.canUse
+1	0.085	product: br.villagemind.vce.VceLedger$Position.equals
+1	0.085	product: br.villagemind.awareness.WorldAwareness.tick
+1	0.085	product: br.villagemind.RpgSlime.followStart
+1	0.085	product: br.villagemind.catalog.ability.MagmaForge.tick
+1	0.085	product: br.villagemind.awareness.EnvironmentContext.rayResident
+1	0.085	product: br.villagemind.catalog.CatalogGolem.guardTarget
+1	0.085	product: br.villagemind.social.SocialWorld.say
+1	0.085	product: br.villagemind.catalog.CatalogGolem$FollowBoundOwner.start
+1	0.085	product: br.villagemind.vce.fauna.SheepPredatorGoal.visibleWolf
+1	0.085	product: br.villagemind.catalog.CatalogGolem$FollowBoundOwner.valid
+1	0.085	product: br.villagemind.awareness.EnvironmentContext$$Lambda.0x000000002645f960.test
+1	0.085	product: br.villagemind.vce.fauna.SheepPredatorGoal.canUse
+1	0.085	product: br.villagemind.vce.fauna.CowHerdGoal.visible
+1	0.085	product: br.villagemind.vce.fauna.CowHerdGoal.safeCell
+1	0.085	product: br.villagemind.RpgSlime.nearbyOwner
+1	0.085	product: br.villagemind.catalog.CatalogGolem$FollowBoundOwner.tick
+1	0.085	product: br.villagemind.ProjectBuildNav.beforeSink
+1	0.085	product: br.villagemind.RpgSlime$WildStroll.canContinueToUse
+1	0.085	product: br.villagemind.catalog.CatalogGolemInit.profile
+1	0.085	product: br.villagemind.slime.audio.GelLandingAudio.impact
+1	0.085	product: br.villagemind.vce.fauna.CowHerdGoal.visibleHerd
+1	0.085	product: br.villagemind.catalog.audio.CatalogContactAudio.voice

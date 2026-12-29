@@ -1,0 +1,163 @@
+window_start=2026-12-29T21:11:11.241934134Z
+window_end=2026-12-29T21:11:25.155059087Z
+seconds=13.913
+sampled_events_all=3917
+weighted_bytes_all=3293704528
+server_sample_events=3618
+weighted_bytes_server=3007215536
+gc_after_count=11
+gc_after_min=399379456
+gc_after_max=412614656
+gc_before_max=704515072
+
+All threads
+weighted_bytes	samples	share_pct	name
+3007215536	3618	91.302	Server thread
+278998320	198	8.471	Worker-Main-1
+3471120	35	0.105	IO-Worker-4
+2038408	41	0.062	IO-Worker-3
+1977568	13	0.060	IO-Worker-6
+2152	10	0.000	JFR Periodic Tasks
+1424	2	0.000	C1 CompilerThread0
+
+Server thread allocated classes
+weighted_bytes	samples	share_pct	name
+198868544	212	6.613	[Lnet.minecraft.world.level.pathfinder.PathType;
+176547072	189	5.871	java.util.LinkedHashMap$LinkedKeyIterator
+175254552	213	5.828	net.minecraft.world.phys.AABB
+167979400	241	5.586	net.minecraft.world.phys.Vec3
+143890248	156	4.785	net.minecraft.core.BlockPos
+130802160	194	4.350	net.minecraft.world.phys.shapes.OffsetDoubleList
+118703456	144	3.947	[Ljava.lang.Object;
+114456416	126	3.806	net.minecraft.world.phys.shapes.CubePointRange
+104721960	107	3.482	net.minecraft.core.BlockPos$MutableBlockPos
+92415320	104	3.073	net.minecraft.world.phys.shapes.ArrayVoxelShape
+83147000	98	2.765	[J
+79952768	93	2.659	java.util.stream.ReferencePipeline$2
+71080696	82	2.364	java.util.stream.ReferencePipeline$3
+57605616	81	1.916	java.util.stream.ReferencePipeline$Head
+57065584	58	1.898	java.util.stream.IntPipeline$1
+56510456	40	1.879	java.util.stream.ReferencePipeline$2$1
+51314080	48	1.706	java.util.ArrayList$Itr
+50638312	79	1.684	java.util.stream.ReferencePipeline$7
+45903064	65	1.526	it.unimi.dsi.fastutil.doubles.DoubleArrayList
+40839848	57	1.358	[D
+40324984	49	1.341	java.util.stream.ReferencePipeline$3$1
+36641920	49	1.218	java.util.stream.IntPipeline$Head
+35576288	14	1.183	it.unimi.dsi.fastutil.longs.LongOpenHashSet
+35389904	44	1.177	net.minecraft.core.Cursor3D
+35087272	30	1.167	net.minecraft.core.BlockPos$$Lambda.0x00000000264a22e0
+35041288	20	1.165	java.util.Optional
+32424768	49	1.078	net.minecraft.core.BlockPos$4
+29826544	34	0.992	java.util.stream.Streams$RangeIntSpliterator
+29326336	51	0.975	net.minecraft.world.level.BlockCollisions
+27755992	35	0.923	java.util.ArrayList
+
+Server allocation stack tops
+weighted_bytes	samples	share_pct	name
+216616496	287	7.203	java.lang.invoke.DirectMethodHandle.allocateInstance
+205935360	273	6.848	net.minecraft.world.phys.shapes.VoxelShape.move
+198868544	212	6.613	net.minecraft.world.level.pathfinder.PathType.values
+176547072	189	5.871	java.util.LinkedHashMap$LinkedKeySet.iterator
+114456416	126	3.806	net.minecraft.world.phys.shapes.CubeVoxelShape.getCoords
+88922896	96	2.957	java.util.Arrays.copyOf
+79952768	93	2.659	java.util.stream.ReferencePipeline.filter
+73728528	82	2.452	it.unimi.dsi.fastutil.longs.LongOpenHashSet.<init>
+71080696	82	2.364	java.util.stream.ReferencePipeline.map
+57605616	81	1.916	java.util.stream.StreamSupport.stream
+57074568	80	1.898	net.minecraft.world.phys.shapes.Shapes.create
+57065584	58	1.898	java.util.stream.IntPipeline.mapToObj
+56510456	40	1.879	java.util.stream.ReferencePipeline$2.opWrapSink
+53950936	39	1.794	net.minecraft.core.BlockPos.atY
+51314080	48	1.706	java.util.ArrayList.iterator
+50638312	79	1.684	java.util.stream.ReferencePipeline.flatMap
+48287968	60	1.606	net.minecraft.world.level.BlockCollisions.<init>
+46605808	37	1.550	net.minecraft.world.entity.EntityDimensions.makeBoundingBox
+46084928	68	1.532	net.minecraft.world.phys.Vec3.add
+45903064	65	1.526	it.unimi.dsi.fastutil.doubles.DoubleArrayList.wrap
+44291192	24	1.473	net.minecraft.world.level.pathfinder.WalkNodeEvaluator.findAcceptedNode
+42270408	65	1.406	net.minecraft.world.phys.AABB.inflate
+41362920	45	1.375	net.minecraft.world.phys.AABB.move
+40324984	49	1.341	java.util.stream.ReferencePipeline$3.opWrapSink
+38197320	38	1.270	net.minecraft.core.BlockPos.offset
+36641920	49	1.218	java.util.stream.StreamSupport.intStream
+35576288	14	1.183	net.minecraft.world.level.BlockGetter.forEachBlockIntersectedBetween
+33398264	46	1.111	net.minecraft.world.phys.Vec3.with
+32424768	49	1.078	net.minecraft.core.BlockPos.lambda$betweenClosed$0
+29826544	34	0.992	java.util.stream.IntStream.rangeClosed
+
+Nearest VillageMind frame (QA distinct)
+weighted_bytes	samples	share_pct	name
+2199489840	2560	73.140	no VillageMind frame
+348700928	489	11.595	product: br.villagemind.catalog.CatalogGolem.tick
+207585240	234	6.903	product: br.villagemind.RpgSlime.tick
+127533616	152	4.241	product: br.villagemind.ExpandedSlime.tick
+44387240	68	1.476	product: br.villagemind.catalog.CatalogGolem$FollowBoundOwner.redirect$baj000$villagemind$vm$plan
+12044608	18	0.401	QA fixture: br.villagemind.qa.stress.StressPopulationQA.active
+10946248	14	0.364	product: br.villagemind.RpgSlime$Follow.tick
+7331640	9	0.244	product: br.villagemind.vce.fauna.SheepPredatorGoal.start
+7331416	12	0.244	product: br.villagemind.ExpandedSlime$Follow.tick
+6808184	11	0.226	QA fixture: br.villagemind.qa.stress.StressPopulationQA.capture
+6284264	7	0.209	QA fixture: br.villagemind.qa.stress.StressPopulationQA.gc
+5760720	7	0.192	product: br.villagemind.awareness.WorldAwareness.profile
+3629224	4	0.121	QA fixture: br.villagemind.qa.stress.StressPopulationQA$$Lambda.0x00000000264c6000.apply
+2618520	5	0.087	product: br.villagemind.awareness.EnvironmentContext.scan
+2614424	5	0.087	QA fixture: br.villagemind.qa.stress.StressPopulationQA.actors
+2094832	3	0.070	product: br.villagemind.combat.SlimeDefense.canUse
+1571080	2	0.052	product: br.villagemind.RpgSlime.getParticleType
+1571024	2	0.052	product: br.villagemind.vce.ResidentRelay.share
+1047408	2	0.035	product: br.villagemind.vce.fauna.CowHerdGoal.visible
+1047408	1	0.035	product: br.villagemind.vce.VceMemory.dimension
+1047400	2	0.035	product: br.villagemind.ExpandedSlime.getParticleType
+1047384	2	0.035	product: br.villagemind.vce.fauna.CowHerdGoal.visibleHerd
+540104	1	0.018	product: br.villagemind.awareness.SignReactions.audience
+523712	1	0.017	QA fixture: br.villagemind.qa.stress.StressPopulationQA.finish
+523712	1	0.017	product: br.villagemind.social.SocialDecision.remember
+523704	1	0.017	product: br.villagemind.vce.hostile.ZombieShadeGoal.destinations
+523704	1	0.017	product: br.villagemind.catalog.CatalogGolem$FollowBoundOwner.redirect$baj000$villagemind$vm$accept
+523704	1	0.017	product: br.villagemind.vce.fauna.CowHerdGoal.canContinueToUse
+523688	1	0.017	product: br.villagemind.vce.fauna.CowHerdGoal.start
+523680	1	0.017	product: br.villagemind.awareness.WorldAwareness.readNearest
+516880	1	0.017	product: br.villagemind.Community.consider
+
+Nearest VillageMind frame and its called frame
+weighted_bytes	samples	share_pct	name
+2199489840	2560	73.140	(no stack)
+348700928	489	11.595	product: br.villagemind.catalog.CatalogGolem.tick <- net.minecraft.world.entity.Mob.tick
+207585240	234	6.903	product: br.villagemind.RpgSlime.tick <- net.minecraft.world.entity.monster.cubemob.AbstractCubeMob.tick
+127533616	152	4.241	product: br.villagemind.ExpandedSlime.tick <- net.minecraft.world.entity.monster.cubemob.AbstractCubeMob.tick
+44387240	68	1.476	product: br.villagemind.catalog.CatalogGolem$FollowBoundOwner.redirect$baj000$villagemind$vm$plan <- net.minecraft.world.entity.ai.navigation.GroundPathNavigation.createPath
+10946248	14	0.364	product: br.villagemind.RpgSlime$Follow.tick <- net.minecraft.world.entity.ai.navigation.PathNavigation.moveTo
+7331640	9	0.244	product: br.villagemind.vce.fauna.SheepPredatorGoal.start <- net.minecraft.world.entity.ai.navigation.PathNavigation.createPath
+7331416	12	0.244	product: br.villagemind.ExpandedSlime$Follow.tick <- net.minecraft.world.entity.ai.navigation.PathNavigation.moveTo
+6284264	7	0.209	QA fixture: br.villagemind.qa.stress.StressPopulationQA.gc <- java.lang.management.ManagementFactory.getGarbageCollectorMXBeans
+5760720	7	0.192	product: br.villagemind.awareness.WorldAwareness.profile <- net.minecraft.resources.Identifier.toString
+4189552	6	0.139	QA fixture: br.villagemind.qa.stress.StressPopulationQA.active <- java.lang.String.valueOf
+4189168	7	0.139	QA fixture: br.villagemind.qa.stress.StressPopulationQA.active <- java.lang.invoke.Invokers$Holder.linkToTargetMethod
+3665968	7	0.122	QA fixture: br.villagemind.qa.stress.StressPopulationQA.capture <- java.lang.Float.valueOf
+3629224	4	0.121	QA fixture: br.villagemind.qa.stress.StressPopulationQA$$Lambda.0x00000000264c6000.apply <- java.lang.Float.valueOf
+3142216	4	0.104	QA fixture: br.villagemind.qa.stress.StressPopulationQA.capture <- net.minecraft.gametest.framework.GameTestHelper.assertTrue
+2614424	5	0.087	QA fixture: br.villagemind.qa.stress.StressPopulationQA.actors <- java.util.stream.ReferencePipeline.toList
+2094832	3	0.070	product: br.villagemind.combat.SlimeDefense.canUse <- net.minecraft.world.level.EntityGetter.getEntitiesOfClass
+2094800	4	0.070	QA fixture: br.villagemind.qa.stress.StressPopulationQA.active <- net.minecraft.gametest.framework.GameTestHelper.absolutePos
+1571128	3	0.052	product: br.villagemind.awareness.EnvironmentContext.scan <- net.minecraft.core.BlockPos.offset
+1571088	1	0.052	QA fixture: br.villagemind.qa.stress.StressPopulationQA.active <- java.util.HashSet.add
+1047408	1	0.035	product: br.villagemind.vce.VceMemory.dimension <- net.minecraft.resources.Identifier.toString
+1047408	2	0.035	product: br.villagemind.vce.fauna.CowHerdGoal.visible <- net.minecraft.world.entity.LivingEntity.hasLineOfSight
+1047400	2	0.035	product: br.villagemind.ExpandedSlime.getParticleType <- net.minecraft.core.particles.ItemParticleOption.<init>
+1047392	2	0.035	product: br.villagemind.awareness.EnvironmentContext.scan <- net.minecraft.world.entity.LivingEntity.hasLineOfSight
+1047368	1	0.035	product: br.villagemind.RpgSlime.getParticleType <- net.minecraft.core.particles.ItemParticleOption.<init>
+1047320	1	0.035	product: br.villagemind.vce.ResidentRelay.share <- java.util.stream.ReferencePipeline.limit
+540104	1	0.018	product: br.villagemind.awareness.SignReactions.audience <- java.lang.invoke.MethodHandleNatives.linkCallSite
+523712	1	0.017	QA fixture: br.villagemind.qa.stress.StressPopulationQA.finish <- java.lang.StringBuilder.append
+523712	1	0.017	product: br.villagemind.RpgSlime.getParticleType <- direct allocation
+523712	1	0.017	product: br.villagemind.social.SocialDecision.remember <- direct allocation
+523704	1	0.017	product: br.villagemind.vce.hostile.ZombieShadeGoal.destinations <- net.minecraft.core.BlockPos.offset
+523704	1	0.017	product: br.villagemind.vce.ResidentRelay.share <- net.minecraft.world.entity.LivingEntity.hasLineOfSight
+523704	1	0.017	product: br.villagemind.vce.fauna.CowHerdGoal.canContinueToUse <- net.minecraft.world.phys.Vec3.add
+523704	1	0.017	product: br.villagemind.catalog.CatalogGolem$FollowBoundOwner.redirect$baj000$villagemind$vm$accept <- net.minecraft.world.entity.ai.navigation.PathNavigation.moveTo
+523696	1	0.017	product: br.villagemind.vce.fauna.CowHerdGoal.visibleHerd <- java.util.stream.ReferencePipeline.anyMatch
+523688	1	0.017	product: br.villagemind.vce.fauna.CowHerdGoal.start <- net.minecraft.world.entity.ai.navigation.PathNavigation.createPath
+523688	1	0.017	product: br.villagemind.vce.fauna.CowHerdGoal.visibleHerd <- java.util.stream.ReferencePipeline.toList
+523680	1	0.017	product: br.villagemind.awareness.WorldAwareness.readNearest <- net.minecraft.world.entity.Entity.getEyePosition
+516880	1	0.017	product: br.villagemind.Community.consider <- java.lang.ClassLoader.loadClass

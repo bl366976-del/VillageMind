@@ -1,0 +1,23 @@
+# VillageMind — C99 / carga real de 500 criaturas, 29/12/2026
+
+Continuação controlada do [perfil RAM N250](https://github.com/bl366976-del/VillageMind/tree/cd5ee799fd4e6a9721138666cd2199f31bc432d0/candidates/c99-memory-profile), preservando o JAR completo C99 (SHA-256 `bc46e8dc83c9d5984937f48285f6f20f0fbd67aa352afdf8cde6cb323524db8b`). Nenhuma modificação de conteúdo, mecânica, IA, fidelidade visual, recursos, ticks ou limites. C100 externa foi reprovada artisticamente e permanece à parte; teste não diz respeito a C100.
+
+Fixture N500: alteração única a partir de N250 no código, constante EXPECTED_POP=500; estrutura de 248×8×122 em cinco colunas por duas linhas, dez arenas conforme desenho anterior. 150 aldeões, 50 ovelhas, 50 vacas, 50 zumbis, 100 slimes e 100 golens de catálogo; 20 jogadores sintéticos e 30 adereços fora de N. JAR QA isolado SHA-256 `adefe3159723555d87ca6703e94649e3bb90ffcce586c4b26bbdd1ea86c8569b`. Servidor Minecraft Java 26.4.1/Fabric, Java 25.0.5.1, G1, 2 CPUs JVM, heap 1200 MiB, limite máximo geração jovem 25%; 300 ticks de aquecimento e 600 ticks medidos por processo. Mesmo cenário, seed e guardas da referência. Não é jogo gráfico, nem hardware do jogador.
+
+## Resultado
+
+| Execução | Ativas | Moveram | Pico heap (MiB) | p95 MSPT | p99 MSPT | >50ms | >100ms | Gate |
+|---|---:|---:|---:|---:|---:|---:|---:|---|
+| N500 sem profiler A | 500 | 445 | 661,00 | 73,02 | 87,66 | 82 | 0 | falha |
+| N500 sem profiler B | 500 | 449 | 617,14 | 48,15 | 70,57 | 26 | 2 | falha |
+| N500 com JFR (diagnóstico) | 500 | 450 | 645,38 | 35,59 | 59,95 | 11 | 1 | passa |
+
+**500 entidades ativas durante 600 ticks contíguos em cada um dos três processos (EXIT 0), nenhum mob estranho, 6/6 GameTests obrigatórios (3 mod+3 controle).** Teto conservador de heap de 75% passou em todos, pico máximo 55,08% do heap de 1200 MiB. Ficou abaixo de 662 MiB de heap *amostrado*, mesmo dobrando a população em relação a N250. A margem de tempo de CPU NÃO é consistente: ambas as repetições sem profiler falharam p95≤40ms; primeira também p99 e >50ms; segunda também >100ms. O perfil diagnóstico passou todos, mas é outro regime e não comprova capacidade estável. O nome histórico `eligible_for_optional_500` no resultado é o mesmo predicado de capacidade. NÃO autoriza N1000, que não será executado. Não declarar 500 estáveis/20 TPS garantidos, nem economia de RAM total do PC/FPS. Diferença de p95 revela variação importante da máquina compartilhada; não afirmar que JFR acelerou o jogo.
+
+## Diagnóstico de CPU e oportunidades
+
+No terceiro processo JFR entre os marcadores de 600 ticks: 1.179 amostras de execução do thread servidor, 97,52% das 1.209 amostras; 30,37% das pilhas do servidor incluem Brain.tick, 22,56% Brain.startEachNonRunningBehavior, 20,27% Entity.move, 11,71% Entity.collide, 11,62% AcquirePoi. Contagens inclusivas se sobrepõem. Os maiores topos incluem Long2ObjectOpenHashMap.get (8,74%), BlockCollisions.computeNext (6,11%), LevelChunkSection.getBlockState (3,73%). 70,14% das pilhas amostradas não têm quadro VillageMind visível; chamar isso de custo da IA própria seria incorreto. A alocação ponderada do servidor foi estimada em 3,01 GB ao longo da janela, não memória retida. `PathType.values()` corresponde a 212 amostras (6,613% do peso), consistente com 5,49–5,92% nos dois perfis N250. Após GC 380,88–393,50 MiB. Primeira hipótese de otimização concreta: substituir somente o array clonado de enum local e somente dentro de `WalkNodeEvaluator.getPathTypeFromState` por cache privado sem exposição/mutação/reordenação, após confirmar bytecode exato; teste integral de equivalência para estados nativos, blocos do mod e rotas em cenário mutável antes de integrar. Não desabilitar percepção, física ou limitar IA silenciosamente. A análise de CPU é amostragem, não cronômetro de cada método. Nenhuma hipótese de patch implementada aqui.
+
+## Reproduzir
+
+Restaurar DevKit C99 com destino `dev` ao lado dos scripts. Copiar `stress-500-qa.jar` para `qa/`, ou recompilar fonte e recursos do fixture usando Java 25 e dependências DevKit. Executar isoladamente, sem outros testes pesados: `./run-n500.sh tuned N500A`; `./run-n500.sh tuned N500B`; `./run-n500-profile.sh profile N500P`. Usar `python3 analyze-native.py N500A > N500A-analysis.json`. O script usa mundo sintético sem mexer em mundo pessoal; não instalar o JAR de QA no jogo. Nenhum arquivo JFR bruto publicado, por metadados do ambiente; os resultados filtrados, códigos e relatórios de provas e hashes foram preservados. Não há novo JAR de jogo, vídeo ou alteração artística; o objetivo deste ciclo é capacidade real de servidor e diagnóstico.
