@@ -1,0 +1,17 @@
+{
+  "source_frames": 179,
+  "distinct_frames_used": 179,
+  "native_mean_fps": 17.58256743912399,
+  "source_seconds": 10.123663715,
+  "output_fps": 30,
+  "output_frames": 305,
+  "output_seconds": 10.166666666666666,
+  "interpolation": false,
+  "audio": "silent; no new voice generated",
+  "actual_mod_sha256": "5db8967d21cc4b21c4afec1142d07ae8313c3954a19c94746da2402e6044916c",
+  "actual_qa_sha256": "7b27be4da078e3cd8581a76a90f7693c2cd1e06af6fd4f25f6a7fe72d5acd0db",
+  "video_sha256": "d3b513199c0bc11aecff558be0c117d267b4f7e333d6cea28f8ae3942d819df9",
+  "screen_left": "4.37m actual scaled C100 reference",
+  "screen_right": "3.8m C100 reference, scale reset by fixture",
+  "scope": "actual native game client directed scale comparison; not C101 nor new voice"
+}
