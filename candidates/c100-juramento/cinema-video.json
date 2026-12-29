@@ -1,0 +1,177 @@
+{
+  "jar": "fc026dea60faffb58adab004fa4b282c9058790ef171784ba195e42351737b11",
+  "demo": "adfbb3bb5ddf5f3e466fc71e5e5e12621cf4dd5c7ede9dc56afc26560a16e3ef",
+  "nativeReference": true,
+  "audioMatches": [
+    {
+      "scene": "MUSIC",
+      "source": "villagemind_solar_music_first",
+      "sample": 0,
+      "score": 0.6451,
+      "onset": 22.9663,
+      "offset": -1041.0676
+    },
+    {
+      "scene": "ART5",
+      "source": "rush_1",
+      "sample": 0,
+      "score": 0.1517,
+      "onset": 103.4244,
+      "offset": -1011.7931
+    },
+    {
+      "scene": "ART6",
+      "source": "eclipse",
+      "sample": 0,
+      "score": 0.8433,
+      "onset": 81.1957,
+      "offset": -1041.1203
+    },
+    {
+      "scene": "ART7",
+      "source": "lance",
+      "sample": 0,
+      "score": 0.7869,
+      "onset": 62.913,
+      "offset": -1041.1419
+    },
+    {
+      "scene": "ART8",
+      "source": "circle",
+      "sample": 0,
+      "score": 0.9367,
+      "onset": 89.2277,
+      "offset": -1041.1179
+    },
+    {
+      "scene": "ART9",
+      "source": "divine",
+      "sample": 0,
+      "score": 0.8354,
+      "onset": 100.641,
+      "offset": -1041.1525
+    },
+    {
+      "scene": "ART10",
+      "source": "mercy",
+      "sample": 0,
+      "score": 0.9587,
+      "onset": 113.377,
+      "offset": -1041.16
+    },
+    {
+      "scene": "CROWN",
+      "source": "crown",
+      "sample": 0,
+      "score": 0.9589,
+      "onset": 122.625,
+      "offset": -1041.0542
+    },
+    {
+      "scene": "CROWN",
+      "source": "resist",
+      "sample": 0,
+      "score": 0.9364,
+      "onset": 130.9023,
+      "offset": -1041.114
+    },
+    {
+      "scene": "REWARD",
+      "source": "farewell",
+      "sample": 0,
+      "score": 0.2667,
+      "onset": 151.7343,
+      "offset": -1041.0667
+    },
+    {
+      "scene": "REWARD",
+      "source": "old_friend",
+      "sample": 0,
+      "score": 0.8962,
+      "onset": 152.1717,
+      "offset": -1041.0294
+    }
+  ],
+  "scenes": {
+    "Musica": [
+      {
+        "scene": "MUSIC",
+        "nativeFrames": 527,
+        "nativeSeconds": 34.37548791600011,
+        "outputFrames": 825,
+        "fps": 24,
+        "audioOffset": -1041.1179
+      }
+    ],
+    "Poderes": [
+      {
+        "scene": "ART7",
+        "nativeFrames": 59,
+        "nativeSeconds": 2.7606897489999938,
+        "outputFrames": 66,
+        "fps": 24,
+        "audioOffset": -1041.1179
+      },
+      {
+        "scene": "ART5",
+        "nativeFrames": 51,
+        "nativeSeconds": 2.82185808600002,
+        "outputFrames": 68,
+        "fps": 24,
+        "audioOffset": -1041.1179
+      },
+      {
+        "scene": "ART6",
+        "nativeFrames": 63,
+        "nativeSeconds": 3.511628553000037,
+        "outputFrames": 84,
+        "fps": 24,
+        "audioOffset": -1041.1179
+      },
+      {
+        "scene": "ART8",
+        "nativeFrames": 65,
+        "nativeSeconds": 3.1622752759999457,
+        "outputFrames": 76,
+        "fps": 24,
+        "audioOffset": -1041.1179
+      },
+      {
+        "scene": "ART9",
+        "nativeFrames": 80,
+        "nativeSeconds": 4.21958563499993,
+        "outputFrames": 101,
+        "fps": 24,
+        "audioOffset": -1041.1179
+      },
+      {
+        "scene": "ART10",
+        "nativeFrames": 104,
+        "nativeSeconds": 6.08746033500006,
+        "outputFrames": 146,
+        "fps": 24,
+        "audioOffset": -1041.1179
+      }
+    ],
+    "Coroa": [
+      {
+        "scene": "CROWN",
+        "nativeFrames": 427,
+        "nativeSeconds": 25.253021495999974,
+        "outputFrames": 606,
+        "fps": 24,
+        "audioOffset": -1041.1179
+      }
+    ],
+    "Despedida": [
+      {
+        "scene": "REWARD",
+        "nativeFrames": 1138,
+        "nativeSeconds": 72.82189094399996,
+        "outputFrames": 1748,
+        "fps": 24,
+        "audioOffset": -1041.1179
+      }
+    ]
+  }
+}
