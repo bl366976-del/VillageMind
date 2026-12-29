@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "repo": "bl366976-del/VillageMind",
+  "version": "0.14.99-regente-redesign.1",
+  "jar": {
+    "name": "villagemind-0.14.99-regente-redesign.1.jar",
+    "sha256": "bc46e8dc83c9d5984937f48285f6f20f0fbd67aa352afdf8cde6cb323524db8b",
+    "size": 24989641,
+    "parts": [
+      "VillageMind-parte-01.bin",
+      "VillageMind-parte-02.bin",
+      "VillageMind-parte-03.bin",
+      "VillageMind-parte-04.bin"
+    ]
+  },
+  "files": [
+    {
+      "name": "VillageMind-parte-01.bin",
+      "role": "part",
+      "sha256": "1da68ecb108d863cf040179def2c7442c648d23396707438b99a6a831e8c8879",
+      "size": 7500000,
+      "commit": "53410eb7d02974a52a1e73761dd70c0fc6d40825",
+      "path": "candidates/c99-redesign/delivery/full/VillageMind-parte-01.bin"
+    },
+    {
+      "name": "VillageMind-parte-02.bin",
+      "role": "part",
+      "sha256": "a15aabd373f5d99ed4a7b2f4954217b74180de5bfb71dac544f1c203287644b2",
+      "size": 7500000,
+      "commit": "53410eb7d02974a52a1e73761dd70c0fc6d40825",
+      "path": "candidates/c99-redesign/delivery/full/VillageMind-parte-02.bin"
+    },
+    {
+      "name": "VillageMind-parte-03.bin",
+      "role": "part",
+      "sha256": "e39e6389ccdcc32d9119f8c37ab7337ef677c5eadeff72226dee35b5f09959de",
+      "size": 7500000,
+      "commit": "53410eb7d02974a52a1e73761dd70c0fc6d40825",
+      "path": "candidates/c99-redesign/delivery/full/VillageMind-parte-03.bin"
+    },
+    {
+      "name": "VillageMind-parte-04.bin",
+      "role": "part",
+      "sha256": "0697f85f9605a8a07e57f3457c0889801709e48b4899c49b11c79e42c0b57bc7",
+      "size": 2489641,
+      "commit": "53410eb7d02974a52a1e73761dd70c0fc6d40825",
+      "path": "candidates/c99-redesign/delivery/full/VillageMind-parte-04.bin"
+    },
+    {
+      "name": "VillageMind-C98-Fontes-e-Provas.zip",
+      "role": "sources",
+      "sha256": "8c53e2d27206ab07bb2446bdfed16c11ee1cc891aa3c231e76cc55218baaa16e",
+      "size": 265742,
+      "commit": "53410eb7d02974a52a1e73761dd70c0fc6d40825",
+      "path": "candidates/c99-redesign/delivery/VillageMind-C98-Fontes-e-Provas.zip"
+    },
+    {
+      "name": "VillageMind-C99-Fontes-e-Provas.zip",
+      "role": "sources",
+      "sha256": "6e33345579bf86af13da232e4ecee8e407fef0c09f0a4b117db10d3fea65b12e",
+      "size": 944786,
+      "commit": "53410eb7d02974a52a1e73761dd70c0fc6d40825",
+      "path": "candidates/c99-redesign/delivery/VillageMind-C99-Fontes-e-Provas.zip"
+    },
+    {
+      "name": "VillageMind-C97-Fontes-e-Provas.zip",
+      "role": "sources",
+      "sha256": "f806b6be1a2b58af7a8e221b94254c04de05fd063626a35eba1dad184eaf3f03",
+      "size": 5593251,
+      "commit": "a8c4ae55f6dfaba14a4a35af86d2a3e9fdc7dec1",
+      "path": "candidates/c97-regente/delivery/VillageMind-C97-Fontes-e-Provas.zip"
+    },
+    {
+      "name": "VillageMind-C99-Antes-e-Depois-Nativo.mp4",
+      "role": "native_video",
+      "sha256": "142a44d18cb93c0feee6a3a3613123bf722be9bb9952a092d83d865a5e335fa4",
+      "size": 3344818,
+      "commit": "53410eb7d02974a52a1e73761dd70c0fc6d40825",
+      "path": "candidates/c99-redesign/delivery/videos/VillageMind-C99-Antes-e-Depois-Nativo.mp4"
+    },
+    {
+      "name": "VillageMind-C99-Ritual-e-Combate-Nativo.mp4",
+      "role": "native_video",
+      "sha256": "e25b6badf303106fca078fe901f6146fa1a1c591e0e2acd013133e3d9c75a689",
+      "size": 9543218,
+      "commit": "3a9ca8ad9d6ce475481a0818554755fb78f85063",
+      "path": "candidates/c99-redesign/delivery/videos/VillageMind-C99-Ritual-e-Combate-Nativo.mp4"
+    },
+    {
+      "name": "VillageMind-C99-Comparacao-Nativa.png",
+      "role": "image",
+      "sha256": "2f9fe6a905700249f20bb66f1daf6da716800492b812385386825dbc52738fd7",
+      "size": 701551,
+      "commit": "53410eb7d02974a52a1e73761dd70c0fc6d40825",
+      "path": "candidates/c99-redesign/delivery/videos/VillageMind-C99-Comparacao-Nativa.png"
+    },
+    {
+      "name": "VillageMind-Patch-C97.2-para-C99.zip",
+      "role": "patch",
+      "sha256": "ca8f5e62c7e253d9efd94f5e15597ce4bb2a19fc54ae505a71a06d6f2a8d17cf",
+      "size": 331718,
+      "commit": "53410eb7d02974a52a1e73761dd70c0fc6d40825",
+      "path": "candidates/c99-redesign/delivery/VillageMind-Patch-C97.2-para-C99.zip"
+    },
+    {
+      "name": "VillageMind-C99-Baixar-e-Montar.zip",
+      "role": "installer",
+      "sha256": "31b65bab3924af388a539856ad3ff8ace7806fe518bf82ce3510409386060b2c",
+      "size": 2353,
+      "commit": "53410eb7d02974a52a1e73761dd70c0fc6d40825",
+      "path": "candidates/c99-redesign/delivery/full/VillageMind-C99-Baixar-e-Montar.zip"
+    },
+    {
+      "name": "RELATORIO-SPRINT.md",
+      "role": "report",
+      "sha256": "d615d7da3d667793ede14366077fa907f6be260100e0332bde86f01fc126b607",
+      "size": 9385,
+      "commit": "681bc3a4ca2795ec4ec7604d57b7fdaf747fadf8",
+      "path": "candidates/c99-sprint-report/RELATORIO-SPRINT.md"
+    }
+  ]
+}
