@@ -1,0 +1,2 @@
+changed: ['br/villagemind/SolarOrc.class', 'br/villagemind/SolarRitual.class', 'br/villagemind/client/SolarRitualRenderer.class', 'fabric.mod.json'] unchanged 5699
+reference-presence-v3.jar 5db8967d21cc4b21c4afec1142d07ae8313c3954a19c94746da2402e6044916c 30397670

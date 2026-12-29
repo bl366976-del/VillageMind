@@ -1,0 +1,1 @@
+REGENT_SCALE_NATIVE height=4.37 width=2.3574998 eye=3.7949998 scale=1.15

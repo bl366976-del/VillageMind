@@ -1,0 +1,84 @@
+--- a/combat/br/villagemind/SolarOrc.java
++++ b/combat/br/villagemind/SolarOrc.java
+@@ -37,6 +37,8 @@
+  private static final ResourceKey<EntityType<?>> KEY=ResourceKey.create(Registries.ENTITY_TYPE,Identifier.fromNamespaceAndPath("villagemind","solar_orc"));
+  public static final EntityType<SolarOrc> TYPE=Registry.register(BuiltInRegistries.ENTITY_TYPE,KEY,
+    EntityType.Builder.of(SolarOrc::new,MobCategory.MONSTER).sized(2.05f,3.8f).eyeHeight(3.3f).fireImmune().clientTrackingRange(12).updateInterval(1).noLootTable().build(KEY));
++ /** Uniform physical/visual scale; story and attack timings remain unchanged. */
++ public static final float PRESENCE_SCALE=1.15f;
+  public static final int IDLE=0,SLAM=1,SWEEP=2,SHOCKWAVE=3,INTRO=4;
+  public static final int SLAM_TOTAL=36,SWEEP_TOTAL=32,SHOCK_TOTAL=44,INTRO_TOTAL=40;
+  public static final int SLAM_IMPACT=16,SWEEP_IMPACT=14,SHOCK_IMPACT=20,REST=26;
+@@ -68,11 +70,11 @@
+  private Vec3 strikeOrigin=Vec3.ZERO;
+  private final ServerBossEvent bossBar=new ServerBossEvent(UUID.randomUUID(),Component.translatable("entity.villagemind.solar_orc"),BossEvent.BossBarColor.YELLOW,BossEvent.BossBarOverlay.NOTCHED_10);
+ 
+- public SolarOrc(EntityType<? extends SolarOrc> type,Level world){super(type,world);setPersistenceRequired();xpReward=40;}
++ public SolarOrc(EntityType<? extends SolarOrc> type,Level world){super(type,world);setPersistenceRequired();xpReward=40;refreshDimensions();}
+  public static void register(){
+    FabricDefaultAttributeRegistry.register(TYPE,Monster.createMonsterAttributes().add(Attributes.MAX_HEALTH,220).add(Attributes.ARMOR,14)
+      .add(Attributes.ARMOR_TOUGHNESS,4).add(Attributes.ATTACK_DAMAGE,12).add(Attributes.FOLLOW_RANGE,30)
+-     .add(Attributes.KNOCKBACK_RESISTANCE,.65).add(Attributes.MOVEMENT_SPEED,.25).add(Attributes.STEP_HEIGHT,1.05));
++     .add(Attributes.KNOCKBACK_RESISTANCE,.65).add(Attributes.MOVEMENT_SPEED,.25).add(Attributes.STEP_HEIGHT,1.05).add(Attributes.SCALE,PRESENCE_SCALE));
+  }
+  @Override protected void registerGoals(){goalSelector.addGoal(0,new FloatGoal(this));}
+  @Override protected void defineSynchedData(SynchedEntityData.Builder b){super.defineSynchedData(b);b.define(CUE,0);b.define(CROWN,0);b.define(ACTION,0);b.define(REMAIN,0);b.define(SERIAL,0);b.define(VOICE_AGE,-1);b.define(FULL_VOICE,false);b.define(FULL_INTERRUPTED,false);}
+--- a/story/br/villagemind/SolarRitual.java
++++ b/story/br/villagemind/SolarRitual.java
+@@ -69,7 +69,7 @@
+   float up=Math.clamp((actual-2)/20f,0f,1f),down=Math.clamp((actual-43)/20f,0f,1f);
+   return cap*.1f*up*up*(3-2*up)*(1-down*down*(3-2*down));
+  }
+- private int clearLift(ServerLevel w,AbstractPiglin actor){for(int dm:new int[]{16,12,6})if(terrain(w,space(position(),2.12,4.45+dm*.1),false)&&terrain(w,space(actor.position(),2.12,4.45+dm*.1),false))return dm;return 0;}
++ private int clearLift(ServerLevel w,AbstractPiglin actor){for(int dm:new int[]{16,12,6})if(terrain(w,space(position(),2.12*SolarOrc.PRESENCE_SCALE,4.45*SolarOrc.PRESENCE_SCALE+dm*.1),false)&&terrain(w,space(actor.position(),2.12*SolarOrc.PRESENCE_SCALE,4.45*SolarOrc.PRESENCE_SCALE+dm*.1),false))return dm;return 0;}
+  private void act(int value){entityData.set(ACT,value);entityData.set(ACT_TICKS,0);waitTicks=stepStuck=0;}
+  /** Render timings normalize to legacy choreography units, not wall-clock. */
+  public static float visualPhase(float actual){return actual*LEGACY_TRANSFORM/TRANSFORM;}
+@@ -100,7 +100,7 @@
+  private static boolean safeRoute(ServerLevel w,Vec3 axis,Vec3 at){
+   Vec3 far=at.add(axis.scale(DISTANCE));
+   if(!sameChunk(at,far))return false;
+-  if(!terrain(w,space(at,2.12,3.86),true)||!terrain(w,space(far,2.5,3.2),true))return false;
++  if(!terrain(w,space(at,2.12*SolarOrc.PRESENCE_SCALE,3.86*SolarOrc.PRESENCE_SCALE),true)||!terrain(w,space(far,2.5,3.2),true))return false;
+   for(int i=0;i<=8;i++){if(!terrain(w,space(at.lerp(far,i/8.0),.76,2.15),true))return false;}
+   return true;
+  }
+@@ -156,7 +156,7 @@
+  }
+  private boolean finish(ServerLevel w,AbstractPiglin a){
+   Vec3 at=position();
+-  if(!terrain(w,space(at,2.12,3.86),true)||!w.getEntities(this,space(at,2.12,3.86),e->e!=a&&e instanceof LivingEntity l&&l.isAlive()).isEmpty())return false;
++  if(!terrain(w,space(at,2.12*SolarOrc.PRESENCE_SCALE,3.86*SolarOrc.PRESENCE_SCALE),true)||!w.getEntities(this,space(at,2.12*SolarOrc.PRESENCE_SCALE,3.86*SolarOrc.PRESENCE_SCALE),e->e!=a&&e instanceof LivingEntity l&&l.isAlive()).isEmpty())return false;
+   SolarOrc boss=SolarOrc.TYPE.create(w,EntitySpawnReason.TRIGGERED);
+   if(boss==null)return false;
+   boss.snapTo(at.x,at.y,at.z,a.getYRot(),0);
+--- a/client/br/villagemind/client/SolarRitualRenderer.java
++++ b/client/br/villagemind/client/SolarRitualRenderer.java
+@@ -83,7 +83,8 @@
+   // material reveal without new off-body travel; no gameplay/terrain write.
+   s.assemblyRoom=0;
+   if(s.pig&&s.change>0){
+-   Vec3 at=p.getPosition(pt);AABB room=new AABB(at.x-3.05,at.y+.05,at.z-3.05,at.x+3.05,at.y+4.9+s.lift,at.z+3.05);
++   Vec3 at=p.getPosition(pt);double width=3.05*br.villagemind.SolarOrc.PRESENCE_SCALE;
++   AABB room=new AABB(at.x-width,at.y+.05,at.z-width,at.x+width,at.y+4.9*br.villagemind.SolarOrc.PRESENCE_SCALE+s.lift,at.z+width);
+    if(!e.level().getBlockCollisions(null,room).iterator().hasNext())s.assemblyRoom=1;
+   }
+   // The exact native grip matrix for the last reaching ticks, using a separate
+@@ -196,7 +197,7 @@
+   return new Matrix4f().translation(pos).rotate(rot).scale(scale);
+  }
+  private static Matrix4f orcFrame(State s,Vec3 c,double change){
+-  double anchor=ease((change-29)/5);float size=(float)(.76+.24*ease((change-10.5)/19.5));
++  double anchor=ease((change-29)/5);float size=(float)(.76+(br.villagemind.SolarOrc.PRESENCE_SCALE-.76)*ease((change-10.5)/19.5));
+   return new Matrix4f().translation((float)(c.x*(1-anchor)),(float)c.y,(float)(c.z*(1-anchor))).rotate(Axis.YP.rotationDegrees(180-s.yaw)).scale(-size,-size,size).translate(0,-1.501f,0);
+  }
+  private static double bodyGlow(double change){return ease((change-23)/10);}
+@@ -450,7 +451,7 @@
+   // Nonmetal body cubes then emerge continuously under that exact armor.
+   if(change>10.5){
+    double anchor=ease((change-29)/5),body=ease((change-19.2)/10.8);
+-   float size=(float)(.76+.24*ease((change-10.5)/19.5));
++   float size=(float)(.76+(br.villagemind.SolarOrc.PRESENCE_SCALE-.76)*ease((change-10.5)/19.5));
+    
+    // Native texture, normals, UV and exact cube dimensions; no generic plates.
+    out.submitCustomGeometry(ps,RenderTypes.entityTranslucent(ORC,true),(p,v)->{
