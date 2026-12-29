@@ -1,0 +1,36 @@
+{
+  "base": "0.14.99-regente-redesign.1",
+  "jar_sha256": "bc46e8dc83c9d5984937f48285f6f20f0fbd67aa352afdf8cde6cb323524db8b",
+  "artifact_count": 13,
+  "unpacked_entries": 5575,
+  "source_snapshot_entries": 1021,
+  "runtime_ready": true,
+  "downloaded_dependencies": 80,
+  "java": "openjdk version \"25.0.5.1\" 2026-11-17 LTS",
+  "compile_smoke": "SolarOrcGeometry.java passed",
+  "historical_archives_verified": 8,
+  "source_index_qualified_names": 360,
+  "native_server_exit": 0,
+  "native_tests": [
+    {
+      "name": "minecraft:always_pass",
+      "passed": true
+    },
+    {
+      "name": "vmc94windqa:wind_qa_no_reserve_no_free_rescue",
+      "passed": true
+    },
+    {
+      "name": "vmc94windqa:wind_qa_reserve_cap_reload_stationary_and_revoked",
+      "passed": true
+    },
+    {
+      "name": "vmc94windqa:wind_qa_actual_fall_autonomous_paid_crystal",
+      "passed": true
+    }
+  ],
+  "bootstrap_unit_tests": 6,
+  "source_archive_is_complete_gradle_tree": false,
+  "client_graphical_test_this_turn": false,
+  "kit_sha256": "314dd4bd90576f2d5a1f47d3755682836f4a3d7c0c87de6e9a3e2003ee8e9294"
+}
