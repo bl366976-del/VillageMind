@@ -11,3 +11,7 @@ Aplicável a qualquer agente, colaborador ou conversa que trabalhe neste projeto
 7. Preserve a qualidade e a identidade do projeto. Demonstrações devem ser capturas reais da versão indicada; não substitua uma versão nova por vídeo de uma antiga.
 
 Este protocolo é uma exigência de desenvolvimento do projeto; não altera as permissões de acesso de nenhum agente.
+
+## Ambiente de desenvolvimento recuperável (sessões novas)
+
+Antes de trabalhar a partir de uma versão antiga, consulte as branches de candidatos e identifique a revisão completa mais recente validada. O kit de referência de 28/12/2026 é **C99 — 0.14.99-regente-redesign.1**. Baixe o [VillageMind-Astra-DevKit.zip](https://raw.githubusercontent.com/bl366976-del/VillageMind/a1e833f7006fd1cfa78c652eebecaea28490515c/tools/astra-devkit/VillageMind-Astra-DevKit.zip), extraia e execute `python3 setup.py setup VillageMind-Dev --history` em Linux x86-64. Recupera e verifica o JAR completo, snapshots incrementais de fontes, Java 25, Minecraft 26.4.1, Fabric e dependências oficiais; não exige acesso à Biblioteca. O teste de compilação de geometria e os quatro GameTests nativos passaram. A árvore original integral das fontes não está consolidada; preserve os snapshots e compile extensões contra o JAR exato. Não substitua uma versão posterior por C99. Consulte o [manual e as provas](https://github.com/bl366976-del/VillageMind/tree/a1e833f7006fd1cfa78c652eebecaea28490515c/tools/astra-devkit). Atualize o apontador a cada candidato validado mais recente.
