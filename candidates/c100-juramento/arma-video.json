@@ -1,0 +1,99 @@
+{
+  "jar": "fc026dea60faffb58adab004fa4b282c9058790ef171784ba195e42351737b11",
+  "demo": "e4dc768060e5e0d31973857fe6f3da439076c76b7bde26956817f7b5fd7f3aa3",
+  "nativeReference": true,
+  "audioMatches": [
+    {
+      "scene": "REWARD",
+      "source": "farewell",
+      "sample": 0,
+      "score": 0.307,
+      "onset": 21.6543,
+      "offset": -1316.1845
+    },
+    {
+      "scene": "REWARD",
+      "source": "old_friend",
+      "sample": 0,
+      "score": 0.8972,
+      "onset": 22.049,
+      "offset": -1316.1899
+    },
+    {
+      "scene": "SWORD",
+      "source": "sword_charge_1",
+      "sample": 0,
+      "score": 0.056,
+      "onset": 6.1548,
+      "offset": -1411.4773
+    },
+    {
+      "scene": "SWORD",
+      "source": "sword_release_1",
+      "sample": 0,
+      "score": 0.0674,
+      "onset": 101.2968,
+      "offset": -1316.3353
+    },
+    {
+      "scene": "SWORD",
+      "source": "sword_charge_2",
+      "sample": 0,
+      "score": 0.0586,
+      "onset": 109.4964,
+      "offset": -1308.1358
+    },
+    {
+      "scene": "SWORD",
+      "source": "sword_release_2",
+      "sample": 0,
+      "score": 0.5487,
+      "onset": 101.217,
+      "offset": -1316.4152
+    },
+    {
+      "scene": "SWORD",
+      "source": "sword_charge_3",
+      "sample": 0,
+      "score": 0.0557,
+      "onset": 101.0508,
+      "offset": -1316.5813
+    },
+    {
+      "scene": "SWORD",
+      "source": "sword_release_3",
+      "sample": 0,
+      "score": 0.0682,
+      "onset": 110.0749,
+      "offset": -1307.5573
+    },
+    {
+      "scene": "REWARD",
+      "source": "old_friend",
+      "sample": 1,
+      "score": 0.9,
+      "onset": 22.049,
+      "offset": -1316.1899
+    }
+  ],
+  "scenes": {
+    "Espada": [
+      {
+        "scene": "SWORD",
+        "nativeFrames": 38,
+        "nativeSeconds": 2.5478948380000475,
+        "outputFrames": 61,
+        "fps": 24,
+        "audioOffset": -1316.4152
+      },
+      {
+        "scene": "WARD",
+        "nativeFrames": 36,
+        "nativeSeconds": 3.864419777999956,
+        "outputFrames": 93,
+        "fps": 24,
+        "audioOffset": -1316.4152
+      }
+    ]
+  }
+}
