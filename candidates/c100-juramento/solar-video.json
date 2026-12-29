@@ -1,0 +1,59 @@
+{
+  "jar": "fc026dea60faffb58adab004fa4b282c9058790ef171784ba195e42351737b11",
+  "demo": "f8fb22825464df484da531618cbf671aced5c34b7614191947f23a7853db2745",
+  "nativeReference": true,
+  "audioMatches": [
+    {
+      "scene": "RITUAL",
+      "source": "solar_orc_voice_full",
+      "sample": 0,
+      "score": 0.9692,
+      "onset": 126.753,
+      "offset": -567.7643
+    },
+    {
+      "scene": "RITUAL",
+      "source": "solar_orc_voice_full",
+      "sample": 30,
+      "score": 0.9036,
+      "onset": 38.785,
+      "offset": -655.7323
+    },
+    {
+      "scene": "RITUAL",
+      "source": "solar_orc_voice_full",
+      "sample": 68,
+      "score": 0.8147,
+      "onset": 38.785,
+      "offset": -655.7323
+    },
+    {
+      "scene": "RITUAL",
+      "source": "ascent",
+      "sample": 0,
+      "score": 0.5509,
+      "onset": 31.6917,
+      "offset": -656.5282
+    },
+    {
+      "scene": "RITUAL",
+      "source": "oath",
+      "sample": 0,
+      "score": 0.2695,
+      "onset": 103.5258,
+      "offset": -590.9915
+    }
+  ],
+  "scenes": {
+    "Juramento": [
+      {
+        "scene": "RITUAL",
+        "nativeFrames": 1704,
+        "nativeSeconds": 107.94460996200007,
+        "outputFrames": 2265,
+        "fps": 24,
+        "audioOffset": -655.7322786340001
+      }
+    ]
+  }
+}
