@@ -1,0 +1,94 @@
+{
+  "A1": {
+    "exit": 0,
+    "complete": true,
+    "gate": true,
+    "population": "250",
+    "moved": "229",
+    "mean": "18.112708",
+    "p95": "29.918677",
+    "p99": "42.887018",
+    "peak_sampled_heap_mib": 634.5,
+    "ticks_over_50": "3",
+    "ticks_over_100": "1",
+    "native_cases": [
+      {
+        "case": "minecraft:always_pass",
+        "failures": []
+      },
+      {
+        "case": "vmc90stress:stress_population_qa_staged_capacity",
+        "failures": []
+      }
+    ]
+  },
+  "B1": {
+    "exit": 0,
+    "complete": true,
+    "gate": true,
+    "population": "250",
+    "moved": "217",
+    "mean": "21.131615",
+    "p95": "33.868583",
+    "p99": "46.178358",
+    "peak_sampled_heap_mib": 637.0,
+    "ticks_over_50": "4",
+    "ticks_over_100": "1",
+    "native_cases": [
+      {
+        "case": "minecraft:always_pass",
+        "failures": []
+      },
+      {
+        "case": "vmc90stress:stress_population_qa_staged_capacity",
+        "failures": []
+      }
+    ]
+  },
+  "B2": {
+    "exit": 0,
+    "complete": true,
+    "gate": false,
+    "population": "250",
+    "moved": "218",
+    "mean": "18.623664",
+    "p95": "40.064337",
+    "p99": "60.306057",
+    "peak_sampled_heap_mib": 620.5,
+    "ticks_over_50": "14",
+    "ticks_over_100": "2",
+    "native_cases": [
+      {
+        "case": "minecraft:always_pass",
+        "failures": []
+      },
+      {
+        "case": "vmc90stress:stress_population_qa_staged_capacity",
+        "failures": []
+      }
+    ]
+  },
+  "A2": {
+    "exit": 0,
+    "complete": true,
+    "gate": true,
+    "population": "250",
+    "moved": "225",
+    "mean": "12.485342",
+    "p95": "23.597919",
+    "p99": "39.824802",
+    "peak_sampled_heap_mib": 629.0,
+    "ticks_over_50": "4",
+    "ticks_over_100": "0",
+    "native_cases": [
+      {
+        "case": "minecraft:always_pass",
+        "failures": []
+      },
+      {
+        "case": "vmc90stress:stress_population_qa_staged_capacity",
+        "failures": []
+      }
+    ]
+  }
+}
