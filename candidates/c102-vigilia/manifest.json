@@ -1,0 +1,68 @@
+{
+  "C102-Defesa.mp4": {
+    "size": 6212865,
+    "sha256": "ea4875f107916625c2e256b405b92851fa257cd9154f2b8f6d1020a4149fe04d",
+    "parts": [
+      {
+        "file": "C102-Defesa.mp4",
+        "sha256": "ea4875f107916625c2e256b405b92851fa257cd9154f2b8f6d1020a4149fe04d"
+      }
+    ]
+  },
+  "C102-Reacoes.mp4": {
+    "size": 6514926,
+    "sha256": "a2b1953591be2f9097217f4f8c2e2bc5e9b9c05a46bc42bcb11a0edce69bd849",
+    "parts": [
+      {
+        "file": "C102-Reacoes.mp4",
+        "sha256": "a2b1953591be2f9097217f4f8c2e2bc5e9b9c05a46bc42bcb11a0edce69bd849"
+      }
+    ]
+  },
+  "VillageMind-C102-Fontes.zip": {
+    "size": 170749,
+    "sha256": "aee6a2171169f865b59d1717ca7b35a2ed274122faf493c483531f15e67aa5ba",
+    "parts": [
+      {
+        "file": "VillageMind-C102-Fontes.zip",
+        "sha256": "aee6a2171169f865b59d1717ca7b35a2ed274122faf493c483531f15e67aa5ba"
+      }
+    ]
+  },
+  "guard102f-video.json": {
+    "size": 1903,
+    "sha256": "78c07457e19e35e585dff19393224a0c4ff172711c2e22a65ae09bf604941d85",
+    "parts": [
+      {
+        "file": "guard102f-video.json",
+        "sha256": "78c07457e19e35e585dff19393224a0c4ff172711c2e22a65ae09bf604941d85"
+      }
+    ]
+  },
+  "villagemind-0.15.2-vigilia.1.jar": {
+    "size": 32535221,
+    "sha256": "91e260c14bb2a0c975a63e8cb641249d3aa63bee6f582d724b729a271f35fe68",
+    "parts": [
+      {
+        "file": "villagemind-0.15.2-vigilia.1.jar.part01",
+        "sha256": "48f8fbb0555fc52735884a58aeed15eb63ded555c8356d4192cbfb4fa5d30ef3"
+      },
+      {
+        "file": "villagemind-0.15.2-vigilia.1.jar.part02",
+        "sha256": "3b8d1e4ef8b63af180845bb6602d349e3d74acdf8271891932b4a9f979a2176f"
+      },
+      {
+        "file": "villagemind-0.15.2-vigilia.1.jar.part03",
+        "sha256": "0e1579fe774be9fcef065ceb54c5f8d414cbc0825f76f69be938d994108af19e"
+      },
+      {
+        "file": "villagemind-0.15.2-vigilia.1.jar.part04",
+        "sha256": "a8740aea065e758de0aca63aa13cdb13833e938622061fc3e8f432e8afbaf810"
+      },
+      {
+        "file": "villagemind-0.15.2-vigilia.1.jar.part05",
+        "sha256": "ff075cd0a09daa598ae3406abd6ed6580b25191953ccab10a9aa67a57222b42d"
+      }
+    ]
+  }
+}

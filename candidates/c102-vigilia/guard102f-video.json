@@ -1,0 +1,77 @@
+{
+  "jar": "91e260c14bb2a0c975a63e8cb641249d3aa63bee6f582d724b729a271f35fe68",
+  "demo": "5b8623a0b8a2d0c56a51354cfff98cacec75ed24d5bd029bc4656b90ae98e2f9",
+  "nativeReference": true,
+  "scene": "GUARD",
+  "video": "ea4875f107916625c2e256b405b92851fa257cd9154f2b8f6d1020a4149fe04d",
+  "audioMatches": [
+    {
+      "source": "forge",
+      "sample": 0,
+      "score": 0.84724,
+      "onset": 70.710333
+    },
+    {
+      "source": "forge",
+      "sample": 0.56,
+      "score": 0.69877,
+      "onset": 70.710333
+    },
+    {
+      "source": "battle",
+      "sample": 0,
+      "score": 0.53022,
+      "onset": 70.71025
+    },
+    {
+      "source": "battle",
+      "sample": 1.2,
+      "score": 0.6749,
+      "onset": 70.710333
+    },
+    {
+      "source": "battle",
+      "sample": 3.4,
+      "score": 0.44322,
+      "onset": 70.710333
+    },
+    {
+      "source": "battle",
+      "sample": 6.0,
+      "score": 0.97608,
+      "onset": 70.710333
+    },
+    {
+      "source": "battle",
+      "sample": 9.0,
+      "score": 0.47641,
+      "onset": 70.710333
+    }
+  ],
+  "alertSecondsInWav": 70.710333,
+  "audioFirstFrame": 3143603,
+  "nativeFrames": 185,
+  "nativeSeconds": 23.683194056000048,
+  "nativeFPS": 7.811446359919132,
+  "outputFrames": 568,
+  "fps": 24,
+  "uniqueNativeFramesUsed": 184,
+  "maxNativeGap": 0.49547999300000356,
+  "marks": {
+    "INTRO": 0.0,
+    "THREAT": 4.824,
+    "ALERT": 5.2186,
+    "WINDUP_1": 7.8323,
+    "IMPACT_1": 9.885,
+    "REASSESS": 11.7863,
+    "WINDUP_2": 14.584,
+    "IMPACT_2": 16.1502,
+    "SAFE": 18.7097,
+    "END": 23.6832
+  },
+  "assertions": [
+    "GUARD_TARGET id=6 victim=5 guardianRange=7.4035463 victimRange=3.407712 hp=9.0",
+    "GUARD_TARGET id=7 victim=5 guardianRange=9.818987 victimRange=3.407712 hp=9.0",
+    "GUARD_PASS targets=2 hits=2 displaced=5.482733193697868 maxStep=0.16056959350693326 protectedHP=20.0 noSplash=true peacefulTicks=42"
+  ]
+}
