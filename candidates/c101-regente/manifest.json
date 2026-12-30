@@ -1,0 +1,114 @@
+{
+  "C101-Juramento.mp4": {
+    "size": 27678980,
+    "sha256": "b170b9c3f39555baf355469fa96f8f7086c21766940f3a5d7dd8839c76f5bb4e",
+    "parts": [
+      {
+        "file": "C101-Juramento.mp4.part01",
+        "sha256": "1e7141903abbd586d1115732512d2acda05c4becf0702b5f18448d2d40feffdb"
+      },
+      {
+        "file": "C101-Juramento.mp4.part02",
+        "sha256": "10248a45da4fbef022b8d1f4edf204113b9f69a0d9105a2a6aa4bf5110bc2e3a"
+      },
+      {
+        "file": "C101-Juramento.mp4.part03",
+        "sha256": "9350dbcb89e0024feb7f664466ef991fbe24aee4c6d9327e7a0123ba5cf0e5fa"
+      },
+      {
+        "file": "C101-Juramento.mp4.part04",
+        "sha256": "a24fa132bb1711e6f0e80e34216100331b7a10e55a9d85e4fdb0cb516f5dffb9"
+      }
+    ]
+  },
+  "C101-Modelo.mp4": {
+    "size": 3412815,
+    "sha256": "520f5e2887f2a67890f0f468ab721520f9da171d2d60fd5cfb515743395c3a06",
+    "parts": [
+      {
+        "file": "C101-Modelo.mp4",
+        "sha256": "520f5e2887f2a67890f0f468ab721520f9da171d2d60fd5cfb515743395c3a06"
+      }
+    ]
+  },
+  "C101-Regente.jpg": {
+    "size": 95086,
+    "sha256": "7b041a25284c930fa0992f9e243cc4ce52335f88ad7d4424babf0c8a7ac02524",
+    "parts": [
+      {
+        "file": "C101-Regente.jpg",
+        "sha256": "7b041a25284c930fa0992f9e243cc4ce52335f88ad7d4424babf0c8a7ac02524"
+      }
+    ]
+  },
+  "C101-Voz-Juramento.mp3": {
+    "size": 1473212,
+    "sha256": "73a79e0381a4aeab3dd81025b56290c97b54209eca5492647612897c7df0903f",
+    "parts": [
+      {
+        "file": "C101-Voz-Juramento.mp3",
+        "sha256": "73a79e0381a4aeab3dd81025b56290c97b54209eca5492647612897c7df0903f"
+      }
+    ]
+  },
+  "C101-Voz-Solar.mp3": {
+    "size": 273209,
+    "sha256": "9423ac5c36ed32a116159e188159edb287256dc2f9c5af26be54eeaa69f1de88",
+    "parts": [
+      {
+        "file": "C101-Voz-Solar.mp3",
+        "sha256": "9423ac5c36ed32a116159e188159edb287256dc2f9c5af26be54eeaa69f1de88"
+      }
+    ]
+  },
+  "VillageMind-C101-Fontes.zip": {
+    "size": 13178527,
+    "sha256": "ba1443c283f3a5182a0e4446477dabff37ea7492ff545b80f4c60cf0488f96ab",
+    "parts": [
+      {
+        "file": "VillageMind-C101-Fontes.zip.part01",
+        "sha256": "b73482a7c32a0b70ee73d78da14ca8d2cb72b470c7ffe50a8f035fc2d7d0935b"
+      },
+      {
+        "file": "VillageMind-C101-Fontes.zip.part02",
+        "sha256": "4d99fed7807313c84b32eb90ec5a1e078a8a9d463566660ec1da2a59c6dd76a1"
+      }
+    ]
+  },
+  "take101f-video.json": {
+    "size": 1652,
+    "sha256": "933e9b036fd745bf3d89e78314a164d4e3bc1ae3f1ca2062bad852f167f708d8",
+    "parts": [
+      {
+        "file": "take101f-video.json",
+        "sha256": "933e9b036fd745bf3d89e78314a164d4e3bc1ae3f1ca2062bad852f167f708d8"
+      }
+    ]
+  },
+  "villagemind-0.15.1-regente.1.jar": {
+    "size": 32514980,
+    "sha256": "544f694cdd99d074fd7a2a0de9d1b06e96c320b0524e64806bdff22c7bfa71c1",
+    "parts": [
+      {
+        "file": "villagemind-0.15.1-regente.1.jar.part01",
+        "sha256": "48f8fbb0555fc52735884a58aeed15eb63ded555c8356d4192cbfb4fa5d30ef3"
+      },
+      {
+        "file": "villagemind-0.15.1-regente.1.jar.part02",
+        "sha256": "3b8d1e4ef8b63af180845bb6602d349e3d74acdf8271891932b4a9f979a2176f"
+      },
+      {
+        "file": "villagemind-0.15.1-regente.1.jar.part03",
+        "sha256": "0e1579fe774be9fcef065ceb54c5f8d414cbc0825f76f69be938d994108af19e"
+      },
+      {
+        "file": "villagemind-0.15.1-regente.1.jar.part04",
+        "sha256": "a8740aea065e758de0aca63aa13cdb13833e938622061fc3e8f432e8afbaf810"
+      },
+      {
+        "file": "villagemind-0.15.1-regente.1.jar.part05",
+        "sha256": "b657d6d9be3719bcf4bb7d11211024f3b69138a93069f1c1008d4f79c0b23fb0"
+      }
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "jar": "544f694cdd99d074fd7a2a0de9d1b06e96c320b0524e64806bdff22c7bfa71c1",
+  "demo": "ccc12e537d1388bf85844fc82992c3a78e33423b17caf7c62608796363e7f7e0",
+  "nativeReference": true,
+  "audioMatches": [
+    {
+      "scene": "RITUAL",
+      "source": "ascent",
+      "sample": 0,
+      "score": 0.5803,
+      "onset": 71.9157,
+      "offset": -792.0426
+    },
+    {
+      "scene": "RITUAL",
+      "source": "solar_orc_voice_full",
+      "sample": 0,
+      "score": 0.9182,
+      "onset": 80.321,
+      "offset": -791.2129
+    },
+    {
+      "scene": "RITUAL",
+      "source": "solar_orc_voice_full",
+      "sample": 30,
+      "score": 0.8872,
+      "onset": 80.321,
+      "offset": -791.2129
+    },
+    {
+      "scene": "RITUAL",
+      "source": "solar_orc_voice_full",
+      "sample": 68,
+      "score": 0.8201,
+      "onset": 80.321,
+      "offset": -791.2129
+    },
+    {
+      "scene": "RITUAL",
+      "source": "oath",
+      "sample": 0,
+      "score": 0.2711,
+      "onset": 144.7303,
+      "offset": -726.8035
+    }
+  ],
+  "scenes": {
+    "Modelo": [
+      {
+        "scene": "LOOK",
+        "nativeFrames": 201,
+        "nativeSeconds": 17.49257455299994,
+        "outputFrames": 420,
+        "fps": 24,
+        "audioOffset": null
+      }
+    ],
+    "Juramento": [
+      {
+        "scene": "RITUAL",
+        "nativeFrames": 1708,
+        "nativeSeconds": 156.042957526,
+        "outputFrames": 2364,
+        "fps": 24,
+        "audioOffset": -791.918380258
+      }
+    ]
+  },
+  "voiceClock": {
+    "basis": "OpenAL AL_SEC_OFFSET",
+    "observations": 74,
+    "startSeconds": 23.893470729999876,
+    "medianAbsErrorMs": 21.133914499898765
+  }
+}
