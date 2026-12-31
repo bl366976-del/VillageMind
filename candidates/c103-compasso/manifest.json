@@ -1,0 +1,108 @@
+{
+  "C103-25-Discos.mp4": {
+    "size": 6082210,
+    "sha256": "89c089aed60624186700a9d78d9e72b0d2b177811ea1d4a9369c29f23367cd03",
+    "parts": [
+      {
+        "file": "C103-25-Discos.mp4",
+        "sha256": "89c089aed60624186700a9d78d9e72b0d2b177811ea1d4a9369c29f23367cd03"
+      }
+    ]
+  },
+  "C103-Discos-1.mp4": {
+    "size": 4990823,
+    "sha256": "cce42888e9f9a5d39ccd7226a89e375ff544fb67c0094172967d0348206d4e51",
+    "parts": [
+      {
+        "file": "C103-Discos-1.mp4",
+        "sha256": "cce42888e9f9a5d39ccd7226a89e375ff544fb67c0094172967d0348206d4e51"
+      }
+    ]
+  },
+  "C103-Discos-2.mp4": {
+    "size": 6180220,
+    "sha256": "ab9d3e530cf93da16984a05df12206b1e12291c0ae03b494e4b4f9bf9e6b6d8e",
+    "parts": [
+      {
+        "file": "C103-Discos-2.mp4",
+        "sha256": "ab9d3e530cf93da16984a05df12206b1e12291c0ae03b494e4b4f9bf9e6b6d8e"
+      }
+    ]
+  },
+  "C103-Discos-3.mp4": {
+    "size": 6253270,
+    "sha256": "30bceb7f9c9a5f5bf719f6b299c1c1480d0bcf476371e8e7858e31ccf188f420",
+    "parts": [
+      {
+        "file": "C103-Discos-3.mp4",
+        "sha256": "30bceb7f9c9a5f5bf719f6b299c1c1480d0bcf476371e8e7858e31ccf188f420"
+      }
+    ]
+  },
+  "C103-Discos-4.mp4": {
+    "size": 6261042,
+    "sha256": "71f9163808af247964b01ac5c1bb14940225320a5cb371af359d6991ec7de755",
+    "parts": [
+      {
+        "file": "C103-Discos-4.mp4",
+        "sha256": "71f9163808af247964b01ac5c1bb14940225320a5cb371af359d6991ec7de755"
+      }
+    ]
+  },
+  "C103-Discos-5.mp4": {
+    "size": 5188701,
+    "sha256": "c2cda76f1e48909fa0a8740d51b7345a1211e96226b91140039626ad7de1079e",
+    "parts": [
+      {
+        "file": "C103-Discos-5.mp4",
+        "sha256": "c2cda76f1e48909fa0a8740d51b7345a1211e96226b91140039626ad7de1079e"
+      }
+    ]
+  },
+  "C103-Jukebox.zip": {
+    "size": 2318631,
+    "sha256": "b375ab4e7e2ac9802ccc5df6dc9d19df451d3c89790c8596b38349e736f4684c",
+    "parts": [
+      {
+        "file": "C103-Jukebox.zip",
+        "sha256": "b375ab4e7e2ac9802ccc5df6dc9d19df451d3c89790c8596b38349e736f4684c"
+      }
+    ]
+  },
+  "VillageMind-C103-Fontes.zip": {
+    "size": 188764,
+    "sha256": "6ceeed6b1c6c8f4f57beeb65b603529935b1eac20544803cbbe18e18481948e2",
+    "parts": [
+      {
+        "file": "VillageMind-C103-Fontes.zip",
+        "sha256": "6ceeed6b1c6c8f4f57beeb65b603529935b1eac20544803cbbe18e18481948e2"
+      }
+    ]
+  },
+  "villagemind-0.15.3-compasso.1.jar": {
+    "size": 32541353,
+    "sha256": "d8b0454d2ee6379582b6e0d39cd01d2f455c0887169d32f0c42141e0113395b8",
+    "parts": [
+      {
+        "file": "villagemind-0.15.3-compasso.1.jar.part01",
+        "sha256": "8f340e3ff03f80272b22d4adba966ca01365dda2fedb59a12d1eade312115a33"
+      },
+      {
+        "file": "villagemind-0.15.3-compasso.1.jar.part02",
+        "sha256": "ef40f214eca9d2cfeaaf5c68cb7f2fc63b062400029c9562eaa7e48553aaf94d"
+      },
+      {
+        "file": "villagemind-0.15.3-compasso.1.jar.part03",
+        "sha256": "f58b7713a1df17cea9885f186ee17c5589d6ec449ccf30a33934b436588f5752"
+      },
+      {
+        "file": "villagemind-0.15.3-compasso.1.jar.part04",
+        "sha256": "dbb010b88d151eb084fe046fabce6e9b44ce49c254d15ece0ef0bd413fcb2709"
+      },
+      {
+        "file": "villagemind-0.15.3-compasso.1.jar.part05",
+        "sha256": "600266b9d15e9888752f8440a74164622fec029afb27bd13cbb81c0a0f289f7f"
+      }
+    ]
+  }
+}
