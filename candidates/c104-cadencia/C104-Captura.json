@@ -1,0 +1,143 @@
+{
+  "jar": "4f3a0311e08f8614557823587b4b3274d38dd511ee221cae423d7d6db4c41871",
+  "video": "35393a969c1c95d6cc5c60c083f90f00998aff29478226bbc246ae49165bbcbf",
+  "frames": 583,
+  "fps": 20,
+  "cuts": [
+    {
+      "title": "Defesa do aldeão",
+      "start": 0,
+      "end": 184,
+      "unique": 169,
+      "first": 2838.9995,
+      "last": 12017.9995,
+      "maxSampleGapMs": 95.0
+    },
+    {
+      "title": "A jukebox",
+      "start": 184,
+      "end": 326,
+      "unique": 125,
+      "first": 2755.9995,
+      "last": 9850.9995,
+      "maxSampleGapMs": 93.0
+    },
+    {
+      "title": "Pigstep",
+      "start": 326,
+      "end": 445,
+      "unique": 71,
+      "first": 0,
+      "last": 5910,
+      "maxSampleGapMs": 186
+    },
+    {
+      "title": "Blocks",
+      "start": 445,
+      "end": 583,
+      "unique": 85,
+      "first": 4145,
+      "last": 11045,
+      "maxSampleGapMs": 240
+    }
+  ],
+  "records": [
+    {
+      "id": "minecraft:music_disc.pigstep",
+      "onsetMs": 1410,
+      "firstActiveMs": 1410,
+      "firstObservedMs": 0,
+      "lastObservedMs": 12587,
+      "samples": 143,
+      "startOffsetMs": 0
+    },
+    {
+      "id": "minecraft:music_disc.blocks",
+      "onsetMs": 6545,
+      "firstActiveMs": 6602,
+      "firstObservedMs": 13,
+      "lastObservedMs": 19222,
+      "samples": 225,
+      "startOffsetMs": 57
+    }
+  ],
+  "originalAudioLocalOnly": {
+    "pigstep": [
+      {
+        "phraseOriginSec": 68.2357,
+        "phraseCorrelation": 0.94643,
+        "globalPeakOriginSec": 68.2357,
+        "globalPeakCorrelation": 0.92391,
+        "fromSec": 1.48,
+        "toSec": 2.5,
+        "originSec": 68.2357,
+        "correlation": 0.92391
+      },
+      {
+        "phraseOriginSec": 68.2357,
+        "phraseCorrelation": 0.94643,
+        "globalPeakOriginSec": 68.2357,
+        "globalPeakCorrelation": 0.95654,
+        "fromSec": 3,
+        "toSec": 4.55,
+        "originSec": 68.2357,
+        "correlation": 0.95654
+      },
+      {
+        "phraseOriginSec": 68.2357,
+        "phraseCorrelation": 0.94643,
+        "globalPeakOriginSec": 68.2357,
+        "globalPeakCorrelation": 1.0,
+        "fromSec": 4.9,
+        "toSec": 5.75,
+        "originSec": 68.2357,
+        "correlation": 1.0
+      }
+    ],
+    "blocks": [
+      {
+        "phraseOriginSec": 81.8783,
+        "phraseCorrelation": 0.59233,
+        "globalPeakOriginSec": 84.0653,
+        "globalPeakCorrelation": 0.61002,
+        "fromSec": 1.48,
+        "toSec": 2.5,
+        "originSec": 81.8783,
+        "correlation": 0.19073
+      },
+      {
+        "phraseOriginSec": 81.8783,
+        "phraseCorrelation": 0.59233,
+        "globalPeakOriginSec": 82.9732,
+        "globalPeakCorrelation": 0.52701,
+        "fromSec": 3,
+        "toSec": 4.55,
+        "originSec": 81.8783,
+        "correlation": 0.41861
+      },
+      {
+        "phraseOriginSec": 81.8783,
+        "phraseCorrelation": 0.59233,
+        "globalPeakOriginSec": 81.8783,
+        "globalPeakCorrelation": 0.99562,
+        "fromSec": 4.9,
+        "toSec": 5.75,
+        "originSec": 81.8783,
+        "correlation": 0.99562
+      },
+      {
+        "phraseOriginSec": 81.8783,
+        "phraseCorrelation": 0.59233,
+        "globalPeakOriginSec": 81.8783,
+        "globalPeakCorrelation": 0.99814,
+        "fromSec": 6.68,
+        "toSec": 8.0,
+        "originSec": 81.8783,
+        "correlation": 0.99814
+      }
+    ]
+  },
+  "rangeBlocks": 7,
+  "gap": 3.9564054488527716,
+  "fallback": false
+}
