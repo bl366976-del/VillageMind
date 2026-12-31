@@ -1,0 +1,28 @@
+{
+  "villagemind-0.15.4-cadencia.1.jar": {
+    "size": 32588768,
+    "sha256": "4f3a0311e08f8614557823587b4b3274d38dd511ee221cae423d7d6db4c41871",
+    "parts": [
+      {
+        "file": "villagemind-0.15.4-cadencia.1.jar.part01",
+        "sha256": "7bc6ee44a6700cc0d04cc803369f874338adfed0e0df3eb0068c1de0efdbf109"
+      },
+      {
+        "file": "villagemind-0.15.4-cadencia.1.jar.part02",
+        "sha256": "8d3a5a7c325fb91679ef8d72a62a6a1552833b5c73873178e0b98d0d9c98c86a"
+      },
+      {
+        "file": "villagemind-0.15.4-cadencia.1.jar.part03",
+        "sha256": "8431f9dfa4cdd32ab49296b4557348dc7398789f7f54335be8671e37cc4966c5"
+      },
+      {
+        "file": "villagemind-0.15.4-cadencia.1.jar.part04",
+        "sha256": "3619f0b61a92f5b3cab4e80a6e85ea2071ebd7a770200b90015ba1d3eed68c81"
+      },
+      {
+        "file": "villagemind-0.15.4-cadencia.1.jar.part05",
+        "sha256": "d1125d5d9e72653490ecee6c179ecf63b1e2c726d77a887d3922ff0645242e00"
+      }
+    ]
+  }
+}
