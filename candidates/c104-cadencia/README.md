@@ -4,11 +4,27 @@
 
 Extraia o ZIP. Abra Montar-C104.html no navegador e selecione o JAR, as fontes ou o vídeo. Você precisa de internet. Se a transferência automática não começar, toque em Salvar após a verificação. No computador também é possível executar python3 baixar.py com curl instalado. Use python3 baixar.py --all para baixar todos os arquivos. Nenhum download instala o mod automaticamente.
 
+O vídeo público é silencioso. Para ouvir as cenas de Pigstep e Blocks com os arquivos do seu Minecraft, baixe C104-Machado-e-Discos.mp4 e C104-Captura.json na mesma pasta do montador. No computador com Python 3, FFmpeg e FFplay, abra o terminal nessa pasta e execute `python3 reproduzir.py .` ou `py reproduzir.py .` no Windows. A defesa e a aproximação ficam em silêncio.
+
 Com o jogo fechado e o mundo salvo em backup, use apenas villagemind-0.15.4-cadencia.1.jar na pasta mods junto do Fabric API compatível. Requer Minecraft Java 26.4.1, Java 25 e Fabric Loader. O jogo não lê as partes .partXX.
 
 O código, os testes e as referências internas abaixo ficam no ZIP de fontes.
 
-[Prévia interativa do saque](C104-Saque-3D.zip) · [Quinze vistas do machado](C104-Saque.png) · [Fontes das alterações e provas](VillageMind-C104-Fontes.zip)
+[Vídeo no Minecraft](C104-Machado-e-Discos.mp4) · [Medições da captura](C104-Captura.json) · [Prévia interativa do saque](C104-Saque-3D.zip) · [Quinze vistas do machado](C104-Saque.png) · [Fontes das alterações e provas](VillageMind-C104-Fontes.zip)
+
+## Onde olhar no vídeo
+
+O MP4 de 29 segundos mostra o cliente Fabric com o JAR desta entrega. O vídeo público é silencioso. Para ouvir os discos nos dois últimos trechos, use o script reproduzir.py e os áudios da sua instalação. As instruções ficam em c104/capture/README.md.
+
+| Tempo do vídeo | Cena |
+|---|---|
+| 00:01,65 | O Regente saca o machado para proteger o aldeão de dois invasores. |
+| 00:07,30 | Ele devolve a arma ao suporte nas costas. |
+| 00:09,20 | Ele se aproxima da jukebox a sete blocos e escuta o disco 11. |
+| 00:16,30 | Pigstep começa. A dança entra em 1,410 s da música. |
+| 00:22,25 | Blocks aparece a partir de 4,145 s da faixa. A entrada está marcada para 6,545 s e o primeiro quadro ativo foi registrado em 6,602 s. |
+
+Os tempos de reação vêm do cursor local de áudio e dos quadros amostrados. O vídeo foi montado a 20 quadros por segundo com repetições quando o cliente renderizou mais devagar. O maior intervalo entre amostras de Blocks foi de 240 ms. O JSON detalha cada trecho. A verificação da saída de áudio compara frases longas com os arquivos originais e depois procura cada trecho curto numa janela de 250 ms para cada lado. A abertura de Blocks contém notas repetidas e dois trechos curtos isolados também coincidem com passagens posteriores. Os picos globais e locais estão registrados no JSON.
 
 ## Como jogar
 
@@ -56,6 +72,8 @@ Os tempos são escolhas de coreografia baseadas na análise dos sons da versão 
 | Juramento Solar | 0,005 | Pela força das batidas |
 
 ## Verificações e limites
+
+O servidor Fabric concluiu os 66 GameTests sem falhas. Os testes confirmaram 25 combinações distintas de fala e estilo, interrupção por ameaça, ejeção, troca de caixa e memória após recarga. Com o aviso imediato de início da música, as falas de Chirp e Wait duram menos que os 44 ticks até a verificação de movimento. A suíte da C104 observa a fala no tick 18 após a inserção nas trocas comuns e mantém o tempo especial da primeira descoberta. As verificações de movimento e ejeção preservam os prazos anteriores. O pacote inclui as duas versões do teste, o XML e os registros em c104/proof.
 
 A suíte de geometria cobre 8.460 poses em combate, deslocamento, dança, gestos sociais, guarda e descoberta, além de 1.092 etapas da montagem do ritual. O desvio máximo medido no encaixe foi de 0,000014 texel. O teste usa amostras e não cobre toda combinação possível de terreno, animação e mod instalado.
 
