@@ -1,4 +1,34 @@
 {
+  "C104-Saque-3D.zip": {
+    "size": 267924,
+    "sha256": "1bda0d950d83088a8b9d2ef6447b796be0c4ba58da2d7f651825e3444dcae63b",
+    "parts": [
+      {
+        "file": "C104-Saque-3D.zip",
+        "sha256": "1bda0d950d83088a8b9d2ef6447b796be0c4ba58da2d7f651825e3444dcae63b"
+      }
+    ]
+  },
+  "C104-Saque.png": {
+    "size": 751054,
+    "sha256": "fb72e94ac20d4f1cb386db7c1688ff3d5f4b7a108d0bd0a8ed05df483dca47cc",
+    "parts": [
+      {
+        "file": "C104-Saque.png",
+        "sha256": "fb72e94ac20d4f1cb386db7c1688ff3d5f4b7a108d0bd0a8ed05df483dca47cc"
+      }
+    ]
+  },
+  "VillageMind-C104-Fontes.zip": {
+    "size": 218921,
+    "sha256": "247b0835b114402ebee2f655a144b5e1549ddbf18490684aedda2bfb38b7dc08",
+    "parts": [
+      {
+        "file": "VillageMind-C104-Fontes.zip",
+        "sha256": "247b0835b114402ebee2f655a144b5e1549ddbf18490684aedda2bfb38b7dc08"
+      }
+    ]
+  },
   "villagemind-0.15.4-cadencia.1.jar": {
     "size": 32588768,
     "sha256": "4f3a0311e08f8614557823587b4b3274d38dd511ee221cae423d7d6db4c41871",
