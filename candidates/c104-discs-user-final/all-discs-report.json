@@ -1,0 +1,1267 @@
+{
+  "all_native_pass": true,
+  "batches": [
+    {
+      "batch": "userdiscs1.log",
+      "native_pass": true,
+      "scenes": [
+        "cat",
+        "creator",
+        "11"
+      ]
+    },
+    {
+      "batch": "userdiscs2.log",
+      "native_pass": true,
+      "scenes": [
+        "13",
+        "5",
+        "bounce",
+        "chirp",
+        "creator_music_box",
+        "far",
+        "flurry",
+        "lava_chicken",
+        "mall",
+        "mellohi",
+        "otherside",
+        "pigstep",
+        "relic",
+        "stal",
+        "strad",
+        "tears",
+        "wait",
+        "ward"
+      ]
+    },
+    {
+      "batch": "userdiscs3.log",
+      "native_pass": true,
+      "scenes": [
+        "precipice"
+      ]
+    }
+  ],
+  "distinct_native_discs": 22,
+  "music_discs": 19,
+  "ambient_discs": 3,
+  "native_wave_verified": 22,
+  "native_frames": 9364,
+  "native_duration_s": 792.491924156,
+  "audio_included": false,
+  "source_audio_metadata_included": false,
+  "scenes": [
+    {
+      "scene": "DISC_cat",
+      "distinct_frames": 383,
+      "wall_seconds": 31.595622118,
+      "native_fps": 12.090282589573537,
+      "output_fps": 30,
+      "output_frames": 948,
+      "output_unique_frames": 382,
+      "max_gap_ms": 330.728872,
+      "clip_start_ns": 1236768704629,
+      "clip_end_ns": 1268364326747,
+      "styles": [
+        "0",
+        "16"
+      ],
+      "marks": {
+        "INTRO": 1236480939203,
+        "INSERT": 1236957036277,
+        "ARRIVED": 1248801638250,
+        "STYLE": 1261007303410,
+        "EJECT": 1266936749833,
+        "END": 1268412845601
+      },
+      "clock": {
+        "method": "local",
+        "onset_ns": 1237190971159,
+        "samples": 239,
+        "median_abs_residual_ms": 2.932,
+        "max_abs_residual_ms": 88.863,
+        "first_active_local_ms": 11916.0
+      },
+      "video": "C104-Disco-cat-SEM-AUDIO.mp4",
+      "sha256": "4cb192adff59d901eb7273ba63bf6302fa7204e75e23d3fba0f3e046f2877ec0",
+      "audio_present": false,
+      "pass_telemetry": {
+        "ambient": "false",
+        "style": "16"
+      },
+      "arrival": {
+        "tick": "127",
+        "moved": "3.111302530101888",
+        "gap": "3.9564054488527716"
+      },
+      "server_style": {
+        "tick": "269",
+        "pose": "16"
+      },
+      "alignment": {
+        "capture_method": "native_openal_wave",
+        "verified": true,
+        "correlation": 0.92681,
+        "independent_anchors": 3,
+        "offset_spread_ms": 9.5
+      }
+    },
+    {
+      "scene": "DISC_creator",
+      "distinct_frames": 637,
+      "wall_seconds": 42.593176751,
+      "native_fps": 14.93196912073641,
+      "output_fps": 30,
+      "output_frames": 1278,
+      "output_unique_frames": 637,
+      "max_gap_ms": 289.369288,
+      "clip_start_ns": 1271523831566,
+      "clip_end_ns": 1314117008317,
+      "styles": [
+        "0",
+        "73"
+      ],
+      "marks": {
+        "INTRO": 1271471674344,
+        "INSERT": 1271649225296,
+        "ARRIVED": 1279804335617,
+        "STYLE": 1292252866854,
+        "EJECT": 1313337771299,
+        "END": 1314127477671
+      },
+      "clock": {
+        "method": "local",
+        "onset_ns": 1271750334445,
+        "samples": 564,
+        "median_abs_residual_ms": 2.628,
+        "max_abs_residual_ms": 201.702,
+        "first_active_local_ms": 15490.0
+      },
+      "video": "C104-Disco-creator-SEM-AUDIO.mp4",
+      "sha256": "a9eb7e017f5ee39ab0b82e569fd20f22e2bf43b0ca4203405593db40436e400a",
+      "audio_present": false,
+      "pass_telemetry": {
+        "ambient": "false",
+        "style": "73"
+      },
+      "arrival": {
+        "tick": "127",
+        "moved": "3.111302530101888",
+        "gap": "3.9564054488527716"
+      },
+      "server_style": {
+        "tick": "269",
+        "pose": "73"
+      },
+      "alignment": {
+        "capture_method": "native_openal_wave",
+        "verified": true,
+        "correlation": 0.88773,
+        "independent_anchors": 3,
+        "offset_spread_ms": 0.0
+      }
+    },
+    {
+      "scene": "DISC_11",
+      "distinct_frames": 255,
+      "wall_seconds": 21.165909866,
+      "native_fps": 12.000429067687499,
+      "output_fps": 30,
+      "output_frames": 635,
+      "output_unique_frames": 255,
+      "max_gap_ms": 306.759217,
+      "clip_start_ns": 1317467269876,
+      "clip_end_ns": 1338633179742,
+      "styles": [
+        "0"
+      ],
+      "marks": {
+        "INTRO": 1317415197318,
+        "INSERT": 1317612465104,
+        "ARRIVED": 1324900438179,
+        "EJECT": 1336526977849,
+        "END": 1338666371236
+      },
+      "clock": {
+        "method": "local",
+        "onset_ns": 1317724607059,
+        "samples": 120,
+        "median_abs_residual_ms": 3.32,
+        "max_abs_residual_ms": 138.264,
+        "first_active_local_ms": null
+      },
+      "video": "C104-Disco-11-SEM-AUDIO.mp4",
+      "sha256": "b80a60d1005f69849b5b2208324fde818e3c03e751afec320722425e37a0be7e",
+      "audio_present": false,
+      "pass_telemetry": {
+        "ambient": "true",
+        "style": "0"
+      },
+      "arrival": {
+        "tick": "127",
+        "moved": "3.111302530101888",
+        "gap": "3.9564054488527716"
+      },
+      "server_style": null,
+      "alignment": {
+        "capture_method": "native_openal_wave",
+        "verified": true,
+        "correlation": 0.95564,
+        "independent_anchors": 3,
+        "offset_spread_ms": 0.0
+      }
+    },
+    {
+      "scene": "DISC_13",
+      "distinct_frames": 260,
+      "wall_seconds": 14.745634808,
+      "native_fps": 17.564520169690073,
+      "output_fps": 30,
+      "output_frames": 443,
+      "output_unique_frames": 260,
+      "max_gap_ms": 146.954324,
+      "clip_start_ns": 1601181178892,
+      "clip_end_ns": 1615926813700,
+      "styles": [
+        "0"
+      ],
+      "marks": {
+        "INTRO": 1601028939683,
+        "INSERT": 1601316990543,
+        "ARRIVED": 1608556875977,
+        "EJECT": 1615145392641,
+        "END": 1615937943501
+      },
+      "clock": {
+        "method": "local",
+        "onset_ns": 1601658887675,
+        "samples": 122,
+        "median_abs_residual_ms": 2.869,
+        "max_abs_residual_ms": 77.049,
+        "first_active_local_ms": null
+      },
+      "video": "C104-Disco-13-SEM-AUDIO.mp4",
+      "sha256": "b6179c2246a7455a4e6cd671ca1c2e6840d029f8a094383280ff95421011a892",
+      "audio_present": false,
+      "pass_telemetry": {
+        "ambient": "true",
+        "style": "0"
+      },
+      "arrival": {
+        "tick": "127",
+        "moved": "3.111302530101888",
+        "gap": "3.9564054488527716"
+      },
+      "server_style": null,
+      "alignment": {
+        "capture_method": "native_openal_wave",
+        "verified": true,
+        "correlation": 0.93578,
+        "independent_anchors": 3,
+        "offset_spread_ms": 13.75
+      }
+    },
+    {
+      "scene": "DISC_5",
+      "distinct_frames": 256,
+      "wall_seconds": 19.559981306,
+      "native_fps": 13.036822275580553,
+      "output_fps": 30,
+      "output_frames": 587,
+      "output_unique_frames": 256,
+      "max_gap_ms": 521.844248,
+      "clip_start_ns": 1619014438352,
+      "clip_end_ns": 1638574419658,
+      "styles": [
+        "0"
+      ],
+      "marks": {
+        "INTRO": 1618978155450,
+        "INSERT": 1619115168424,
+        "ARRIVED": 1626789567740,
+        "EJECT": 1637498122391,
+        "END": 1638582476049
+      },
+      "clock": {
+        "method": "local",
+        "onset_ns": 1619196538714,
+        "samples": 114,
+        "median_abs_residual_ms": 3.31,
+        "max_abs_residual_ms": 150.235,
+        "first_active_local_ms": null
+      },
+      "video": "C104-Disco-5-SEM-AUDIO.mp4",
+      "sha256": "7d083a95359ef1edca5a40d93b8f5dcf065fc3b1813c641d3edf172e0f6549da",
+      "audio_present": false,
+      "pass_telemetry": {
+        "ambient": "true",
+        "style": "0"
+      },
+      "arrival": {
+        "tick": "127",
+        "moved": "3.111302530101888",
+        "gap": "3.9564054488527716"
+      },
+      "server_style": null,
+      "alignment": {
+        "capture_method": "native_openal_wave",
+        "verified": true,
+        "correlation": 0.86603,
+        "independent_anchors": 3,
+        "offset_spread_ms": 0.0
+      }
+    },
+    {
+      "scene": "DISC_bounce",
+      "distinct_frames": 380,
+      "wall_seconds": 38.977997969,
+      "native_fps": 9.723434238501076,
+      "output_fps": 30,
+      "output_frames": 1170,
+      "output_unique_frames": 380,
+      "max_gap_ms": 536.965014,
+      "clip_start_ns": 1642478686573,
+      "clip_end_ns": 1681456684542,
+      "styles": [
+        "0",
+        "96"
+      ],
+      "sampled_active_client_frames": 223,
+      "marks": {
+        "INTRO": 1642441879008,
+        "INSERT": 1642578716329,
+        "ARRIVED": 1653469640156,
+        "STYLE": 1670669853236,
+        "EJECT": 1679339556162,
+        "END": 1681462554271
+      },
+      "clock": {
+        "method": "local",
+        "onset_ns": 1642736827214,
+        "samples": 233,
+        "median_abs_residual_ms": 2.523,
+        "max_abs_residual_ms": 370.485,
+        "first_active_local_ms": 11224.0
+      },
+      "video": "C104-Disco-bounce-SEM-AUDIO.mp4",
+      "sha256": "e545dcc2238a0f8f313f8382d0337ddfbc6981dc0175b7ca357e525f9fb9441b",
+      "audio_present": false,
+      "pass_telemetry": {
+        "ambient": "false",
+        "style": "96"
+      },
+      "arrival": {
+        "tick": "127",
+        "moved": "3.111302530101888",
+        "gap": "3.9564054488527716"
+      },
+      "server_style": {
+        "tick": "269",
+        "pose": "96"
+      },
+      "alignment": {
+        "capture_method": "native_openal_wave",
+        "verified": true,
+        "correlation": 0.90367,
+        "independent_anchors": 3,
+        "offset_spread_ms": 0.0
+      }
+    },
+    {
+      "scene": "DISC_chirp",
+      "distinct_frames": 384,
+      "wall_seconds": 34.878359805,
+      "native_fps": 10.981020958018068,
+      "output_fps": 30,
+      "output_frames": 1047,
+      "output_unique_frames": 384,
+      "max_gap_ms": 377.201829,
+      "clip_start_ns": 1685848105377,
+      "clip_end_ns": 1720726465182,
+      "styles": [
+        "0",
+        "24"
+      ],
+      "sampled_active_client_frames": 230,
+      "marks": {
+        "INTRO": 1685802160162,
+        "INSERT": 1685973459866,
+        "ARRIVED": 1696220336014,
+        "STYLE": 1711158810834,
+        "EJECT": 1718351685310,
+        "END": 1720743379514
+      },
+      "clock": {
+        "method": "local",
+        "onset_ns": 1686084960848,
+        "samples": 233,
+        "median_abs_residual_ms": 3.023,
+        "max_abs_residual_ms": 219.839,
+        "first_active_local_ms": 10483.0
+      },
+      "video": "C104-Disco-chirp-SEM-AUDIO.mp4",
+      "sha256": "4274c29aa353f23cf2234e6aeb1062843ad88bad5b405d0f9280a855ec9e3ff2",
+      "audio_present": false,
+      "pass_telemetry": {
+        "ambient": "false",
+        "style": "24"
+      },
+      "arrival": {
+        "tick": "127",
+        "moved": "3.111302530101888",
+        "gap": "3.9564054488527716"
+      },
+      "server_style": {
+        "tick": "269",
+        "pose": "24"
+      },
+      "alignment": {
+        "capture_method": "native_openal_wave",
+        "verified": true,
+        "correlation": 0.9985,
+        "independent_anchors": 3,
+        "offset_spread_ms": 0.0
+      }
+    },
+    {
+      "scene": "DISC_creator_music_box",
+      "distinct_frames": 378,
+      "wall_seconds": 44.480288365,
+      "native_fps": 8.475664476506592,
+      "output_fps": 30,
+      "output_frames": 1335,
+      "output_unique_frames": 378,
+      "max_gap_ms": 697.923354,
+      "clip_start_ns": 1725725976977,
+      "clip_end_ns": 1770206265342,
+      "styles": [
+        "0",
+        "80"
+      ],
+      "sampled_active_client_frames": 214,
+      "marks": {
+        "INTRO": 1725698831460,
+        "INSERT": 1726505127433,
+        "ARRIVED": 1735556460346,
+        "STYLE": 1750389981920,
+        "EJECT": 1768147264375,
+        "END": 1770241496996
+      },
+      "clock": {
+        "method": "local",
+        "onset_ns": 1726800786123,
+        "samples": 225,
+        "median_abs_residual_ms": 3.676,
+        "max_abs_residual_ms": 224.573,
+        "first_active_local_ms": 9152.0
+      },
+      "video": "C104-Disco-creator_music_box-SEM-AUDIO.mp4",
+      "sha256": "0970b3b93412436f9f1c2b731dc330f8b9ba5551c06e85c6f835d3b160998116",
+      "audio_present": false,
+      "pass_telemetry": {
+        "ambient": "false",
+        "style": "80"
+      },
+      "arrival": {
+        "tick": "127",
+        "moved": "3.111302530101888",
+        "gap": "3.9564054488527716"
+      },
+      "server_style": {
+        "tick": "269",
+        "pose": "80"
+      },
+      "alignment": {
+        "capture_method": "native_openal_wave",
+        "verified": true,
+        "correlation": 0.82278,
+        "independent_anchors": 3,
+        "offset_spread_ms": 0.0
+      }
+    },
+    {
+      "scene": "DISC_far",
+      "distinct_frames": 378,
+      "wall_seconds": 37.367706678,
+      "native_fps": 10.088925265032557,
+      "output_fps": 30,
+      "output_frames": 1122,
+      "output_unique_frames": 378,
+      "max_gap_ms": 648.670736,
+      "clip_start_ns": 1777851035790,
+      "clip_end_ns": 1815218742468,
+      "styles": [
+        "0",
+        "25"
+      ],
+      "sampled_active_client_frames": 227,
+      "marks": {
+        "INTRO": 1777214437855,
+        "INSERT": 1778171897971,
+        "ARRIVED": 1790350685606,
+        "STYLE": 1805994982686,
+        "EJECT": 1813995501175,
+        "END": 1815230284172
+      },
+      "clock": {
+        "method": "local",
+        "onset_ns": 1778405704344,
+        "samples": 232,
+        "median_abs_residual_ms": 3.452,
+        "max_abs_residual_ms": 269.346,
+        "first_active_local_ms": 12063.0
+      },
+      "video": "C104-Disco-far-SEM-AUDIO.mp4",
+      "sha256": "edd2ef764dcc2f91ba15a722eda3f7a3d2012c963acd0476137cc59dfae09abc",
+      "audio_present": false,
+      "pass_telemetry": {
+        "ambient": "false",
+        "style": "25"
+      },
+      "arrival": {
+        "tick": "127",
+        "moved": "3.111302530101888",
+        "gap": "3.9564054488527716"
+      },
+      "server_style": {
+        "tick": "269",
+        "pose": "25"
+      },
+      "alignment": {
+        "capture_method": "native_openal_wave",
+        "verified": true,
+        "correlation": 0.99952,
+        "independent_anchors": 3,
+        "offset_spread_ms": 0.0
+      }
+    },
+    {
+      "scene": "DISC_flurry",
+      "distinct_frames": 379,
+      "wall_seconds": 27.314697945,
+      "native_fps": 13.838703278400834,
+      "output_fps": 30,
+      "output_frames": 820,
+      "output_unique_frames": 379,
+      "max_gap_ms": 405.535828,
+      "clip_start_ns": 1818626913059,
+      "clip_end_ns": 1845941611004,
+      "styles": [
+        "0",
+        "97"
+      ],
+      "sampled_active_client_frames": 228,
+      "marks": {
+        "INTRO": 1818590297403,
+        "INSERT": 1818745760929,
+        "ARRIVED": 1827678694675,
+        "STYLE": 1839327903129,
+        "EJECT": 1844892263733,
+        "END": 1845944912741
+      },
+      "clock": {
+        "method": "local",
+        "onset_ns": 1818948687755,
+        "samples": 230,
+        "median_abs_residual_ms": 2.606,
+        "max_abs_residual_ms": 404.932,
+        "first_active_local_ms": 9013.0
+      },
+      "video": "C104-Disco-flurry-SEM-AUDIO.mp4",
+      "sha256": "1522904cf52639689cf6eff4c62ed58db2ae4cae53836f336b9fa9a1d2670324",
+      "audio_present": false,
+      "pass_telemetry": {
+        "ambient": "false",
+        "style": "97"
+      },
+      "arrival": {
+        "tick": "127",
+        "moved": "3.111302530101888",
+        "gap": "3.9564054488527716"
+      },
+      "server_style": {
+        "tick": "269",
+        "pose": "97"
+      },
+      "alignment": {
+        "capture_method": "native_openal_wave",
+        "verified": true,
+        "correlation": 0.99571,
+        "independent_anchors": 3,
+        "offset_spread_ms": 0.0
+      }
+    },
+    {
+      "scene": "DISC_lava_chicken",
+      "distinct_frames": 377,
+      "wall_seconds": 30.468220158,
+      "native_fps": 12.340727421889596,
+      "output_fps": 30,
+      "output_frames": 915,
+      "output_unique_frames": 377,
+      "max_gap_ms": 412.004458,
+      "clip_start_ns": 1849663046465,
+      "clip_end_ns": 1880131266623,
+      "styles": [
+        "0",
+        "92"
+      ],
+      "sampled_active_client_frames": 222,
+      "marks": {
+        "INTRO": 1849596330803,
+        "INSERT": 1849836234016,
+        "ARRIVED": 1863227065036,
+        "STYLE": 1873996359602,
+        "EJECT": 1879066189471,
+        "END": 1880134396989
+      },
+      "clock": {
+        "method": "local",
+        "onset_ns": 1849925084718,
+        "samples": 249,
+        "median_abs_residual_ms": 2.837,
+        "max_abs_residual_ms": 197.354,
+        "first_active_local_ms": 13420.0
+      },
+      "video": "C104-Disco-lava_chicken-SEM-AUDIO.mp4",
+      "sha256": "bff3bfd5f1a3edc0ebaeb34e695949a87892136b19280e3eec2339b6ece6c6ea",
+      "audio_present": false,
+      "pass_telemetry": {
+        "ambient": "false",
+        "style": "92"
+      },
+      "arrival": {
+        "tick": "127",
+        "moved": "3.111302530101888",
+        "gap": "3.9564054488527716"
+      },
+      "server_style": {
+        "tick": "269",
+        "pose": "92"
+      },
+      "alignment": {
+        "capture_method": "native_openal_wave",
+        "verified": true,
+        "correlation": 0.99637,
+        "independent_anchors": 3,
+        "offset_spread_ms": 0.0
+      }
+    },
+    {
+      "scene": "DISC_mall",
+      "distinct_frames": 379,
+      "wall_seconds": 28.459931262,
+      "native_fps": 13.281831095098587,
+      "output_fps": 30,
+      "output_frames": 854,
+      "output_unique_frames": 379,
+      "max_gap_ms": 306.695763,
+      "clip_start_ns": 1883722898549,
+      "clip_end_ns": 1912182829811,
+      "styles": [
+        "0",
+        "29"
+      ],
+      "sampled_active_client_frames": 231,
+      "marks": {
+        "INTRO": 1883614617239,
+        "INSERT": 1883938139145,
+        "ARRIVED": 1894147892377,
+        "STYLE": 1904032218509,
+        "EJECT": 1910964911039,
+        "END": 1912187397481
+      },
+      "clock": {
+        "method": "local",
+        "onset_ns": 1884197433112,
+        "samples": 257,
+        "median_abs_residual_ms": 2.561,
+        "max_abs_residual_ms": 98.418,
+        "first_active_local_ms": 9952.0
+      },
+      "video": "C104-Disco-mall-SEM-AUDIO.mp4",
+      "sha256": "611a8381fefc273fd123511ee3533af8491207887584edcec89b754202af9f88",
+      "audio_present": false,
+      "pass_telemetry": {
+        "ambient": "false",
+        "style": "29"
+      },
+      "arrival": {
+        "tick": "127",
+        "moved": "3.111302530101888",
+        "gap": "3.9564054488527716"
+      },
+      "server_style": {
+        "tick": "269",
+        "pose": "29"
+      },
+      "alignment": {
+        "capture_method": "native_openal_wave",
+        "verified": true,
+        "correlation": 0.9994,
+        "independent_anchors": 3,
+        "offset_spread_ms": 0.0
+      }
+    },
+    {
+      "scene": "DISC_mellohi",
+      "distinct_frames": 386,
+      "wall_seconds": 28.845652579,
+      "native_fps": 13.346898599211615,
+      "output_fps": 30,
+      "output_frames": 866,
+      "output_unique_frames": 386,
+      "max_gap_ms": 302.423961,
+      "clip_start_ns": 1916086520729,
+      "clip_end_ns": 1944932173308,
+      "styles": [
+        "0",
+        "35"
+      ],
+      "sampled_active_client_frames": 227,
+      "marks": {
+        "INTRO": 1916032372073,
+        "INSERT": 1916204380443,
+        "ARRIVED": 1926773824350,
+        "STYLE": 1937543811181,
+        "EJECT": 1943735122492,
+        "END": 1944940941112
+      },
+      "clock": {
+        "method": "local",
+        "onset_ns": 1916271897915,
+        "samples": 254,
+        "median_abs_residual_ms": 2.748,
+        "max_abs_residual_ms": 48.858,
+        "first_active_local_ms": 10930.0
+      },
+      "video": "C104-Disco-mellohi-SEM-AUDIO.mp4",
+      "sha256": "3a93a6608912e5e992e23355ef8eabc89226a038eafffe4f9ecd5a96d2af07d3",
+      "audio_present": false,
+      "pass_telemetry": {
+        "ambient": "false",
+        "style": "35"
+      },
+      "arrival": {
+        "tick": "127",
+        "moved": "3.111302530101888",
+        "gap": "3.9564054488527716"
+      },
+      "server_style": {
+        "tick": "269",
+        "pose": "35"
+      },
+      "alignment": {
+        "capture_method": "native_openal_wave",
+        "verified": true,
+        "correlation": 0.91481,
+        "independent_anchors": 3,
+        "offset_spread_ms": 0.0
+      }
+    },
+    {
+      "scene": "DISC_otherside",
+      "distinct_frames": 653,
+      "wall_seconds": 52.846169971,
+      "native_fps": 12.337696380982637,
+      "output_fps": 30,
+      "output_frames": 1350,
+      "output_unique_frames": 546,
+      "max_gap_ms": 465.565259,
+      "clip_start_ns": 1950204692447,
+      "clip_end_ns": 1995187808908,
+      "styles": [
+        "0",
+        "61"
+      ],
+      "sampled_active_client_frames": 363,
+      "marks": {
+        "INTRO": 1950136530358,
+        "INSERT": 1950365640082,
+        "ARRIVED": 1960770425864,
+        "STYLE": 1970787151949,
+        "EJECT": 2001695877167,
+        "END": 2003056499841
+      },
+      "clock": {
+        "method": "local",
+        "onset_ns": 1950511862367,
+        "samples": 508,
+        "median_abs_residual_ms": 2.821,
+        "max_abs_residual_ms": 238.634,
+        "first_active_local_ms": 20291.0
+      },
+      "video": "C104-Disco-otherside-SEM-AUDIO.mp4",
+      "sha256": "84469f17d55f5f739f876e86ae90e9546351a90be73c309d2f7ba4a8f876fece",
+      "audio_present": false,
+      "pass_telemetry": {
+        "ambient": "false",
+        "style": "61"
+      },
+      "arrival": {
+        "tick": "127",
+        "moved": "3.111302530101888",
+        "gap": "3.9564054488527716"
+      },
+      "server_style": {
+        "tick": "269",
+        "pose": "61"
+      },
+      "alignment": {
+        "capture_method": "native_openal_wave",
+        "verified": true,
+        "correlation": 0.81959,
+        "independent_anchors": 3,
+        "offset_spread_ms": 0.0
+      }
+    },
+    {
+      "scene": "DISC_pigstep",
+      "distinct_frames": 378,
+      "wall_seconds": 26.994953569,
+      "native_fps": 13.965573196352253,
+      "output_fps": 30,
+      "output_frames": 810,
+      "output_unique_frames": 378,
+      "max_gap_ms": 317.866659,
+      "clip_start_ns": 2006824936404,
+      "clip_end_ns": 2033819889973,
+      "styles": [
+        "0",
+        "58"
+      ],
+      "sampled_active_client_frames": 224,
+      "marks": {
+        "INTRO": 2006779622648,
+        "INSERT": 2007021198596,
+        "ARRIVED": 2016501242110,
+        "STYLE": 2025310300313,
+        "EJECT": 2032453201477,
+        "END": 2033839747273
+      },
+      "clock": {
+        "method": "local",
+        "onset_ns": 2007119925208,
+        "samples": 252,
+        "median_abs_residual_ms": 2.267,
+        "max_abs_residual_ms": 64.712,
+        "first_active_local_ms": 9538.0
+      },
+      "video": "C104-Disco-pigstep-SEM-AUDIO.mp4",
+      "sha256": "23663fcbf3e377cce8a62a888b62aec07dd461fe59d62a254b8fb8cf02a91735",
+      "audio_present": false,
+      "pass_telemetry": {
+        "ambient": "false",
+        "style": "58"
+      },
+      "arrival": {
+        "tick": "127",
+        "moved": "3.111302530101888",
+        "gap": "3.9564054488527716"
+      },
+      "server_style": {
+        "tick": "269",
+        "pose": "58"
+      },
+      "alignment": {
+        "capture_method": "native_openal_wave",
+        "verified": true,
+        "correlation": 0.84946,
+        "independent_anchors": 3,
+        "offset_spread_ms": 0.0
+      }
+    },
+    {
+      "scene": "DISC_relic",
+      "distinct_frames": 655,
+      "wall_seconds": 54.822653541,
+      "native_fps": 11.929375135242143,
+      "output_fps": 30,
+      "output_frames": 1350,
+      "output_unique_frames": 516,
+      "max_gap_ms": 357.225494,
+      "clip_start_ns": 2038221970849,
+      "clip_end_ns": 2083221818248,
+      "styles": [
+        "0",
+        "70"
+      ],
+      "sampled_active_client_frames": 429,
+      "marks": {
+        "INTRO": 2038174962424,
+        "INSERT": 2038373005602,
+        "ARRIVED": 2048540167987,
+        "STYLE": 2059598524378,
+        "EJECT": 2091954285834,
+        "END": 2093053832618
+      },
+      "clock": {
+        "method": "local",
+        "onset_ns": 2038554713081,
+        "samples": 516,
+        "median_abs_residual_ms": 2.832,
+        "max_abs_residual_ms": 216.066,
+        "first_active_local_ms": 16480.0
+      },
+      "video": "C104-Disco-relic-SEM-AUDIO.mp4",
+      "sha256": "9e62de689bd163b7261f641066b18e5014d0f3378c5813d565390e287e1977f7",
+      "audio_present": false,
+      "pass_telemetry": {
+        "ambient": "false",
+        "style": "70"
+      },
+      "arrival": {
+        "tick": "127",
+        "moved": "3.111302530101888",
+        "gap": "3.9564054488527716"
+      },
+      "server_style": {
+        "tick": "269",
+        "pose": "70"
+      },
+      "alignment": {
+        "capture_method": "native_openal_wave",
+        "verified": true,
+        "correlation": 0.81381,
+        "independent_anchors": 3,
+        "offset_spread_ms": 0.0
+      }
+    },
+    {
+      "scene": "DISC_stal",
+      "distinct_frames": 386,
+      "wall_seconds": 28.943535883,
+      "native_fps": 13.301761110194208,
+      "output_fps": 30,
+      "output_frames": 869,
+      "output_unique_frames": 386,
+      "max_gap_ms": 296.663968,
+      "clip_start_ns": 2097288549634,
+      "clip_end_ns": 2126232085517,
+      "styles": [
+        "0",
+        "40"
+      ],
+      "sampled_active_client_frames": 230,
+      "marks": {
+        "INTRO": 2097241689097,
+        "INSERT": 2097467764182,
+        "ARRIVED": 2107234119031,
+        "STYLE": 2117867556598,
+        "EJECT": 2125056764033,
+        "END": 2126242987807
+      },
+      "clock": {
+        "method": "local",
+        "onset_ns": 2097573405604,
+        "samples": 234,
+        "median_abs_residual_ms": 2.631,
+        "max_abs_residual_ms": 61.14,
+        "first_active_local_ms": 9739.0
+      },
+      "video": "C104-Disco-stal-SEM-AUDIO.mp4",
+      "sha256": "0839cc8be56344fb3d00b0ab0fc51923d2b3e936a585d5535527fbe7d4c3041b",
+      "audio_present": false,
+      "pass_telemetry": {
+        "ambient": "false",
+        "style": "40"
+      },
+      "arrival": {
+        "tick": "127",
+        "moved": "3.111302530101888",
+        "gap": "3.9564054488527716"
+      },
+      "server_style": {
+        "tick": "269",
+        "pose": "40"
+      },
+      "alignment": {
+        "capture_method": "native_openal_wave",
+        "verified": true,
+        "correlation": 0.85176,
+        "independent_anchors": 3,
+        "offset_spread_ms": 0.0
+      }
+    },
+    {
+      "scene": "DISC_strad",
+      "distinct_frames": 657,
+      "wall_seconds": 51.162512981,
+      "native_fps": 12.821887780289758,
+      "output_fps": 30,
+      "output_frames": 1350,
+      "output_unique_frames": 599,
+      "max_gap_ms": 399.465127,
+      "clip_start_ns": 2130319091001,
+      "clip_end_ns": 2175290810617,
+      "styles": [
+        "0",
+        "41"
+      ],
+      "sampled_active_client_frames": 456,
+      "marks": {
+        "INTRO": 2130255466818,
+        "INSERT": 2130493606294,
+        "ARRIVED": 2140028674017,
+        "STYLE": 2150748230531,
+        "EJECT": 2179633481086,
+        "END": 2181543852053
+      },
+      "clock": {
+        "method": "local",
+        "onset_ns": 2130607577097,
+        "samples": 512,
+        "median_abs_residual_ms": 2.76,
+        "max_abs_residual_ms": 93.986,
+        "first_active_local_ms": 10560.0
+      },
+      "video": "C104-Disco-strad-SEM-AUDIO.mp4",
+      "sha256": "9064514a84a65cd444b52b1d515f00de97229a6f74d6410e17da6f7f67d023e3",
+      "audio_present": false,
+      "pass_telemetry": {
+        "ambient": "false",
+        "style": "41"
+      },
+      "arrival": {
+        "tick": "127",
+        "moved": "3.111302530101888",
+        "gap": "3.9564054488527716"
+      },
+      "server_style": {
+        "tick": "269",
+        "pose": "41"
+      },
+      "alignment": {
+        "capture_method": "native_openal_wave",
+        "verified": true,
+        "correlation": 0.86759,
+        "independent_anchors": 3,
+        "offset_spread_ms": 0.0
+      }
+    },
+    {
+      "scene": "DISC_tears",
+      "distinct_frames": 382,
+      "wall_seconds": 41.015807405,
+      "native_fps": 9.289101546579685,
+      "output_fps": 30,
+      "output_frames": 1231,
+      "output_unique_frames": 382,
+      "max_gap_ms": 498.798389,
+      "clip_start_ns": 2187735671599,
+      "clip_end_ns": 2228751479004,
+      "styles": [
+        "0",
+        "87"
+      ],
+      "sampled_active_client_frames": 226,
+      "marks": {
+        "INTRO": 2187691106189,
+        "INSERT": 2187991524011,
+        "ARRIVED": 2201816127705,
+        "STYLE": 2216642355124,
+        "EJECT": 2227031916075,
+        "END": 2228764060299
+      },
+      "clock": {
+        "method": "local",
+        "onset_ns": 2188134962555,
+        "samples": 229,
+        "median_abs_residual_ms": 3.835,
+        "max_abs_residual_ms": 167.392,
+        "first_active_local_ms": 14079.0
+      },
+      "video": "C104-Disco-tears-SEM-AUDIO.mp4",
+      "sha256": "9dcd47a3eec0946f02c8589f5c8b2c37ecea3165e478e542286540b642253ff8",
+      "audio_present": false,
+      "pass_telemetry": {
+        "ambient": "false",
+        "style": "87"
+      },
+      "arrival": {
+        "tick": "127",
+        "moved": "3.111302530101888",
+        "gap": "3.9564054488527716"
+      },
+      "server_style": {
+        "tick": "269",
+        "pose": "87"
+      },
+      "alignment": {
+        "capture_method": "native_openal_wave",
+        "verified": true,
+        "correlation": 0.99448,
+        "independent_anchors": 3,
+        "offset_spread_ms": 0.0
+      }
+    },
+    {
+      "scene": "DISC_wait",
+      "distinct_frames": 382,
+      "wall_seconds": 39.462457769,
+      "native_fps": 9.654745840470614,
+      "output_fps": 30,
+      "output_frames": 1184,
+      "output_unique_frames": 382,
+      "max_gap_ms": 324.819361,
+      "clip_start_ns": 2234860242299,
+      "clip_end_ns": 2274322700068,
+      "styles": [
+        "0",
+        "56"
+      ],
+      "sampled_active_client_frames": 227,
+      "marks": {
+        "INTRO": 2234802510132,
+        "INSERT": 2235113450838,
+        "ARRIVED": 2248318602505,
+        "STYLE": 2263253757755,
+        "EJECT": 2272753103761,
+        "END": 2274362046289
+      },
+      "clock": {
+        "method": "local",
+        "onset_ns": 2235281126239,
+        "samples": 229,
+        "median_abs_residual_ms": 3.422,
+        "max_abs_residual_ms": 49.857,
+        "first_active_local_ms": 13141.0
+      },
+      "video": "C104-Disco-wait-SEM-AUDIO.mp4",
+      "sha256": "e06d3d1cf52b8edbbb696e912ac99b2393f0bc2a2d77a22da1cad69135eb126a",
+      "audio_present": false,
+      "pass_telemetry": {
+        "ambient": "false",
+        "style": "56"
+      },
+      "arrival": {
+        "tick": "127",
+        "moved": "3.111302530101888",
+        "gap": "3.9564054488527716"
+      },
+      "server_style": {
+        "tick": "269",
+        "pose": "56"
+      },
+      "alignment": {
+        "capture_method": "native_openal_wave",
+        "verified": true,
+        "correlation": 0.93151,
+        "independent_anchors": 3,
+        "offset_spread_ms": 0.0
+      }
+    },
+    {
+      "scene": "DISC_ward",
+      "distinct_frames": 655,
+      "wall_seconds": 72.612836217,
+      "native_fps": 9.006672016577788,
+      "output_fps": 30,
+      "output_frames": 1349,
+      "output_unique_frames": 401,
+      "max_gap_ms": 450.282178,
+      "clip_start_ns": 2280475437802,
+      "clip_end_ns": 2325434175924,
+      "styles": [
+        "0",
+        "46"
+      ],
+      "sampled_active_client_frames": 373,
+      "marks": {
+        "INTRO": 2280421185421,
+        "INSERT": 2280750668900,
+        "ARRIVED": 2294481658946,
+        "STYLE": 2309445142333,
+        "EJECT": 2351507799825,
+        "END": 2353136188914
+      },
+      "clock": {
+        "method": "local",
+        "onset_ns": 2281179209341,
+        "samples": 504,
+        "median_abs_residual_ms": 3.173,
+        "max_abs_residual_ms": 284.256,
+        "first_active_local_ms": 26966.0
+      },
+      "video": "C104-Disco-ward-SEM-AUDIO.mp4",
+      "sha256": "e86cbc3d51172d4cd3b0dc8abe06c5935ba5d74c36e6b283c8799ed75b1c54fc",
+      "audio_present": false,
+      "pass_telemetry": {
+        "ambient": "false",
+        "style": "46"
+      },
+      "arrival": {
+        "tick": "127",
+        "moved": "3.111302530101888",
+        "gap": "3.9564054488527716"
+      },
+      "server_style": {
+        "tick": "269",
+        "pose": "46"
+      },
+      "alignment": {
+        "capture_method": "native_openal_wave",
+        "verified": true,
+        "correlation": 0.84698,
+        "independent_anchors": 3,
+        "offset_spread_ms": 40.75
+      }
+    },
+    {
+      "scene": "DISC_precipice",
+      "distinct_frames": 384,
+      "wall_seconds": 24.17781721,
+      "native_fps": 15.84096681157761,
+      "output_fps": 30,
+      "output_frames": 726,
+      "output_unique_frames": 384,
+      "max_gap_ms": 145.274747,
+      "clip_start_ns": 2455069730846,
+      "clip_end_ns": 2479247548056,
+      "styles": [
+        "0",
+        "82"
+      ],
+      "sampled_active_client_frames": 225,
+      "marks": {
+        "INTRO": 2454886661785,
+        "INSERT": 2455225535419,
+        "ARRIVED": 2462812241326,
+        "STYLE": 2472463201925,
+        "EJECT": 2478122321555,
+        "END": 2479258922852
+      },
+      "clock": {
+        "method": "local",
+        "onset_ns": 2455616826667,
+        "samples": 239,
+        "median_abs_residual_ms": 2.555,
+        "max_abs_residual_ms": 39.364,
+        "first_active_local_ms": 7532.0
+      },
+      "video": "C104-Disco-precipice-SEM-AUDIO.mp4",
+      "sha256": "a698fe72c0500b6a4409fbd5f9b69c5aed313d6bf2a902a0c41c8278831bacca",
+      "audio_present": false,
+      "pass_telemetry": {
+        "ambient": "false",
+        "style": "82"
+      },
+      "arrival": {
+        "tick": "127",
+        "moved": "3.111302530101888",
+        "gap": "3.9564054488527716"
+      },
+      "server_style": {
+        "tick": "269",
+        "pose": "82"
+      },
+      "alignment": {
+        "capture_method": "native_openal_wave",
+        "verified": true,
+        "correlation": 0.95719,
+        "independent_anchors": 3,
+        "offset_spread_ms": 0.0
+      }
+    }
+  ]
+}

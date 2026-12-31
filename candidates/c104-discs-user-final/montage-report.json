@@ -1,0 +1,205 @@
+{
+  "audio_included": false,
+  "source_audio_metadata_included": false,
+  "groups": [
+    {
+      "file": "C104-Discos-Grupo-01-SEM-AUDIO.mp4",
+      "size": 3786138,
+      "sha256": "2249b47d9945853f79eb45f21b5f72666c27004f702e236dfdf66eece6d26ef4",
+      "cuts": [
+        {
+          "scene": "DISC_cat",
+          "start": 13.333333333333334,
+          "duration": 6.999999999999998,
+          "native_fps": 12.090282589573537,
+          "source_video_sha256": "4cb192adff59d901eb7273ba63bf6302fa7204e75e23d3fba0f3e046f2877ec0"
+        },
+        {
+          "scene": "DISC_creator",
+          "start": 16.7,
+          "duration": 7.0,
+          "native_fps": 14.93196912073641,
+          "source_video_sha256": "a9eb7e017f5ee39ab0b82e569fd20f22e2bf43b0ca4203405593db40436e400a"
+        },
+        {
+          "scene": "DISC_11",
+          "start": 8.2,
+          "duration": 7.0,
+          "native_fps": 12.000429067687499,
+          "source_video_sha256": "b80a60d1005f69849b5b2208324fde818e3c03e751afec320722425e37a0be7e"
+        },
+        {
+          "scene": "DISC_13",
+          "start": 6.933333333333334,
+          "duration": 7.0,
+          "native_fps": 17.564520169690073,
+          "source_video_sha256": "b6179c2246a7455a4e6cd671ca1c2e6840d029f8a094383280ff95421011a892"
+        },
+        {
+          "scene": "DISC_5",
+          "start": 8.566666666666666,
+          "duration": 7.0,
+          "native_fps": 13.036822275580553,
+          "source_video_sha256": "7d083a95359ef1edca5a40d93b8f5dcf065fc3b1813c641d3edf172e0f6549da"
+        }
+      ],
+      "total_seconds": 35.0,
+      "audio_included": false
+    },
+    {
+      "file": "C104-Discos-Grupo-02-SEM-AUDIO.mp4",
+      "size": 3852965,
+      "sha256": "3986cc15f5665f1899ed50af5f226e0610254c45821c2a6a5f792fb36d2094ed",
+      "cuts": [
+        {
+          "scene": "DISC_bounce",
+          "start": 12.466666666666667,
+          "duration": 6.999999999999998,
+          "native_fps": 9.723434238501076,
+          "source_video_sha256": "e545dcc2238a0f8f313f8382d0337ddfbc6981dc0175b7ca357e525f9fb9441b"
+        },
+        {
+          "scene": "DISC_chirp",
+          "start": 11.7,
+          "duration": 7.0,
+          "native_fps": 10.981020958018068,
+          "source_video_sha256": "4274c29aa353f23cf2234e6aeb1062843ad88bad5b405d0f9280a855ec9e3ff2"
+        },
+        {
+          "scene": "DISC_creator_music_box",
+          "start": 11.2,
+          "duration": 7.0,
+          "native_fps": 8.475664476506592,
+          "source_video_sha256": "0970b3b93412436f9f1c2b731dc330f8b9ba5551c06e85c6f835d3b160998116"
+        },
+        {
+          "scene": "DISC_far",
+          "start": 13.6,
+          "duration": 7.000000000000002,
+          "native_fps": 10.088925265032557,
+          "source_video_sha256": "edd2ef764dcc2f91ba15a722eda3f7a3d2012c963acd0476137cc59dfae09abc"
+        },
+        {
+          "scene": "DISC_flurry",
+          "start": 10.333333333333334,
+          "duration": 6.999999999999998,
+          "native_fps": 13.838703278400834,
+          "source_video_sha256": "1522904cf52639689cf6eff4c62ed58db2ae4cae53836f336b9fa9a1d2670324"
+        }
+      ],
+      "total_seconds": 35.0,
+      "audio_included": false
+    },
+    {
+      "file": "C104-Discos-Grupo-03-SEM-AUDIO.mp4",
+      "size": 3854686,
+      "sha256": "ea9e5e59fdf7a497a1f93bfce30c8d577d82422dc693487fb4facda2d7ef7e81",
+      "cuts": [
+        {
+          "scene": "DISC_lava_chicken",
+          "start": 14.666666666666666,
+          "duration": 7.000000000000002,
+          "native_fps": 12.340727421889596,
+          "source_video_sha256": "bff3bfd5f1a3edc0ebaeb34e695949a87892136b19280e3eec2339b6ece6c6ea"
+        },
+        {
+          "scene": "DISC_mall",
+          "start": 11.4,
+          "duration": 6.999999999999998,
+          "native_fps": 13.281831095098587,
+          "source_video_sha256": "611a8381fefc273fd123511ee3533af8491207887584edcec89b754202af9f88"
+        },
+        {
+          "scene": "DISC_mellohi",
+          "start": 12.1,
+          "duration": 7.000000000000002,
+          "native_fps": 13.346898599211615,
+          "source_video_sha256": "3a93a6608912e5e992e23355ef8eabc89226a038eafffe4f9ecd5a96d2af07d3"
+        },
+        {
+          "scene": "DISC_otherside",
+          "start": 21.566666666666666,
+          "duration": 7.0,
+          "native_fps": 12.337696380982637,
+          "source_video_sha256": "84469f17d55f5f739f876e86ae90e9546351a90be73c309d2f7ba4a8f876fece"
+        },
+        {
+          "scene": "DISC_pigstep",
+          "start": 10.8,
+          "duration": 7.0,
+          "native_fps": 13.965573196352253,
+          "source_video_sha256": "23663fcbf3e377cce8a62a888b62aec07dd461fe59d62a254b8fb8cf02a91735"
+        }
+      ],
+      "total_seconds": 35.0,
+      "audio_included": false
+    },
+    {
+      "file": "C104-Discos-Grupo-04-SEM-AUDIO.mp4",
+      "size": 3848135,
+      "sha256": "6f3ed9459b51d87b84b2d21cc56376b3b99930c033ee7c94024b345b7907a007",
+      "cuts": [
+        {
+          "scene": "DISC_relic",
+          "start": 17.8,
+          "duration": 7.0,
+          "native_fps": 11.929375135242143,
+          "source_video_sha256": "9e62de689bd163b7261f641066b18e5014d0f3378c5813d565390e287e1977f7"
+        },
+        {
+          "scene": "DISC_stal",
+          "start": 11.0,
+          "duration": 7.0,
+          "native_fps": 13.301761110194208,
+          "source_video_sha256": "0839cc8be56344fb3d00b0ab0fc51923d2b3e936a585d5535527fbe7d4c3041b"
+        },
+        {
+          "scene": "DISC_strad",
+          "start": 11.833333333333334,
+          "duration": 6.999999999999998,
+          "native_fps": 12.821887780289758,
+          "source_video_sha256": "9064514a84a65cd444b52b1d515f00de97229a6f74d6410e17da6f7f67d023e3"
+        },
+        {
+          "scene": "DISC_tears",
+          "start": 15.466666666666667,
+          "duration": 6.999999999999998,
+          "native_fps": 9.289101546579685,
+          "source_video_sha256": "9dcd47a3eec0946f02c8589f5c8b2c37ecea3165e478e542286540b642253ff8"
+        },
+        {
+          "scene": "DISC_wait",
+          "start": 14.533333333333333,
+          "duration": 7.000000000000002,
+          "native_fps": 9.654745840470614,
+          "source_video_sha256": "e06d3d1cf52b8edbbb696e912ac99b2393f0bc2a2d77a22da1cad69135eb126a"
+        }
+      ],
+      "total_seconds": 35.0,
+      "audio_included": false
+    },
+    {
+      "file": "C104-Discos-Grupo-05-SEM-AUDIO.mp4",
+      "size": 4220049,
+      "sha256": "8fe8e5aee6b8fc2a8acac01673d257e731d1fd8e2b9711b1324c80cf28718790",
+      "cuts": [
+        {
+          "scene": "DISC_ward",
+          "start": 28.666666666666668,
+          "duration": 6.9999999999999964,
+          "native_fps": 9.006672016577788,
+          "source_video_sha256": "e86cbc3d51172d4cd3b0dc8abe06c5935ba5d74c36e6b283c8799ed75b1c54fc"
+        },
+        {
+          "scene": "DISC_precipice",
+          "start": 9.066666666666666,
+          "duration": 7.0,
+          "native_fps": 15.84096681157761,
+          "source_video_sha256": "a698fe72c0500b6a4409fbd5f9b69c5aed313d6bf2a902a0c41c8278831bacca"
+        }
+      ],
+      "total_seconds": 13.999999999999996,
+      "audio_included": false
+    }
+  ]
+}
