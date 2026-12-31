@@ -1,0 +1,183 @@
+{
+  "client_pass": true,
+  "scenes": [
+    {
+      "scene": "DISC_cat",
+      "distinct_frames": 383,
+      "wall_seconds": 31.595622118,
+      "native_fps": 12.090282589573537,
+      "output_fps": 30,
+      "output_frames": 948,
+      "output_unique_frames": 382,
+      "max_gap_ms": 330.728872,
+      "clip_start_ns": 1236768704629,
+      "clip_end_ns": 1268364326747,
+      "styles": [
+        "0",
+        "16"
+      ],
+      "marks": {
+        "INTRO": 1236480939203,
+        "INSERT": 1236957036277,
+        "ARRIVED": 1248801638250,
+        "STYLE": 1261007303410,
+        "EJECT": 1266936749833,
+        "END": 1268412845601
+      },
+      "clock": {
+        "method": "local",
+        "onset_ns": 1237190971159,
+        "samples": 239,
+        "median_abs_residual_ms": 2.932,
+        "max_abs_residual_ms": 88.863,
+        "first_active_local_ms": 11916.0
+      },
+      "video": "C104-Disco-cat-SEM-AUDIO.mp4",
+      "sha256": "c3958f6fc1113c809966edc89d3a29c52ef48606e91cec82409b11d6d95c9a9b",
+      "audio_present": false,
+      "pass_telemetry": {
+        "ambient": "false",
+        "style": "16"
+      },
+      "arrival": {
+        "tick": "127",
+        "moved": "3.111302530101888",
+        "gap": "3.9564054488527716"
+      },
+      "style": {
+        "tick": "269",
+        "pose": "16"
+      },
+      "bytes": 1486975,
+      "private_audio_match": {
+        "valid": true,
+        "score": 0.92681,
+        "anchors": 3
+      },
+      "private_audio_delivery": "Blocked by Library storage; audio not included in public archive."
+    },
+    {
+      "scene": "DISC_creator",
+      "distinct_frames": 637,
+      "wall_seconds": 42.593176751,
+      "native_fps": 14.93196912073641,
+      "output_fps": 30,
+      "output_frames": 1278,
+      "output_unique_frames": 637,
+      "max_gap_ms": 289.369288,
+      "clip_start_ns": 1271523831566,
+      "clip_end_ns": 1314117008317,
+      "styles": [
+        "0",
+        "73"
+      ],
+      "marks": {
+        "INTRO": 1271471674344,
+        "INSERT": 1271649225296,
+        "ARRIVED": 1279804335617,
+        "STYLE": 1292252866854,
+        "EJECT": 1313337771299,
+        "END": 1314127477671
+      },
+      "clock": {
+        "method": "local",
+        "onset_ns": 1271750334445,
+        "samples": 564,
+        "median_abs_residual_ms": 2.628,
+        "max_abs_residual_ms": 201.702,
+        "first_active_local_ms": 15490.0
+      },
+      "video": "C104-Disco-creator-SEM-AUDIO.mp4",
+      "sha256": "f77760da87de23a08c6097eb142a39b3408c38f446e85832126a09631af717a7",
+      "audio_present": false,
+      "pass_telemetry": {
+        "ambient": "false",
+        "style": "73"
+      },
+      "arrival": {
+        "tick": "127",
+        "moved": "3.111302530101888",
+        "gap": "3.9564054488527716"
+      },
+      "style": {
+        "tick": "269",
+        "pose": "73"
+      },
+      "bytes": 2038487,
+      "private_audio_match": {
+        "valid": true,
+        "score": 0.88773,
+        "anchors": 3
+      },
+      "private_audio_delivery": "Blocked by Library storage; audio not included in public archive."
+    },
+    {
+      "scene": "DISC_11",
+      "distinct_frames": 255,
+      "wall_seconds": 21.165909866,
+      "native_fps": 12.000429067687499,
+      "output_fps": 30,
+      "output_frames": 635,
+      "output_unique_frames": 255,
+      "max_gap_ms": 306.759217,
+      "clip_start_ns": 1317467269876,
+      "clip_end_ns": 1338633179742,
+      "styles": [
+        "0"
+      ],
+      "marks": {
+        "INTRO": 1317415197318,
+        "INSERT": 1317612465104,
+        "ARRIVED": 1324900438179,
+        "EJECT": 1336526977849,
+        "END": 1338666371236
+      },
+      "clock": {
+        "method": "local",
+        "onset_ns": 1317724607059,
+        "samples": 120,
+        "median_abs_residual_ms": 3.32,
+        "max_abs_residual_ms": 138.264,
+        "first_active_local_ms": null
+      },
+      "video": "C104-Disco-11-SEM-AUDIO.mp4",
+      "sha256": "a8894f535966bc04907807096201f09f127c5af004eb83ecf96f66241e7478d4",
+      "audio_present": false,
+      "pass_telemetry": {
+        "ambient": "true",
+        "style": "0"
+      },
+      "arrival": {
+        "tick": "127",
+        "moved": "3.111302530101888",
+        "gap": "3.9564054488527716"
+      },
+      "style": null,
+      "bytes": 896680,
+      "private_audio_match": {
+        "valid": true,
+        "score": 0.95564,
+        "anchors": 3
+      },
+      "private_audio_delivery": "Blocked by Library storage; audio not included in public archive."
+    }
+  ],
+  "native_disc_passes": 3,
+  "all_passes": {
+    "cat": {
+      "ambient": "false",
+      "style": "16"
+    },
+    "creator": {
+      "ambient": "false",
+      "style": "73"
+    },
+    "11": {
+      "ambient": "true",
+      "style": "0"
+    }
+  },
+  "source_audio_included": false,
+  "source_audio_metadata_included": false,
+  "publication": "Only silent real framebuffer recordings and non-audio QA. No user-supplied audio, no raw audio, no private paths, no Minecraft runtime."
+}
