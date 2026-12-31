@@ -1,0 +1,268 @@
+{
+  "frames": [
+    {
+      "scene": "GUARD",
+      "distinct_frames": 210,
+      "wall_seconds": 13.079205177,
+      "native_fps": 15.979564290919603,
+      "max_gap_ms": 165.869801,
+      "first_tick": 56.140015,
+      "last_tick": 264.40002,
+      "cuts": [
+        {
+          "first_ns": 571307555706,
+          "last_ns": 584386760883,
+          "output_frames": 393,
+          "unique_used": 210
+        }
+      ],
+      "file": "C104-Defesa-Nativa.mp4",
+      "sha256": "53df899acd752081548a05b435dea381ec32dded206594a3331e6bf455b7f37f",
+      "output_fps": 30,
+      "output_frames": 393,
+      "output_unique_frames": 210,
+      "delivery_sha256": "3e7f89c5cac6a69de5f592318b8b9f6abb587799c3b56015ab01199e461dc179",
+      "delivery_bytes": 1353710
+    },
+    {
+      "scene": "OWNDISC",
+      "distinct_frames": 437,
+      "wall_seconds": 25.160735109,
+      "native_fps": 17.328587503949464,
+      "max_gap_ms": 197.6444,
+      "first_tick": 55.48001,
+      "last_tick": 481.1,
+      "cuts": [
+        {
+          "first_ns": 588183996016,
+          "last_ns": 613344731125,
+          "output_frames": 755,
+          "unique_used": 435
+        }
+      ],
+      "file": "C104-Disco-Proprio-Nativo.mp4",
+      "sha256": "ffd7be408a610a1dbd92c0e189dac05b9cfa5073466ff3bf2d98bad674a1bc75",
+      "output_fps": 30,
+      "output_frames": 755,
+      "output_unique_frames": 435,
+      "delivery_sha256": "c2731b5337cba5352682b2a83152492e45a6958d39565072684218acf84482c6",
+      "delivery_bytes": 2426986
+    }
+  ],
+  "contact": {
+    "sheathed": {
+      "samples": 281,
+      "shaft_overlaps": 0,
+      "blade_overlaps": 0,
+      "min_shaft": 6.4043336,
+      "min_blade": 5.0376234,
+      "worst": {
+        "ns": "588957410608",
+        "draw": "0.0",
+        "action": "0",
+        "remain": "0.0",
+        "age": "70.92001",
+        "walk": "0.70534885",
+        "phase": "4.815718",
+        "dance": "0",
+        "beat": "0.0",
+        "shaft": "6.4043336",
+        "blade": "5.1473327",
+        "fist": "11.085178",
+        "worst": "gripRing2:deltoidR",
+        "pairs": "595"
+      }
+    },
+    "reach": {
+      "samples": 6,
+      "shaft_overlaps": 2,
+      "blade_overlaps": 0,
+      "min_shaft": -2.343207,
+      "min_blade": 4.195129,
+      "worst": {
+        "ns": "581341142500",
+        "draw": "0.28266603",
+        "action": "0",
+        "remain": "0.0",
+        "age": "213.36002",
+        "walk": "0.0",
+        "phase": "5.0083656",
+        "dance": "0",
+        "beat": "0.0",
+        "shaft": "-2.343207",
+        "blade": "4.6312437",
+        "fist": "-3.8256254",
+        "worst": "grip:bracerLowerR",
+        "pairs": "595"
+      }
+    },
+    "transfer": {
+      "samples": 8,
+      "shaft_overlaps": 8,
+      "blade_overlaps": 0,
+      "min_shaft": -5.795612,
+      "min_blade": 0.21168184,
+      "worst": {
+        "ns": "574352617188",
+        "draw": "0.81636393",
+        "action": "0",
+        "remain": "0.0",
+        "age": "98.72002",
+        "walk": "1.0",
+        "phase": "4.4910393",
+        "dance": "0",
+        "beat": "0.0",
+        "shaft": "-5.795612",
+        "blade": "0.21168184",
+        "fist": "-2.7400012",
+        "worst": "grip:forearmR",
+        "pairs": "595"
+      }
+    },
+    "guard": {
+      "samples": 20,
+      "shaft_overlaps": 20,
+      "blade_overlaps": 0,
+      "min_shaft": -2.760947,
+      "min_blade": 7.468811,
+      "worst": {
+        "ns": "574750392559",
+        "draw": "1.0",
+        "action": "0",
+        "remain": "0.0",
+        "age": "106.76001",
+        "walk": "1.0",
+        "phase": "3.7512708",
+        "dance": "0",
+        "beat": "0.0",
+        "shaft": "-2.760947",
+        "blade": "7.58712",
+        "fist": "-2.740001",
+        "worst": "grip:bracerLowerR",
+        "pairs": "595"
+      }
+    },
+    "combat": {
+      "samples": 38,
+      "shaft_overlaps": 27,
+      "blade_overlaps": 0,
+      "min_shaft": -4.9848976,
+      "min_blade": 8.568956,
+      "worst": {
+        "ns": "575762655937",
+        "draw": "1.0",
+        "action": "2",
+        "remain": "14.079988",
+        "age": "126.92001",
+        "walk": "0.0",
+        "phase": "5.982772",
+        "dance": "0",
+        "beat": "0.0",
+        "shaft": "-4.9848976",
+        "blade": "12.298376",
+        "fist": "-2.7400007",
+        "worst": "pommel:forearmR",
+        "pairs": "595"
+      }
+    }
+  },
+  "clock": {
+    "all_samples": 323,
+    "local_samples": 323,
+    "active_local": 311,
+    "first_active_local_ms": 7105,
+    "first_local_ms": 6969,
+    "key": "villagemind:music.aldeia_que_respira",
+    "map_boundary_ms": 7095,
+    "first_active_minus_map_ms": 10,
+    "prior_inactive_ms": 7043,
+    "first_active_phase": 9.0117655,
+    "note": "Custom disc map event clock; not speaker/timing calibration or proof of official tracks."
+  },
+  "marks": [
+    [
+      571117818636,
+      "GUARD",
+      "INTRO"
+    ],
+    [
+      573669975301,
+      "GUARD",
+      "THREAT"
+    ],
+    [
+      573903483666,
+      "GUARD",
+      "ALERT"
+    ],
+    [
+      574879928182,
+      "GUARD",
+      "WINDUP_1"
+    ],
+    [
+      575800067772,
+      "GUARD",
+      "IMPACT_1"
+    ],
+    [
+      576787768173,
+      "GUARD",
+      "REASSESS"
+    ],
+    [
+      578232227081,
+      "GUARD",
+      "WINDUP_2"
+    ],
+    [
+      579774566566,
+      "GUARD",
+      "IMPACT_2"
+    ],
+    [
+      580586999896,
+      "GUARD",
+      "SAFE"
+    ],
+    [
+      584392551683,
+      "GUARD",
+      "END"
+    ],
+    [
+      588036094301,
+      "OWNDISC",
+      "INTRO"
+    ],
+    [
+      588037023828,
+      "OWNDISC",
+      "OWN_INSERT"
+    ],
+    [
+      595210368675,
+      "OWNDISC",
+      "OWN_ARRIVAL"
+    ],
+    [
+      604260436371,
+      "OWNDISC",
+      "OWN_STYLE"
+    ],
+    [
+      612582465705,
+      "OWNDISC",
+      "OWN_EJECT"
+    ],
+    [
+      613382795224,
+      "OWNDISC",
+      "END"
+    ]
+  ],
+  "guard_pass": true,
+  "own_disc_pass": true,
+  "client_pass": true,
+  "external_assets": 0
+}
