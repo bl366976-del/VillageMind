@@ -1,0 +1,30 @@
+# C105 — índice experimental de seções POI
+
+**QA somente. Não instalar no mundo pessoal.** Preserva a versão integral C105 Aurora Solar + Contato 1 (SHA-256 `a9d17694d5a3c5b0e7d6a51702c7bac5374aa6abf7c29bbdab4771cbfe0cffce`). A biblioteca de produção, modelos, texturas, código de aldeões, Illagers, Regente Solar e áudios continuam intactos.
+
+## Problema e confirmação
+O perfil anterior N250 detectou 8.510.832 chamadas getOrLoad em 600 ticks, 99,676% vazias; 70,253% de chaves repetidas entre aquisições no mesmo tick. 17,12% das amostras JFR na thread do servidor incluíam AcquirePoi. A causa envolve varredura de 81 colunas e 24 seções verticais por aquisição; não é uma medição exclusiva de CPU do mod.
+
+Uma prova nativa **refuta** o cache ingênuo de Optional por tick: no mesmo tick, uma seção vazia passa a conter um registro após add, aceita ticket e perde o registro após remove; a referência da seção permanece presente após retirar o registro. Não reutilizar resultados de disponibilidade/ocupação ou listas de candidatos.
+
+## Provas funcionais
+A suíte final QA-v4 usa posições fixas; sem semear memórias. Rodou no servidor nativo Fabric/Minecraft Java 26.4.1.
+- Controle: 5/5 testes requeridos, saída 0. Duas pessoas aldeãs autônomas, uma estação e uma cama físicas: exatamente um JOB_SITE, zero POTENTIAL_JOB_SITE, uma HOME, ambos MEETING_POINT. Após quebra real e transição natural de agenda para REST, memórias de trabalho e casa removidas. Sem invocação direta de método AcquirePoi.
+- Tickets: primeira aquisição aceita, segunda negada por ocupação, devolução e nova aquisição imediata. Remoção física, recriação e troca no mesmo tick preservam um único registro correto.
+- Mutação direta nativa: Optional.empty vira presente no mesmo tick, remoção observada mesmo mantendo identidade da seção.
+- Região de armazenamento isolada: flushAll + synchronize(true).join, fechar e reabrir o gerenciador real, ticket ocupado preservado, liberar/retomar, persistir remoção. Instâncias distintas sem vazamento; dimensões Overworld/Nether no mesmo X/Z e coordenadas Y negativas respeitadas. É reabertura do armazenamento POI, não reinício completo de um mundo.
+- Índice V2: exatamente mesma suíte, 5/5 testes, saída 0. 94.244 acessos em cache comparados por identidade à referência original do mapa nativo, 19.786 misses, 51.194 gravações nos slots nativos, dez trocas de identidade observadas. Zero divergência de identidade (falharia imediatamente). A verificação deliberadamente executa também a consulta nativa; não é benchmark de velocidade.
+
+RED preservados: QA-v1 e QA-v2 requeriam incorretamente esquecimento de HOME durante o período diurno. A validação nativa de HOME pertence à atividade REST; após passar à noite, QA-v3 observou remoção. QA-v2, apesar do XML RED, teve o script editado durante a execução, portanto não há arquivo de código de saída; não inventado. QA-v3 mostrou remoção intermitente no armazenamento isolado sem aguardar explicitamente tarefas de I/O; QA-v4 acrescenta sincronização nativa antes de fechar e testa dimensões. O primeiro índice falhou por classe de suporte no pacote de mixin, não por divergência de POI; V2 separa pacote e testa novamente.
+
+## Protótipo (não promover ainda)
+O índice V2 mantém até 512 colunas por instância de PoiManager; vetor de Optional por seção. Última coluna tem caminho rápido; colisão de slot limpa valores antigos. Null (carregamento ainda ausente) nunca é guardado. Guarda apenas a identidade de Optional de seção mutável; o mapa nativo permanece autoridade. Redireciona unicamente a leitura de SectionStorage.get e os três pontos de put do mapa de armazenamento encontrados no binário exato; cada gravação atualiza entrada existente imediatamente antes de callbacks posteriores. Demais instâncias de SectionStorage seguem leitura nativa. Não altera ordem, distância, predicates, tickets, memórias, frequência ou caminho. Não guarda resultados de disponibilidade. A versão V2 não foi validada com outros mods que alterem diretamente o mapa, novas versões de Minecraft ou altura customizada fora dos limites definidos. Não distribuir como otimização de produção até obter comparação de desempenho repetida ABBA sem modo de verificação, controles de carga e compatibilidade/coerência.
+
+## Verificação adicional N250
+Com o índice V2 em modo de verificação, o cenário original de carga foi executado no servidor: 250 participantes ativos durante 600 ticks contíguos, 219 moveram-se, nenhum estranho, 2/2 testes aprovados, saída 0. No processo inteiro (inclui inicialização, aquecimento e encerramento), 12.815.748 hits/validações por identidade, 1.936.550 misses, 42.729 writes e nove alterações de valor. Zero divergência de cache. Não extrapolar para FPS, RAM total ou velocidade de produção: o modo de verificação efetua também a consulta nativa original. O gate opcional N500 não foi atendido.
+
+## Reprodução
+1. Recuperar o [montador C105 Contato](https://raw.githubusercontent.com/bl366976-del/VillageMind/da3df1186e494426d7c87c2b2f03fb078795abc1/candidates/c105-aurora-contato/VillageMind-C105-Contato-Baixar.zip), extrair em `contact/`, executar montador Python e conferir SHA.
+2. Provisionar [DevKit original](https://raw.githubusercontent.com/bl366976-del/VillageMind/a1e833f7006fd1cfa78c652eebecaea28490515c/tools/astra-devkit/VillageMind-Astra-DevKit.zip): `python3 setup.py setup VillageMind-Dev`. Usar apenas o runtime; JAR C99 dessa pasta não é base deste teste.
+3. `bash run.sh qa-v4 controle`; `INDEX=1 VERIFY=true bash run.sh qa-v4 indice-verificado`; `INDEX=1 VERIFY=true bash run.sh n250 n250-verificado`. Ambos os JARs de QA estão separados das classes de produção. Para recompilar um deles: `bash build.sh qa-v4` ou `bash build.sh index`. Preservar os binários originais.
+4. Próximo passo: ABBA em processos novos, `bash run.sh n250 A1`, `INDEX=1 VERIFY=false bash run.sh n250 B1`, B2, A2. Guardar logs, ticks brutos e resultado; analisar por `python3 qa/analyze-native.py PASTA`. Nenhuma otimização instalada sem benefício medido, equivalência e revisão.
