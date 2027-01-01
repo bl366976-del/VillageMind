@@ -1,0 +1,38 @@
+{
+  "Aurora-Solar-O-Primeiro-Amanhecer.mp3": {
+    "size": 3601269,
+    "sha256": "796d8457843f58d2a3ca4baae7b5b426031812b45cfcd25e70e3cd390fbd9368",
+    "parts": [
+      {
+        "file": "Aurora-Solar-O-Primeiro-Amanhecer.mp3",
+        "sha256": "796d8457843f58d2a3ca4baae7b5b426031812b45cfcd25e70e3cd390fbd9368"
+      }
+    ]
+  },
+  "villagemind-0.15.5-aurora.1.jar": {
+    "size": 34222824,
+    "sha256": "f7bd90e69a249d76a62e72d9da881a8118ca2306a771901a08b02cdcf6967241",
+    "parts": [
+      {
+        "file": "villagemind-0.15.5-aurora.1.jar.part01",
+        "sha256": "dcf21663b7691b13b8d996f0b58df93696e94c70ed1df4eefc7507460ce544ff"
+      },
+      {
+        "file": "villagemind-0.15.5-aurora.1.jar.part02",
+        "sha256": "25b586dc64bb75ead61aed583d2b79bfe973932fcab91652b31bc595eb985f0b"
+      },
+      {
+        "file": "villagemind-0.15.5-aurora.1.jar.part03",
+        "sha256": "694f5176b1657c228b188e28694dda7bc77bfa03f30b7c95a1f892d01eacc830"
+      },
+      {
+        "file": "villagemind-0.15.5-aurora.1.jar.part04",
+        "sha256": "950b247a44359a5169737466233b67ca50896ca7d6e67daff13a2f323ae8931a"
+      },
+      {
+        "file": "villagemind-0.15.5-aurora.1.jar.part05",
+        "sha256": "89f41597016ced86bae42434a32383f8a63aa81776bcd6dae9e78c5077b5547e"
+      }
+    ]
+  }
+}
