@@ -1,0 +1,3 @@
+796d8457843f58d2a3ca4baae7b5b426031812b45cfcd25e70e3cd390fbd9368  Aurora-Solar-O-Primeiro-Amanhecer.mp3
+f7bd90e69a249d76a62e72d9da881a8118ca2306a771901a08b02cdcf6967241  villagemind-0.15.5-aurora.1.jar
+719e88ebee8c79f4b222f460f81859f338e9ab710fc63624fe451d079f1fb3d0  VillageMind-C105-Baixar.zip
