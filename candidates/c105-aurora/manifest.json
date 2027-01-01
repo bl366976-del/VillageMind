@@ -9,6 +9,16 @@
       }
     ]
   },
+  "VillageMind-C105-Fontes.zip": {
+    "size": 1918687,
+    "sha256": "57621463fba62464aeb68be9a48402166fb5b98b8714ee80dffc7500ff5120ea",
+    "parts": [
+      {
+        "file": "VillageMind-C105-Fontes.zip",
+        "sha256": "57621463fba62464aeb68be9a48402166fb5b98b8714ee80dffc7500ff5120ea"
+      }
+    ]
+  },
   "villagemind-0.15.5-aurora.1.jar": {
     "size": 34222824,
     "sha256": "f7bd90e69a249d76a62e72d9da881a8118ca2306a771901a08b02cdcf6967241",
