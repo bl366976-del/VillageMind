@@ -9,13 +9,23 @@
       }
     ]
   },
+  "C105-A-Bencao-do-Sol.mp4": {
+    "size": 5830806,
+    "sha256": "133f70a795f34a17a18cab5852c0667e02b131ccdcfbd67d474de63333c4eb9a",
+    "parts": [
+      {
+        "file": "C105-A-Bencao-do-Sol.mp4",
+        "sha256": "133f70a795f34a17a18cab5852c0667e02b131ccdcfbd67d474de63333c4eb9a"
+      }
+    ]
+  },
   "VillageMind-C105-Fontes.zip": {
-    "size": 1918687,
-    "sha256": "57621463fba62464aeb68be9a48402166fb5b98b8714ee80dffc7500ff5120ea",
+    "size": 1924083,
+    "sha256": "5be4368411cdf4edca3b07b312a61c28c5f26a10e55e1172c7b12517e40ce087",
     "parts": [
       {
         "file": "VillageMind-C105-Fontes.zip",
-        "sha256": "57621463fba62464aeb68be9a48402166fb5b98b8714ee80dffc7500ff5120ea"
+        "sha256": "5be4368411cdf4edca3b07b312a61c28c5f26a10e55e1172c7b12517e40ce087"
       }
     ]
   },
