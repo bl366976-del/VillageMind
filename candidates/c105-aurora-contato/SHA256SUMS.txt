@@ -1,0 +1,4 @@
+f0483623d48fbf93a37fa14f62294255333abf890fb93655d9cd11740931369a  README.md
+aa132b1ecacb6aba3ab744d0c2254803122740dd87af615022d256a7b169fd76  integrity.json
+e9401f02f2279bc33a79082e7a3f61e8acd467d19f1279b91b71e5e5fb7a96d2  VillageMind-C105-Contato-Baixar.zip
+389c7d7345b936f8b8edc7b465e7fb4d5dd9d1bfe1804f5dfab29f245b1cd4ce  VillageMind-C105-Contato-Fontes-e-Provas.zip
