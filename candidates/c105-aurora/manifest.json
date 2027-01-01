@@ -9,6 +9,16 @@
       }
     ]
   },
+  "C105-23-Reacoes-Vozes.mp4": {
+    "size": 6183901,
+    "sha256": "4e0271355137e5357411b9f165ac99d848f5cf726d4da84990c1b569ea8637dc",
+    "parts": [
+      {
+        "file": "C105-23-Reacoes-Vozes.mp4",
+        "sha256": "4e0271355137e5357411b9f165ac99d848f5cf726d4da84990c1b569ea8637dc"
+      }
+    ]
+  },
   "C105-A-Bencao-do-Sol.mp4": {
     "size": 5830806,
     "sha256": "133f70a795f34a17a18cab5852c0667e02b131ccdcfbd67d474de63333c4eb9a",
@@ -20,12 +30,12 @@
     ]
   },
   "VillageMind-C105-Fontes.zip": {
-    "size": 1924083,
-    "sha256": "5be4368411cdf4edca3b07b312a61c28c5f26a10e55e1172c7b12517e40ce087",
+    "size": 1928985,
+    "sha256": "039400745aba7753d4bba342e8f4af5498ae6b95b97b47825bdc4bde2ff62281",
     "parts": [
       {
         "file": "VillageMind-C105-Fontes.zip",
-        "sha256": "5be4368411cdf4edca3b07b312a61c28c5f26a10e55e1172c7b12517e40ce087"
+        "sha256": "039400745aba7753d4bba342e8f4af5498ae6b95b97b47825bdc4bde2ff62281"
       }
     ]
   },
