@@ -1,3 +1,21 @@
+# VillageMind — Central de versões e downloads
+
+> **Atualização mais recente validada: C105 Aurora Solar + Contato 1 (01/01/2027).**  
+> O Regente Solar finalizado pelo Astra está preservado; a correção de orientação da bainha da C104 foi reintegrada. A C105 original também continua disponível. Esta é uma versão de candidato em desenvolvimento, não uma instalação automática.
+
+- [**Central C105: downloads, fontes, histórico e provas**](https://github.com/bl366976-del/VillageMind/tree/da3df1186e494426d7c87c2b2f03fb078795abc1/candidates/c105-aurora-contato)
+- [Baixar o montador C105 Contato](https://raw.githubusercontent.com/bl366976-del/VillageMind/da3df1186e494426d7c87c2b2f03fb078795abc1/candidates/c105-aurora-contato/VillageMind-C105-Contato-Baixar.zip) — HTML ou Python, verifica o JAR completo.
+- [C105 original do Astra e vídeo da bênção](https://github.com/bl366976-del/VillageMind/tree/615027597d80df7fa88b93b504a302f3984b5988/candidates/c105-aurora)
+- [Fontes e testes da versão C105 original](https://raw.githubusercontent.com/bl366976-del/VillageMind/615027597d80df7fa88b93b504a302f3984b5988/candidates/c105-aurora/VillageMind-C105-Fontes.zip)
+- [Fontes da correção e provas independentes](https://raw.githubusercontent.com/bl366976-del/VillageMind/da3df1186e494426d7c87c2b2f03fb078795abc1/candidates/c105-aurora-contato/VillageMind-C105-Contato-Fontes-e-Provas.zip)
+- [DevKit para recuperar o ambiente de desenvolvimento](https://github.com/bl366976-del/VillageMind/tree/a1e833f7006fd1cfa78c652eebecaea28490515c/tools/astra-devkit)
+
+**Validação:** 67/67 testes do servidor Fabric em cada variante, versão Astra recompilada byte a byte, todos os recursos preservados na variante Contato. Os vídeos são da C105 original. O Minecraft utiliza os discos de sua instalação; músicas oficiais não são redistribuídas.
+
+**Importante:** o código histórico da branch `main` e as instruções originais 0.7.0 abaixo não foram substituídos. Para jogar ou desenvolver a versão atual, use os pacotes C105 acima.
+
+---
+
 # VillageMind — Advanced Villager Intelligence
 ## 0.7.0 · versão de testes para Minecraft Java 26.4.1
 
