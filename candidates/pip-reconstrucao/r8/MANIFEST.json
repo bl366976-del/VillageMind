@@ -1,0 +1,40 @@
+{
+  "candidate": "Pip R8",
+  "base": "R6 C3, exact pinned installer",
+  "jar_sha256": "baed984ecd35119b429f6e63726310c03b51ee686fb951b309fa19c968f8377f",
+  "jar_rebuild_identical": true,
+  "files": {
+    "Pip-R8-Normal-Arte-Editavel.zip": {
+      "bytes": 1216915,
+      "sha256": "09326936169cef2e0158779b8c6d75b74abd8606bd8a313692f3d8452d27a65c"
+    },
+    "Pip-R8-Nether-Arte-Editavel.zip": {
+      "bytes": 3674717,
+      "sha256": "5a2529b5a709ca38d3c5430f58f4f628b8928e6093287709a48fb009b17dbcc4"
+    },
+    "Pip-R8-Native-Overlay-Proofs.zip": {
+      "bytes": 601079,
+      "sha256": "891ecdc05c99bb7029db9fa855940c6ef44e31ce88a1add0ea9c5d22f34e0db6"
+    },
+    "VillageMind-Pip-R8-Baixar-e-Montar.zip": {
+      "bytes": 571718,
+      "sha256": "7afaec86c2f0c379747c9e682770b5e9d585893916e4c4db6bebd24a3bcefa0f"
+    },
+    "Pip-R8-Nativo-Com-Som.mp4": {
+      "bytes": 4646237,
+      "sha256": "77d725ed9f289cb968f23ecd32a0ef656ac194692f393d8b61f2794bbdfdb3a5"
+    },
+    "Pip-R8-No-Minecraft.jpg": {
+      "bytes": 214446,
+      "sha256": "e241379f233339d6e163976578b54a0c13737bc0f9bf905859e6425ce65557f2"
+    },
+    "Pip-R8-QA-e-Capturas-Nativas.zip": {
+      "bytes": 2588559,
+      "sha256": "58fe3f494c6885a662f1a212ea80bffba61fe0f0f223f904a23abdd67840d1e8"
+    },
+    "Pip-R8-Nativo-Com-Som.json": {
+      "bytes": 13957,
+      "sha256": "aea91571c3805c0fa612705d5837dd55a2c5f222d2dbead5dd3d4fb4b12c2a98"
+    }
+  }
+}

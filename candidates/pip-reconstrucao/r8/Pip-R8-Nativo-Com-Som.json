@@ -1,0 +1,516 @@
+{
+  "input_jar_sha256": "baed984ecd35119b429f6e63726310c03b51ee686fb951b309fa19c968f8377f",
+  "native_pngs": 1051,
+  "native_distinct_png_sha256": 1051,
+  "native_selected": 1036,
+  "output_frames": 1358,
+  "duplicate_output_frames": 322,
+  "dropped_source_frames": 15,
+  "fps_export": 30,
+  "duration_s": 45.266666666666666,
+  "dimensions": [
+    768,
+    432
+  ],
+  "no_interpolation": true,
+  "audio": {
+    "native_source": "OpenAL Soft bundled wave writer; empty external asset index; Minecraft music volume zero; no external audio or music fetched. Only actually emitted native project effects and available local game sounds.",
+    "source_wave_sha256": "9124e0b28e8e9ce4f3954f418cffb66209ec0739bac5c03c400a9549c41d579c",
+    "source_wave_data_offset": 68,
+    "source_wave_frames": 3323904,
+    "sample_rate": 48000,
+    "channels": 2,
+    "source_mark_count": 14,
+    "clock_offset_span_s": 0.04127446100000043,
+    "median_adjacent_rate_relative_error": 0.0021360387396515135,
+    "synchronization": "Approximate, each scene aligned to live file byte count at monotonic time; backend buffering creates residual timing error. No sample-perfect speaker claim. Cuts have 3ms fades to avoid clicks, no interpolation or external audio.",
+    "segments": [
+      {
+        "scene": "normal",
+        "marker_ns": 1169956647842,
+        "marker_pcm_index": 792576,
+        "start_pcm_index": 793952,
+        "pcm_frames": 72000,
+        "padded_samples": 0,
+        "peak_s16": 1,
+        "rms_s16": 0.4974029776973819
+      },
+      {
+        "scene": "walk",
+        "marker_ns": 1171460061630,
+        "marker_pcm_index": 864256,
+        "start_pcm_index": 865822,
+        "pcm_frames": 131200,
+        "padded_samples": 0,
+        "peak_s16": 1,
+        "rms_s16": 0.49893560486788074
+      },
+      {
+        "scene": "bow",
+        "marker_ns": 1174199941681,
+        "marker_pcm_index": 997376,
+        "start_pcm_index": 998851,
+        "pcm_frames": 124800,
+        "padded_samples": 0,
+        "peak_s16": 882,
+        "rms_s16": 69.28501246824135
+      },
+      {
+        "scene": "wave",
+        "marker_ns": 1176808179645,
+        "marker_pcm_index": 1122304,
+        "start_pcm_index": 1123342,
+        "pcm_frames": 144000,
+        "padded_samples": 0,
+        "peak_s16": 845,
+        "rms_s16": 54.530369055284744
+      },
+      {
+        "scene": "cards",
+        "marker_ns": 1179805647907,
+        "marker_pcm_index": 1265664,
+        "start_pcm_index": 1267345,
+        "pcm_frames": 292800,
+        "padded_samples": 0,
+        "peak_s16": 1620,
+        "rms_s16": 62.05026052276189
+      },
+      {
+        "scene": "rubber",
+        "marker_ns": 1185905058297,
+        "marker_pcm_index": 1558528,
+        "start_pcm_index": 1560269,
+        "pcm_frames": 260800,
+        "padded_samples": 0,
+        "peak_s16": 1,
+        "rms_s16": 0.49970274906519463
+      },
+      {
+        "scene": "squash",
+        "marker_ns": 1191362004424,
+        "marker_pcm_index": 1820672,
+        "start_pcm_index": 1821398,
+        "pcm_frames": 88000,
+        "padded_samples": 0,
+        "peak_s16": 3871,
+        "rms_s16": 615.7628560786501
+      },
+      {
+        "scene": "rune",
+        "marker_ns": 1193196929987,
+        "marker_pcm_index": 1908736,
+        "start_pcm_index": 1920828,
+        "pcm_frames": 251200,
+        "padded_samples": 0,
+        "peak_s16": 2474,
+        "rms_s16": 155.66571862620881
+      },
+      {
+        "scene": "transform",
+        "marker_ns": 1199665191216,
+        "marker_pcm_index": 2217984,
+        "start_pcm_index": 2219584,
+        "pcm_frames": 497600,
+        "padded_samples": 0,
+        "peak_s16": 8449,
+        "rms_s16": 825.659556202916
+      },
+      {
+        "scene": "demon",
+        "marker_ns": 1210070616795,
+        "marker_pcm_index": 2717696,
+        "start_pcm_index": 2718687,
+        "pcm_frames": 105600,
+        "padded_samples": 0,
+        "peak_s16": 1,
+        "rms_s16": 0.4985347849630774
+      },
+      {
+        "scene": "return",
+        "marker_ns": 1216263916755,
+        "marker_pcm_index": 3016704,
+        "start_pcm_index": 3017892,
+        "pcm_frames": 204800,
+        "padded_samples": 0,
+        "peak_s16": 1585,
+        "rms_s16": 58.49447387677826
+      }
+    ],
+    "edited_pcm_samples": 2172800,
+    "edited_pcm_peak_s16": 8449,
+    "edited_pcm_rms_s16": 419.0388666588776,
+    "edited_wav_sha256": "8794e0b0ec25bc7941f956b65599be16298e8b035cde33ca2c0ea7ec0c122389"
+  },
+  "scene_rule": "Preserves monotonic timestamps within each scene; omits gaps during dimension loading; CFR duplicates nearest preceding native frame. No interpolation or outside rendering. Scripted test fixture; focused mode may omit the prior Paper and rune scenes. Native portal block intersections and vanilla dimension crossing in both directions, with the same UUID verified. The observer transfers directly; Pip is positioned only within each source level and then vanilla transfers it. See native client proof.",
+  "scenes": [
+    {
+      "scene": "normal",
+      "native_frames": 40,
+      "output_frames": 45,
+      "unique_source_frames_used": 39,
+      "duplicate_output_frames": 6,
+      "capture_duration_s": 1.5073740480000002,
+      "capture_rate_measured": 26.536213790513656,
+      "start_stamp_ns": 1169985309654,
+      "last_stamp_ns": 1171455501070
+    },
+    {
+      "scene": "walk",
+      "native_frames": 71,
+      "output_frames": 82,
+      "unique_source_frames_used": 71,
+      "duplicate_output_frames": 11,
+      "capture_duration_s": 2.718515886,
+      "capture_rate_measured": 26.11719150351141,
+      "start_stamp_ns": 1171492685614,
+      "last_stamp_ns": 1174173564232
+    },
+    {
+      "scene": "bow",
+      "native_frames": 64,
+      "output_frames": 78,
+      "unique_source_frames_used": 64,
+      "duplicate_output_frames": 14,
+      "capture_duration_s": 2.594017086,
+      "capture_rate_measured": 24.672158231111975,
+      "start_stamp_ns": 1174230661461,
+      "last_stamp_ns": 1176785724068
+    },
+    {
+      "scene": "wave",
+      "native_frames": 75,
+      "output_frames": 90,
+      "unique_source_frames_used": 74,
+      "duplicate_output_frames": 16,
+      "capture_duration_s": 3.0057700235,
+      "capture_rate_measured": 24.952008774333294,
+      "start_stamp_ns": 1176829813684,
+      "last_stamp_ns": 1179796861341
+    },
+    {
+      "scene": "cards",
+      "native_frames": 163,
+      "output_frames": 183,
+      "unique_source_frames_used": 161,
+      "duplicate_output_frames": 22,
+      "capture_duration_s": 6.092674368,
+      "capture_rate_measured": 26.753440304656703,
+      "start_stamp_ns": 1179840659288,
+      "last_stamp_ns": 1185897668761
+    },
+    {
+      "scene": "rubber",
+      "native_frames": 140,
+      "output_frames": 163,
+      "unique_source_frames_used": 138,
+      "duplicate_output_frames": 25,
+      "capture_duration_s": 5.434250199,
+      "capture_rate_measured": 25.762523784010263,
+      "start_stamp_ns": 1185941326105,
+      "last_stamp_ns": 1191339297374
+    },
+    {
+      "scene": "squash",
+      "native_frames": 38,
+      "output_frames": 55,
+      "unique_source_frames_used": 37,
+      "duplicate_output_frames": 18,
+      "capture_duration_s": 1.8438387889999999,
+      "capture_rate_measured": 20.609177020627264,
+      "start_stamp_ns": 1191377132643,
+      "last_stamp_ns": 1193182078369
+    },
+    {
+      "scene": "rune",
+      "native_frames": 116,
+      "output_frames": 157,
+      "unique_source_frames_used": 113,
+      "duplicate_output_frames": 44,
+      "capture_duration_s": 5.226220264999999,
+      "capture_rate_measured": 22.19577325832439,
+      "start_stamp_ns": 1193448838504,
+      "last_stamp_ns": 1198631745703
+    },
+    {
+      "scene": "transform",
+      "native_frames": 214,
+      "output_frames": 311,
+      "unique_source_frames_used": 211,
+      "duplicate_output_frames": 100,
+      "capture_duration_s": 10.372124177000002,
+      "capture_rate_measured": 20.632225024314803,
+      "start_stamp_ns": 1199698520354,
+      "last_stamp_ns": 1210024305346
+    },
+    {
+      "scene": "demon",
+      "native_frames": 47,
+      "output_frames": 66,
+      "unique_source_frames_used": 45,
+      "duplicate_output_frames": 21,
+      "capture_duration_s": 2.1915205275000003,
+      "capture_rate_measured": 21.44629694781629,
+      "start_stamp_ns": 1210091272756,
+      "last_stamp_ns": 1212241974484
+    },
+    {
+      "scene": "return",
+      "native_frames": 83,
+      "output_frames": 128,
+      "unique_source_frames_used": 83,
+      "duplicate_output_frames": 45,
+      "capture_duration_s": 4.2545587135,
+      "capture_rate_measured": 19.508486211892066,
+      "start_stamp_ns": 1216288677118,
+      "last_stamp_ns": 1220496185778
+    }
+  ],
+  "mp4_sha256": "77d725ed9f289cb968f23ecd32a0ef656ac194692f393d8b61f2794bbdfdb3a5",
+  "decode": "PASS",
+  "actual_client_motion_coverage": {
+    "normal:0": {
+      "count": 40,
+      "remaining_min": 0,
+      "remaining_max": 0,
+      "nether_values": [
+        "false"
+      ],
+      "entity_uuids": [
+        "ea20fb77-b4b3-4f53-ae3a-40092bfef51e"
+      ]
+    },
+    "walk:0": {
+      "count": 71,
+      "remaining_min": 0,
+      "remaining_max": 0,
+      "nether_values": [
+        "false"
+      ],
+      "entity_uuids": [
+        "ea20fb77-b4b3-4f53-ae3a-40092bfef51e"
+      ]
+    },
+    "bow:0": {
+      "count": 11,
+      "remaining_min": 0,
+      "remaining_max": 0,
+      "nether_values": [
+        "false"
+      ],
+      "entity_uuids": [
+        "ea20fb77-b4b3-4f53-ae3a-40092bfef51e"
+      ]
+    },
+    "bow:6": {
+      "count": 53,
+      "remaining_min": 1,
+      "remaining_max": 43,
+      "nether_values": [
+        "false"
+      ],
+      "entity_uuids": [
+        "ea20fb77-b4b3-4f53-ae3a-40092bfef51e"
+      ]
+    },
+    "wave:0": {
+      "count": 12,
+      "remaining_min": 0,
+      "remaining_max": 0,
+      "nether_values": [
+        "false"
+      ],
+      "entity_uuids": [
+        "ea20fb77-b4b3-4f53-ae3a-40092bfef51e"
+      ]
+    },
+    "wave:7": {
+      "count": 63,
+      "remaining_min": 1,
+      "remaining_max": 51,
+      "nether_values": [
+        "false"
+      ],
+      "entity_uuids": [
+        "ea20fb77-b4b3-4f53-ae3a-40092bfef51e"
+      ]
+    },
+    "cards:8": {
+      "count": 79,
+      "remaining_min": 1,
+      "remaining_max": 59,
+      "nether_values": [
+        "false"
+      ],
+      "entity_uuids": [
+        "ea20fb77-b4b3-4f53-ae3a-40092bfef51e"
+      ]
+    },
+    "cards:9": {
+      "count": 74,
+      "remaining_min": 1,
+      "remaining_max": 54,
+      "nether_values": [
+        "false"
+      ],
+      "entity_uuids": [
+        "ea20fb77-b4b3-4f53-ae3a-40092bfef51e"
+      ]
+    },
+    "cards:0": {
+      "count": 10,
+      "remaining_min": 0,
+      "remaining_max": 0,
+      "nether_values": [
+        "false"
+      ],
+      "entity_uuids": [
+        "ea20fb77-b4b3-4f53-ae3a-40092bfef51e"
+      ]
+    },
+    "rubber:11": {
+      "count": 57,
+      "remaining_min": 1,
+      "remaining_max": 43,
+      "nether_values": [
+        "false"
+      ],
+      "entity_uuids": [
+        "ea20fb77-b4b3-4f53-ae3a-40092bfef51e"
+      ]
+    },
+    "rubber:12": {
+      "count": 73,
+      "remaining_min": 1,
+      "remaining_max": 56,
+      "nether_values": [
+        "false"
+      ],
+      "entity_uuids": [
+        "ea20fb77-b4b3-4f53-ae3a-40092bfef51e"
+      ]
+    },
+    "rubber:0": {
+      "count": 10,
+      "remaining_min": 0,
+      "remaining_max": 0,
+      "nether_values": [
+        "false"
+      ],
+      "entity_uuids": [
+        "ea20fb77-b4b3-4f53-ae3a-40092bfef51e"
+      ]
+    },
+    "squash:0": {
+      "count": 10,
+      "remaining_min": 0,
+      "remaining_max": 0,
+      "nether_values": [
+        "false"
+      ],
+      "entity_uuids": [
+        "ea20fb77-b4b3-4f53-ae3a-40092bfef51e"
+      ]
+    },
+    "squash:3": {
+      "count": 12,
+      "remaining_min": 1,
+      "remaining_max": 9,
+      "nether_values": [
+        "false"
+      ],
+      "entity_uuids": [
+        "ea20fb77-b4b3-4f53-ae3a-40092bfef51e"
+      ]
+    },
+    "squash:4": {
+      "count": 16,
+      "remaining_min": 1,
+      "remaining_max": 12,
+      "nether_values": [
+        "false"
+      ],
+      "entity_uuids": [
+        "ea20fb77-b4b3-4f53-ae3a-40092bfef51e"
+      ]
+    },
+    "rune:0": {
+      "count": 40,
+      "remaining_min": 0,
+      "remaining_max": 0,
+      "nether_values": [
+        "false"
+      ],
+      "entity_uuids": [
+        "ea20fb77-b4b3-4f53-ae3a-40092bfef51e"
+      ]
+    },
+    "rune:10": {
+      "count": 76,
+      "remaining_min": 1,
+      "remaining_max": 68,
+      "nether_values": [
+        "false"
+      ],
+      "entity_uuids": [
+        "ea20fb77-b4b3-4f53-ae3a-40092bfef51e"
+      ]
+    },
+    "transform:13": {
+      "count": 191,
+      "remaining_min": 1,
+      "remaining_max": 179,
+      "nether_values": [
+        "true"
+      ],
+      "entity_uuids": [
+        "ea20fb77-b4b3-4f53-ae3a-40092bfef51e"
+      ]
+    },
+    "transform:0": {
+      "count": 21,
+      "remaining_min": 0,
+      "remaining_max": 0,
+      "nether_values": [
+        "true"
+      ],
+      "entity_uuids": [
+        "ea20fb77-b4b3-4f53-ae3a-40092bfef51e"
+      ]
+    },
+    "demon:0": {
+      "count": 47,
+      "remaining_min": 0,
+      "remaining_max": 0,
+      "nether_values": [
+        "true"
+      ],
+      "entity_uuids": [
+        "ea20fb77-b4b3-4f53-ae3a-40092bfef51e"
+      ]
+    },
+    "return:0": {
+      "count": 20,
+      "remaining_min": 0,
+      "remaining_max": 0,
+      "nether_values": [
+        "false",
+        "true"
+      ],
+      "entity_uuids": [
+        "ea20fb77-b4b3-4f53-ae3a-40092bfef51e"
+      ]
+    },
+    "return:14": {
+      "count": 61,
+      "remaining_min": 1,
+      "remaining_max": 55,
+      "nether_values": [
+        "false"
+      ],
+      "entity_uuids": [
+        "ea20fb77-b4b3-4f53-ae3a-40092bfef51e"
+      ]
+    }
+  },
+  "silent_master_sha256": "f985ce410f79e4c7d92ba6c19cf0a584f8ff2cfc81d88bd96c74f63057758e7e"
+}
