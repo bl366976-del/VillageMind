@@ -1,0 +1,37 @@
+[
+  {
+    "file": "LEIA-ME.md",
+    "bytes": 5017,
+    "sha256": "fa73c13616e5511ed00e631119792d774b270c89cfcb744b3804ad129b08f4e6"
+  },
+  {
+    "file": "Pip-Arte-Editavel.zip",
+    "bytes": 5756481,
+    "sha256": "97747ae1f88a568db818078724f93a711a63a387836610e9557eba907e47772b"
+  },
+  {
+    "file": "Pip-Atualizacao.zip",
+    "bytes": 315575,
+    "sha256": "e69261da9b3eaf2a8fc3bd172d5434eb3d49cf1ac3160b64becba8818ed3ac51"
+  },
+  {
+    "file": "Pip-Audio-Editavel.zip",
+    "bytes": 2043701,
+    "sha256": "5133b1838da6467b6e56cbb0da918efda91570629b16bd29774eb693b092ca37"
+  },
+  {
+    "file": "Pip-Design.png",
+    "bytes": 231473,
+    "sha256": "1c30f3a5252aeeb06e1e6e98dd7cf4b46c0c7917371ec3470f9e61c975cbd707"
+  },
+  {
+    "file": "Pip-Fontes-QA.zip",
+    "bytes": 185064,
+    "sha256": "9f344f2d8b056408dfc4445ad7fcf9becf0df544f08fa2fbf47fc179e126ed11"
+  },
+  {
+    "file": "Pip-Movimentos-Studio-30fps.mp4",
+    "bytes": 669695,
+    "sha256": "9ee014de1a4f7a2325d9544ac85739ecb5686dd843e25008ed5f3629f9fac85c"
+  }
+]
