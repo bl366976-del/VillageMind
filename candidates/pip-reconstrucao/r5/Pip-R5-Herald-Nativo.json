@@ -1,0 +1,132 @@
+{
+  "input_jar_sha256": "bb4ca22d989917ac930fd73a07ed196baa64f4e38d9f8132858d0ae771a0e24e",
+  "native_pngs": 848,
+  "native_distinct_png_sha256": 848,
+  "native_selected": 833,
+  "output_frames": 1241,
+  "duplicate_output_frames": 408,
+  "dropped_source_frames": 15,
+  "fps_export": 30,
+  "duration_s": 41.36666666666667,
+  "dimensions": [
+    768,
+    432
+  ],
+  "no_interpolation": true,
+  "audio": "silent: no external assets, no music fetched",
+  "scene_rule": "Preserves monotonic timestamps within each scene; omits gaps during dimension loading; CFR duplicates nearest preceding native frame. No interpolation or outside rendering. Test fixture scripted, actual Paper actions and actual native dimension transfers; not a physical portal crossing.",
+  "scenes": [
+    {
+      "scene": "normal",
+      "native_frames": 34,
+      "output_frames": 50,
+      "unique_source_frames_used": 34,
+      "duplicate_output_frames": 16,
+      "capture_duration_s": 1.661466606,
+      "capture_rate_measured": 20.46384795048959,
+      "start_stamp_ns": 1365001413047,
+      "last_stamp_ns": 1366618842694
+    },
+    {
+      "scene": "bow",
+      "native_frames": 60,
+      "output_frames": 85,
+      "unique_source_frames_used": 60,
+      "duplicate_output_frames": 25,
+      "capture_duration_s": 2.8389885379999997,
+      "capture_rate_measured": 21.134287510110408,
+      "start_stamp_ns": 1366679366690,
+      "last_stamp_ns": 1369478143094
+    },
+    {
+      "scene": "wave",
+      "native_frames": 69,
+      "output_frames": 128,
+      "unique_source_frames_used": 67,
+      "duplicate_output_frames": 61,
+      "capture_duration_s": 4.282079854,
+      "capture_rate_measured": 16.113664936805264,
+      "start_stamp_ns": 1369523708025,
+      "last_stamp_ns": 1373763881838
+    },
+    {
+      "scene": "cards",
+      "native_frames": 150,
+      "output_frames": 211,
+      "unique_source_frames_used": 146,
+      "duplicate_output_frames": 65,
+      "capture_duration_s": 7.029558594,
+      "capture_rate_measured": 21.33846641921881,
+      "start_stamp_ns": 1373800118380,
+      "last_stamp_ns": 1380791987129
+    },
+    {
+      "scene": "rubber",
+      "native_frames": 126,
+      "output_frames": 185,
+      "unique_source_frames_used": 123,
+      "duplicate_output_frames": 62,
+      "capture_duration_s": 6.1668852,
+      "capture_rate_measured": 20.431708376864222,
+      "start_stamp_ns": 1380838103919,
+      "last_stamp_ns": 1386963820472
+    },
+    {
+      "scene": "squash",
+      "native_frames": 36,
+      "output_frames": 50,
+      "unique_source_frames_used": 36,
+      "duplicate_output_frames": 14,
+      "capture_duration_s": 1.6693350089999999,
+      "capture_rate_measured": 21.565473560376283,
+      "start_stamp_ns": 1387009541104,
+      "last_stamp_ns": 1388640457843
+    },
+    {
+      "scene": "rune",
+      "native_frames": 118,
+      "output_frames": 162,
+      "unique_source_frames_used": 118,
+      "duplicate_output_frames": 44,
+      "capture_duration_s": 5.392263542,
+      "capture_rate_measured": 21.88320342299768,
+      "start_stamp_ns": 1388826009834,
+      "last_stamp_ns": 1394177980237
+    },
+    {
+      "scene": "transform",
+      "native_frames": 108,
+      "output_frames": 169,
+      "unique_source_frames_used": 105,
+      "duplicate_output_frames": 64,
+      "capture_duration_s": 5.621043300999999,
+      "capture_rate_measured": 19.21351503924307,
+      "start_stamp_ns": 1395690530193,
+      "last_stamp_ns": 1401264378996
+    },
+    {
+      "scene": "demon",
+      "native_frames": 57,
+      "output_frames": 84,
+      "unique_source_frames_used": 55,
+      "duplicate_output_frames": 29,
+      "capture_duration_s": 2.8069628325,
+      "capture_rate_measured": 20.306645795246737,
+      "start_stamp_ns": 1401319087740,
+      "last_stamp_ns": 1404080193025
+    },
+    {
+      "scene": "return",
+      "native_frames": 90,
+      "output_frames": 117,
+      "unique_source_frames_used": 89,
+      "duplicate_output_frames": 28,
+      "capture_duration_s": 3.890354447,
+      "capture_rate_measured": 23.13413886218065,
+      "start_stamp_ns": 1404901911212,
+      "last_stamp_ns": 1408755476931
+    }
+  ],
+  "mp4_sha256": "b24374165c41ef403ede75cc05f2f7744118bdd4ba45c64d6b1bf3186c5dd065",
+  "decode": "PASS"
+}

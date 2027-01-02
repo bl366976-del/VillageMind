@@ -1,0 +1,17 @@
+{
+  "parts": 70,
+  "boxes": 321,
+  "texture_pixels": [
+    512,
+    512
+  ],
+  "logical_uv": [
+    256,
+    256
+  ],
+  "texels_per_model_unit": 2,
+  "painted_texels": 27302,
+  "overlap": 0,
+  "max_uv_bottom": 323,
+  "texture_sha256": "b6779d45857e1e51ded3fb02e79f3cdb790eefabdbf7cac53c7dd12ceb4e016f"
+}
