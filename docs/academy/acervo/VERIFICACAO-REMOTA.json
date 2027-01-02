@@ -1,0 +1,65 @@
+{
+  "commit": "882b8fd333a793ba30fbfe5c952dff0d85c49fe0",
+  "verified_manifest_files": 70,
+  "manifest_exact": true,
+  "direct_docs": 49,
+  "study_entries": 128,
+  "zips": [
+    {
+      "name": "Inventario-GitHub-Historico.zip",
+      "entries": 8,
+      "crc": "PASS",
+      "expected_study_entries": 0
+    },
+    {
+      "name": "Estudos-Textos-01.zip",
+      "entries": 108,
+      "crc": "PASS",
+      "expected_study_entries": 108
+    },
+    {
+      "name": "Estudos-Catalogos-01.zip",
+      "entries": 5,
+      "crc": "PASS",
+      "expected_study_entries": 5
+    },
+    {
+      "name": "Estudos-Catalogos-02.zip",
+      "entries": 1,
+      "crc": "PASS",
+      "expected_study_entries": 1
+    },
+    {
+      "name": "Estudos-Catalogos-03.zip",
+      "entries": 1,
+      "crc": "PASS",
+      "expected_study_entries": 1
+    },
+    {
+      "name": "Estudos-Catalogos-04.zip",
+      "entries": 4,
+      "crc": "PASS",
+      "expected_study_entries": 4
+    },
+    {
+      "name": "Estudos-Catalogos-05.zip",
+      "entries": 2,
+      "crc": "PASS",
+      "expected_study_entries": 2
+    },
+    {
+      "name": "Estudos-Catalogos-06.zip",
+      "entries": 4,
+      "crc": "PASS",
+      "expected_study_entries": 4
+    },
+    {
+      "name": "Estudos-Catalogos-07.zip",
+      "entries": 3,
+      "crc": "PASS",
+      "expected_study_entries": 3
+    }
+  ],
+  "denied_paths_absent": true,
+  "total_bytes": 35303222
+}
