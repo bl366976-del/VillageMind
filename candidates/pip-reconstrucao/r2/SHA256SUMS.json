@@ -1,0 +1,47 @@
+[
+  {
+    "file": "ESTUDO-RED-GREEN.md",
+    "bytes": 4879,
+    "sha256": "7c70dc0793c46afc166e899c13d5a05bdcd7d86a826e3d9199327de31ae2c19c"
+  },
+  {
+    "file": "LEIA-ME.md",
+    "bytes": 1883,
+    "sha256": "9cf2db6102c0e0d5a08c8bcb441f1981275fc916da464fb0a0b4f48bee2f86cf"
+  },
+  {
+    "file": "Pip-Comparacao.png",
+    "bytes": 56787,
+    "sha256": "ddabb21aba299ceb440f1dea2a9dc4064ad84422c02ea917c8811d96f5d701b7"
+  },
+  {
+    "file": "Pip-R2-3-4.png",
+    "bytes": 741188,
+    "sha256": "8f1dfe01e091778a30bc08a7ed897283b0359b4c687c4fcf658bac5a17ff78eb"
+  },
+  {
+    "file": "Pip-R2-Arte-Editavel.zip",
+    "bytes": 3212220,
+    "sha256": "c0e31b771beb387b8dcb898b726820dd326382f18c3e210de9f700469a4666bf"
+  },
+  {
+    "file": "Pip-R2-Atualizacao.zip",
+    "bytes": 358652,
+    "sha256": "6f79a892d13c7e723c8db16243fabfd63a039dea3f5440e8f3c38f435d957dcd"
+  },
+  {
+    "file": "Pip-R2-Movimento-30fps.mp4",
+    "bytes": 1104614,
+    "sha256": "24d6cf3c31689bc39180312ba6e259b595288425f2e3b8e3d94a5a3d1d60c67c"
+  },
+  {
+    "file": "Pip-R2-QA.zip",
+    "bytes": 195956,
+    "sha256": "4462aa56cf25f18e7ff75ed710812112e372177540d79a3ffe8452f5ea3ebda8"
+  },
+  {
+    "file": "seis-silhuetas.png",
+    "bytes": 21460,
+    "sha256": "fa88d970aa9b631a7693c265312fe0538c08bc643bbc4a9c30eeaa9e2cf0f4ec"
+  }
+]
