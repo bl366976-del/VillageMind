@@ -1,0 +1,10 @@
+{
+  "native_source_wave_sha256": "2b942213e149f0e74ee003727d04e0373c81255240040bdb17110930245a823e",
+  "decoded_pcm_sha256": "dc82c2972b7174d4cac2a8be34e669a1d1259b29e94756b82afa8ab303836e05",
+  "flac_sha256": "30c83ce8fb62597b7e6134f9bb328a56671c17f3283121032919930927148b72",
+  "bytes": 1777003,
+  "sample_rate": 48000,
+  "channels": 2,
+  "duration_s": 58.35733333333334,
+  "lossless_pcm_compare": "PASS"
+}

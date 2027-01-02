@@ -1,0 +1,66 @@
+{
+  "jar_sha256": "b5f4716dd625a4a64ab659419e2b95a32a43f264a680d2543de62f3b23c76709",
+  "status": "technical candidate, not stable; observed 2 prior intermittent ambient failures, diagnostic 19/19",
+  "files": {
+    "VillageMind-Pip-R6-Baixar-e-Montar.zip": {
+      "bytes": 379436,
+      "sha256": "e07879ec76eaf6144b5dd30fa0e97b55cada8b290ba0f3c6cce9369ea23d1628"
+    },
+    "QA-ARTISTICO.md": {
+      "bytes": 3589,
+      "sha256": "5078dfa4296b5dc2d7b45e7a8ea7cf0c69861fabfc39f824ab25a3dd04b75de8"
+    },
+    "Pip-R6-Audio-Nativo-Fonte.flac": {
+      "bytes": 1777003,
+      "sha256": "30c83ce8fb62597b7e6134f9bb328a56671c17f3283121032919930927148b72"
+    },
+    "Pip-R6-Cliente-Nativo-Provas.zip": {
+      "bytes": 60268,
+      "sha256": "99c357e73b6f95ce28d13a501a2b640740deb31e0415410848dc443ee0e05eef"
+    },
+    "LEIA-ME.md": {
+      "bytes": 1853,
+      "sha256": "64e4f4ae7cb8967b91cf9b7157c9917f5ad7ed4765c012fd0898a1243574464c"
+    },
+    "Pip-R6-Arte-Editavel.zip": {
+      "bytes": 973956,
+      "sha256": "c3b3e4570f1ff49ca173799acc5043de0ead8da03dcd825321c34fd640240863"
+    },
+    "Pip-R6-Capturas-Nativas.zip": {
+      "bytes": 4008842,
+      "sha256": "e4ede31ba51a7ec34972b8cecec195ae0122052265686bed4d9b269df3be5cf7"
+    },
+    "Pip-R6-VFX-Prova-Nativa.zip": {
+      "bytes": 39004,
+      "sha256": "60b0bc9c321723913eb6c691c83ba2ac2accc4f221ba99d511218a91b456ae2c"
+    },
+    "Pip-R6-Nativo-Com-Som.mp4": {
+      "bytes": 2806227,
+      "sha256": "80c63d395751c104685c3de8cfb14d9ad315c8745c871938cdb0f2f1cdbfd6f4"
+    },
+    "Pip-R6-Candidate3.integrity.json": {
+      "bytes": 2097,
+      "sha256": "567434714213022d9dfba18588f091f3ba4821c9543c1b8d70d6a3edd65b3222"
+    },
+    "Pip-R6-Nativo-Com-Som.json": {
+      "bytes": 6058,
+      "sha256": "fa1f4fbd2f1c3a7d1da7f64d04bd1245232b74c321048d3e1f1d58c5d302fdab"
+    },
+    "Pip-R6-Fontes-QA.zip": {
+      "bytes": 1591140,
+      "sha256": "abbd0a568cbaf3a375341804fdb45b959b061ebe42e5211ccf898b7129bcb3aa"
+    },
+    "Pip-R6-Formas-Nativas.png": {
+      "bytes": 280540,
+      "sha256": "9bcf46c8f37410226dc4f2eb814121c0d61a68e8dfb7208d0b22f90ad454270c"
+    },
+    "Pip-R6-Audio-Nativo-Fonte.json": {
+      "bytes": 408,
+      "sha256": "c8b0ba2d519f70f86fe2a910b3844a9122b9fdb5f3af6a0f01a41920e6652335"
+    },
+    "../red/Pip-R6-Candidate2-RED-Provas.zip": {
+      "bytes": 2522812,
+      "sha256": "355faef918ec0ca1bc4939a108ef1d079f85a941f8ee3af3c64e5de00aadce92"
+    }
+  }
+}

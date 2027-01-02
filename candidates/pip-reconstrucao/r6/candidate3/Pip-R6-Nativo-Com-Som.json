@@ -1,0 +1,193 @@
+{
+  "input_jar_sha256": "b5f4716dd625a4a64ab659419e2b95a32a43f264a680d2543de62f3b23c76709",
+  "native_pngs": 371,
+  "native_distinct_png_sha256": 371,
+  "native_selected": 368,
+  "output_frames": 645,
+  "duplicate_output_frames": 277,
+  "dropped_source_frames": 3,
+  "fps_export": 30,
+  "duration_s": 21.5,
+  "dimensions": [
+    768,
+    432
+  ],
+  "no_interpolation": true,
+  "audio": {
+    "native_source": "OpenAL Soft bundled wave writer; empty external asset index; Minecraft music volume zero; no external audio or music fetched. Only actually emitted native project effects and available local game sounds.",
+    "source_wave_sha256": "2b942213e149f0e74ee003727d04e0373c81255240040bdb17110930245a823e",
+    "source_wave_data_offset": 68,
+    "source_wave_frames": 2801152,
+    "sample_rate": 48000,
+    "channels": 2,
+    "source_mark_count": 7,
+    "clock_offset_span_s": 0.043816130333336645,
+    "median_adjacent_rate_relative_error": 0.0046837918765180175,
+    "synchronization": "Approximate, each scene aligned to live file byte count at monotonic time; backend buffering creates residual timing error. No sample-perfect speaker claim. Cuts have 3ms fades to avoid clicks, no interpolation or external audio.",
+    "segments": [
+      {
+        "scene": "normal",
+        "marker_ns": 964953099080,
+        "marker_pcm_index": 1294336,
+        "start_pcm_index": 1296896,
+        "pcm_frames": 99200,
+        "padded_samples": 0,
+        "peak_s16": 1,
+        "rms_s16": 0.5000705595374807
+      },
+      {
+        "scene": "transform",
+        "marker_ns": 969261193890,
+        "marker_pcm_index": 1499136,
+        "start_pcm_index": 1503452,
+        "pcm_frames": 576000,
+        "padded_samples": 0,
+        "peak_s16": 9400,
+        "rms_s16": 799.7026841829467
+      },
+      {
+        "scene": "demon",
+        "marker_ns": 981321488639,
+        "marker_pcm_index": 2078720,
+        "start_pcm_index": 2080419,
+        "pcm_frames": 160000,
+        "padded_samples": 0,
+        "peak_s16": 1,
+        "rms_s16": 0.5001780932827826
+      },
+      {
+        "scene": "return",
+        "marker_ns": 989910711093,
+        "marker_pcm_index": 2492416,
+        "start_pcm_index": 2493375,
+        "pcm_frames": 196800,
+        "padded_samples": 0,
+        "peak_s16": 1689,
+        "rms_s16": 63.6011199735527
+      }
+    ],
+    "edited_pcm_samples": 1032000,
+    "edited_pcm_peak_s16": 9400,
+    "edited_pcm_rms_s16": 598.0930497687514,
+    "edited_wav_sha256": "fbc06dc1af8dea30630a5f1d0418824b95d648874e38b9f8bd9f550abd5a2112"
+  },
+  "scene_rule": "Preserves monotonic timestamps within each scene; omits gaps during dimension loading; CFR duplicates nearest preceding native frame. No interpolation or outside rendering. Scripted test fixture; focused mode may omit the prior Paper and rune scenes. Native portal block intersections and vanilla dimension crossing in both directions, with the same UUID verified. The observer transfers directly; Pip is positioned only within each source level and then vanilla transfers it. See native client proof.",
+  "scenes": [
+    {
+      "scene": "normal",
+      "native_frames": 30,
+      "output_frames": 62,
+      "unique_source_frames_used": 30,
+      "duplicate_output_frames": 32,
+      "capture_duration_s": 2.066241043,
+      "capture_rate_measured": 14.519119200363303,
+      "start_stamp_ns": 965006441736,
+      "last_stamp_ns": 967008154029
+    },
+    {
+      "scene": "transform",
+      "native_frames": 213,
+      "output_frames": 360,
+      "unique_source_frames_used": 212,
+      "duplicate_output_frames": 148,
+      "capture_duration_s": 12.011905856499999,
+      "capture_rate_measured": 17.732406709193395,
+      "start_stamp_ns": 969351118151,
+      "last_stamp_ns": 981312294162
+    },
+    {
+      "scene": "demon",
+      "native_frames": 46,
+      "output_frames": 100,
+      "unique_source_frames_used": 46,
+      "duplicate_output_frames": 54,
+      "capture_duration_s": 3.3203800460000004,
+      "capture_rate_measured": 13.853835814793351,
+      "start_stamp_ns": 981356885681,
+      "last_stamp_ns": 984613964800
+    },
+    {
+      "scene": "return",
+      "native_frames": 82,
+      "output_frames": 123,
+      "unique_source_frames_used": 80,
+      "duplicate_output_frames": 43,
+      "capture_duration_s": 4.08502949,
+      "capture_rate_measured": 20.07329450147984,
+      "start_stamp_ns": 989930683005,
+      "last_stamp_ns": 993975297601
+    }
+  ],
+  "mp4_sha256": "80c63d395751c104685c3de8cfb14d9ad315c8745c871938cdb0f2f1cdbfd6f4",
+  "decode": "PASS",
+  "actual_client_motion_coverage": {
+    "normal:0": {
+      "count": 30,
+      "remaining_min": 0,
+      "remaining_max": 0,
+      "nether_values": [
+        "false"
+      ],
+      "entity_uuids": [
+        "d2647ec4-bc6b-41d2-8ffa-9a24ad7b4fdc"
+      ]
+    },
+    "transform:13": {
+      "count": 191,
+      "remaining_min": 1,
+      "remaining_max": 178,
+      "nether_values": [
+        "true"
+      ],
+      "entity_uuids": [
+        "d2647ec4-bc6b-41d2-8ffa-9a24ad7b4fdc"
+      ]
+    },
+    "transform:0": {
+      "count": 19,
+      "remaining_min": 0,
+      "remaining_max": 0,
+      "nether_values": [
+        "true"
+      ],
+      "entity_uuids": [
+        "d2647ec4-bc6b-41d2-8ffa-9a24ad7b4fdc"
+      ]
+    },
+    "demon:0": {
+      "count": 46,
+      "remaining_min": 0,
+      "remaining_max": 0,
+      "nether_values": [
+        "true"
+      ],
+      "entity_uuids": [
+        "d2647ec4-bc6b-41d2-8ffa-9a24ad7b4fdc"
+      ]
+    },
+    "return:0": {
+      "count": 19,
+      "remaining_min": 0,
+      "remaining_max": 0,
+      "nether_values": [
+        "false",
+        "true"
+      ],
+      "entity_uuids": [
+        "d2647ec4-bc6b-41d2-8ffa-9a24ad7b4fdc"
+      ]
+    },
+    "return:14": {
+      "count": 61,
+      "remaining_min": 2,
+      "remaining_max": 55,
+      "nether_values": [
+        "false"
+      ],
+      "entity_uuids": [
+        "d2647ec4-bc6b-41d2-8ffa-9a24ad7b4fdc"
+      ]
+    }
+  },
+  "silent_master_sha256": "4dfe74381389888cb92b2b865f161f8fdfb10a750333db600c58eda483532070"
+}
