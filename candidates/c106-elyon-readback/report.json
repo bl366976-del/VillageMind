@@ -1,0 +1,64 @@
+{
+  "source_commit": "b83bf42f0bc0911418c34047337a1d20037399ce",
+  "files": {
+    "Elyon-Review.png": {
+      "sha256": "0b0219de7a89d8b4729bc7f6f7eaea0ee9b7235d28310b3533c37793b74c352e",
+      "bytes": 1338828,
+      "match": true
+    },
+    "Elyon-Seis-Temas.mp3": {
+      "sha256": "17daa8948305aca45ac2ad81721e7a65316b03271070edda45329fc94860d27a",
+      "bytes": 891779,
+      "match": true
+    },
+    "Elyon-Studio.blend": {
+      "sha256": "1d69f65f064f26eed8eac0bc92b67096ea0937ee70531b7254ae3844bc990823",
+      "bytes": 157766,
+      "match": true
+    }
+  },
+  "png": {
+    "width": 930,
+    "height": 820,
+    "mode": "RGBA"
+  },
+  "mp3": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "mp3",
+        "sample_rate": "32000",
+        "channels": 1
+      }
+    ],
+    "format": {
+      "duration": "55.692000",
+      "size": "891779"
+    }
+  },
+  "mp3_full_decode": true,
+  "blend": {
+    "objects": 220,
+    "mesh_objects": 214,
+    "armatures": 0,
+    "actions": 0,
+    "materials": 47,
+    "images": 0,
+    "scenes": [
+      "Scene"
+    ],
+    "frames": [
+      [
+        1,
+        250
+      ]
+    ]
+  },
+  "limits": [
+    "Only the three studio artifacts at this exact commit were validated.",
+    "No JAR, Java source, full repertoire or actual native gameplay proof was present under candidates/c106-elyon at the checked commit.",
+    "The Blender file opens with mesh objects; zero armatures and zero Actions does not prove a runtime rig or gameplay animation.",
+    "No claim about artistic quality, full song count, or original composition provenance is made by this format validation."
+  ]
+}

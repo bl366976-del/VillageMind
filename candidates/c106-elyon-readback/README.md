@@ -1,0 +1,5 @@
+# C106 Élyon — conferência independente de preservação
+
+02/01/2027 UTC / 01/01/2027 BRT. A revisão b83bf42f0bc0911418c34047337a1d20037399ce possui três artefatos de estúdio recuperáveis: PNG, estudo editável Blender e MP3 de demonstração de seis temas. Todos os três foram recuperados pelo commit fixo, conferidos por tamanho/hash e abertos; o MP3 decodificou integralmente. O Blender 4.3.2 abriu 214 malhas, 47 materiais e zero armatures/Actions; isso demonstra preservação do modelo, não rig ou animação nativa. Não havia JAR, fontes Java, repertório integral ou prova nativa na pasta C106 nessa revisão. Não confundir esta revisão parcial com a versão completa. C105 Contato permanece referência funcional até a publicação e validação independente da C106 completa. Não há edição de assets nem código de produção neste checkpoint.
+
+Reprodução: Python 3, Pillow, ffprobe, ffmpeg, Blender; `python verificar-elyon.py diretorio-de-verificacao`. Usa apenas os três artefatos originais já publicados no repositório, e desativa autoexec do Blender. `report.json` é o resultado. O teste de formato não avalia autoria musical nem qualidade artística.
