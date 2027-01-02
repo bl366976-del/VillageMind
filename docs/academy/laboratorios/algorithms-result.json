@@ -1,0 +1,51 @@
+{
+  "aStar": {
+    "dijkstra": {
+      "cost": 2,
+      "expanded": 3
+    },
+    "bad": {
+      "cost": 9,
+      "expanded": 2
+    },
+    "good": {
+      "cost": 2,
+      "expanded": 3
+    },
+    "pass": true
+  },
+  "grid": {
+    "seed": 12345,
+    "scenarios": 200,
+    "reachable": 169,
+    "unreachable": 31,
+    "equal": 200,
+    "pass": true
+  },
+  "fairness": {
+    "bad": {
+      "served": 8,
+      "min": 0,
+      "max": 100
+    },
+    "good": {
+      "served": 100,
+      "min": 8,
+      "max": 8
+    },
+    "pass": true
+  },
+  "lease": {
+    "bad": {
+      "simultaneous": 2,
+      "ownerBeforeStaleRelease": "B",
+      "ownerAfter": null
+    },
+    "good": {
+      "simultaneous": 1,
+      "ownerBeforeStaleRelease": "B",
+      "ownerAfter": "B"
+    },
+    "pass": true
+  }
+}
