@@ -1,0 +1,8 @@
+{
+  "valid": true,
+  "panels": 6,
+  "texels": 1536,
+  "tones": 4,
+  "minPairwisePatternDifference": 147,
+  "scope": "Data integrity/pattern difference only; not a visual approval."
+}
