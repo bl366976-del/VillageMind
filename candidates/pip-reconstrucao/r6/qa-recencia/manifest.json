@@ -1,0 +1,227 @@
+{
+  "baseSha": "b5f4716dd625a4a64ab659419e2b95a32a43f264a680d2543de62f3b23c76709",
+  "productionChanged": false,
+  "runs": {
+    "recency-deterministic-green": {
+      "cases": 20,
+      "failures": 0,
+      "exit": 0
+    },
+    "recency-deterministic-green-b": {
+      "cases": 20,
+      "failures": 1,
+      "exit": 1
+    },
+    "recency-deterministic-red": {
+      "cases": 19,
+      "failures": 1,
+      "exit": 1
+    },
+    "recency-exact-a": {
+      "cases": 19,
+      "failures": 0,
+      "exit": 0
+    },
+    "recency-exact-b": {
+      "cases": 19,
+      "failures": 0,
+      "exit": 0
+    },
+    "recency-green-v2-a": {
+      "cases": 20,
+      "failures": 0,
+      "exit": 0
+    },
+    "recency-green-v2-b": {
+      "cases": 20,
+      "failures": 0,
+      "exit": 0
+    }
+  },
+  "files": {
+    "review-independent.md": {
+      "bytes": 603,
+      "sha256": "f065e1335bbdfc97ed7f93f0d8df0de66b4a04120e4318a0ddbfcbeecd686fb8"
+    },
+    "run_native_deterministic_red.py": {
+      "bytes": 1071,
+      "sha256": "617adb49bee353ec958c863a6a6d355cf95a4230c98d00a57234bfa6a97b84d9"
+    },
+    "run_native_diag.py": {
+      "bytes": 1058,
+      "sha256": "8ca875634d483ac266ff929acf7bcb6a9389a73a45891d3ee8e74e2d84935fc7"
+    },
+    "README.md": {
+      "bytes": 4599,
+      "sha256": "6f0f4894a3408e06f6c047f2b8a4531c8c77dd484cbeede7f51c1c5e0d282fe8"
+    },
+    "run_native_deterministic_green.py": {
+      "bytes": 1073,
+      "sha256": "827482bb6bd972c5e26cfdf01b9a0d75f34edbd418f705c739205fcb28cc754e"
+    },
+    "run_native_deterministic_green_v2.py": {
+      "bytes": 1076,
+      "sha256": "a4d3a880060744b1e03b7b11047f496911aa4802fc3ac0202bcb0f0690879678"
+    },
+    "build-qa.sh": {
+      "bytes": 769,
+      "sha256": "60eb0a1d3f048cd0517fee78495d88dc047ef0fce3edb5f22536681c6adb2fe3"
+    },
+    "qa-bins/pip-qa-deterministic-green.jar": {
+      "bytes": 60964,
+      "sha256": "a319023ba4b8678ba90d8dc5394857e9c89de7f8afd1de237985618e8573dc63"
+    },
+    "qa-bins/pip-qa-deterministic-green-v2.jar": {
+      "bytes": 60986,
+      "sha256": "015ab985dab0195a97013d4f53e4408b0346cb62455825771a6a2b2f45c8103f"
+    },
+    "qa-bins/pip-qa-diag.jar": {
+      "bytes": 60117,
+      "sha256": "4df68ad57780847ecfb640bbb72539db8159a59fbd786d6620754c0dfd7fd18b"
+    },
+    "qa-bins/pip-qa-deterministic-red.jar": {
+      "bytes": 60570,
+      "sha256": "ed86dd0fa4f7ad0b7c71b70b970394ff12fd60796e9a5427c51b3de020e8929b"
+    },
+    "source/PipAmbientQA-diagnostic.java.txt": {
+      "bytes": 18572,
+      "sha256": "45f0e79f115b0f62c56cf2e2aa8343d38f7fc0621eff42b0b81b759e35728960"
+    },
+    "source/original/PipAmbientQA.java": {
+      "bytes": 18024,
+      "sha256": "761348e472471906abade22525ea8bc1601f740b0c87042c29c814a63e8d0c43"
+    },
+    "source/green/PipAmbientQA.java": {
+      "bytes": 21238,
+      "sha256": "7b22123092f342d1c3913cc2a8d56165a67eef95d2e24f2e9d6a12d41b77ae8b"
+    },
+    "source/green-v2/PipAmbientQA.java": {
+      "bytes": 21606,
+      "sha256": "c3e15a880e5eaf2dcfc68baa414ca7da5ef9bc2cb107fa8d13c9c7314afab2f0"
+    },
+    "source/res/fabric.mod.json": {
+      "bytes": 369,
+      "sha256": "9b8bb0b93bc236875bfc054e6ea2f50915dedd98315db79c8960d0b8423d6c9b"
+    },
+    "source/res/vmc87pip.mixins.json": {
+      "bytes": 195,
+      "sha256": "9dcda7bff0ad4703ce01714b8b4f34eb502fdb4cbdf2718ca4a6729b31329719"
+    },
+    "source/red/PipAmbientQA.java": {
+      "bytes": 20001,
+      "sha256": "c4c9874713c36b6da61d6a492b0124492af427d82f221b12757a0d201a974faa"
+    },
+    "source/res/data/vmc87pip/gametest/structure/arena.snbt": {
+      "bytes": 277199,
+      "sha256": "26f948a10fb72fe1545d50ee44c7544f176617ae207f29676f2e6d70483d24ac"
+    },
+    "source/other/br/villagemind/PipPerformanceQA.java": {
+      "bytes": 9331,
+      "sha256": "3a8a852fb16c047d9c1fa78b4798535abda3fd0dae7e63feedd198f12434b7f2"
+    },
+    "source/other/br/villagemind/PipRebuildQA.java": {
+      "bytes": 8404,
+      "sha256": "0e069c9003712383b53d324b5447d6782536a4fec2c956ce5bfa007717d0d40c"
+    },
+    "source/other/br/villagemind/PipRealmQA.java": {
+      "bytes": 6301,
+      "sha256": "3984dea0171579776ddce63d0fc3ab0f81459acdb33625901f18f60f3542413b"
+    },
+    "source/other/br/villagemind/PipPhysicalPortalQA.java": {
+      "bytes": 10095,
+      "sha256": "b16bb5d0c7c54c520ced76fb2322932f9281b4323f60d752f82d759798a38b00"
+    },
+    "source/other/br/villagemind/c87qa/mixin/RealmSoundCaptureMixin.java": {
+      "bytes": 1425,
+      "sha256": "231dcbff91d982607b451d60b697266dbbc2ffdf6d0bea031d41480e9ec112b0"
+    },
+    "source/other/br/villagemind/c87qa/mixin/ChatCaptureMixin.java": {
+      "bytes": 783,
+      "sha256": "0f2524c527dbeaef67ababf76aa4031c9d56abc144db74faf94b6e7d3e7ba944"
+    },
+    "runs/recency-green-v2-a/exit": {
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "runs/recency-green-v2-a/signals.log": {
+      "bytes": 1992,
+      "sha256": "bd0c05ec428a39d501b24a9bdb4934bc22ca11eaf515a2da39cdcf85bdc64251"
+    },
+    "runs/recency-green-v2-a/report.xml": {
+      "bytes": 2620,
+      "sha256": "96702e7670dd9548db256cc6c87ab2876b2a585ed008ec2966cf1d78b1e08a19"
+    },
+    "runs/recency-deterministic-red/exit": {
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    "runs/recency-deterministic-red/signals.log": {
+      "bytes": 5278,
+      "sha256": "51e6754a8f92945462979e409bde03b32f5ae3fc70b3239a0bed5466252b6d96"
+    },
+    "runs/recency-deterministic-red/report.xml": {
+      "bytes": 2591,
+      "sha256": "d367161de4c965c65dd58c8f646d2b666929758649a559b568315d95bcae6b13"
+    },
+    "runs/recency-deterministic-green-b/exit": {
+      "bytes": 2,
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865"
+    },
+    "runs/recency-deterministic-green-b/signals.log": {
+      "bytes": 4669,
+      "sha256": "5efd1c10cc9cdc8d5e4a574f0197387d25ec329f65709c36851cf94ef76df2d2"
+    },
+    "runs/recency-deterministic-green-b/report.xml": {
+      "bytes": 2754,
+      "sha256": "4919a2fceb9195d8868c9bcc74ff897dcc1b768f3f67a217bab0dfd9e304e839"
+    },
+    "runs/recency-exact-b/exit": {
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "runs/recency-exact-b/signals.log": {
+      "bytes": 1309,
+      "sha256": "dd2774ce25cc9ce37ee15fb63dd589aef5ee492cd9c0f3ff6176b3d9e4916dfb"
+    },
+    "runs/recency-exact-b/report.xml": {
+      "bytes": 2480,
+      "sha256": "a2027b3332ec55c2dc049ddb8e19e0102803dca146a032442f19d1233d3662c7"
+    },
+    "runs/recency-exact-a/exit": {
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "runs/recency-exact-a/signals.log": {
+      "bytes": 1310,
+      "sha256": "467558356f22472da0511f49aae807bad1744871d10afb18e1362e6bcb9ef173"
+    },
+    "runs/recency-exact-a/report.xml": {
+      "bytes": 2485,
+      "sha256": "ace8f07b8e05ce671d16b3a1439b002569c53fa114811c734ac2f3ae89bf3550"
+    },
+    "runs/recency-deterministic-green/exit": {
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "runs/recency-deterministic-green/signals.log": {
+      "bytes": 1865,
+      "sha256": "ae218dfcfacd9568c4c6e75ba9fc197c0f2dc6546eb90dda522c06365a32a7fb"
+    },
+    "runs/recency-deterministic-green/report.xml": {
+      "bytes": 2621,
+      "sha256": "a3303640506dc239f928b7176439aa59e1147a14ee5b97b0a828aadc542c7d13"
+    },
+    "runs/recency-green-v2-b/exit": {
+      "bytes": 2,
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa"
+    },
+    "runs/recency-green-v2-b/signals.log": {
+      "bytes": 1864,
+      "sha256": "9c15423ffd44af4a0d53ab730cf68442c2f92c48627ccf00423e37302b6c79a3"
+    },
+    "runs/recency-green-v2-b/report.xml": {
+      "bytes": 2620,
+      "sha256": "752bdc9698f64d123e6f4e584f625324f24710071663b62e22c1cc43875bbd91"
+    }
+  }
+}
