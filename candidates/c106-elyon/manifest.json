@@ -1,0 +1,73 @@
+{
+  "name": "villagemind-0.15.6-vesper.1.jar",
+  "size": 85996804,
+  "sha256": "e71e510b3d64b3b5ce0609cd2592899a826de38eb1e2f1131e37eb64a3083239",
+  "url": "https://raw.githubusercontent.com/bl366976-del/VillageMind/2ad40171076a65f18e2594e3dd7195b78c93f542/candidates/c106-elyon/",
+  "parts": [
+    {
+      "name": "vesper.part01",
+      "size": 6900000,
+      "sha256": "ebfb47444bfe1d698cd67d57e59cdbb903e38cb4a0d876336ad61189763346ac"
+    },
+    {
+      "name": "vesper.part02",
+      "size": 6900000,
+      "sha256": "cc798e64f5c68abbfda3b5a0c2734784a812352624ee4f89ddcd65a948dd5847"
+    },
+    {
+      "name": "vesper.part03",
+      "size": 6900000,
+      "sha256": "f51438c71909af16b3babd15cfe0601592ed60c406f8b1d4a07d169c5d95364b"
+    },
+    {
+      "name": "vesper.part04",
+      "size": 6900000,
+      "sha256": "c1d76574623bf5b7403a8b7ba589b6dc2df69bc0e187797d386a2fe877360696"
+    },
+    {
+      "name": "vesper.part05",
+      "size": 6900000,
+      "sha256": "a3ef1853643c3fd827fecb9105abd56a95232d5308a9300281c313deae964c13"
+    },
+    {
+      "name": "vesper.part06",
+      "size": 6900000,
+      "sha256": "2ff7b38a592aac87850f5ce471eeee8b1431bb371123ea05ee2fe8c505942383"
+    },
+    {
+      "name": "vesper.part07",
+      "size": 6900000,
+      "sha256": "d64157841a0badef8ffc835651f71e9d96da932861d500bad4b1fbab7939d92e"
+    },
+    {
+      "name": "vesper.part08",
+      "size": 6900000,
+      "sha256": "52d61a0f90ac3cfd001947e80fd1630a5a805f61eddcd7c7588edf022e4b005f"
+    },
+    {
+      "name": "vesper.part09",
+      "size": 6900000,
+      "sha256": "d054c72fe8f9ea48587e83a44e16ef4bd8970c571b62484233713e2325893cb4"
+    },
+    {
+      "name": "vesper.part10",
+      "size": 6900000,
+      "sha256": "372e9ae208ed73092be50ce473261abf1396441bdd0d7d524544dafe5f9d0ee0"
+    },
+    {
+      "name": "vesper.part11",
+      "size": 6900000,
+      "sha256": "b4beacb5e72ff71a68d2ebb0627cb2a4104701880f60560a27f3cd999f0f01c5"
+    },
+    {
+      "name": "vesper.part12",
+      "size": 6900000,
+      "sha256": "2e232178fea7014b775d33cbbf0df65137ed1559fb476114b6e5a6f5fe5cc16f"
+    },
+    {
+      "name": "vesper.part13",
+      "size": 3196804,
+      "sha256": "359565acae80d9d60f4d347cfb00cdc2a0806ffc6c9ed1442b461715d6a32eed"
+    }
+  ]
+}
