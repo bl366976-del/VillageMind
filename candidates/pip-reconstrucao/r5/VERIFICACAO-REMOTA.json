@@ -1,0 +1,155 @@
+{
+  "payload_commit": "867c5e4341672eaf541f00ce135e922108042b94",
+  "manifest_exact": true,
+  "files": [
+    {
+      "file": "LEIA-ME.md",
+      "bytes": 3183,
+      "sha256": "a2d636272964c25e8abe2cc8b5e7d48756766aa6120b85e5b1bea59e5ede3c1a"
+    },
+    {
+      "file": "Pip-R5-Arte-Editavel.zip",
+      "bytes": 746808,
+      "sha256": "91a71aabe4c542e22cf052239a98bad50bbdec4c007fa48e411433bdebea75dd",
+      "crc": "PASS",
+      "entries": 24
+    },
+    {
+      "file": "Pip-R5-Atualizacao.zip",
+      "bytes": 225864,
+      "sha256": "115191dba1afd988976954192f88f2a7975f9cf6d3eaa15af11859a554b95b63",
+      "crc": "PASS",
+      "entries": 23
+    },
+    {
+      "file": "Pip-R5-Audio-Editavel.zip",
+      "bytes": 329913,
+      "sha256": "fa39c22d98d8c7b3e7b8980e2673f46eb7fc97492e2cfe7eb9a07d9f51d95761",
+      "crc": "PASS",
+      "entries": 14
+    },
+    {
+      "file": "Pip-R5-Cliente-Nativo-Provas.zip",
+      "bytes": 69448,
+      "sha256": "b526e0eb4b1823f382ed07dccbaffb3bacc910710db48210870ad3979f6ac636",
+      "crc": "PASS",
+      "entries": 13
+    },
+    {
+      "file": "Pip-R5-Delta.jar",
+      "bytes": 224910,
+      "sha256": "6944f21413822a3a53bf652c257adc084250dd95cf37d7bba032165c0b6f9e13",
+      "crc": "PASS",
+      "entries": 23
+    },
+    {
+      "file": "Pip-R5-Estudio-30fps.mp4",
+      "bytes": 4690465,
+      "sha256": "a5263fc58bef887cd880bca267677be9fd68fdfddb839c70554098ecb9b4f8ad",
+      "decode": "PASS"
+    },
+    {
+      "file": "Pip-R5-Fontes-QA.zip",
+      "bytes": 927549,
+      "sha256": "690f25b4fe01ac4f6f3e12f6bfed7f37d283ed116cec2805e276d2e92101371b",
+      "crc": "PASS",
+      "entries": 53
+    },
+    {
+      "file": "Pip-R5-Formas-Nativas.png",
+      "bytes": 737912,
+      "sha256": "2f2157f670d73766a3fbdc067f9e3314d58a2c0f273960031c38f9bb006a3bec",
+      "image": "PASS"
+    },
+    {
+      "file": "Pip-R5-Herald-Frame-Manifest.json",
+      "bytes": 147000,
+      "sha256": "feee788976cf40a490271d20ef0e6aef055b5e90de86207d999e1f3a48f01bad"
+    },
+    {
+      "file": "Pip-R5-Herald-Nativo.json",
+      "bytes": 4260,
+      "sha256": "c7fd420fcb063f5c0d24e3e2883131acacf84bf5b9bea9c21f0b74ea50c2851d"
+    },
+    {
+      "file": "Pip-R5-Herald-Nativo.mp4",
+      "bytes": 3930675,
+      "sha256": "b24374165c41ef403ede75cc05f2f7744118bdd4ba45c64d6b1bf3186c5dd065",
+      "decode": "PASS"
+    },
+    {
+      "file": "Pip-R5-Nativo-Demonio-3Q.png",
+      "bytes": 373303,
+      "sha256": "ae2d62ce23d5e1d739c9314b1492f7d85f997a80825ff1341df6e4bf3263deb6",
+      "image": "PASS"
+    },
+    {
+      "file": "Pip-R5-Nativo-Demonio.png",
+      "bytes": 241970,
+      "sha256": "c5a3d4be4e306ce9d32be8775aef1916f5194750a34a4c49a7db86d06688db4e",
+      "image": "PASS"
+    },
+    {
+      "file": "Pip-R5-Nativo-Normal-3Q.png",
+      "bytes": 269482,
+      "sha256": "7572692aca950015b355ebc309237c6677240854fd5ca7cb11c05c86436e8828",
+      "image": "PASS"
+    },
+    {
+      "file": "Pip-R5-Nativo-Normal.png",
+      "bytes": 211891,
+      "sha256": "dc9dee16fbbd80109fc8cb61ab7bea076b414c9a6dfe1b5e5644207a555c92f3",
+      "image": "PASS"
+    },
+    {
+      "file": "Pip-R5-Nativo-Retorno.png",
+      "bytes": 212300,
+      "sha256": "55a73f2f8061713acf646e8c39ed69b6010fd4a5767c35c3b8e9bb13bb200814",
+      "image": "PASS"
+    },
+    {
+      "file": "QA-ARTISTICO.md",
+      "bytes": 3050,
+      "sha256": "efb264b870c2563955822528e78eb29e4225a394234e6bd5da7d545dc093ae9e"
+    },
+    {
+      "file": "UV-ARTE.json",
+      "bytes": 302,
+      "sha256": "d3c8d6c0e800e7b4f3018ce42fd55b27e7fe3ceedb08f438a8520c544e6e1e16"
+    },
+    {
+      "file": "UV-NATIVAS.json",
+      "bytes": 114,
+      "sha256": "0172adcbba12c242c6f9c9054d5d7936cc2fd15e414374b2a59d88506b6125e2"
+    },
+    {
+      "file": "VillageMind-Pip-R5-Baixar-e-Montar.zip",
+      "bytes": 981742,
+      "sha256": "066d73de27ea415a6a5eb1f932ee850f5d8f3ebb0e982bc5af86b75f5b660adc",
+      "crc": "PASS",
+      "entries": 101
+    }
+  ],
+  "reconstructedSha256": "bb4ca22d989917ac930fd73a07ed196baa64f4e38d9f8132858d0ae771a0e24e",
+  "native_server": {
+    "required": 19,
+    "passed": 19,
+    "exit": 0
+  },
+  "native_client": {
+    "exit": 0,
+    "raw_actual_frames": 848,
+    "cfr30_frames": 1241,
+    "no_interpolation": true
+  },
+  "editable_blender": [
+    {
+      "file": "Pip-Ilusionista-Studio.blend",
+      "opened": true
+    },
+    {
+      "file": "Pip-Nether-Studio.blend",
+      "opened": true
+    }
+  ]
+}
