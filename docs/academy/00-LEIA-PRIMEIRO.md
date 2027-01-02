@@ -32,3 +32,7 @@ O projeto requer identidade de Minecraft, criaturas realmente vivas, modelos dif
 ## Aplicação imediata
 Prioridade transversal: antes de produzir outro lote de criaturas, identificar revisão em que glitch ocorre, reproduzir com a sequência/estado, medir pivôs e transições e validar caso por caso (capítulo 05). Não afirme que os problemas atuais estão corrigidos por leitura. Para Élyon, use conceito aprovado, verificar item alaúde, articulações de dedos/joelhos, mapeamento de notas e estados físicos; não duplicar trabalho externo em andamento. Em updates novos preservar todas as criaturas e sistemas já aprovados. 
 [Modelo de relatório/exame](08-ficha-de-treinamento.md).
+
+## Segunda tranche: formação avançada
+
+A segunda etapa estende a academia a 15 capítulos e 232 links externos distintos. Consulte o [índice da formação avançada](avancado/00-INDICE.md) e os novos [laboratórios](laboratorios/ADVANCED-README.md). O roteiro de papéis acima continua obrigatório, complementado pelas leituras avançadas por especialidade. Os estudos e 10 grupos de verificações matemáticas isoladas não substituem teste nativo do mod.
