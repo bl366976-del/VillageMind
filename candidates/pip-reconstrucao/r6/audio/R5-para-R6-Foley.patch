@@ -1,0 +1,60 @@
+--- a/src/br/villagemind/JesterEntity.java
++++ b/src/br/villagemind/JesterEntity.java
+@@ -51,7 +51,7 @@
+     private int performanceCooldown,performanceSerial,performanceCursor,runeCooldown,runeSerial,runeRetry;
+     private UUID runeTarget,runeThreat;
+     public static final int MOTION_ACCIDENTAL_STRETCH=11,MOTION_EMBARRASSED=12,MOTION_NETHER_TRANSFORM=13,MOTION_NETHER_RETURN=14;
+-    public static final int STRETCH_TICKS=44,EMBARRASSED_TICKS=56,NETHER_TRANSFORM_TICKS=68,NETHER_RETURN_TICKS=56,RUBBER_COOLDOWN=2400;
++    public static final int STRETCH_TICKS=44,EMBARRASSED_TICKS=56,NETHER_TRANSFORM_TICKS=180,NETHER_RETURN_TICKS=56,RUBBER_COOLDOWN=2400;
+     private int rubberCooldown,rubberSerial,realmSerial;
+     private boolean realmKnown;
+     public boolean netherForm(){return entityData.get(NETHER_FORM);}
+@@ -419,8 +419,24 @@
+         boolean transform=motionState()==MOTION_NETHER_TRANSFORM;
+         int duration=transform?NETHER_TRANSFORM_TICKS:NETHER_RETURN_TICKS;
+         int elapsed=duration-motionTicks();
+-        if(transform&&elapsed==21)br.villagemind.jester.audio.PipPerformanceAudio.play(w,this,"cloth_tear",.65f);
+-        if(transform&&elapsed==34)br.villagemind.jester.audio.PipPerformanceAudio.play(w,this,"mask_crack",.55f);
++        if(transform) {
++            switch(elapsed) {
++                case 12 -> br.villagemind.jester.audio.PipPerformanceAudio.play(w,this,"morph_pain",0.56f);
++                case 29 -> br.villagemind.jester.audio.PipPerformanceAudio.play(w,this,"morph_bone",0.80f);
++                case 41 -> br.villagemind.jester.audio.PipPerformanceAudio.play(w,this,"morph_skin",0.76f);
++                case 58 -> br.villagemind.jester.audio.PipPerformanceAudio.play(w,this,"morph_cloth",0.76f);
++                case 71 -> br.villagemind.jester.audio.PipPerformanceAudio.play(w,this,"morph_bone",0.88f);
++                case 84 -> br.villagemind.jester.audio.PipPerformanceAudio.play(w,this,"morph_skin",0.90f);
++                case 96 -> br.villagemind.jester.audio.PipPerformanceAudio.play(w,this,"morph_pain",0.85f);
++                case 105 -> br.villagemind.jester.audio.PipPerformanceAudio.play(w,this,"morph_cloth",0.80f);
++                case 119 -> br.villagemind.jester.audio.PipPerformanceAudio.play(w,this,"morph_bone",0.96f);
++                case 132 -> br.villagemind.jester.audio.PipPerformanceAudio.play(w,this,"morph_skin",0.65f);
++                case 143 -> br.villagemind.jester.audio.PipPerformanceAudio.play(w,this,"morph_cloth",0.52f);
++                case 148 -> br.villagemind.jester.audio.PipPerformanceAudio.play(w,this,"morph_pain",0.52f);
++                case 90 -> br.villagemind.jester.audio.PipPerformanceAudio.play(w,this,"mask_crack",.55f);
++                default -> {}
++            }
++        }
+         br.villagemind.jester.PipRuneVfx.realm(w,this,transform,elapsed,duration);
+     }
+     private void tryAccidentalStretch(ServerLevel w){
+--- a/src/br/villagemind/client/JesterPerformanceMotion.java
++++ b/src/br/villagemind/client/JesterPerformanceMotion.java
+@@ -6,7 +6,7 @@
+  public static final int STRETCH=11,EMBARRASSED=12,TRANSFORM=13,RETURN=14;
+  private static final float PI=(float)Math.PI;
+  private JesterPerformanceMotion(){}
+- public static int duration(int id){return switch(id){case BOW->44;case WAVE->52;case CARD_FLOURISH->60;case CARD_REVEAL->54;case RUNE_CAST->68;case STRETCH->44;case EMBARRASSED->56;case TRANSFORM->68;case RETURN->56;default->0;};}
++ public static int duration(int id){return switch(id){case BOW->44;case WAVE->52;case CARD_FLOURISH->60;case CARD_REVEAL->54;case RUNE_CAST->68;case STRETCH->44;case EMBARRASSED->56;case TRANSFORM->180;case RETURN->56;default->0;};}
+  private static float safe(float a){return Float.isFinite(a)?a:0f;}
+  private static float unit(float a){return Math.max(0f,Math.min(1f,safe(a)));}
+  private static float sin(float a){return (float)Math.sin(a);}
+--- a/src/br/villagemind/jester/audio/PipPerformanceAudio.java
++++ b/src/br/villagemind/jester/audio/PipPerformanceAudio.java
+@@ -12,7 +12,7 @@
+ public final class PipPerformanceAudio implements ModInitializer {
+  private static final Map<String,SoundEvent> EVENTS=new HashMap<>();
+  @Override public void onInitialize(){
+-  for(String name:new String[]{"elastic_stretch","elastic_squash","elastic_recover","bell","mask_tap","impact","chuckle","squeak","curse","point","card_flick","card_reveal","rune_inscribe","rune_release","cloth_tear","mask_crack"}){
++  for(String name:new String[]{"elastic_stretch","elastic_squash","elastic_recover","bell","mask_tap","impact","chuckle","squeak","curse","point","card_flick","card_reveal","rune_inscribe","rune_release","cloth_tear","mask_crack","morph_bone","morph_skin","morph_cloth","morph_pain"}){
+    Identifier id=Identifier.fromNamespaceAndPath("villagemind","pip."+name);
+    EVENTS.put(name, Registry.register(BuiltInRegistries.SOUND_EVENT,id,SoundEvent.createVariableRangeEvent(id)));
+   }

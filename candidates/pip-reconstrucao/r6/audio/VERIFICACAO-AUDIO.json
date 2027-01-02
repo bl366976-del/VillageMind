@@ -1,0 +1,79 @@
+{
+  "tracks": [
+    {
+      "file": "resources/assets/villagemind/sounds/pip/morph_bone_1.ogg",
+      "sha256": "a9b038d5979e62fd55c82faa2076b6654731d8807fe9122f81bdc101ba075f3b",
+      "duration_seconds": 0.7773333333333333,
+      "peak": 0.644559383392334
+    },
+    {
+      "file": "resources/assets/villagemind/sounds/pip/morph_bone_2.ogg",
+      "sha256": "cd197cb14951faa695645189c72740944a1ba126e00e28bd555ac3710223816e",
+      "duration_seconds": 0.7773333333333333,
+      "peak": 0.6048384308815002
+    },
+    {
+      "file": "resources/assets/villagemind/sounds/pip/morph_bone_3.ogg",
+      "sha256": "67e345b8dcdefd7c6c26de51b1e0d36bcfc80947a0c3b8f65f81f13af53944b1",
+      "duration_seconds": 0.7773333333333333,
+      "peak": 0.5751139521598816
+    },
+    {
+      "file": "resources/assets/villagemind/sounds/pip/morph_cloth_1.ogg",
+      "sha256": "1c91479f549e0543f7056d81ce813777271cc20d8e04fd65877beaf5bd1fabd8",
+      "duration_seconds": 0.9373333333333334,
+      "peak": 0.4712459444999695
+    },
+    {
+      "file": "resources/assets/villagemind/sounds/pip/morph_cloth_2.ogg",
+      "sha256": "a1e7dc697292e1cede3a67bfe21f66620b88d69bd10399aa83f1150485d4b187",
+      "duration_seconds": 0.9373333333333334,
+      "peak": 0.4536377191543579
+    },
+    {
+      "file": "resources/assets/villagemind/sounds/pip/morph_cloth_3.ogg",
+      "sha256": "22996d7c841e83b35ae30813eb6dfccbb382062fcc1deb8fe27cba8949a74aff",
+      "duration_seconds": 0.9373333333333334,
+      "peak": 0.4356279969215393
+    },
+    {
+      "file": "resources/assets/villagemind/sounds/pip/morph_pain_1.ogg",
+      "sha256": "b6c0d853fe66ed637cbb03faf899d260a5f9f0d43e20d27cc9c66dc5f2245107",
+      "duration_seconds": 1.65,
+      "peak": 0.4734276831150055
+    },
+    {
+      "file": "resources/assets/villagemind/sounds/pip/morph_pain_2.ogg",
+      "sha256": "1391b9905e58a95c72afd6249525e7a3562d9989c7960d04e7fe1d5168364df5",
+      "duration_seconds": 1.65,
+      "peak": 0.4337981045246124
+    },
+    {
+      "file": "resources/assets/villagemind/sounds/pip/morph_pain_3.ogg",
+      "sha256": "56e8bfecad9f0336380a9a5db7810a3443b323fd8cd6cf919e31664c3158d6cd",
+      "duration_seconds": 1.65,
+      "peak": 0.4619777202606201
+    },
+    {
+      "file": "resources/assets/villagemind/sounds/pip/morph_skin_1.ogg",
+      "sha256": "ad06cd88de9101ed08a54e9e58a6e23f559a917ec4f9e6550e65816bc8ed5934",
+      "duration_seconds": 1.07,
+      "peak": 0.49622833728790283
+    },
+    {
+      "file": "resources/assets/villagemind/sounds/pip/morph_skin_2.ogg",
+      "sha256": "fba783d31df1c862e238bd8ea236e175b5ca86790e44e944637ccfdc211137cf",
+      "duration_seconds": 1.07,
+      "peak": 0.5021595358848572
+    },
+    {
+      "file": "resources/assets/villagemind/sounds/pip/morph_skin_3.ogg",
+      "sha256": "48f814da49c3d59bc6ab83d45b33ad05a00a8ff41edc2f32969c544725b77a58",
+      "duration_seconds": 1.07,
+      "peak": 0.49266287684440613
+    }
+  ],
+  "distinct": 12,
+  "preview_seconds": 9,
+  "method": "decoded Ogg Vorbis mono, 48 kHz; peak finite below 0 dBFS; preview is offline"
+}

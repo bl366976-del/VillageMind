@@ -1,0 +1,103 @@
+{
+  "draft": true,
+  "duration_ticks": 180,
+  "ticks_per_second": 20,
+  "cues": [
+    {
+      "tick": 12,
+      "seconds": 0.6,
+      "event": "pip.morph_pain",
+      "preview_variant": "morph_pain_1",
+      "volume": 0.56,
+      "action": "tentativa de conter a maldição"
+    },
+    {
+      "tick": 29,
+      "seconds": 1.45,
+      "event": "pip.morph_bone",
+      "preview_variant": "morph_bone_1",
+      "volume": 0.8,
+      "action": "primeiro estalo no ombro"
+    },
+    {
+      "tick": 41,
+      "seconds": 2.05,
+      "event": "pip.morph_skin",
+      "preview_variant": "morph_skin_1",
+      "volume": 0.76,
+      "action": "pele elástica tensiona e rompe"
+    },
+    {
+      "tick": 58,
+      "seconds": 2.9,
+      "event": "pip.morph_cloth",
+      "preview_variant": "morph_cloth_1",
+      "volume": 0.76,
+      "action": "manga rasga"
+    },
+    {
+      "tick": 71,
+      "seconds": 3.55,
+      "event": "pip.morph_bone",
+      "preview_variant": "morph_bone_2",
+      "volume": 0.88,
+      "action": "coluna arqueia"
+    },
+    {
+      "tick": 84,
+      "seconds": 4.2,
+      "event": "pip.morph_skin",
+      "preview_variant": "morph_skin_2",
+      "volume": 0.9,
+      "action": "mandíbula e pescoço se deformam"
+    },
+    {
+      "tick": 96,
+      "seconds": 4.8,
+      "event": "pip.morph_pain",
+      "preview_variant": "morph_pain_2",
+      "volume": 0.85,
+      "action": "clamor de dor"
+    },
+    {
+      "tick": 105,
+      "seconds": 5.25,
+      "event": "pip.morph_cloth",
+      "preview_variant": "morph_cloth_2",
+      "volume": 0.8,
+      "action": "traje rasga na expansão"
+    },
+    {
+      "tick": 119,
+      "seconds": 5.95,
+      "event": "pip.morph_bone",
+      "preview_variant": "morph_bone_3",
+      "volume": 0.96,
+      "action": "articulações e chifres se encaixam"
+    },
+    {
+      "tick": 132,
+      "seconds": 6.6,
+      "event": "pip.morph_skin",
+      "preview_variant": "morph_skin_3",
+      "volume": 0.65,
+      "action": "última tensão da pele"
+    },
+    {
+      "tick": 143,
+      "seconds": 7.15,
+      "event": "pip.morph_cloth",
+      "preview_variant": "morph_cloth_3",
+      "volume": 0.52,
+      "action": "último tecido se rompe"
+    },
+    {
+      "tick": 148,
+      "seconds": 7.4,
+      "event": "pip.morph_pain",
+      "preview_variant": "morph_pain_3",
+      "volume": 0.52,
+      "action": "respiro final"
+    }
+  ]
+}
