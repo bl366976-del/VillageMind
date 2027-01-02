@@ -1,0 +1,279 @@
+{
+  "schemaVersion": 1,
+  "scope": "Reusable templates and initial study references. Blank fields are not evidence; production assets require actual native validation and approval.",
+  "departments": [
+    {
+      "id": "modeling",
+      "name": "VillageMind Modeling Lab",
+      "state": "ESTUDO+LAB_ISOLADO",
+      "manual": "modeling/README.md",
+      "references": [
+        "laboratorios/aaa-lab.js",
+        "laboratorios/aaa-lab-result.json",
+        "../03-direcao-de-arte.md"
+      ],
+      "templateFields": [
+        "assetId",
+        "referenceApprovedCommit",
+        "identityKEEP",
+        "changes",
+        "species",
+        "scaleBlocks",
+        "referenceURLsRights",
+        "bodyMasses",
+        "frontSideBack3quarter",
+        "jointRange",
+        "geometryType",
+        "triangleFaceStats",
+        "modularSockets",
+        "runtimePaths",
+        "editableSource",
+        "qaNative",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "texture",
+      "name": "VillageMind Texture Lab",
+      "state": "ESTUDO+LAB_ISOLADO",
+      "manual": "texture/README.md",
+      "references": [
+        "laboratorios/materiais-complementares.json",
+        "laboratorios/materiais-complementares.svg",
+        "../laboratorios/materials-16x16.json"
+      ],
+      "templateFields": [
+        "materialId",
+        "baseRampRGB",
+        "clusters",
+        "texelDensity",
+        "atlasUV",
+        "sourceLayers",
+        "AO",
+        "emissive",
+        "alpha",
+        "mip",
+        "optionalPBR",
+        "classicFallback",
+        "usageWear",
+        "license",
+        "nativeImages",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "animation",
+      "name": "VillageMind Animation Lab",
+      "state": "ESTUDO+LAB_ISOLADO",
+      "manual": "animation/README.md",
+      "references": [
+        "laboratorios/aaa-lab.js",
+        "../04-animacao-e-vfx.md"
+      ],
+      "templateFields": [
+        "clipId",
+        "rigId",
+        "intent",
+        "family",
+        "personality",
+        "ageRole",
+        "startEndTicks",
+        "loop",
+        "contacts",
+        "rootDeltaExpected",
+        "interruptWindows",
+        "mask",
+        "priority",
+        "cueIds",
+        "editableCurve",
+        "runtimeClip",
+        "poseProof",
+        "qaNative",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "rigging",
+      "name": "VillageMind Rigging Lab",
+      "state": "ESTUDO+LAB_ISOLADO",
+      "manual": "rigging/README.md",
+      "references": [
+        "../laboratorios/rig-math-lab.js",
+        "laboratorios/aaa-lab.js"
+      ],
+      "templateFields": [
+        "rigId",
+        "boneIds",
+        "parentIds",
+        "restTransforms",
+        "pivots",
+        "units",
+        "eulerOrder",
+        "localWorldConvention",
+        "fkIk",
+        "weights",
+        "jointLimits",
+        "socketIds",
+        "allowlistContacts",
+        "reachableTransitions",
+        "redRepro",
+        "greenProof",
+        "qaNative",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "music",
+      "name": "VillageMind Music Studio",
+      "state": "ESTUDO+LAB_METADATA; COMPOSICAO_PENDENTE",
+      "manual": "music/README.md",
+      "references": [
+        "music/repertorio-template.csv",
+        "music/instrumentos.md",
+        "laboratorios/aaa-lab.js"
+      ],
+      "templateFields": [
+        "trackId",
+        "originalBrief",
+        "diegetic",
+        "identityFamily",
+        "form",
+        "mood",
+        "instrumentation",
+        "tempoMap",
+        "articulationMap",
+        "themeDevelopment",
+        "sourceScore",
+        "originalMidi",
+        "stems",
+        "master",
+        "loopTransition",
+        "cueIds",
+        "authorshipLicense",
+        "qaNative",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "sound",
+      "name": "VillageMind Sound Studio",
+      "state": "ESTUDO+LAB_METADATA; AUDIO_REAL_PENDENTE",
+      "manual": "sound/README.md",
+      "references": [
+        "laboratorios/aaa-lab.js",
+        "../06-producao-audio-design.md"
+      ],
+      "templateFields": [
+        "soundId",
+        "semanticCue",
+        "material",
+        "intensity",
+        "sourceRecordingConsent",
+        "authorLicense",
+        "dryMaster",
+        "editableProject",
+        "layers",
+        "mixBus",
+        "spatialConfig",
+        "codecChannelsRate",
+        "loudness",
+        "phonemeViseme",
+        "sessionCleanup",
+        "qaNative",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "cinematic",
+      "name": "VillageMind Cinematic Studio",
+      "state": "ESTUDO; PROVA_NATIVE_PENDENTE",
+      "manual": "cinematic/README.md",
+      "references": [
+        "../avancado/07-animacao-avancada.md"
+      ],
+      "templateFields": [
+        "sceneId",
+        "narrativeIntent",
+        "referenceApproved",
+        "storyboard",
+        "shotList",
+        "cameraFOV",
+        "beatsTicks",
+        "eventIds",
+        "cancelRules",
+        "inputAllowed",
+        "rawNativeClip",
+        "fpsNative",
+        "fpsExport",
+        "edits",
+        "editableProject",
+        "feedback",
+        "qaNative",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "vfx",
+      "name": "VillageMind VFX Lab",
+      "state": "ESTUDO+LAB_ISOLADO",
+      "manual": "vfx/README.md",
+      "references": [
+        "laboratorios/aaa-lab.js",
+        "laboratorios/aaa-lab-result.json"
+      ],
+      "templateFields": [
+        "fxId",
+        "intent",
+        "origin",
+        "serverEventId",
+        "authoritativeAreaDuration",
+        "palette",
+        "envelope",
+        "emitterAnchor",
+        "ttl",
+        "seedPolicy",
+        "priority",
+        "cap",
+        "telegraphFallback",
+        "reducedMotion",
+        "costEstimate",
+        "source",
+        "nativeProof",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "qa",
+      "name": "VillageMind Quality Assurance",
+      "state": "ESTUDO+LAB_ISOLADO",
+      "manual": "qa/README.md",
+      "references": [
+        "laboratorios/aaa-lab.js",
+        "laboratorios/aaa-lab-result.json",
+        "01-MATRIZ-PROGRAMA.md"
+      ],
+      "templateFields": [
+        "requirementId",
+        "departmentOwner",
+        "risk",
+        "acceptance",
+        "positiveTests",
+        "negativeTests",
+        "runtimeKind",
+        "expected",
+        "actual",
+        "status",
+        "baseSha",
+        "candidateSha",
+        "harnessSha",
+        "nativeEvidenceRef",
+        "timestamp",
+        "independentReviewer",
+        "blocker",
+        "followup",
+        "artifactSha",
+        "remoteReadback"
+      ]
+    }
+  ]
+}
