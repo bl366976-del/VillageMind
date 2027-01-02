@@ -1,0 +1,56 @@
+{
+  "candidate": "Pip R9",
+  "base": "R8, exact pinned installer",
+  "jar_sha256": "1544b3ac8ab41c244579c8027be2d6117978ae4b5f8a79875dc8b40a32f859cc",
+  "jar_rebuild_identical": true,
+  "files": {
+    "Pip-R9-Cliente-Nativo-Provas.zip": {
+      "bytes": 4939902,
+      "sha256": "19c015b2bcefb65a17b95210fb9ff95e2b697f89f023244e2adfaa5f6666797c"
+    },
+    "Pip-R9-Motion-Fontes-QA.zip": {
+      "bytes": 266419,
+      "sha256": "21a8ccbc86ce1e71c6e23bffa749d65cef4753c3138f26f383f07c8027826199"
+    },
+    "Pip-R9-Native-Transformation-Sources-and-Proofs.zip": {
+      "bytes": 614547,
+      "sha256": "c1394a55bf8228aba4650db3493c801afe0a2713f6d7b09752dc87e10d5baeb8"
+    },
+    "Pip-R9-Sound-Design-Fontes.zip": {
+      "bytes": 1896380,
+      "sha256": "dbb7e6cea59a5995d5c306a151f5da5510d6a3125c63192478afe2b4369c72c0"
+    },
+    "Pip-R9-Sound-QA-Provas.zip": {
+      "bytes": 257971,
+      "sha256": "292b70a21062206583c2faa48454b300fb295b7878d41e3e2621d0079b320193"
+    },
+    "Pip-R9-Transformacao-Gameplay-30fps.json": {
+      "bytes": 6075,
+      "sha256": "cf82b2f193043a17ddbf7930ab190f3ea4952c62aaee6d955baba9d183efb767"
+    },
+    "Pip-R9-Transformacao-Gameplay-30fps.mp4": {
+      "bytes": 2852999,
+      "sha256": "b924db2ae95190cb7106e38bff5f18034b716d2efadaf3de3d24b5faf35f5392"
+    },
+    "Pip-R9-Transformacao-Nativa-Com-Som.json": {
+      "bytes": 6086,
+      "sha256": "8a22ceb384a3b2a7e02e67b20bcafeef7f84fa783b9ffa3b35250be15d3bce4f"
+    },
+    "Pip-R9-Transformacao-Nativa-Com-Som.mp4": {
+      "bytes": 4209261,
+      "sha256": "af671430530dee4dba8021b47081ad97818fcad83e6667f198f40ca3323f6b6b"
+    },
+    "Pip-R9-Transformacao-Quadros-Nativos.jpg": {
+      "bytes": 305018,
+      "sha256": "1d81e747a63d000a4eb812c0e2718b17f06e76fe6d6b8504354c4f4241c94fa4"
+    },
+    "Pip-R9-VFX-Prova-Nativa.zip": {
+      "bytes": 71053,
+      "sha256": "dbe9f2d4ea70adb36906f5aea5575e0f287a00cd559b76212cda87da6f0f56d0"
+    },
+    "VillageMind-Pip-R9-Baixar-e-Montar.zip": {
+      "bytes": 727684,
+      "sha256": "cbd47f63e0787fed0506c1874a2f1c3bfb180efd7cdb78a4c1c246e3f51ad68b"
+    }
+  }
+}
