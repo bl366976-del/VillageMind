@@ -1,0 +1,226 @@
+{
+  "edition": "2027-01-02 foundational and advanced",
+  "data_commit": "d4f945f47b4d0bcd7c94b149c52b7dfeedbf214a",
+  "stats": {
+    "technical_chapters": 15,
+    "approx_words": 11866,
+    "distinct_external_urls": 232,
+    "verified_files": 30,
+    "isolated_lab_assertion_groups": 10,
+    "astar_grid_scenarios": 200,
+    "material_swatches": 6
+  },
+  "files": [
+    {
+      "path": "01-engenharia.md",
+      "utf8_bytes": 7175,
+      "sha256": "f51d542ab0a3ee550b71f440afaec8b8cb58d2fa9e4a3290801958bb9d57abcc",
+      "git_blob": "553bcca04b7680ea59b579d794da23fc303db444",
+      "remote_exact": true
+    },
+    {
+      "path": "02-ia-npcs.md",
+      "utf8_bytes": 6992,
+      "sha256": "4fe8c6bf61e5e70b3418613d60741a50b6041c948256048593b39684139f2184",
+      "git_blob": "4e86002b6c98139d6c1a7d6f990e48bf8572633e",
+      "remote_exact": true
+    },
+    {
+      "path": "03-direcao-de-arte.md",
+      "utf8_bytes": 7456,
+      "sha256": "a71f5e57e36184b0807f67b223651f07c96f09e1a0f3c2376d05cc20f92bdf77",
+      "git_blob": "64302e38f3eb1d3cbf2c1edb6bb6590f065db05e",
+      "remote_exact": true
+    },
+    {
+      "path": "04-animacao-e-vfx.md",
+      "utf8_bytes": 7419,
+      "sha256": "837681308d8dd034659c720f1756c9c569383200563b571afcc5519eedf82bd1",
+      "git_blob": "490a4f55a143a2527fd3e0f0272f5afde052100d",
+      "remote_exact": true
+    },
+    {
+      "path": "05-diagnostico-articulacoes.md",
+      "utf8_bytes": 12952,
+      "sha256": "4986e9982e9d12348c18b58b9c22be93eb5e6ca960896029be4b6a930860309e",
+      "git_blob": "8fe040e03c8e56abe8f2d427738f3e7e67ef3499",
+      "remote_exact": true
+    },
+    {
+      "path": "06-producao-audio-design.md",
+      "utf8_bytes": 7267,
+      "sha256": "a9f2f982851123c9d1ef0e1497342a424ebc902225b6ee6938f7cc84ffd11139",
+      "git_blob": "3f063cb28fa1a1411b22d2669f5cadf0a6fef8d4",
+      "remote_exact": true
+    },
+    {
+      "path": "07-qa-performance.md",
+      "utf8_bytes": 7333,
+      "sha256": "2843da618d5325198ec847c871ee37deafacec9a5bc7caae3a27592b16f1b431",
+      "git_blob": "b786f8799f2dc0fc9bb46036667f91f44f8bc082",
+      "remote_exact": true
+    },
+    {
+      "path": "00-LEIA-PRIMEIRO.md",
+      "utf8_bytes": 7247,
+      "sha256": "e19f2b60d3cf969b93f826c34c29f1c18a26b8abcb83557433d1606f49ece14c",
+      "git_blob": "996fd1962d20d5aed2dc981ee77d754a8f63d33f",
+      "remote_exact": true
+    },
+    {
+      "path": "08-ficha-de-treinamento.md",
+      "utf8_bytes": 3034,
+      "sha256": "d6d5982e5cf9a5e6697b3275ad0b245373898a848e50036e4e5148ffa92acc26",
+      "git_blob": "e9b27e48202de03ebb964d2315fa4858068bd312",
+      "remote_exact": true
+    },
+    {
+      "path": "laboratorios/rig-math-lab.js",
+      "utf8_bytes": 3258,
+      "sha256": "7a1f5388734aa26de75a52363e48a740d511ed8f800eb69b402f565ea7a80c8a",
+      "git_blob": "7e4e209c4f6d970b574558562194b545d5fa1876",
+      "remote_exact": true
+    },
+    {
+      "path": "laboratorios/rig-math-result.json",
+      "utf8_bytes": 1473,
+      "sha256": "2a7040163da2cb3272892936410b4497b0370662c2321604a9c308bcf44a01b8",
+      "git_blob": "2ffb4026d17bec5e41d640da6d7672854ac61ef0",
+      "remote_exact": true
+    },
+    {
+      "path": "laboratorios/materials-16x16.json",
+      "utf8_bytes": 4997,
+      "sha256": "72b9338b60509fa6f4733a77181290fbf6f99cd1b4622ffe57e11bcd489ac7e6",
+      "git_blob": "c5f2c1c2d29a4ef6cbc6ace027c09f0f3d7b702b",
+      "remote_exact": true
+    },
+    {
+      "path": "laboratorios/materials-result.json",
+      "utf8_bytes": 1961,
+      "sha256": "783c1f37a5fdbd9f0ab68f61b06dfe2596c4f83f522622414daa7320e58a8182",
+      "git_blob": "fe320d97ab25a602fe8c281020ec4b1045a82181",
+      "remote_exact": true
+    },
+    {
+      "path": "laboratorios/materials-preview.svg",
+      "utf8_bytes": 20446,
+      "sha256": "087f7814b12cb7dbcf4796fb89c06f2f013b9730a32d64ef1b66723183c2b706",
+      "git_blob": "76a16e0577da00f26be9c7a97cb79ef9baefc4de",
+      "remote_exact": true
+    },
+    {
+      "path": "laboratorios/README.md",
+      "utf8_bytes": 3108,
+      "sha256": "f317a39de7b6fc956120561cef46fae79fda705fd6ca6452732d4a5e6d05e0ff",
+      "git_blob": "9c94fcfe4e5293b186a134ad246c99b49ff09ae0",
+      "remote_exact": true
+    },
+    {
+      "path": "manifest-foundation.json",
+      "utf8_bytes": 4132,
+      "sha256": "d5dfc32975f328708895d09b58633d4b9983ee7042d576877188d233ff896ed0",
+      "git_blob": "e1df89a117cc0beee0edbf4b57cc1cd2cfde76d3",
+      "remote_exact": true
+    },
+    {
+      "path": "avancado/01-estudos-mods-reais.md",
+      "utf8_bytes": 5195,
+      "sha256": "47565a83f67822a016a7aedd4b22ab8d7ee8fb9c16a30e613874cdde2c06f363",
+      "git_blob": "7153efb3f0f46699fac0b6daa7e7cabdab7ed59c",
+      "remote_exact": true
+    },
+    {
+      "path": "avancado/02-jvm-performance.md",
+      "utf8_bytes": 7660,
+      "sha256": "5ea30f86b6700b498227af4256f192bf14b477355d24f9037927752505cfcd1f",
+      "git_blob": "b5e9a08a1a54ed95b06781eed3dbd759a04bb4e6",
+      "remote_exact": true
+    },
+    {
+      "path": "avancado/03-pipeline-assets-programavel.md",
+      "utf8_bytes": 7457,
+      "sha256": "4082d9167c5d4c16713426e1a01ed2a8b2507e42e5e6b1995f789ebc4895d2af",
+      "git_blob": "09f681d6dd42aa775790914f65cc5a2883c0cb58",
+      "remote_exact": true
+    },
+    {
+      "path": "avancado/04-java-arquitetura.md",
+      "utf8_bytes": 9331,
+      "sha256": "fe39176e0d5c588c669374fa18f0158cecb9ccba19bebeef3649a54f9c81eda7",
+      "git_blob": "52e9be48d99c088d2369b21fd320ac059c39d981",
+      "remote_exact": true
+    },
+    {
+      "path": "avancado/05-algoritmos-ia.md",
+      "utf8_bytes": 7289,
+      "sha256": "192c91cd01c184516e0abc4684fe8c5a5e255534a032417a10ecca6937ddff03",
+      "git_blob": "c12e15fe2f05f088b12c4e797b3e9dc0ae61e27d",
+      "remote_exact": true
+    },
+    {
+      "path": "avancado/06-arte-avancada.md",
+      "utf8_bytes": 7286,
+      "sha256": "7c397d919a0d462fca30b86cc8e75a8823e2a9e9255f43834176779f4d6352e3",
+      "git_blob": "31c4fb6a390b1c7e61252516a752a21490277e34",
+      "remote_exact": true
+    },
+    {
+      "path": "avancado/07-animacao-avancada.md",
+      "utf8_bytes": 9240,
+      "sha256": "2dc2b2c933e950ec3f2f129a8e6853f420c10a467de74d9e25e7aa6ba3f81c84",
+      "git_blob": "ae42d39aaed89ec04e6dfce99de4459c9cbea97a",
+      "remote_exact": true
+    },
+    {
+      "path": "avancado/08-audio-narrativa-game-design.md",
+      "utf8_bytes": 7987,
+      "sha256": "f85e83552ab72bc68afe5df9122711fb9b56c5d1ec952fab975091c8d76b566b",
+      "git_blob": "0931fbf6abafe1165b2417a10c32ed78eef28639",
+      "remote_exact": true
+    },
+    {
+      "path": "laboratorios/algorithms-lab.js",
+      "utf8_bytes": 2711,
+      "sha256": "5a35e7d1abe3109f77f43aed9e1d29f8f732d3af1423fad95cd89e8b63da5863",
+      "git_blob": "e0e483027371c0af5b833e1b57f4f76ec3b40227",
+      "remote_exact": true
+    },
+    {
+      "path": "laboratorios/algorithms-result.json",
+      "utf8_bytes": 787,
+      "sha256": "0199305b35f7305658bd673d425230e79f41049dd99b32932be70cb11bffd281",
+      "git_blob": "aba44bd830a6b8ab19f6588b4458fcf411fe390a",
+      "remote_exact": true
+    },
+    {
+      "path": "laboratorios/art-math-lab.js",
+      "utf8_bytes": 1565,
+      "sha256": "c0110ec3779123ab12508b0a0d1b5ed896421f836293b15ed2a563068cf6ca36",
+      "git_blob": "0e6a493f202073fb16df8308437fdbcdc0860438",
+      "remote_exact": true
+    },
+    {
+      "path": "laboratorios/art-math-result.json",
+      "utf8_bytes": 1557,
+      "sha256": "9379849bcf69b370e679e239a0634b9e9615172e2a6e1e91d1805029dd61ae59",
+      "git_blob": "0504d2f88bcd7bfc52e331012189f7b70816f5db",
+      "remote_exact": true
+    },
+    {
+      "path": "laboratorios/ADVANCED-README.md",
+      "utf8_bytes": 1427,
+      "sha256": "51f114b32acd006f8311aa26c71f726a08dbce78bab56e61d3fb3cb0d539eb7d",
+      "git_blob": "90471afeb8b9ba2d8a27866626a530978d44e274",
+      "remote_exact": true
+    },
+    {
+      "path": "avancado/00-INDICE.md",
+      "utf8_bytes": 3068,
+      "sha256": "3973184dfb3d7d9dfb1a37e64673f4ef856858bee594e73dd401847aae3955ac",
+      "git_blob": "eb85e4a65ce2943622df9a9b29422af392375fe3",
+      "remote_exact": true
+    }
+  ],
+  "note": "30 exact files retrieved and compared; all 3 remote JS lab scripts re-executed and reproduced stored results. No native Minecraft tests or production modification in this research."
+}
