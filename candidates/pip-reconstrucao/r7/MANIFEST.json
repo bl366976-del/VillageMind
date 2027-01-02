@@ -1,0 +1,66 @@
+{
+  "status": "STUDIO_PROTOTYPE_NOT_MINECRAFT",
+  "approved": false,
+  "r6_production_unchanged": true,
+  "normal": {
+    "meshes": 206,
+    "pivot_controls": 39,
+    "triangles": 11722,
+    "atlas": "512x512",
+    "blend_glb_reopened": true
+  },
+  "demon": {
+    "meshes": 249,
+    "pivot_controls": 42,
+    "triangles": 9230,
+    "atlas": "256x256",
+    "blend_glb_reopened": true
+  },
+  "native_component_test": {
+    "poses": 121,
+    "vertices": 968,
+    "topology": "QUADS",
+    "render_types_checked": 3,
+    "gpu_raster_tested": false
+  },
+  "files": [
+    {
+      "name": "Pip-R7-Auditoria-e-Prova-Malha.zip",
+      "bytes": 13232,
+      "sha256": "78b43bc3a82a7bcdad3b570683c902989c56ab08709d251837f6d86baa412efa",
+      "zip_files": 9,
+      "crc": "PASS"
+    },
+    {
+      "name": "Pip-R7-Nether-Arte-Editavel.zip",
+      "bytes": 2196662,
+      "sha256": "f5a7c4e601ca37866d6ae7648d5687e6819c8a5aff37f303055d3ea38f71725a",
+      "zip_files": 19,
+      "crc": "PASS"
+    },
+    {
+      "name": "Pip-R7-Nether-Pose-Teste.zip",
+      "bytes": 105077,
+      "sha256": "8eba8841d20002a173bb0cecd4b336e0ba0d806fe0a15cd7c25492bcb8e17fd5",
+      "zip_files": 2,
+      "crc": "PASS"
+    },
+    {
+      "name": "Pip-R7-Normal-Arte-Editavel.zip",
+      "bytes": 2075053,
+      "sha256": "3a10f7333db8456f2eec881e70bc4eca28b99022c758cf18452839d19dad5765",
+      "zip_files": 16,
+      "crc": "PASS"
+    },
+    {
+      "name": "Pip-R7-Previa-Real-3D.jpg",
+      "bytes": 195308,
+      "sha256": "1c687f26569801c05dc137c8f591a74113512daebd76050ea960bc4931a766e6"
+    },
+    {
+      "name": "Pip-R7-Vistas.jpg",
+      "bytes": 230290,
+      "sha256": "fb0057fac2b02bf503fdc067ed6860248b3e5773a0585c75642b815f9636553f"
+    }
+  ]
+}
