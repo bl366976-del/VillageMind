@@ -1,0 +1,376 @@
+{
+  "scope": "Isolated synthetic data only; no native Minecraft/real assets, audio, rendering or performance.",
+  "topology": {
+    "good": {
+      "V": 8,
+      "F": 12,
+      "E": 18,
+      "boundary": 0,
+      "nonManifold": 0,
+      "orientation": 0,
+      "degenerate": 0
+    },
+    "open": {
+      "V": 8,
+      "F": 10,
+      "E": 17,
+      "boundary": 4,
+      "nonManifold": 0,
+      "orientation": 0,
+      "degenerate": 0
+    },
+    "duplicate": {
+      "V": 8,
+      "F": 13,
+      "E": 18,
+      "boundary": 0,
+      "nonManifold": 3,
+      "orientation": 0,
+      "degenerate": 0
+    },
+    "reversed": {
+      "V": 8,
+      "F": 12,
+      "E": 18,
+      "boundary": 0,
+      "nonManifold": 0,
+      "orientation": 3,
+      "degenerate": 0
+    },
+    "degenerate": {
+      "V": 8,
+      "F": 13,
+      "E": 19,
+      "boundary": 1,
+      "nonManifold": 1,
+      "orientation": 0,
+      "degenerate": 1
+    }
+  },
+  "mask": {
+    "samples": 101,
+    "redMaxLegErrorDeg": 40,
+    "greenMaxLegErrorDeg": 0,
+    "greenShoulderTargetErrorDeg": 0,
+    "redStartJumpDeg": 47.304,
+    "greenStartJumpDeg": 0,
+    "greenLegDuringInterrupt": 0,
+    "shoulderEndDeg": 12,
+    "monotoneShoulder": true,
+    "sourceUnchanged": true
+  },
+  "arbiter": {
+    "blindWrites": 14,
+    "uniqueChannels": 6,
+    "conflicts": 8
+  },
+  "fx": {
+    "red": {
+      "cap": 0,
+      "rejected": 24000,
+      "max": 0,
+      "cues": 0,
+      "expected": 1430,
+      "impacts": 285,
+      "expiredRemaining": 0
+    },
+    "green": [
+      {
+        "cap": 0,
+        "rejected": 24000,
+        "max": 0,
+        "cues": 1430,
+        "expected": 1430,
+        "impacts": 285,
+        "expiredRemaining": 0
+      },
+      {
+        "cap": 16,
+        "rejected": 17540,
+        "max": 16,
+        "cues": 1430,
+        "expected": 1430,
+        "impacts": 285,
+        "expiredRemaining": 0
+      },
+      {
+        "cap": 64,
+        "rejected": 0,
+        "max": 60,
+        "cues": 1430,
+        "expected": 1430,
+        "impacts": 285,
+        "expiredRemaining": 0
+      }
+    ]
+  },
+  "qaGate": [
+    {
+      "name": "positive",
+      "expected": true,
+      "actual": true
+    },
+    {
+      "name": "missing texture",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "name": "simulated MP",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "name": "stale hash",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "name": "duplicate",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "name": "export FPS only",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "name": "temporary",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "name": "AV 101ms",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "name": "P0 open",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "name": "NaN",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "name": "BLOCKED",
+      "expected": false,
+      "actual": false
+    },
+    {
+      "name": "invalid hash",
+      "expected": false,
+      "actual": false
+    }
+  ],
+  "instrument": {
+    "processed": 4,
+    "epoch": 2,
+    "active": [
+      "A"
+    ]
+  },
+  "checks": [
+    {
+      "name": "closed cube",
+      "pass": true
+    },
+    {
+      "name": "missing faces",
+      "pass": true
+    },
+    {
+      "name": "duplicate face",
+      "pass": true
+    },
+    {
+      "name": "inverted triangle",
+      "pass": true
+    },
+    {
+      "name": "degenerate triangle",
+      "pass": true
+    },
+    {
+      "name": "full-body contamination reproduced",
+      "pass": true
+    },
+    {
+      "name": "mask legs and shoulder preserved",
+      "pass": true
+    },
+    {
+      "name": "reset snap reproduced",
+      "pass": true
+    },
+    {
+      "name": "interruption from current pose continuous",
+      "pass": true
+    },
+    {
+      "name": "blind overlap",
+      "pass": true
+    },
+    {
+      "name": "walk accepted",
+      "pass": true
+    },
+    {
+      "name": "talk accepted",
+      "pass": true
+    },
+    {
+      "name": "play accepted",
+      "pass": true
+    },
+    {
+      "name": "three compatible layers",
+      "pass": true
+    },
+    {
+      "name": "greet rejected atomically",
+      "pass": true
+    },
+    {
+      "name": "duplicate sequence rejected",
+      "pass": true
+    },
+    {
+      "name": "panic accepted",
+      "pass": true
+    },
+    {
+      "name": "panic preempts incompatible",
+      "pass": true
+    },
+    {
+      "name": "cancel accepted",
+      "pass": true
+    },
+    {
+      "name": "cancel cleanup",
+      "pass": true
+    },
+    {
+      "name": "old epoch rejected",
+      "pass": true
+    },
+    {
+      "name": "new epoch accepted",
+      "pass": true
+    },
+    {
+      "name": "fresh active walk",
+      "pass": true
+    },
+    {
+      "name": "coupled off loses all cues",
+      "pass": true
+    },
+    {
+      "name": "separate telegraph cap 0",
+      "pass": true
+    },
+    {
+      "name": "separate telegraph cap 16",
+      "pass": true
+    },
+    {
+      "name": "separate telegraph cap 64",
+      "pass": true
+    },
+    {
+      "name": "gate positive",
+      "pass": true
+    },
+    {
+      "name": "gate missing texture",
+      "pass": true
+    },
+    {
+      "name": "gate simulated MP",
+      "pass": true
+    },
+    {
+      "name": "gate stale hash",
+      "pass": true
+    },
+    {
+      "name": "gate duplicate",
+      "pass": true
+    },
+    {
+      "name": "gate export FPS only",
+      "pass": true
+    },
+    {
+      "name": "gate temporary",
+      "pass": true
+    },
+    {
+      "name": "gate AV 101ms",
+      "pass": true
+    },
+    {
+      "name": "gate P0 open",
+      "pass": true
+    },
+    {
+      "name": "gate NaN",
+      "pass": true
+    },
+    {
+      "name": "gate BLOCKED",
+      "pass": true
+    },
+    {
+      "name": "gate invalid hash",
+      "pass": true
+    },
+    {
+      "name": "gesture invalid release",
+      "pass": true
+    },
+    {
+      "name": "gesture valid press",
+      "pass": true
+    },
+    {
+      "name": "gesture duplicate",
+      "pass": true
+    },
+    {
+      "name": "gesture conflicting press",
+      "pass": true
+    },
+    {
+      "name": "gesture invalid anchor",
+      "pass": true
+    },
+    {
+      "name": "gesture second anchor",
+      "pass": true
+    },
+    {
+      "name": "gesture valid release",
+      "pass": true
+    },
+    {
+      "name": "gesture cancel clears",
+      "pass": true
+    },
+    {
+      "name": "gesture stale epoch",
+      "pass": true
+    },
+    {
+      "name": "gesture new epoch valid",
+      "pass": true
+    }
+  ],
+  "pass": true,
+  "checksPassed": 49
+}
