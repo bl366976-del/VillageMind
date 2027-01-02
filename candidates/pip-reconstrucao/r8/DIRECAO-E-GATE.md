@@ -1,0 +1,5 @@
+# Pip R8 — nova referência visual de Nick (02/01/2027)
+
+Direção autorizada: adaptar as duas formas ao Minecraft com movimentos fluidos, usando diretamente a imagem enviada pelo usuário (não republicada). Máscara de porcelana com sorriso, olhos ciano, gorro de três pontas, gola plissada, roupa vinho/roxo com botões e debrum dourado, calça bicolor, cartas e botas enroladas. Forma Nether: crânio partido, chifres curvos, costelas e olhos ciano, membros e garras articulados, tecido rasgado, sem fogo externo permanente.
+
+Consulta obrigatória da Academy: revisão ff2ee40099ee730a816183b430203cf379c338ce, Modeling, Texture, Rigging, Animation e QA. R8 normal arte editável SHA-256 09326936169cef2e0158779b8c6d75b74abd8606bd8a313692f3d8452d27a65c. GLB SHA-256 5e2859c396703f98ac4ef53bac668920cf5b393bd43ec21c6019b19b89fe4ada. 45 pivôs, 10.704 triângulos, ZIP/GLB reabertos; prévias de estúdio não são gameplay. Este commit é preservação parcial de arte, NÃO uma versão funcional nem aprovação final. Integração nativa e captura em andamento, R6/R7 preservados. Sem merge main.
