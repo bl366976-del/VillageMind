@@ -1,0 +1,57 @@
+{
+  "commit": "f9c0d21524ab0c7eb51f371da388738013ac9097",
+  "manifest_exact": true,
+  "narrative_exact": true,
+  "files": [
+    {
+      "file": "LEIA-ME.md",
+      "sha256": "fa73c13616e5511ed00e631119792d774b270c89cfcb744b3804ad129b08f4e6",
+      "bytes": 5017
+    },
+    {
+      "file": "Pip-Arte-Editavel.zip",
+      "sha256": "97747ae1f88a568db818078724f93a711a63a387836610e9557eba907e47772b",
+      "bytes": 5756481,
+      "crc": "PASS",
+      "entries": 24
+    },
+    {
+      "file": "Pip-Atualizacao.zip",
+      "sha256": "e69261da9b3eaf2a8fc3bd172d5434eb3d49cf1ac3160b64becba8818ed3ac51",
+      "bytes": 315575,
+      "crc": "PASS",
+      "entries": 47
+    },
+    {
+      "file": "Pip-Audio-Editavel.zip",
+      "sha256": "5133b1838da6467b6e56cbb0da918efda91570629b16bd29774eb693b092ca37",
+      "bytes": 2043701,
+      "crc": "PASS",
+      "entries": 65
+    },
+    {
+      "file": "Pip-Design.png",
+      "sha256": "1c30f3a5252aeeb06e1e6e98dd7cf4b46c0c7917371ec3470f9e61c975cbd707",
+      "bytes": 231473
+    },
+    {
+      "file": "Pip-Fontes-QA.zip",
+      "sha256": "9f344f2d8b056408dfc4445ad7fcf9becf0df544f08fa2fbf47fc179e126ed11",
+      "bytes": 185064,
+      "crc": "PASS",
+      "entries": 35
+    },
+    {
+      "file": "Pip-Movimentos-Studio-30fps.mp4",
+      "sha256": "9ee014de1a4f7a2325d9544ac85739ecb5686dd843e25008ed5f3629f9fac85c",
+      "bytes": 669695
+    }
+  ],
+  "installer_remote_reassembled": {
+    "C105": "338923aa265be93466c95b8ca0755f9749d46518c6112c3cc721c924b3cf7cc7",
+    "C106": "7f69361266eeab70895c8e5e03919c86bc901f219f7ce3c0eeb0d8dcf3c5fddd",
+    "same_as_native_tested": true
+  },
+  "video_remote_full_decode": "PASS",
+  "client_capture": "BLOCKED: Xorg local socket unavailable"
+}
