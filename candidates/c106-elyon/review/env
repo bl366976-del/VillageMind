@@ -1,0 +1,6 @@
+export DEV=$PWD/VillageMind-Dev
+D=$DEV/deps
+export PATH=$D/jdk25/bin:$PATH
+B=$PWD/base/c105.jar
+export CLASSPATH="$B:$D/client.jar:$D/libs/*:$D/api-jars/*:$D/loader.jar:$D/client-gametest.jar"
+S=src/dev/villagemind/elyon

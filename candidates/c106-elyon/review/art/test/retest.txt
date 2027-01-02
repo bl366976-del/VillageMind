@@ -1,0 +1,4 @@
+OK poses=6840 joints=107 elapsed_ms_including_dump=1511
+right_finger_center_to_played_string n=2496 p50=0.861 p95=0.907 max=0.910 model_px
+left_finger_center_to_fret_on_played_string n=2496 p50=0.622 p95=0.915 max=0.916 model_px
+left_palm_longitudinal_error n=2496 p50=0.000 p95=0.000 max=0.000 model_px

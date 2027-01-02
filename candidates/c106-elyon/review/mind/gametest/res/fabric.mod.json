@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"vmelyonproof","version":"1.0.0","name":"VillageMind Élyon Native QA","environment":"server","entrypoints":{"fabric-gametest":["dev.villagemind.elyon.VesperQA"]},"depends":{"villagemind":"*","fabric-gametest-api-v1":"*","vmc100story":"*"}}

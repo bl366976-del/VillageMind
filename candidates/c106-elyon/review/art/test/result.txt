@@ -1,0 +1,1 @@
+OK poses=6840 joints=107 elapsed_ms_including_dump=438

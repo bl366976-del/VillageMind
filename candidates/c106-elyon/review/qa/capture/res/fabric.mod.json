@@ -1,0 +1,1 @@
+{"schemaVersion":1,"id":"vmc70solardemo","version":"1","name":"C70 native Solar client verification","environment":"client","entrypoints":{"fabric-client-gametest":["br.villagemind.client.ClientSolarDemo"]},"depends":{"villagemind":"*","fabric-client-gametest-api-v1":"*"},"mixins":["vmc70solardemo.mixins.json"]}
