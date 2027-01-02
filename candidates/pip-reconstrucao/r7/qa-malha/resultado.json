@@ -1,0 +1,88 @@
+[
+  {
+    "archive": "normal.zip",
+    "archiveSHA256": "3a10f7333db8456f2eec881e70bc4eca28b99022c758cf18452839d19dad5765",
+    "glbSHA256": "965b9c701753b59795b9a00c22a46b13a3b56a89f8c524d897aca05126855717",
+    "nodes": 245,
+    "meshes": 206,
+    "pivots": 39,
+    "materials": 37,
+    "distinct_material_signatures": 37,
+    "images": [
+      {
+        "size": [
+          512,
+          512
+        ],
+        "sha256": "e65e1f0df3fad261c9881bbe5453ed4c095625cf8f71c86c68031e9ee2928b44"
+      }
+    ],
+    "degenerate_world_triangles": 0,
+    "triangles": 11722,
+    "primitives": 569,
+    "accessor_vertices": 23796,
+    "indices": 35166,
+    "emissive_triangles": 200,
+    "rigid_pivot_material_groups": 260,
+    "padded_quad_vertices_if_exported": 46888,
+    "max_world_position_error_float32_study_units": 1.1920928955078125e-07,
+    "max_world_normal_absolute_error": 1.4597024589058094e-08,
+    "UVs_indices_preserved_in_grouping": true,
+    "bounds": [
+      [
+        -1.0127419382333755,
+        0.031057000160217285,
+        -0.7311000302433968
+      ],
+      [
+        1.012741930782795,
+        6.594955921173096,
+        0.8070242991670966
+      ]
+    ],
+    "note": "Offline candidate batching; groups do not equal draw calls. No game runtime/GPU test. Materials remain distinct where signatures differ. No geometry reduction."
+  },
+  {
+    "archive": "demon.zip",
+    "archiveSHA256": "f5a7c4e601ca37866d6ae7648d5687e6819c8a5aff37f303055d3ea38f71725a",
+    "glbSHA256": "50b13b5dd98e99460bf70b85db95e2817fa5883095a190850b7aaa8289bb190a",
+    "nodes": 291,
+    "meshes": 249,
+    "pivots": 42,
+    "materials": 49,
+    "distinct_material_signatures": 49,
+    "images": [
+      {
+        "size": [
+          256,
+          256
+        ],
+        "sha256": "51a41ff078effab77cb07d775913b7a09b9051155daaf216c45766d879258e6e"
+      }
+    ],
+    "degenerate_world_triangles": 0,
+    "triangles": 9230,
+    "primitives": 794,
+    "accessor_vertices": 19182,
+    "indices": 27690,
+    "emissive_triangles": 236,
+    "rigid_pivot_material_groups": 375,
+    "padded_quad_vertices_if_exported": 36920,
+    "max_world_position_error_float32_study_units": 3.725290298461914e-08,
+    "max_world_normal_absolute_error": 1.0147043538744072e-08,
+    "UVs_indices_preserved_in_grouping": true,
+    "bounds": [
+      [
+        -1.1797971725463867,
+        -0.013267457485198975,
+        -0.563477635383606
+      ],
+      [
+        1.1781286001205444,
+        4.4608659744262695,
+        0.8150000050663948
+      ]
+    ],
+    "note": "Offline candidate batching; groups do not equal draw calls. No game runtime/GPU test. Materials remain distinct where signatures differ. No geometry reduction."
+  }
+]
