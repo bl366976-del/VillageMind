@@ -1,0 +1,172 @@
+{
+  "edition": "2027-01-02 Programa AAA",
+  "prior_academy": "fd2e6683f4b0a6a169bc94a1fd69f092f6aae139",
+  "data_commit": "b8336d0a734ded00e8ed51d68ad9236c6a6f9ab8",
+  "stats": {
+    "departments": 9,
+    "program_sections": 19,
+    "additional_prose_words_approx": 8939,
+    "new_distinct_external_urls": 120,
+    "cumulative_distinct_external_urls": 352,
+    "verified_new_or_updated_files": 22,
+    "isolated_lab_assertions": 49,
+    "additional_material_swatches": 6
+  },
+  "files": [
+    {
+      "path": "aaa/00-LEIA-PRIMEIRO.md",
+      "utf8_bytes": 3881,
+      "sha256": "8d8d4191e3c6215dd5d0cf072b14490aa61c3d3feab9b35477106fc30cac3dca",
+      "git_blob": "54e2aa1a67555200295248fd2a56bbbcd223525d",
+      "remote_exact": true
+    },
+    {
+      "path": "aaa/01-MATRIZ-PROGRAMA.md",
+      "utf8_bytes": 7589,
+      "sha256": "9cbdf1dbc349d4d4879e2f11730e7877dec131baef5f4cd8bd054c7d6c6bbf16",
+      "git_blob": "82807a278bc45b43494a3c1affb0bd34e4d7b499",
+      "remote_exact": true
+    },
+    {
+      "path": "aaa/rigging/README.md",
+      "utf8_bytes": 5706,
+      "sha256": "1e725e7876d0136cd69c7dd39c321a574d047a9c563e984a0472f07045b4baee",
+      "git_blob": "22aa2a8a1811f3c09a3c6ba6ef2880e181138ea1",
+      "remote_exact": true
+    },
+    {
+      "path": "aaa/animation/README.md",
+      "utf8_bytes": 10136,
+      "sha256": "799172727db0c5b08012a616daaa80c9b9201cd5efd7e40a49ea82567c1f4f03",
+      "git_blob": "33c5aa90a8f7d162533f8002db58034f1298f9bc",
+      "remote_exact": true
+    },
+    {
+      "path": "aaa/qa/README.md",
+      "utf8_bytes": 6652,
+      "sha256": "64ff7870a2ae47122b6e119d4172ce5aed1a9df5a7f1c88a37763bad24fe9783",
+      "git_blob": "510e813a2fe698ba6b8286bda8ec5f3ab827c2dd",
+      "remote_exact": true
+    },
+    {
+      "path": "aaa/modeling/README.md",
+      "utf8_bytes": 7115,
+      "sha256": "7d2d54572344a983fa4f6fe0445c7bc467b8d249b9afb555dfcc23da73fb5259",
+      "git_blob": "1ead7faf87fb0b06a936094264a1f6806e070c70",
+      "remote_exact": true
+    },
+    {
+      "path": "aaa/texture/README.md",
+      "utf8_bytes": 6141,
+      "sha256": "7f6d1fd307ceca45b595b76891f4e6058acfbfa60bfbfff29ec8ddeb6223b87b",
+      "git_blob": "ec55ce47eef2e9b53f008c1677ac925cb42b5312",
+      "remote_exact": true
+    },
+    {
+      "path": "aaa/cinematic/README.md",
+      "utf8_bytes": 4933,
+      "sha256": "3b0a3fa928cab6316dbed645acb9ba615f680d29021faa807327ad1f92abd684",
+      "git_blob": "3daeab6c3cb0a410d02480ca33e2385b8244270e",
+      "remote_exact": true
+    },
+    {
+      "path": "aaa/vfx/README.md",
+      "utf8_bytes": 4687,
+      "sha256": "9643d13d7a1bdc1dccae79e58833fd7bbc1af916e71c0ab0699946c6b7901354",
+      "git_blob": "f8c1bce2ebd385453246733248bb974583f3b177",
+      "remote_exact": true
+    },
+    {
+      "path": "aaa/music/README.md",
+      "utf8_bytes": 10363,
+      "sha256": "1460938ee732805271c368a0e69685fdc1602de44d108aabd47ca858a58b90b9",
+      "git_blob": "f5408d3d518b6fa7434329fa2a380fdf6dd1678a",
+      "remote_exact": true
+    },
+    {
+      "path": "aaa/music/instrumentos.md",
+      "utf8_bytes": 4172,
+      "sha256": "8cac4bfa508a21fd7aea8f17932c873c3c46081d5f5d4b96b3ef8940d32c78b9",
+      "git_blob": "f824fefd2a56d73d9b302ecf0d43531cd0e048f4",
+      "remote_exact": true
+    },
+    {
+      "path": "aaa/music/repertorio-template.csv",
+      "utf8_bytes": 302,
+      "sha256": "887de15a061149b780dbc28e5c01b3ec57aec39d46f26008ed00183aec9d9de6",
+      "git_blob": "26c46032e01969b1b9dc9ab316bb5b8d1a6e4ff4",
+      "remote_exact": true
+    },
+    {
+      "path": "aaa/sound/README.md",
+      "utf8_bytes": 7177,
+      "sha256": "31452e0327d12c4125e1da0768f2fefcce6d2b572f0dce5028b4c6deff5fa972",
+      "git_blob": "8494d8e9f661d054ce35533ea01ed754a8c1bf92",
+      "remote_exact": true
+    },
+    {
+      "path": "aaa/ferramentas.md",
+      "utf8_bytes": 5597,
+      "sha256": "f9ad877550dc53243ebdaca1b1d06c2d46db5cea4f3f69e9b4cbd759ab1c510b",
+      "git_blob": "dfa4a71ddb7293913c37689d63ea14e57f33d6a4",
+      "remote_exact": true
+    },
+    {
+      "path": "aaa/laboratorios/aaa-lab.js",
+      "utf8_bytes": 9934,
+      "sha256": "2bf9528d5e46e449b8ceec6c703dc903d7abcf592302a49b4e3d7054f2b6c84c",
+      "git_blob": "04396641e02bec97371b0b29a7ab94c877c2e80b",
+      "remote_exact": true
+    },
+    {
+      "path": "aaa/laboratorios/aaa-lab-result.json",
+      "utf8_bytes": 6677,
+      "sha256": "95bcc81c3355cd5aa99ce32416dbad227dbf0a638a3076c85a3cbaf0428b6167",
+      "git_blob": "472a2033b537aacf2e1b3f3481a50810c93a88b0",
+      "remote_exact": true
+    },
+    {
+      "path": "aaa/laboratorios/materiais-complementares.json",
+      "utf8_bytes": 5186,
+      "sha256": "bce919762ec16fc22cd79ede2931b8e55ce0924c1e3044cc36b7ff5e5897bff1",
+      "git_blob": "f789661c0c16ade158b63b149f86174d92328f8a",
+      "remote_exact": true
+    },
+    {
+      "path": "aaa/laboratorios/materiais-complementares.svg",
+      "utf8_bytes": 30324,
+      "sha256": "e5827b8ec4af07324507ce193c4b03746d54365ffedf30541662a6502679d603",
+      "git_blob": "8bae927137350573d9039367d39851c4b32908af",
+      "remote_exact": true
+    },
+    {
+      "path": "aaa/laboratorios/materiais-result.json",
+      "utf8_bytes": 183,
+      "sha256": "e6dd1c73af06eb02b1ea008f38a16150bd4d708273075ea3e1e9d37181ecb27e",
+      "git_blob": "090a2a2d3559a49f3c4bc78ab3dc028caa91162f",
+      "remote_exact": true
+    },
+    {
+      "path": "aaa/laboratorios/README.md",
+      "utf8_bytes": 4118,
+      "sha256": "2704c2e5ef886bf6d9b88a6350daee9982222225827f29a38ed87c70f379ca05",
+      "git_blob": "6cd47be47d77a0422547386dcedef40c2eccec06",
+      "remote_exact": true
+    },
+    {
+      "path": "aaa/biblioteca-registro.json",
+      "utf8_bytes": 6612,
+      "sha256": "2d83187a7e22dd02c829d8370358e38a1a7be224cc6894dc9bc33a14e20778e1",
+      "git_blob": "dc8960a3daa32b823fc5f8e0217c35936b22a94a",
+      "remote_exact": true
+    },
+    {
+      "path": "00-LEIA-PRIMEIRO.md",
+      "utf8_bytes": 8220,
+      "sha256": "01fc1ccb79e7e94d69ccfcf30393029c6ddd92577ea2ad2b0a933d50761fdd4d",
+      "git_blob": "663a456d2a9812da02bd144cf00f39e794d98f9c",
+      "remote_exact": true
+    }
+  ],
+  "note": "All 22 changed/new files fetched and compared, JS remote readback produced 49/49 exact checks. All material swatch data format validated. No production modification, no generated protected music or native Minecraft tests. Academy foundational manifest remains unchanged at pinned earlier commit."
+}
