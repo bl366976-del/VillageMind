@@ -1,0 +1,52 @@
+[
+  {
+    "file": "LEIA-ME.md",
+    "bytes": 4251,
+    "sha256": "e41fd6c2f7d55f345e2d5601a101d29ceff5a7ad4371f1f2bf45c25e55c1176e"
+  },
+  {
+    "file": "Pip-R4-Acoes.png",
+    "bytes": 148492,
+    "sha256": "69e3490be4b4d01dafe9cb5dff61a2d6d89fa9f1b419ddd1699e1899ea8c0134"
+  },
+  {
+    "file": "Pip-R4-Arte-Editavel.zip",
+    "bytes": 584643,
+    "sha256": "8c9b756c56bccbd6d6b3d613f8b986effbb46d4e3ca9b59ce8a95c3a6592d770"
+  },
+  {
+    "file": "Pip-R4-Atualizacao.zip",
+    "bytes": 517643,
+    "sha256": "1f81dbdb9fd9f699db39d012418f6e7e1c8edba033b081cc54332cdb79828aa2"
+  },
+  {
+    "file": "Pip-R4-Audio-Editavel.zip",
+    "bytes": 1018293,
+    "sha256": "72095819d0ee0befa7e783bd6806a954cda0bdcb32109bb4419a7cccbba11aa8"
+  },
+  {
+    "file": "Pip-R4-Delta.jar",
+    "bytes": 515293,
+    "sha256": "e4b9e5a9969a637d7fb69836441827ea93ac06ba7cc14bff333c851ea87c2975"
+  },
+  {
+    "file": "Pip-R4-Fontes-QA.zip",
+    "bytes": 622328,
+    "sha256": "11d172267da3041830bb1b333b826dd1f9481a6b9822187232c62db783e64360"
+  },
+  {
+    "file": "Pip-R4-Formas.png",
+    "bytes": 47000,
+    "sha256": "5849c80d7e8fc383a9868742b035e767cb6735a015853e04cdbe6b83cdcfdd48"
+  },
+  {
+    "file": "Pip-R4-Magia-Nether-30fps.mp4",
+    "bytes": 2939833,
+    "sha256": "e95857265066a89bec83adeca53611cff4cba2487e583ecbccf1955bca990ed7"
+  },
+  {
+    "file": "ROTEIRO-MAGIA.md",
+    "bytes": 2585,
+    "sha256": "52962172d0b1de1b1498a4529b4f07ad5b60f61d58156c71ebf6982c8bfae907"
+  }
+]

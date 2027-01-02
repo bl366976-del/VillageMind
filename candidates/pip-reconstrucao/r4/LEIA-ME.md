@@ -1,0 +1,20 @@
+# Pip R4 — O Ilusionista Amaldiçoado
+Candidato separado. O R2 anterior e o R1 permanecem versionados. O criador aprovou a direção do R2 e pediu mais gestos, magia rara e forma demoníaca reversível no Nether.
+## Novas ações de jogo
+- Interaja de frente segurando **papel** (sem consumir): três atos em rotação — reverência de apresentador, saudação com a mão e floreio seguido da revelação da carta. Intervalo de 140 ticks; papel não gera itens ou piadas falsas. A carta tem pivô físico na palma; duas cartas espectrais são apenas ilusão visual.
+- **Selo do Bufão:** conjuração ocasional, somente quando observa um monstro que tem como alvo um aldeão ou jogador próximo, com metade da vida ou menos, alvo e ameaça carregados, próximos e visíveis. O Pip traça partículas rúnicas, verifica novamente a situação e, se continua válida, aplica Resistência I por 100 ticks (5 s a 20 TPS). Cooldown de 12.000 ticks (10 min a 20 TPS) após sucesso. Não cria cura, não teleporta, não ataca, não concede itens. Pode cancelar antes do efeito. Protege um alvo real, incluindo criança se estiver ameaçada. 
+- **Segredo da borracha:** após realmente contar uma piada e avançar a maldição, com audiência e ociosidade, o Pip pode esticar o braço involuntariamente, se assustar, esconder o braço e fazer uma pose envergonhada. Cooldown 2.400 ticks; a atuação não incrementa maldição ou altera hitbox. 
+- **Forma do Nether:** atravessar o portal nativo do Nether altera a maldição. A máscara fragmenta, gorro habitual retrai, coroa e chifres sombrios crescem, costelas e sorriso espectrais, casaco queimado e línguas de fogo azul. Ao atravessar de volta o mesmo personagem restaura a aparência normal e mantém a maldição anterior, memória, UUID e cooldowns. Chamas são cosméticas, não incêndio/dano nem invulnerabilidade. Spawn/reload no Nether reconstitui o estado sem repetir a transformação.
+- 9 novas fases de movimento (6–14), além das antigas: reverência, aceno, floreio, revelação, conjuração, estiramento involuntário, vergonha, transformação, retorno. Não são 9 novas magias de combate.
+## Evidências
+Candidatos montados a partir de C105 Contato e C106 com entradas alheias ao Pip preservadas. Testes nativos de servidor: 18 casos em cada candidato, incluindo portal físico ida/volta de verdade e transferência/teste de identidade, magia, carta, recarga, cancelamento e testes anteriores. A duração da resistência foi medida em aldeão com ticks reais (o jogador simulado do harness não expira efeitos naturalmente, evidência RED preservada). 8.478 amostras de pose offline com 49 caminhos, alongamento de 1,78x, palma com escala efetiva 1.0 nos samples; 1.326 faces UV baked exatas. Não equivale a prova de todas colisões ou teste nativo do cliente. 
+Vídeo: prévia de estúdio 30 fps com malha baked e poses calculadas no renderer, efeitos sonoros originais editados e visualização ilustrativa da forma rúnica. Não é gameplay nem prova de render de partículas nativo. A captura gráfica real continua indisponível no ambiente.
+## Instalação (local)
+Extraia Pip-R4-Atualizacao.zip. Use JAR completo da base autorizada e a mesma versão cliente/servidor:
+python3 assemble.py caminho/base.jar caminho/novo-villagemind-pip.jar
+O montador recusa bases desconhecidas, recusa sobrescrever e não busca músicas. Verifique SHA-256 antes de instalar. Faça backup do mundo e instale apenas um JAR VillageMind.
+- C105 Contato base a9d17694d5a3c5b0e7d6a51702c7bac5374aa6abf7c29bbdab4771cbfe0cffce → R4 8d12b2e6cd99edbbae8745d54b27b97ee770092587b047e44d2a67fbf829e19d
+- C106 base e71e510b3d64b3b5ce0609cd2592899a826de38eb1e2f1131e37eb64a3083239 → R4 ba1f64d0968e1313ad1e5be7b9c38da85c1a8bf4bdbae525f7dfa7aab34ce2f6
+C105 Contato mantém correção SolarCarry; C106 preserva bardo, mas a regressão anterior SolarCarry permanece. Não promover candidato sem aprovação do cliente/artística.
+
+O arquivo Pip-R4-Delta.jar contém binários compilados e recursos do Pip. **Não instale o delta isoladamente**: o pacote Atualização reconstrói os JARs completos byte a byte a partir das bases permanentes. A entrega não republica recursos alheios à alteração.
