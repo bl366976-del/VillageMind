@@ -1,0 +1,89 @@
+{
+  "yaw": {
+    "rawDeg": -358,
+    "wrappedDeltaDeg": 2,
+    "bad": [
+      179,
+      89.5,
+      0,
+      -89.5,
+      -179
+    ],
+    "good": [
+      179,
+      179.5,
+      180,
+      -179.5,
+      -179
+    ],
+    "pass": true
+  },
+  "quaternion": {
+    "negativeDot": -1,
+    "geodesic": 0,
+    "badMidpointNorm": 0,
+    "slerpDistances": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "shortArcHalfAngleDeg": 1,
+    "pass": true
+  },
+  "socket": {
+    "badMatrixMax": 8.993672873672,
+    "goodMatrixMax": 0,
+    "badPointDrift": 11.555622449766,
+    "goodPointDrift": 0,
+    "pass": true
+  },
+  "pivot": {
+    "samples": [
+      {
+        "deg": 0,
+        "badKnee": 0,
+        "goodKnee": 0,
+        "goodShinLen": 2
+      },
+      {
+        "deg": 15,
+        "badKnee": 0.52210476888,
+        "goodKnee": 0,
+        "goodShinLen": 2
+      },
+      {
+        "deg": 30,
+        "badKnee": 1.03527618041,
+        "goodKnee": 0,
+        "goodShinLen": 2
+      },
+      {
+        "deg": 45,
+        "badKnee": 1.53073372946,
+        "goodKnee": 0,
+        "goodShinLen": 2
+      },
+      {
+        "deg": 60,
+        "badKnee": 2,
+        "goodKnee": 0,
+        "goodShinLen": 2
+      },
+      {
+        "deg": 75,
+        "badKnee": 2.435045716035,
+        "goodKnee": 0,
+        "goodShinLen": 2
+      },
+      {
+        "deg": 90,
+        "badKnee": 2.828427124746,
+        "goodKnee": 0,
+        "goodShinLen": 2
+      }
+    ],
+    "pass": true
+  }
+}
