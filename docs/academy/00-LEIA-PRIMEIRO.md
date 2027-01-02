@@ -36,3 +36,7 @@ Prioridade transversal: antes de produzir outro lote de criaturas, identificar r
 ## Segunda tranche: formação avançada
 
 A segunda etapa estende a academia a 15 capítulos e 232 links externos distintos. Consulte o [índice da formação avançada](avancado/00-INDICE.md) e os novos [laboratórios](laboratorios/ADVANCED-README.md). O roteiro de papéis acima continua obrigatório, complementado pelas leituras avançadas por especialidade. Os estudos e 10 grupos de verificações matemáticas isoladas não substituem teste nativo do mod.
+
+## Programa de Formação Artística e Audiovisual AAA
+
+A solicitação posterior do criador acrescentou nove departamentos e matriz de 19 seções. Consulte o [Programa AAA](aaa/00-LEIA-PRIMEIRO.md), a [matriz mestre](aaa/01-MATRIZ-PROGRAMA.md), as [fichas de biblioteca](aaa/biblioteca-registro.json), a [política de ferramentas](aaa/ferramentas.md) e os [laboratórios](aaa/laboratorios/README.md). O programa complementa todos os capítulos anteriores: leitura obrigatória conforme papel, estudo aplicado, autor não aprova o próprio trabalho. Laboratórios quantitativos isolados só provam propriedades didáticas, não o Minecraft real. O conjunto agora tem aproximadamente 20.805 palavras nos capítulos de pesquisa e documentação AAA (excluindo fichas auxiliares) e 352 links externos distintos pelos documentos, considerando os dois programas; não alegar leitura integral de cada fonte. Nenhuma publicação de produção sem autorização correspondente.
