@@ -1,0 +1,239 @@
+{
+  "scope": "Original didactic swatches, not final game assets",
+  "materials": [
+    {
+      "material": "Madeira",
+      "palette": {
+        "D": [
+          78,
+          49,
+          32
+        ],
+        "M": [
+          130,
+          84,
+          49
+        ],
+        "L": [
+          174,
+          121,
+          73
+        ]
+      },
+      "rows": [
+        "DDMMMLMMMMMDDMMM",
+        "DMMMMLMMMMDDMMMM",
+        "DMMMLMMMMDDMMMMM",
+        "DMMMLMMMDDMMMMMM",
+        "DMMMLMMMDDMMLMMM",
+        "DMMMLMMDDMMMLMMM",
+        "DMMMLMDDMMMMLMMM",
+        "DMMMMLDMMMMMLMMM",
+        "DMMMMLDDMMMMMLMM",
+        "DMMMMLDDDMMMMLMM",
+        "DMMMLMMDDDMMMLMM",
+        "DMMMLMMMDDMMMLMM",
+        "DDMMLMMMMDDMMLMM",
+        "DDMMLMMMMMDDMLMM",
+        "DMMMLMMMMMDDMLMM",
+        "DMMMLMMMMMMDDMMM"
+      ],
+      "notes": "Veios longitudinais; sombra e luz orientadas pela fibra."
+    },
+    {
+      "material": "Aço",
+      "palette": {
+        "D": [
+          47,
+          58,
+          66
+        ],
+        "M": [
+          105,
+          126,
+          133
+        ],
+        "L": [
+          198,
+          216,
+          216
+        ]
+      },
+      "rows": [
+        "DDDDDDDDDDDDDDDD",
+        "DLLLLLLLLLLLLLLL",
+        "DMMMMMMMMMMMMMMM",
+        "DMMMMMMMMMMMMMMM",
+        "DMMMMMMMMMMMMMMM",
+        "DMMLLLLLLLMMMMMM",
+        "DMLLLLLLLMMMMMMM",
+        "DMMMMMMMMMMMMMMM",
+        "DDDDDDDDDDDDDDDD",
+        "DLLLLLLLLLLLLLLL",
+        "DMMMMMMMMMMMMMMM",
+        "DMMMMMMMMMMMMMMM",
+        "DMMMMMMMMMMMMMMM",
+        "DMMMLLLLLLLMMMMM",
+        "DMLLLLLLLMMMMMMM",
+        "DDDDDDDDDDDDDDDD"
+      ],
+      "notes": "Chapas, raias nítidas, grandes áreas limpas."
+    },
+    {
+      "material": "Barro",
+      "palette": {
+        "D": [
+          111,
+          66,
+          50
+        ],
+        "M": [
+          166,
+          100,
+          74
+        ],
+        "L": [
+          202,
+          137,
+          100
+        ]
+      },
+      "rows": [
+        "LLLLMMMMMLLLMMMM",
+        "LLMMMMMMMLLMMMMM",
+        "LMMMMMMMDMMMMMMM",
+        "MMMMMMMDDMMMMMMM",
+        "MMMMMMDDDMMMMMMM",
+        "MMMMDDDLMMMMMMMM",
+        "MMMDDLMMMMMMMMMM",
+        "MMDDLLLLMMMMMMMM",
+        "MDDLLMMMMMMMMLLL",
+        "DDMLMMMMMMMMLLLL",
+        "DMMMMMMMMMMMLLMM",
+        "MMMMMMMMMMMLMMMM",
+        "MMMMMMMMMDDMMMMM",
+        "MMMMMMMDDDMMMMMM",
+        "MMMMMDDDMLMMMMMM",
+        "MMMDDDMLMMMMMMMM"
+      ],
+      "notes": "Fissura localizada e regiões opacas, sem ruído geral."
+    },
+    {
+      "material": "Areia",
+      "palette": {
+        "D": [
+          181,
+          148,
+          101
+        ],
+        "M": [
+          205,
+          177,
+          128
+        ],
+        "L": [
+          226,
+          202,
+          157
+        ]
+      },
+      "rows": [
+        "LLLLLLLLLLMMMMMM",
+        "LLLLLLLLMMMMMMMM",
+        "LLLLLLMMMMMMMMMM",
+        "LLLLMMMMMMMMMMMM",
+        "LLMMMMMMMMMMMMMM",
+        "MMMMMMMMMMMMMMDD",
+        "MMMMMMMMMMMMDDDD",
+        "MMMMMMMMMMDDDDMM",
+        "MMMMMMMMDDDDMMMM",
+        "MMMMMMDDDDMMMMMM",
+        "MMMMDDDDMMMMMMMM",
+        "MMDDDDMMMMMMMMMM",
+        "DDDDMMMMMMMMMLLL",
+        "DDMMMMMMMMMLLLLL",
+        "MMMMMMMMMLLLLLLL",
+        "MMMMMMMLLLLLLLLL"
+      ],
+      "notes": "Estratos diagonais suaves; painel amostra, não tile."
+    },
+    {
+      "material": "Gelo",
+      "palette": {
+        "D": [
+          56,
+          112,
+          147
+        ],
+        "M": [
+          113,
+          183,
+          204
+        ],
+        "L": [
+          211,
+          245,
+          246
+        ]
+      },
+      "rows": [
+        "DLLLLLLLLMMMMMMD",
+        "DDLLLLLLMMMMMMDD",
+        "DDDLLLLMMMMMMDDD",
+        "DDDDLLMMMMMMDDDD",
+        "DDDDDLMMMMMDDDDD",
+        "MMMMMLLMMMDDDDDD",
+        "MMMMMLLLMDDDDDDD",
+        "MMMMMLLLLDDDDDDD",
+        "MMMMMLLLLMMMMMMM",
+        "MMMMLLLLMMMMMMMM",
+        "MMMLLLLMMMMMMMMM",
+        "MMLLLLMMMMMMMMMM",
+        "MLLLLMMMMMMMMMMD",
+        "LLLLMMMMMMMMMDDD",
+        "LLLMMMMMMMMDDDDD",
+        "LLMMMMMMMDDDDDDD"
+      ],
+      "notes": "Facetas angulares contrastantes, não aço azul."
+    },
+    {
+      "material": "Tecido",
+      "palette": {
+        "D": [
+          56,
+          45,
+          75
+        ],
+        "M": [
+          96,
+          73,
+          125
+        ],
+        "L": [
+          142,
+          112,
+          169
+        ]
+      },
+      "rows": [
+        "DDMMMMMMDDMMMMMM",
+        "DMMMMMMDMMMMMMML",
+        "MMMMMMDDMMMMMLLL",
+        "MMMMMDMMMMMMLLMM",
+        "MMMMDDMMMMMLMMMM",
+        "MMMDMMMMMMLLMMMM",
+        "MMDDMMMMMLLMMMMM",
+        "MDMMMMMMLLMMMMMM",
+        "DDMMMMMLLMMMMMMD",
+        "DMMMMMLLMMMMMMDM",
+        "MMMMMLLMMMMMMDDM",
+        "MMMMLLMMMMMMDMMM",
+        "MMMLLMMMMMMDDMMM",
+        "MMLLMMMMMMDMMMMM",
+        "MLLMMMMMMDDMMMMM",
+        "LLMMMMMMDMMMMMMM"
+      ],
+      "notes": "Dobras inclinadas orientadas por tensão; variar conforme costura."
+    }
+  ]
+}
