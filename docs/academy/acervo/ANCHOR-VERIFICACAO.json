@@ -1,0 +1,10 @@
+{
+  "anchor": "d5f09436724f235157dd4c9938979baa178bc6c4",
+  "academy": "fc6c5b76b5236cce159c58ca17a169c40e30de23",
+  "same_tree": true,
+  "retained_original_heads": 53,
+  "expected_heads": 53,
+  "anchor_parents": 13,
+  "historical_commits_covered": true,
+  "verification": "Git fetch remoto e teste de ancestralidade dos 53 heads originais, todos confirmados."
+}
