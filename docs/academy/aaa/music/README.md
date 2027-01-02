@@ -1,0 +1,50 @@
+# VillageMind Music Studio — formação de composição original e identidade
+
+Este estudo não gera música. Não baixar ou reconstruir música protegida, notas, hooks, melodias, arranjos ou gravações dos jogos admirados. Fundamentos musicais e pesquisa dos criadores permitidos; composição futura genuinamente original com Sound por padrão, salvo método já autorizado/estabelecido ou modelo específico solicitado, custos e licenças respeitados.
+
+## Trilha de teoria e composição
+[MIT Harmony and Counterpoint I](https://ocw.mit.edu/courses/21m-301-harmony-and-counterpoint-i-spring-2005/), [Tonal Forms](https://ocw.mit.edu/courses/21m-303-writing-in-tonal-forms-i-spring-2009/pages/syllabus/), [Music Composition](https://ocw.mit.edu/courses/21m-351-music-composition-fall-2008/pages/syllabus/), [Open Music Theory](https://viva.pressbooks.pub/openmusictheory/), [modes](https://viva.pressbooks.pub/openmusictheory/chapter/diatonic-modes/), [counterpoint](https://viva.pressbooks.pub/openmusictheory/part/counterpoint/), [Ableton Learning Music](https://www.ableton.com/en/blog/learn-music-in-your-browser/), [modos](https://learningmusic.ableton.com/advanced-topics/modes.html), [University of Minnesota orchestration](https://open.lib.umn.edu/musiccomposition/chapter/type-i-orchestration/), [MIT Music Perception and Cognition](https://ocw.mit.edu/courses/hst-725-music-perception-and-cognition-spring-2009/), [Berklee scoring for games](https://online.berklee.edu/takenote/scoring-for-games-top-techniques-for-composing-music-for-interactive-media/), [Berklee film scoring/dialogue](https://online.berklee.edu/takenote/film-scoring-tips-from-5-classic-movies/).
+1. Altura/frequência/intervalo, consonância/dissonância contextual, escala maior/menor/pentatônica e cromatismo, modos dórico/frígio/lídio/mixolídio/eólio/lócrio/jônio, modalidade histórica não igual moderna. Tônica hierarquia de estabilidade, função tonal tônica/predominante/dominante, cadência, inversão/triade, suspensão, pedal, mistura modal e modulação. Treino com acordes isolados e exercícios educacionais originais; nunca reconstruir obras.
+2. Melodia: motivo próprio de contorno e ritmo, repetição transformada, sequência original, fragmentar/estender/contrair/deslocar ritmo e registrar contraste; frases antecedente/consequente, ponto alto, respiração e coda. Não encadear notas aleatórias. Contraponto linhas independentes/pontos de tensão e resolução, contrário/oblíquo, evitar duplicações mecânicas. Condução notas comuns quando serve, minimizar salto artificial, tessitura e voz-guia. Dinâmica, expressão e articulação.
+3. Pulso/compasso/subdivisão/acento e síncope; simples/composto/assimétrico/polirritmia intencional; rubato e variação controlada de tempo/velocidade para interpretação, não jitter. Camadas monofônica (clareza), homofônica (melodia/apoio), polifônica (interação), heterofônica (variação). Arranjo primeiro/médio/fundo por registro e timbre, espaço graves e silêncio. Madeiras respiram, metais não sustentam forte indefinidamente, cordas mudam arco; tessitura não só alcance. Orquestração dimensiona função, não enche instrumento.
+4. Medieval/fantasia estudos modal/pedal/timbres plausíveis sem declarar histórico rigoroso; folclórica fonte cultural comprovada, evitar estereótipo. Orquestral grupos/voicing, acento, articulação; eletrônica envelopes/modulação/filtro/automação, timbre independente de altura; ambiente som+silêncio, espaço/lentidão; música procedural design de regras autorais, não aleatoriedade ou reconstrução; adaptativa estado/segmentos/stems. Cinema ritmo/contraste segue dramaturgia e diálogo/SFX, videogame jogador controla tempo; música não atrasa regra. 
+5. Psicoacústica: frequência não é percepção altura automaticamente; loudness ≠ pico, masking por espectro/tempo afeta voz/detalhe, agrupamento por timbre/contraste/padrão e memória cria expectativa. Emoção dependente de cultura/contexto, não receita maior=feliz menor=triste. Leitmotiv original associado a personagem/cultura/objeto e transformado por orquestra/ritmo/textura/harmonia conforme evolução, não repetição indiscriminada. Nostalgia não garantida; coerência de experiências e significado.
+
+## Estudos dos títulos solicitados (só entrevistas e processos)
+- [Minecraft Trial Chambers, compositores](https://www.minecraft.net/en-us/article/composing-trial-chambers), [Mojang Nether áudio](https://www.minecraft.net/en-us/article/the-sound-scary): mundo visual orienta som, identidade e novidade, rejeitar rascunho ruim, ambiente e timbre/silêncio.
+- [Nintendo entrevista Toby Fox/ZUN Parte 2](https://www.nintendo.com/jp/topics/article/b9883556-911d-4859-b695-3bbcad7d6aed) composição/story/character e sincronizar clímax com ação interativa; [Square Enix Fox/Shimomura](https://www.square-enix-games.com/en_GB/news/live-a-live-yoko-shimomura-toby-fox-pt-1) influências criativas e memória. Estudar processo sem reproduzir obras de Undertale/Touhou ou outros.
+- [Zelda, Nintendo Ask the Developer capítulo 4](https://www.nintendo.com/au/news-and-articles/ask-the-developer-vol-24-the-legend-of-zelda-ocarina-of-time-chapter-4/) escala e pacing pela composição, ambiente mais presente em exploração. VM deve usar contraste e silêncio, não aumentar volume sempre.
+- [Hollow Knight, Christopher Larkin](https://composerlarkin.com/portfolio-item/hollow-knight/) descreve crescimento narrativo de textura íntima à escala ampla. Não reproduzir tema.
+- [Ori, Gareth Coker entrevista Xbox](https://news.xbox.com/fr-fr/2020/03/13/interview-gareth-coker-compositeur-ori-and-the-will-of-the-wisps/) diferenças cinema/game e evolução de escopo/identidade.
+- [Skyrim, Bethesda sounds](https://elderscrolls.bethesda.net/en-EU/news/sounds-of-skyrim), [concert arranger](https://elderscrolls.bethesda.net/en-US/news/5ect8cBQpUq0kAoeOAwyoG/the-music-of-skyrim-in-concert): coesão do mundo em áudio, contraste de materiais e experiências.
+- [NieR, Okabe/equipe](https://blog.playstation.com/2021/02/18/revisiting-nier-replicants-ethereal-soundtrack-11-years-on/) voz musical, inteligibilidade de diálogo e papel de arranjo.
+- [FFXVI, Soken](https://blog.playstation.com/2023/07/19/ffxvi-composer-masayoshi-sokens-exclusive-look-at-the-soundtrack/) identidade apesar de grande catálogo, arranjo contextual e interativo.
+- [Bear McCreary God of War](https://blog.playstation.com/archive/2018/05/08/god-of-wars-composer-reveals-the-secrets-behind-five-themes-from-the-games-epic-soundtrack/), [Returnal compositor Bobby Krlic](https://blog.playstation.com/2021/04/09/the-music-of-returnal-an-interview-with-composer-bobby-krlic/), [Concrete Genie Sam Marshall](https://blog.playstation.com/archive/2019/10/02/childhood-maturity-magic-the-making-of-concrete-genies-soundtrack/), [Elden Ring direção sonora](https://blog.playstation.com/?p=369262) conceitos de conflito do personagem, decompor/reorganizar material próprio, mapas emocionais e palavras-guia. 
+A fonte é relato primário do criador, análise não reproduz áudio/partitura; não copiar arranjo/timbre distintivo que reconstrua obra.
+
+## Bíblia sonora VillageMind: categorias de função original
+| Função | Intenção de direção (não música gerada) |
+|---|---|
+| Tema principal | assinatura autoral reconhecível em versões íntima/ampla, arco e silêncio. |
+| Personagens | motivo distinto, registro/gesto/persona e transformação narrativa. |
+| Divindades | escala e ritual, majestade contida, dualidade proteção/perigo. |
+| Civilizações | timbre e formas de festa/trabalho e cultura respeitosa, variações de lugar. |
+| Criaturas | timbre/material e postura coerentes, diferenciar ameaçador e companheiro. |
+| Vilas | amanhecer calor/cordas dedilhadas, noite intimidade/rarefação. |
+| Exploração | floresta madeiras/textura/silêncio, montanha espaço, deserto ar/fricção, gelo cristal, mares fluxo. |
+| Combate | pulso e risco, janela clara de cue e recuperação. |
+| Chefes | aumento dramático com identidade, fases legíveis não volume constante. |
+| Transformação | tensão→ruptura→revelação, mudança timbre e arco. |
+| Descoberta | foco surpresa, luz e pausa significativa. |
+| Vitória | fechamento e respiro após perigo, cerimônia própria. |
+| Tragédia | rarefação, motivo transformado, não fórmula menor=triste. |
+| Mistério | expectativa/intervalo/contexto e silêncio, detalhe esparso. |
+| Terror | textura e pausa, ameaça perceptível e cue preservado. |
+| Humor | timing, pausa, ironia e contraste próprios do personagem. |
+| Relaxantes | baixa densidade, phrasing, espaço; não tornar tudo loop idêntico. |
+| Canções de bardos | performance diegética com instrumento real, frase/dedilhado/cadência. |
+| Discos | obras originais colecionáveis e de função cultural, arte e ID próprios; não redistribuir oficiais. |
+| Eventos históricos | tema de evento/memória, transformação de motivos autorais. |
+| Celebrações culturais | ensemble local, alternância resposta/grupos, diversidade sem caricatura. |
+Plano de repertório prospectivo 100: 20 famílias×5 distintas: vila amanhecer, vila noite, feira, taverna, Élyon solo, vínculos/romance, floresta, montanha, deserto, gelo, minas/anões, colheita/madeira, mares/chuva, povoação élfica, aventura, Illager/perigo, Nether, combate/golens, Regente Solar, mistério/perda/ritual. As 21 funções acima são tags adicionais, não contagem de faixas. Cada peça ID/brief, tema/ritmo/arranjo próprio, forma/textura/paleta/registros/emoção/arco/duração/tempo/loop/pontos transição/stems/partitura/MIDI original autorizada/master/presets/licença/hash, avaliação por lote. Não contar transposição, aceleração, loop, rearranjo como composição nova. Não prometer nostalgia garantida. 
+Biblioteca: [ficha de repertório](repertorio-template.csv), [Instrument Lab](instrumentos.md), fontes de teoria, plano de 3 briefings originais, ficha de motivo autoral, forma/mood/densidade sem reconstrução de música protegida e avaliação humana. Seus projetos reais podem usar MuseScore/LMMS/fluxo autorizado; autoral e licenças, fonte editável arquivada antes de próximo lote. Sombras, playback e pose real no jogo após produção. 
