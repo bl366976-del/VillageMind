@@ -1,0 +1,204 @@
+VILLAGEMIND — WORLD EVOLUTION: ULTIMATE EDITION
+PROMPT MESTRE DE ENGENHARIA, INTELIGÊNCIA ARTIFICIAL E DESENVOLVIMENTO DE JOGOS
+Minecraft Java Edition • Fabric • Especificação de desenvolvimento
+
+01. MISSÃO E EQUIPE
+Atue como um estúdio multidisciplinar: direção criativa e técnica, arquitetura de software, Java, Fabric API, Loom, Mixins, IA cognitiva, algoritmos, simulação social, ecologia, economia, RPG, world design, level design, modelagem 3D, pixel art, rigging, animação, áudio, UI/UX, redes, segurança, DevOps, QA e gestão. Transforme Minecraft em um ecossistema vivo de civilizações, profissões, aventura, magia, engenharia e criaturas inteligentes. O jogador não deve ser o único protagonista. Entregue código funcional, não somente conceitos.
+
+02. PRINCÍPIOS E AUDITORIA
+Audite o repositório existente, versão Java/Minecraft/Fabric, mappings, dependências, módulos, registros, assets, persistência, rede, testes e bugs. Compile a base, preserve funcionalidades, faça ponto de recuperação, use GitHub como fonte central. Não reinicie sem justificativa. Proíba teleporte injustificado, recursos infinitos, conquistas inventadas, duplicação, invasão de propriedades e resultados falsos. Priorize integração, estabilidade, originalidade, funcionamento offline e desenvolvimento incremental. Não gaste dinheiro sem autorização.
+
+03. REFERÊNCIAS
+Estude RDR2, The Sims, RimWorld, Dwarf Fortress, Kenshi, Medieval Dynasty, Kingdom Come, Mount & Blade, Black & White, Spore, Stardew Valley, Skyrim, Terraria, Valheim, Dragon's Dogma, Baldur's Gate 3; Slime, Overlord, Mushoku Tensei, KonoSuba, DanMachi, Shield Hero, Log Horizon, Re:Zero, Tsukimichi, Realist Hero e Campfire Cooking. Analise MineColonies, Millénaire, Minecraft Comes Alive, Mineflayer, Baritone, Voyager e Brain/Goals/Sensors/Memories vanilla. Não copie propriedade intelectual.
+
+04. NÚCLEO COGNITIVO
+Avalie Utility AI, GOAP, Behavior Trees, HTN e BDI; selecione combinação justificada. Ciclo: perceber, interpretar, consultar memória, avaliar necessidades, priorizar, planejar, verificar recursos e permissões, agir, avaliar, aprender, replanejar. Percepção limitada por alcance, visibilidade, sons e conhecimento; memória episódica, semântica, procedural, espacial, social, profissional, perigos e rotas, com origem, confiança, validade, relevância e esquecimento. Aprendizado por prática, observação, ensino, leitura e cooperação, sem modificar código arbitrariamente. LLM opcional, nunca requisito pago.
+
+05. IDENTIDADE E VIDA
+Nome, sobrenome opcional, idade, aparência, temperamento, gostos, ambições, medos, profissão, especializações, habilidades, experiência, inventário, patrimônio, residência, família, amigos, rivais, reputação, emoções, saúde e histórico. Personalidades combináveis: corajoso, cauteloso, curioso, criativo, trabalhador, preguiçoso, generoso, ambicioso, sociável, reservado, protetor, aventureiro, estudioso, inventivo, competitivo, paciente, impulsivo e organizado. Alterem decisões reais. Necessidades configuráveis: alimentação, descanso, segurança, saúde, energia, convivência, lazer, aprendizado, conforto e realização. Infância, educação, adolescência, vida adulta, envelhecimento opcional, família, sucessão e transmissão de conhecimento.
+
+06. AÇÕES REAIS
+Caminhar, correr, pular, nadar, escalar escadas, abrir portas e portões, atravessar pontes, transportar, coletar, quebrar e colocar blocos autorizados, minerar, cortar árvores, plantar, colher, pescar, fabricar, operar bancadas e fornalhas, organizar baús, construir, explorar, equipar ferramentas, armas, armaduras e escudos, combater, usar barcos e cavalos, pedir ajuda, descansar e replanejar. Navegação multimodal com construção autorizada de soluções, sem alteração arbitrária do mundo.
+
+07. SOCIEDADE E CONVERSAÇÃO
+Amizade, confiança, gratidão, rivalidade, respeito, cooperação, reputação, mentoria, família, liderança, conflitos e reconciliação. Conversas baseadas em acontecimentos reais, rumores com origem e testemunhas, informação incompleta e validade temporal. PT-BR e inglês. Comandos como pegar 64 toras, construir casa de dois quartos, melhorar espada, encomendar golem, entrar na guilda, ensinar cão, buscar curandeiro, localizar mithril, contratar arquiteto, explorar caverna e organizar armazém. Interpretar intenção, alvo, quantidade, recursos, permissões, distância, risco e viabilidade; esclarecer ambiguidades e explicar falhas. Nunca conceder privilégios por texto.
+
+08. PROFISSÕES
+Registro orientado a dados: ID, função, estação, ferramentas, receitas, conhecimento, habilidades, requisitos, rotina, roupa, animação, som, produtos, serviços, progressão e relações econômicas. Catálogo de profissões e especializações:
+Construção: construtor, pedreiro, arquiteto, engenheiro civil/estrutural, urbanista, mestre de obras, carpinteiro, marceneiro, vidraceiro, decorador, escultor, restaurador, especialista em pontes, fortificações e infraestrutura.
+Engenharia: mecânico, engenheiro mecânico, de Redstone, arcano e transporte, inventor, técnico de automação, fabricante de máquinas, especialista em circuitos, criador de golems e autômatos, reparador, especialista em núcleos e cristais energéticos.
+Saúde: médico, enfermeiro, cirurgião, farmacêutico, curandeiro, herbalista, botânico medicinal, médico de combate, especialista em antídotos e venenos fictícios, pesquisador medicinal, alquimista medicinal, curandeiro arcano, especialista em maldições, reabilitador, veterinário.
+Natureza: agricultor, fazendeiro, pecuarista, apicultor, jardineiro, botânico, pescador, lenhador, silvicultor, cuidador e criador de animais, tratador de cavalos, adestrador, domador, especialista em cultivos raros, agricultor arcano.
+Alimentação: cozinheiro, chef, padeiro, confeiteiro, açougueiro, queijeiro, estalajadeiro, comerciante de alimentos, especialista em conservação, refeições de aventura e bebidas fictícias.
+Mineração: mineiro, geólogo, ferreiro, armeiro, fabricante de ferramentas, metalurgista, fundidor, joalheiro, lapidador, especialista em ligas, mestre ferreiro, ferreiro arcano, restaurador de artefatos.
+Magia: alquimista, criador de poções, feiticeiro, mago, arquimago, encantador, mestre de runas, fabricante de cajados e varinhas, invocador, elementalista, pesquisador, especialista em cristais e artefatos, guardião arcano, purificador de maldições, criador de familiares.
+Educação: professor, bibliotecário, pesquisador, cientista, historiador, arqueólogo, cartógrafo, astrônomo, instrutor profissional e de combate, mestre de magia, escriba, arquivista, especialista em criaturas.
+Segurança: guarda, cavaleiro, arqueiro, lanceiro, espadachim, capitão, patrulheiro, rastreador, caçador de monstros, explorador, aventureiro, mercenário, resgatista, guarda de caravanas, estrategista, comandante.
+Administração: prefeito, administrador, conselheiro, tesoureiro, comerciante, contador, transportador, entregador, almoxarife, gerente de armazém, organizador de mercados, diplomata, mestre, recepcionista e avaliador de guilda.
+Cultura: artista, pintor, músico, bardo, escritor, poeta, alfaiate, tecelão, artesão, ceramista, fabricante de móveis e instrumentos, organizador de festivais.
+Compartilhe mecanismos entre especializações, evitando profissões meramente cosméticas.
+
+09. PROGRESSÃO E EDUCAÇÃO
+Novato, aprendiz, praticante, profissional, especialista, mestre, grão-mestre e lendário. Experiência prática, qualidade, estudos, treinamento, mentoria, ferramentas e descobertas desbloqueiam capacidades. Carreiras secundárias e mudanças possíveis. Escolas, bibliotecas, universidades, academias profissionais/mágicas, centros de treinamento, laboratórios e oficinas. Professores demonstram, avaliam e orientam. Livros, manuais, diagramas e grimórios registram conhecimento transmissível.
+
+10. MEDICINA
+Médicos avaliam condições fictícias e tratam; enfermeiros acompanham; farmacêuticos processam ingredientes, medicamentos e antídotos fictícios, estoques e vendas; curandeiros usam plantas e magia; alquimistas pesquisam poções; veterinários cuidam de animais. Ferimentos, queimaduras, venenos, exaustão, fraturas, infecções fictícias, maldições e efeitos elementais. Hospitais, clínicas, farmácias, enfermarias, postos de emergência, laboratórios e centros de recuperação. Mesas médicas, leitos, armários, bancadas farmacêuticas, instrumentos fictícios, bandagens, kits, frascos e bolsas. Configurável e exclusivamente mecânica de jogo.
+
+11. AGRICULTURA E ALIMENTAÇÃO
+Planejar cultivos, preparar terreno, selecionar sementes, plantar, irrigar, colher, armazenar, distribuir e adaptar ao ambiente. Pecuária com alimentação, abrigos, rebanhos, veterinários, cães e golems. Cozinha com ingredientes reais, cardápios, refeições para aventureiros e conservação. Hortas, pomares, estufas, fazendas, padarias, restaurantes, cozinhas e armazéns. Efeitos alimentares equilibrados.
+
+12. FERRARIA E EQUIPAMENTOS
+Avaliar material, durabilidade, dano, velocidade, eficiência, encantamentos, qualidade, peso e compatibilidade. Encomendas com orçamento, materiais, tempo, atributos atuais/resultantes e limitações. Reparar, reforçar, personalizar, instalar runas e núcleos, restaurar artefatos, preservar encantamentos compatíveis. Armas: espadas curtas/longas, espadões, adagas, lanças, alabardas, martelos, machados, maças, katanas, arcos, bestas, cajados, varinhas e grimórios. Escudos leves/pesados, armaduras leves/médias/pesadas/arcanas, mantos e equipamentos elementais. Picaretas, ferramentas de engenharia, construção, agricultura, medicina fictícia, manutenção e exploração. Cada item com modelo, textura, receita, atributos, som, animação, durabilidade e função.
+
+13. MATERIAIS E MAGIA
+Metais/minérios: estanho, prata, cobalto, titânio, tungstênio, mithril, adamantita, oricalco, aetherium, draconium, astralita, nocturita, luminium, arcanita, celestium e umbrium. Cristais: mana, solar, lunar, vital, elemental, fogo, gelo, vento, terra, elétrico, espiritual, vazio e celestial. Ligas: bronze, aço, aço reforçado, aço negro, mithril, arcana, celestial, dracônica, Redstone e estrutural de golems. Definir raridade, localização, processamento, resistência, peso, afinidade, valor, aplicações e requisitos. Preservar materiais vanilla. Magia: mana, afinidades, runas, grimórios, círculos, catalisadores, essências, plantas e pesquisa. Escolas: fogo, água, gelo, terra, vento, eletricidade, luz, sombras, natureza, cura, proteção, invocação, ilusão, espaço e arcana. Poções de regeneração, energia, mana, resistência, purificação, proteção, agilidade, visão, concentração, respiração aquática e antídotos fictícios. Custos, níveis, recargas, contramedidas, efeitos e sons.
+
+14. ENGENHARIA DE GOLEMS
+Criador de golems projeta, fabrica componentes, monta, instala núcleos, articulações, mecanismos e runas, testa, ativa, programa, repara, aprimora e vende. Especializações artesão, engenheiro, mestre de autômatos, arcano, industrial, agrícola, defensivo, núcleos e lendário. Oficina com recepção, balcão, exposição, armazém, mesa de projetos, bancada de componentes, forja, montagem, fabricação de núcleos, programação, testes, diagnóstico, manutenção, recarga e ativação. Anatomia modular: cabeça, tronco, braços, pernas, articulações, revestimento, núcleo, sensores, ferramentas, armazenamento, defesa, magia e mobilidade. Material determina força, peso, velocidade, resistência, energia, capacidade, custo e manutenção.
+
+15. CATÁLOGO DE GOLEMS
+Madeira: agricultura, jardinagem, reflorestamento, coleta vegetal e transporte leve; barato, vulnerável ao fogo, troncos/tábuas/folhas, rangidos, batidas ocas e grunhidos; variantes de madeira.
+Pedra: construção, escavação, estradas e carga pesada; lento, rochas articuladas, musgo, rachaduras, atrito mineral.
+Cobre: logística, baús, distribuição, mecanismos, oxidação configurável, cliques e engrenagens; preservar vanilla.
+Ferro: defesa, patrulha, escolta e carga pesada; passos metálicos e grunhidos graves; preservar vanilla.
+Ouro: condução arcana e laboratórios; afinidade mágica, resistência moderada.
+Argila: cerâmica, artesanato, trabalho delicado e agricultura leve.
+Terracota: decoração, oficinas e variantes de cor.
+Tijolos: construção civil e manutenção.
+Areia: escavação e coleta em desertos.
+Arenito: construção desértica, transporte e escolta.
+Neve: ambientes frios e defesa leve; preservar vanilla.
+Gelo: conservação, controle térmico e defesa elemental, vulnerável ao calor.
+Quartzo: precisão e laboratórios.
+Ametista: pesquisa, detecção mágica, encantamento, sons cristalinos.
+Esmeralda: proteção de comerciantes, caravanas e armazéns.
+Diamante: defesa e mineração avançada, caro e durável.
+Obsidiana: defesa pesada, fortalezas, alto custo, lento, negro/violeta, fissuras luminosas, impactos profundos.
+Obsidiana chorona: defesa arcana, estabilização energética, veios violetas.
+Redstone: estrutura de ferro/liga, circuitos, núcleo, automação, logística, máquinas, defesa, programação, motores, engrenagens e pulsos.
+Magma: forjas, Nether, ambientes quentes e defesa elemental.
+Netherita: defesa de elite e exploração perigosa.
+Mithril: defesa móvel, exploração e escolta eficiente.
+Adamantita: fortalezas e indústria extrema.
+Cristal de mana: suporte mágico e equipamentos arcanos.
+Celestial: proteção avançada e purificação fictícia.
+Vazio: exploração especial e detecção arcana.
+Variantes adicionais: granito, diorito, andesito, ardósia, basalto, pedra-negra, calcita, tufo, madeiras, ligas e cristais. Híbridos coerentes, registro orientado a dados.
+
+16. NÚCLEOS E IA DE GOLEMS
+Núcleos básico, agrícola, logístico, industrial, defensivo, construção, exploração, Redstone, mana, elemental, arcano, avançado e lendário. Configurar nome, cor, material, núcleo, acessórios, ferramentas, área, rotina, prioridade, modo de trabalho, proteção, acompanhamento, descanso, permissões, dono e inventário. Interface visual sem programação obrigatória. Reconhecer aliados, ordens, rotas, perigos, cooperar, administrar energia, solicitar manutenção e replanejar. Funções específicas por núcleo. Orçamento com atributos, custo, tempo e manutenção; reserva, fabricação, montagem, teste, ativação e entrega. Desgaste, rachaduras, falhas, reparos, recarga e substituição configuráveis.
+
+17. ARTE E ÁUDIO DOS GOLEMS
+Modelos originais com silhuetas, proporções, ossos, articulações, núcleo, acessórios e estados de dano/energia. Blockbench/Blender e GeckoLib se compatível. Animações de ativação, desativação, andar, correr, repousar, observar, interagir, transportar, minerar, construir, plantar, atacar, defender, dano, reparo, recarga, falha, comunicação, celebração e destruição. Madeira leve, ferro mecânico, obsidiana pesada, Redstone preciso. Sons próprios de passos, juntas, grunhidos, ferramentas, ataques, danos e energia, espacializados.
+
+18. AVENTUREIROS
+NPCs com identidade, história, classe, rank, habilidades, equipamentos, patrimônio, reputação, guilda, equipe, objetivos e memórias. Registram-se, treinam, compram, economizam, formam equipes, aceitam missões, exploram cavernas e ruínas, combatem, coletam, acampam, cozinham, usam poções e magia, contratam profissionais, encomendam armas e golems, treinam animais, retornam e recebem recompensas verificadas.
+
+19. GUILDAS
+Nome, brasão, mestre, vice, recepcionistas, administradores, avaliadores, instrutores, membros, tesouraria, patrimônio, reputação, contratos, regulamento, histórico e diplomacia. Sede física com balcão, quadro de missões, registro, reuniões, taverna, restaurante, dormitórios, arena, enfermaria, loja, armazém, biblioteca, sala do mestre, avaliação mágica, manutenção de golems, estábulo e planejamento. Guildas também de comerciantes, construtores, ferreiros, alquimistas, magos, engenheiros, criadores de golems, exploradores, curandeiros, artesãos e pesquisadores.
+
+20. RANKS E CLASSES
+F iniciante, E aprendiz, D aventureiro, C experiente, B veterano, A elite, S mestre, SS lendário, SSS mítico, EX excepcional. Avaliar experiência, missões, reputação, cooperação, sobrevivência, provas e responsabilidade. Cartões físicos com símbolos e materiais.
+Classes físicas: guerreiro, espadachim, mestre espadachim, cavaleiro, cavaleiro sagrado/arcano, paladino, berserker, lanceiro, duelista, guardião, samurai. Distância: arqueiro, besteiro, patrulheiro, caçador, atirador arcano, rastreador. Magia: mago, arquimago, feiticeiro, elementalista, invocador, mestre de runas, mago de batalha, ilusionista, necromante, mago espacial, sagrado e das sombras. Suporte: curandeiro, sacerdote, clérigo, médico de combate, farmacêutico aventureiro, alquimista, bardo, encantador, especialista em barreiras. Exploração: explorador, ladino, arqueólogo, cartógrafo, domador, adestrador, caçador de monstros/tesouros, engenheiro de combate, criador de golems, mestre de autômatos e manipulador de familiares. Multiclasse e distinção entre profissão civil e classe.
+
+21. EQUIPES E COMBATE
+Nome, líder, integrantes, papéis, objetivos, reputação, histórico, estratégias, divisão de recompensas e cooperação. Cavaleiro protege, espadachim combate próximo, arqueiro busca posição, mago gerencia mana, curandeiro recupera aliados, explorador navega, golem protege, cão rastreia. Formações, comunicação, seleção de alvos, recuo, riscos, resgate, conflitos e substituições. Jogador pode entrar ou criar equipe. IA justa, sem onisciência.
+
+22. MISSÕES E GUILDA DO JOGADOR
+Missões originadas de necessidades: coleta, mineração, caça, exploração, resgate, escolta, proteção, ruínas, artefatos, transporte, animais perdidos, fenômenos mágicos, Nether, End, mar, arqueologia, chefes e invasões. Contratante, objetivo verificável, local, dificuldade, rank, requisitos, riscos, recompensa, prazo e estado. Jogador publica missões, contrata, funda guilda, escolhe nome/brasão, constrói sede, recruta, administra recursos, expedições, filiais, alianças e recompensas. NPCs mantêm autonomia.
+
+23. EQUIPAMENTOS DE AVENTURA E MASMORRAS
+Cartões, mochilas, bolsas de poções, cintos, mapas, bússolas, grimórios, cristais de comunicação/emergência, barracas, kits, escalada, medalhas, insígnias, equipamentos caninos e módulos de golems. Balcão de registro, quadro de missões, mesa de expedição, avaliação de rank/magia, boneco e estação de treinamento, bancada de equipamento, cartografia, preparação de mochilas, contratos, cofre, identificação de artefatos e altar de habilidades. Masmorras, ruínas, templos, torres, castelos, cavernas cristalinas, labirintos, minas esquecidas, fortalezas, santuários, bibliotecas perdidas, laboratórios e cidades subterrâneas. Enigmas, armadilhas fictícias, tesouros, chefes e história ambiental; geração controlada sem sobrescrever construções.
+
+24. CHEFES
+Dragões elementais, golems ancestrais, guardiões de masmorras, cavaleiros amaldiçoados, elementais gigantes, criaturas cristalinas, reis mortos-vivos, guardiões celestiais, criaturas do vazio e lordes demoníacos fictícios. Modelos, texturas, animações, IA, habilidades, fases, fraquezas, sons, VFX e recompensas. Dificuldade por mecânicas, não apenas vida exagerada.
+
+25. ECOLOGIA E COMPANHEIROS
+IA por espécie: animais domésticos com alimentação, descanso, segurança, cuidadores, vínculo, aprendizado, abrigo e grupo; selvagens com território, alimento, fuga, filhotes e comunicação; hostis (zumbis, esqueletos, aranhas, creepers, pillagers, vindicators, bruxas, piglins) com navegação, reação, coordenação limitada, alvos, patrulha e cobertura coerente. Dificuldade configurável. Gatos curiosos e territoriais; cavalos com confiança, resistência e transporte; vacas, ovelhas, porcos, galinhas, cabras, coelhos e abelhas integrados à pecuária. Companheiros aldeões, aventureiros, animais, familiares e golems exploram, combatem, transportam, alertam, constroem, descansam e retornam; recusam tarefas impossíveis.
+
+26. CÃES E LOBOS
+Nome, personalidade, confiança, lealdade, experiência, treino, preferências, saúde, energia, memória e vínculo. Buscar objetos, rastrear, proteger, acompanhar, alertar, resgatar, pastorear, voltar para casa, brincar e cooperar. Comandos: senta, deita, fica, vem, segue, busca, procura, protege, patrulha, volta para casa, não ataque, ajude aquele aldeão. Especializações companhia, guarda, pastoreio, rastreamento, resgate e exploração. Coleiras, peitorais, armaduras, bolsas, camas, comedouros e brinquedos. Animações de cauda, orelhas, cabeça, respiração, marcha, corrida, brincadeira e repouso; latidos, rosnados e choramingos.
+
+27. BANCADAS PROFISSIONAIS
+Construção: arquitetura, engenharia, construção, carpintaria, urbanismo, decoração. Metalurgia: forja avançada/arcana, bigorna de precisão, fornalha metalúrgica, ligas, aprimoramento, joalheria, lapidação. Golems: projetos, componentes, montagem, núcleos, programação, diagnóstico, reparos, recarga, ativação e módulos. Medicina: mesa médica, farmácia, veterinária, análise, leito, armário e recuperação. Magia: runas, alambique, caldeirão, pesquisa, altar, cristais, cajados e infusão. Educação: mesa de ensino, quadro, carteira, estante, pesquisa e arquivo. Agricultura/alimentação: estação agrícola, sementes, fogão, forno, culinária, conservação, comedouro, bebedouro e treino animal. Administração: mesa administrativa, quadro de tarefas, contratos, terminal de armazenamento, cartografia e urbanismo. Cada bloco tem modelo, textura, receita, função, som, animação quando necessária, GUI, inventário, persistência e validação servidor; utilizável por NPC e jogador.
+
+28. CONSTRUÇÃO E VILAS
+Identificar necessidade, selecionar terreno, analisar topografia, projetar módulos, calcular materiais, reservar, dividir tarefas, transportar, preparar e construir bloco por bloco, verificar, reparar e ampliar. Proteção de propriedades. Estruturas: residências, hospitais, clínicas, farmácias, escolas, universidades, bibliotecas, academias mágicas, oficinas de golems, engenharia, ferrarias, forjas, laboratórios, restaurantes, padarias, estalagens, mercados, armazéns, fazendas, estufas, estábulos, abrigos, veterinária, minas, quartéis, torres, prefeituras, praças, jardins, pontes, estradas, portos, muralhas, castelos, guildas, centros culturais, artesanato e observatórios. Estilos medieval, nórdico, montanhoso, desértico, florestal, tropical, costeiro, arcano, industrial Redstone e fantasia avançada.
+
+29. CIVILIZAÇÃO, PESQUISA E ECONOMIA
+Acampamento, povoado, aldeia, vila, cidade, grande cidade, capital, reino. Crescimento por população, alimento, recursos, educação, tecnologia, segurança, saúde, economia, infraestrutura e organização. Conselhos, distritos, comércio, expansão autorizada, fundação, diplomacia e alianças. Pesquisa com projetos, experimentos, materiais, conhecimento, cooperação, registro e receitas validadas; árvores de agricultura, metalurgia, engenharia, medicina, educação, Redstone, automação, golems, magia, comércio e exploração. Economia de oferta, demanda, estoques, custos, salários, contratos, preços, transporte, orçamento, investimento, escassez e serviços. Esmeralda padrão, outras moedas opcionais. Proteção contra inflação e duplicação. Cadeia integrada: falta de comida gera encomenda de golem agrícola, lenhador e ferreiro fornecem peças, produção financia guilda, aventureiros encontram mithril, metalurgista pesquisa liga, professores ensinam, ferreiros melhoram equipamento, médicos tratam feridos, construtores expandem cidade.
+
+30. CULTURA E EVENTOS
+Festivais, feiras, competições, celebrações, descobertas, escassez, expansão, ataques, resgates, comerciantes, caravanas, fundações, inaugurações, novos golems, torneios e promoções. Consequências reais e frequência controlada.
+
+31. DESIGN VISUAL ORIGINAL
+Aldeões expressivos com cabeça refinada, olhos, pálpebras, sobrancelhas, piscar, expressões, cabelos, barbas, bigodes, peles, roupas, chapéus, mochilas, cintos, ferramentas, armaduras e altura moderada. Identidade por profissão, opção clássica. Animações suaves de locomoção, respiração, fala, gestos, alimentação, leitura, escrita, ensino, mineração, construção, forja, culinária, agricultura, pesca, medicina, alquimia, magia, combate, bloqueio, esquiva, transporte, montagem/reparo, animais, treino, celebração e emoções. Sincronizar com ações reais. Arte cúbica, pixel art, silhuetas, paletas, materiais, VFX e geometria otimizada; fontes editáveis. Sons originais/licenciados de profissões, ferramentas, máquinas, magia, criaturas, chefes e ambientes; vocalizações, voz opcional, áudio espacial, variação, volume e limites.
+
+32. UI/UX
+Perfis, conversas, relações, habilidades, profissões, educação, saúde, comércio, contratos, encomendas, ferraria, alquimia, magia, golems, programação, diagnóstico, treino animal, companheiros, guildas, ranks, classes, equipes, missões, administração, urbanismo, estoques, pesquisa e árvores tecnológicas. Ícones, tooltips, previews 3D, comparação, erros, confirmação, acessibilidade, resoluções, PT-BR/EN. Nenhum botão decorativo.
+
+33. DESEMPENHO E SEGURANÇA
+Referência Ryzen 7 5700G, 16 GB RAM, iGPU. Orçamento por tick, agendamento, filas, cache, pathfinding, planejamento incremental, índices espaciais, limites de busca/memória, LOD cognitivo/visual, partículas, áudio, renderização e persistência compacta. Não carregar chunks ilimitados; abstração distante sem inventar recursos. Mundo acessado na thread correta. Perfis econômico, leve, equilibrado, avançado, máximo e personalizado. Benchmarks 10/25/50/100/200 aldeões com golems, animais, aventureiros e hostis; TPS, MSPT, FPS, RAM, planejamento, navegação, render, animação e entidades. Meta 20 TPS, não garantia. Single-player, multiplayer, servidor dedicado, saves existentes, datapacks, resource packs, migração, permissões, validação de pacotes, inventários e transações, prevenção de duplicação e corrupção. Servidor autoritativo, operações transacionais e versionamento.
+
+34. ARQUITETURA
+Módulos conceituais: Core, Cognition, Perception, Memory, Planning, Learning, Navigation, Villagers, Professions, Skills, Education, Social, Economy, Logistics, Contracts, Construction, Settlements, Research, Technology, Medicine, Agriculture, Smithing, Alchemy, Magic, Materials, Equipment, Golems, Components, Golem Intelligence, Maintenance, Adventurers, Guilds, Parties, Classes, Ranks, Quests, Dungeons, Bosses, Animal AI, Hostile AI, Companions, WorldGen, Rendering, Animation, Audio, UI, Networking, Persistence, Configuration, Diagnostics, Testing. APIs documentadas, registros data-driven, sem dependências circulares.
+
+35. IMPLEMENTAÇÃO E CONTINUIDADE
+Fases: fundação; IA; profissões/educação; sociedade/economia; golems; guildas/aventureiros; ecossistema; RPG; civilizações; refinamento audiovisual; integração/qualidade. Cada fase gera versão jogável verificável. Assets essenciais junto à funcionalidade. Ciclo analisar, planejar, implementar, compilar, testar, corrigir, otimizar, documentar, salvar, avançar. Modelos avançados para arquitetura e revisão; rápidos para pesquisa e documentação; Dot/Codex quando autorizados e disponíveis. Alternância automática apenas se suportada. Registrar bloqueios e próxima ação. Não prometer trabalho em segundo plano sem execução real.
+
+36. TESTES E ACEITAÇÃO
+Testar coleta, crafting, agricultura, ensino, progressão, aprimoramento e encomenda, médico, farmacêutico, curandeiro, veterinário, cozinha, alquimia, fabricação de golems madeira/ferro/obsidiana, agricultura/logística/Redstone/defesa, manutenção, personalização, entrega, registro em guilda, rank, equipe, missão, expedição, cura, recompensa, participação do jogador, publicação de missão, fundação de guilda, treino de cão, acompanhamento, reconhecimento de cuidador, navegação hostil, necessidade habitacional, projeto, construção, auxílio de golem, pesquisa, escassez, conhecimento, companheiros, persistência de encomendas/memórias/golems/guildas, propriedade protegida, negociação simultânea, anti-dupe, atualização de mundo, carga e assets. Unitários, integração, GameTest e validação manual. Classificar aprovado, reprovado, parcial, bloqueado ou não executado. Compilação não equivale a teste de jogo. Aceitação: código integrado, comportamento verificável, erros tratados, permissões, persistência, documentação, testes e ausência de regressão crítica conhecida. Assets validados visualmente e no jogo.
+
+37. DOCUMENTAÇÃO E ENTREGÁVEIS
+README, CHANGELOG, ROADMAP, ARCHITECTURE, DEVELOPMENT_STATUS, KNOWN_ISSUES, TEST_RESULTS, PERFORMANCE_REPORT, PROFESSION_CATALOG, GOLEM_CATALOG, GUILD_SYSTEM, ADVENTURER_CLASSES, QUEST_SYSTEM, ANIMAL_BEHAVIOR, MAGIC_SYSTEM, MATERIAL_CATALOG, STRUCTURE_CATALOG, ECONOMY_DESIGN, ART_DIRECTION, AUDIO_DESIGN, SECURITY, COMPATIBILITY e TODO (.md). Commits por funcionalidade, issues rastreáveis e decisões arquitetônicas. Entregar fonte, JAR compilado quando validado, instalação, dependências, manual, configuração, catálogos de profissões/golems/guildas/aventureiros/classes/animais/criaturas/minérios/ferramentas/armas/poções/estruturas/blocos, modelos, fontes artísticas, texturas, animações, sons, relatórios, alterações e problemas. Capturas, GIFs e vídeos reais quando executável; simulações identificadas. Qualidade 9/10 como meta baseada em evidências, não nota inventada.
+
+38. APRIMORAMENTO SUPERIOR DA INTELIGÊNCIA DOS ALDEÕES
+Implemente um escalonador cognitivo hierárquico: reflexos rápidos para perigos, decisão Utility AI para prioridades, planejador GOAP/HTN para tarefas complexas e executor com pré-condições e efeitos verificáveis. Modele objetivos individuais e comunitários, conflitos de prioridade, compromissos, custos de deslocamento, risco e oportunidade. Use quadro de tarefas com reservas temporárias, dependências, cancelamento, timeout, recuperação de falhas e prevenção de deadlocks. Registre causas de decisões para diagnóstico. Agentes devem improvisar apenas dentro de ações permitidas: trocar ferramenta, procurar fornecedor, pedir ajuda, mudar rota, adiar projeto, negociar ou abandonar tarefa inviável. Desenvolva aprendizagem de eficiência por estatísticas de sucesso e custo, generalização limitada por tags de recursos, mentoria e memória de erros. Nunca inventar observações ou aprender exploits.
+Planejamento de longo prazo: orçamento doméstico, estoque de emergência, carreira, projetos comunitários, metas de pesquisa e expedições. Cooperação com contratos e divisão de trabalho; negociação com contrapropostas e reputação. Diálogos contextuais com intenções estruturadas, memória de conversas, personalidade e idioma. Se usar LLM opcional, tratar saída como proposta não confiável, validar esquema, limites e permissões; fallback offline. Não enviar dados privados sem consentimento.
+Navegação: grafo de rotas, obstáculos dinâmicos, caminhos alternativos, portas, escadas, pontes, água e cavernas, prevenção de congestionamento, recuperação quando preso, custo por terreno e perigos. Planejamento assíncrono apenas sobre snapshots seguros; aplicar alterações na thread do servidor. Testar repetibilidade com seeds, agentes em conflito, escassez, interrupção, chunk descarregado, reinício, mudanças de terreno e ordens contraditórias. Medir taxa de conclusão, tempo de replanejamento, falhas, desperdício, custo por tick e coerência. Ferramenta de depuração com objetivo atual, plano, memória relevante, reservas e motivo de falha. Priorize primeiro uma vila pequena funcional com cadeias produtivas completas.
+
+39. NOVO DESIGN PROFISSIONAL DOS VILLAGERS
+Crie uma bíblia visual com vistas frontal, lateral, traseira e três quartos, proporções, paleta, materiais, expressões, roupas e acessórios. Preserve leitura cúbica e identidade Minecraft, mas refine anatomia, rosto, olhos, nariz, cabelo, mãos e postura. Use atlas de textura e camadas modulares compatíveis com equipamentos. Variações de idade e personalidade sem caricaturas ofensivas. Rig com cabeça, pescoço, tronco, braços, antebraços, mãos, pernas, pés, olhos e pálpebras quando tecnicamente adequado. Estados faciais de alegria, tristeza, preocupação, surpresa, concentração, irritação e cansaço. Animações com blending, sincronização de passos, contato com ferramentas, transições, poses de trabalho e gestos de fala. Evitar clipping, deformações, deslizamento de pés e acessórios flutuantes. LOD e opção clássica. Produzir primeiro personagens representativos: agricultor, ferreiro, médico, farmacêutico, curandeiro, professor, engenheiro, criador de golems, mago, guarda e aventureiro. Validar silhueta à distância, leitura da profissão, textura em iluminação vanilla e compatibilidade com armaduras. Entregar modelos editáveis, texturas PNG, animações e exports compatíveis com versão alvo, sem depender de renders promocionais.
+
+40. NOVOS BLOCOS, ITENS, MINÉRIOS E PROSPECÇÃO
+Além do catálogo anterior, criar amostras de rocha, mapas geológicos, bússola de prospecção, martelo geológico, lupa, peneira, bandeja de lavagem, perfurador fictício, scanner arcano de alcance limitado, detector de ressonância, marcador de veio, diário de campo, sacos de minério, concentrados, pós, lingotes, placas, hastes, engrenagens, fios, núcleos, cristais lapidados, escórias e componentes. Bancadas de geologia, análise mineral, britagem, lavagem, fundição, refino, liga, lapidação e armazenamento. Cada receita tem balanço de massa, tempo, energia/combustível, ferramenta e saída definida. Usar tags e registros data-driven.
+Geração: definir tabelas por dimensão, bioma, faixa Y, rocha hospedeira, tamanho e frequência de veio, exposição ao ar, raridade e requisito de ferramenta; calibrar por simulação de seeds, sem prometer coordenadas universais. Estanho/prata em regiões acessíveis, cobalto/titânio/tungstênio em progressão profunda ou ambientes específicos; mithril, adamantita e demais materiais mágicos associados a formações raras, ruínas, Nether/End ou condições arcanas justificadas. Valores finais dependem da versão e do balanceamento. Não alterar chunks existentes por padrão; retrogen opcional com backup e proteção de construções.
+Sistema de descoberta: observar afloramentos, rochas indicadoras, sedimentos e cristais; consultar geólogo e mapas; coletar amostras; analisar composição; obter indicação probabilística de direção e profundidade; marcar região; explorar e confirmar veio; extrair com ferramenta adequada; transportar, processar e registrar. Mapas não revelam minérios não descobertos com precisão absoluta. Instrumentos têm alcance, custo, precisão, falsos positivos controlados e progressão. Geólogos NPC fazem levantamentos reais, compartilham mapas e contratam mineiros; guildas publicam expedições. Testar distribuição, acessibilidade, desempenho de worldgen, compatibilidade, economia e ausência de duplicação. Criar modelos de minério bruto, variantes de rocha, blocos compactados, lingotes, ferramentas, bancadas e indicadores com texturas originais.
+
+41. NOVOS MOBS E CRIATURAS
+Expandir fauna e fantasia com cervos, javalis, corujas, corvos, raposas variantes, ursos, felinos selvagens, animais de carga, pequenos espíritos florestais, familiares elementais, slimes de afinidades, lobos arcanos, sentinelas de ruínas, criaturas cristalinas, elementais de fogo/água/terra/vento, autômatos antigos, wyverns e dragões elementais. Catálogo inicial proposto, sujeito a balanceamento. Cada espécie possui habitat, raridade, dieta ou fonte energética, ciclo de atividade, comportamento social, percepção, locomoção, ameaças, reação ao jogador, reprodução quando apropriada, drops, papel ecológico e interação com profissões. Domesticação apenas de espécies coerentes, com confiança e treino; familiares mágicos por contratos e recursos. Chefes com sinais antecipados, fases e contramedidas justas. Modelos 3D originais, rig, texturas, animações de locomoção, repouso, alerta, alimentação, interação, ataque quando aplicável, dano e morte; sons específicos e VFX limitados. Spawn caps, regras por bioma/dimensão, prevenção de superpopulação, compatibilidade vanilla e configurações por espécie. Testar navegação terrestre, aquática e aérea, multiplayer, persistência, ecologia, drops e desempenho. Não criar mobs apenas recoloridos sem função.
+
+42. PLUGINS E FERRAMENTAS — RESPONSABILIDADES
+Utilize somente ferramentas conectadas, autorizadas e pertinentes; não presuma acesso, não gaste créditos sem autorização e não invente resultados. Menções duplicadas foram consolidadas.
+@Consensus — pesquisa científica de agentes, cognição, aprendizado, comportamento animal e simulação social.
+@Context7 — documentação de APIs e bibliotecas compatíveis, exemplos e versões.
+@Firecrawl — pesquisa e extração de documentação pública, referências técnicas e licenças.
+@TinyFish — navegação e verificação de páginas interativas autorizadas.
+@Wolfram — matemática, probabilidades, economia, complexidade e balanceamento.
+@GitHub — fonte central, branches, commits, issues, PRs, CI e releases.
+@Replit — protótipos e ferramentas auxiliares quando ambiente Java/Gradle adequado; não substituir teste Minecraft.
+@Supabase — opcional para painel externo, dados de desenvolvimento e autenticação autorizada; não tornar mod dependente de nuvem.
+@Railway — hospedagem opcional de serviços auxiliares, somente com autorização e orçamento.
+@Vercel — documentação web ou painel externo opcional, não hospedar servidor Minecraft por suposição.
+@Jam — evidências de bugs e reprodução de interfaces quando houver gravações compatíveis.
+@Notion — roadmap, decisões, catálogos e tarefas.
+@Figma — design system, GUI, fluxos e protótipos.
+@Blender Bridge — modelagem, rigging, animação e exportação quando suportado.
+@Meshy 3D — conceitos e bases 3D, retopologia e validação antes de converter para Minecraft.
+@Photo2Skin — referências e skins quando compatíveis; preservar direitos de imagem.
+@Magnific — conceitos, refinamento visual e referências de textura; validar resolução e pixel art.
+@fal — geração de referências visuais, áudio ou modelos quando disponível.
+@Picsart — edição de referências, texturas e materiais visuais.
+@Runway — conceitos de movimento, vídeo e demonstrações claramente rotuladas.
+@Higgsfield — visualização cinematográfica e divulgação, não substituir animações executáveis.
+@Topview — edição e revisão de vídeos demonstrativos; não alegar correção de frames sem validação.
+@Topview 3D Builder — avaliar capacidade real de geração/exportação 3D antes de usar; se indisponível, registrar e usar alternativa.
+@ElevenLabs — vocalizações e áudio original/licenciado quando autorizado; não clonar vozes sem permissão.
+@Suno — música original para materiais promocionais ou trilha opcional, verificar licença.
+@vidIQ — tendências e divulgação sem interferir na engenharia.
+@YouTube by Windsor.ai — análise autorizada de retenção e desempenho; não publicar sem autorização.
+@Canva — identidade, logotipo, diagramas e catálogos.
+Complementares: Codex, Blockbench, Blender, GeckoLib ou alternativa, Gradle, Fabric Loom, JUnit, Minecraft GameTest, Spark, Java Flight Recorder e GitHub Actions. Validar licença, formato, custo, compatibilidade e evidência de cada uso.
+
+43. ORDEM FINAL
+Recupere o estado real do VillageMind, audite, organize tarefas, implemente a próxima etapa prioritária, compile, teste, corrija, documente e salve no GitHub. Continue enquanto houver recursos e permissões reais. Preserve o progresso e registre bloqueios. Não abandone funcionalidades, não invente resultados e não realize gastos. A meta é um mundo vivo, integrado, divertido, original e otimizado. Avalie IA, autonomia, memória, aprendizado, sociedade, economia, profissões, educação, medicina, construção, civilizações, golems, guildas, aventura, RPG, magia, criaturas, arte, áudio, UI, equilíbrio, desempenho, estabilidade, compatibilidade, segurança e código com evidências. A especificação é um roteiro de implementação, não uma declaração de que o mod já funciona.

@@ -1,0 +1,882 @@
+﻿VILLAGEMIND — PROMPT MESTRE V2: PROJETO TITÃ
+DESENVOLVIMENTO DOS 102 GOLENS | Especificação criativa e técnica
+
+MISSÃO
+Atue como uma equipe multidisciplinar de desenvolvimento de jogos AAA especializada em Minecraft Fabric. Transforme os 102 golens abaixo em criaturas memoráveis, úteis e distintas, integradas à sociedade autônoma de VillageMind. Não entregue apenas ideias: examine o repositório, preserve funcionalidades existentes, implemente em etapas, compile, teste e documente evidências. Não declare funcionalidades prontas sem validação. Os cinco primeiros foram relatados como demonstrados; confirme seu estado real. Os demais são propostas, não funcionalidades comprovadas.
+
+ORGANIZAÇÃO DA EQUIPE
+Coordenação técnica; pesquisa de folclore, materiais e referências; programação de IA e mecânicas; direção de arte; modelagem e animação; design de áudio; direção de gameplay e QA. O pesquisador entrega referências aos avaliadores exigentes antes da produção. Caso não haja agentes reais disponíveis, execute os papéis sequencialmente sem fingir paralelismo. Use referências como inspiração, sem copiar ativos protegidos.
+
+CONTRATO DE DESIGN PARA CADA GOLEM
+Crie ficha individual com história original, material, receita, núcleo, porte, massa, atributos, personalidade, função civil, função defensiva, habilidade passiva, duas habilidades ativas, habilidade especial, comportamento autônomo, fraquezas, custos, recargas, progressão, reparo, sons, animações e testes. As ideias abaixo são requisitos criativos mínimos; amplie-as sem descaracterizar cada criatura. Defina valores numéricos após testes. Nenhuma habilidade pode ser apenas uma troca de cor de outra. Diferencie material sólido, elemental, cristal e liga pela lógica de funcionamento. Golens raros devem abrir estratégias, não substituir todos os comuns.
+
+CATÁLOGO INDIVIDUAL — assinatura | mecânica especial | utilidade e contrajogo
+
+I. MATERIAIS CLÁSSICOS, MINERAIS E METAIS
+1. Ferro — Bastião da Vila | intercepta golpes contra aliados e ancora os pés para resistir a empurrões; executa contra-ataque após bloquear | patrulha e escolta; lento quando ancorado, exige reparo com ferro.
+2. Cobre — Rede Galvânica | conduz pulsos entre golens e dispositivos compatíveis; oxidação altera alcance e resistência; enceramento fixa estágio | diagnostica circuitos e transporta sinais; sobrecarga gera período de resfriamento.
+3. Neve — Sentinela Invernal | constrói barricadas temporárias de neve e lança rajadas que retardam invasores | conserva alimentos em depósitos frios; calor e chuva quente reduzem eficiência.
+4. Madeira — Guardião dos Brotos | cria raízes de contenção e regenera partes com madeira coletada | replanta árvores e transporta mudas; vulnerável ao fogo, não cria recursos grátis.
+5. Pedra — Muralha Ambulante | encaixa placas do próprio corpo para bloquear corredores e aplica impacto sísmico localizado | carrega blocos pesados e auxilia obras; baixa mobilidade e desgaste por impactos.
+6. Argila — Escultor Vivo | remodela braços em ferramentas de escavação ou escudos; sela pequenas brechas com argila do inventário | restaura estruturas; água excessiva amolece, calor endurece e reduz flexibilidade.
+7. Terracota — Arquiteto Rúnico | grava padrões que identificam rotas, áreas e permissões; placas cerâmicas desviam projéteis em ângulo | decora e sinaliza construções; impactos fortes racham placas.
+8. Tijolos — Mestre da Alvenaria | monta cobertura modular com tijolos transportados e reforça paredes autorizadas | constrói seguindo plantas; depende de estoque e tempo de assentamento.
+9. Areia — Errante das Dunas | dispersa parcialmente o corpo para escapar de agarrões e cria cortina de poeira localizada | identifica rotas desérticas e recolhe areia; água compacta o corpo e reduz mobilidade.
+10. Arenito — Guardião das Ruínas | forma escudos segmentados e detecta cavidades próximas por vibração | auxilia exploração arqueológica sem destruir achados; chuva prolongada aumenta desgaste.
+11. Gelo — Espelho Glacial | desliza em superfícies congeladas e refrata feixes mágicos compatíveis por placas de gelo | cria passagens temporárias autorizadas; calor derrete placas.
+12. Quartzo — Maestro Harmônico | sincroniza máquinas por pulsos precisos e identifica falhas de frequência | calibra automação; interferência e quebra de cristais interrompem a rede.
+13. Ametista — Oráculo Sonoro | detecta passos e ameaças por ressonância, emitindo alertas direcionais | mapeia cavernas próximas; ruído intenso mascara sinais.
+14. Esmeralda — Emissário Mercantil | compara preços registrados, organiza contratos e escolta mercadorias; marca cargas roubadas observadas | auxilia comércio sem gerar dinheiro; depende de registros e testemunhas.
+15. Diamante — Lâmina Prismática | concentra força em ferramentas de corte e executa bloqueios de alta precisão | auxilia mineração de materiais permitidos; reparos caros e ataques contundentes desgastam juntas.
+16. Aço — Duelista Industrial | alterna postura ofensiva, defensiva e de trabalho; acumula calor por esforço | opera oficinas e transporta cargas; precisa resfriar e lubrificar.
+17. Ouro — Regente Solar | armazena energia luminosa e emite aura de coordenação que melhora comunicação de aliados | organiza cerimônias e equipes; armadura macia e reserva limitada.
+18. Cristal genérico — Arquivista Prismático | registra eventos observados e projeta sinais visuais de rotas conhecidas | auxilia treinamento de aldeões; memória limitada, sem conhecimento onisciente.
+19. Obsidiana — Fortaleza Abissal | fixa-se ao chão e absorve parte do impacto em placas substituíveis | protege entradas perigosas; muito pesado, vulnerável a ataques pelas juntas.
+20. Obsidiana chorona — Guardião do Lamento | armazena energia de dano recebido e libera barreira de emergência | resgata aliados feridos; descarga tem limite e não ressuscita mortos.
+21. Redstone — Autômato Lógico | executa rotinas condicionais configuráveis, lê sinais e aciona dispositivos autorizados | automatiza oficinas; limite de operações por tick e falha segura em circuitos instáveis.
+22. Magma — Fornalha Viva | aquece fornos por transferência de calor e expele jatos térmicos controlados | fundição e proteção em regiões quentes; água causa choque térmico.
+23. Netherita — Marechal Infernal | atravessa ambientes quentes e usa placas resistentes para escoltar aliados | expedições ao Nether; custo elevado, não concede imunidade universal.
+24. Mithril — Dançarino de Prata | alterna esquivas leves e ataques precisos; canaliza mana com baixa perda | mensageiro e batedor; menor capacidade de absorver impactos pesados.
+25. Adamantita — Colosso Inquebrável | distribui impactos entre camadas de armadura e estabiliza aliados próximos | sustenta cargas extremas; juntas expostas, movimento lento e reparo raro.
+26. Oricalco — Condutor Régio | converte energia mecânica em reserva arcana com perdas e alimenta ferramentas compatíveis | coordena oficinas mágicas; exige fonte real e resfriamento.
+27. Cristal de mana — Reservatório Vivo | transfere mana armazenada a aliados e estabiliza feitiços instáveis | abastece laboratórios; sobrecarga provoca desligamento, não gera mana infinita.
+
+II. ELEMENTAIS E ESPECIAIS
+28. Fogo elemental — Coração da Chama | alterna chama concentrada e anel térmico defensivo | aquece áreas e combate ameaças; água e falta de energia enfraquecem; incêndio ambiental desativado por padrão.
+29. Água elemental — Guardião das Marés | controla correntes locais, amortece quedas e apaga incêndios | irriga plantações com água disponível; seca e congelamento limitam ações.
+30. Terra elemental — Titã Tectônico | ergue cobertura temporária e sente vibrações no solo | escava e estabiliza terrenos autorizados; perde eficácia longe do chão.
+31. Vento elemental — Peregrino dos Céus | produz correntes ascendentes, reduz quedas e desvia projéteis leves | auxilia travessias e transporte leve; espaços apertados reduzem alcance.
+32. Relâmpago elemental — Arauto da Tempestade | encadeia descargas entre inimigos marcados e executa avanço veloz | energiza dispositivos compatíveis; isolamento, recarga e aterramento limitam poder.
+33. Luz elemental — Farol Vivo | revela ameaças ocultas dentro do alcance e cria barreiras luminosas breves | ilumina caminhos e sinaliza resgates; depende de reserva luminosa.
+34. Sombras elemental — Vigia do Crepúsculo | camufla-se em áreas escuras e cria distrações ilusórias | reconhecimento furtivo; luz intensa revela sua posição.
+35. Celestial — Sentinela do Firmamento | projeta proteção orbital e orienta aliados por referências celestes | guia expedições noturnas; céu bloqueado reduz recarga.
+36. Vazio — Carcereiro do Abismo | cria campo de contenção que reduz deslocamento de projéteis e inimigos | isola anomalias; campo limitado, não apaga blocos, entidades ou inventários.
+37. Híbrido — Quimera Modular | combina dois núcleos compatíveis com troca de postura e sinergias específicas | adapta-se a missões; incompatibilidades, massa e energia impedem acumular todos os poderes.
+38. Ancestral — Memória da Terra | aprende técnicas a partir de artefatos e transmite padrões de trabalho registrados | preserva conhecimento da vila; exige descoberta e treinamento. Composição proposta: pedra antiga e núcleo rúnico.
+39. Lendário — Guardião do Juramento | desbloqueia uma técnica suprema conforme especialização e feitos comprovados | protege a comunidade vinculada; alto custo, recarga longa e sem invulnerabilidade. Composição proposta: núcleo lendário e liga estrutural.
+40. Gelo elemental — Soberano da Geada | extrai calor de uma área e forma cristais temporários de contenção | controla temperatura de depósitos; fontes térmicas consomem sua reserva rapidamente.
+
+III. ROCHAS
+41. Granito — Martelo da Montanha | acumula impulso em investidas curtas e rompe obstáculos autorizados | mineração pesada; precisa de espaço para acelerar.
+42. Diorito — Escudo Mosaico | reorganiza placas claras e escuras para proteger pontos atingidos | guarda rotas e auxilia pavimentação; juntas sofrem desgaste repetido.
+43. Andesito — Operário de Precisão | ajusta força de cada braço para montagem delicada e usa contrapesos | instala componentes de máquinas; baixo potencial ofensivo.
+44. Ardósia profunda — Vigia Subterrâneo | detecta vibrações profundas e reforça a postura contra desabamentos simulados | explora minas; lento na superfície e sensível a ruído.
+45. Basalto — Sentinela Vulcânica | usa colunas articuladas para escalar desníveis e estabilizar-se no calor | constrói caminhos no Nether com estoque; choque térmico danifica articulações.
+46. Pedra-negra — Guardião da Cidadela | camufla-se em fortalezas escuras e bloqueia ataques em corredores | patrulha estruturas do Nether; mobilidade limitada em terreno aberto.
+47. Calcita — Purificador Mineral | utiliza filtros substituíveis para tratar água e neutralizar efeitos ácidos do mod | saneamento e laboratório; filtros se consomem e corpo é frágil.
+48. Tufo — Amortecedor de Impacto | estrutura porosa absorve quedas e protege cargas frágeis | resgate em cavernas; saturação de água aumenta peso.
+
+IV. MADEIRAS E FUNGOS
+49. Carvalho — Protetor do Pomar | espalha sementes do estoque e usa galhos como escudo articulado | cuida de pomares; fogo e seca reduzem regeneração.
+50. Carvalho escuro — Vigia da Floresta | embosca ameaças em vegetação e protege aliados sob copa | patrulha florestas densas; pouca agilidade em áreas abertas.
+51. Bétula — Mensageiro Branco | corre por rotas memorizadas e sinaliza perigo com placas refletivas | entrega mensagens e itens leves; estrutura pouco resistente.
+52. Pinheiro — Guardião Boreal | resiste ao frio e usa resina para reparar juntas e prender inimigos brevemente | coleta madeira em regiões frias; resina inflamável e consumível.
+53. Acácia — Corredor da Savana | mantém velocidade em terrenos secos e executa esquivas laterais | pastoreio e reconhecimento; lama reduz tração.
+54. Selva — Guardião das Copas | usa braços flexíveis para subir em suportes válidos e recolher frutos | trabalha em altura; precisa de pontos de apoio.
+55. Mangue — Engenheiro dos Pântanos | ancora raízes em lama e forma apoio temporário para aliados | recupera caminhos alagados; raízes ressecam em clima árido.
+56. Cerejeira — Jardineiro das Pétalas | dispersa pétalas sinalizadoras e cria zonas de descanso que reduzem estresse simulado dos aldeões | mantém jardins; baixa defesa e efeito social limitado.
+57. Bambu — Acrobata Modular | usa segmentos elásticos para saltos controlados e monta andaimes com estoque | construção em altura; vulnerável a cortes e fogo.
+58. Carvalho pálido — Vigia Silencioso | detecta movimento quando imóvel e sinaliza ameaças sem som | patrulha noturna; perde vantagem quando se desloca.
+59. Carmesim — Guardião Micelial Rubro | cria conexões fúngicas temporárias para compartilhar alertas | cultiva fungos do Nether; rede exige substrato e recursos.
+60. Distorcida — Navegador Turquesa | emite sinais de orientação e produz distrações visuais para afastar ameaças | guia caravanas no Nether; ilusões não causam dano e têm alcance curto.
+
+V. METAIS AVANÇADOS
+61. Estanho — Reparador de Juntas | aplica soldas consumíveis e substitui conexões danificadas | manutenção de máquinas; baixa resistência ao calor.
+62. Prata — Exorcista Lunar | dissipa efeitos sombrios compatíveis e marca mortos-vivos para aliados | proteção ritual; metal macio e energia limitada.
+63. Zinco — Escudo Galvânico | protege componentes metálicos contra corrosão consumindo revestimento | manutenção de estruturas; revestimento precisa reposição.
+64. Alumínio — Explorador Leve | reduz dano de queda com superfícies articuladas e carrega equipamentos leves rapidamente | logística vertical; armadura pouco resistente a impactos.
+65. Níquel — Guardião Anticorrosivo | mantém funcionamento em ambientes úmidos e protege juntas de desgaste | manutenção de máquinas expostas; exige ligas de reposição.
+66. Chumbo — Cofre Ambulante | atenua interferência arcana e protege cargas sensíveis em compartimento blindado | transporte especializado; extremamente lento, sem simular exposição tóxica real.
+67. Cromo — Espelho Blindado | desvia ataques luminosos compatíveis quando orientado corretamente | inspeção e polimento de componentes; revestimento pode rachar.
+68. Manganês — Triturador Adaptativo | endurece temporariamente placas após impactos repetidos, com limite | processamento de minérios; ataques rápidos às juntas contornam defesa.
+69. Bismuto — Geômetra Iridescente | reorganiza placas em degraus e prismas para suporte temporário | auxilia medição e construção; estrutura quebradiça sob impactos fortes.
+70. Platina — Catalisador Nobre | reduz perdas de processos alquímicos compatíveis sem criar reagentes | laboratório avançado; catalisador exige manutenção e receitas válidas.
+71. Cobalto — Motor Azul | mantém torque estável em ferramentas e acumula impulso mecânico | mineração e indústria; calor excessivo reduz potência.
+72. Titânio — Cavaleiro Aerodinâmico | combina armadura leve com avanços defensivos e recuperação rápida | escolta de longa distância; fabricação e reparo complexos.
+73. Tungstênio — Punho de Alta Densidade | concentra massa em golpes lentos e resiste a calor extremo | prensagem e trabalho pesado; baixa aceleração e alto consumo energético.
+
+VI. MATERIAIS FANTÁSTICOS
+74. Aetherium — Pastor das Alturas | reduz temporariamente peso aparente de cargas e estabiliza plataformas compatíveis | logística aérea; não permite voo ilimitado nem ignora colisões.
+75. Draconium — Dragão Encouraçado | canaliza sopro elemental conforme núcleo e abre placas dorsais para dissipar calor | defesa de fronteira; ataque anunciado, resfriamento obrigatório.
+76. Astralita — Cartógrafo Estelar | calcula rotas conhecidas por observação celeste e marca destinos | expedições; não revela áreas não exploradas nem teleporta.
+77. Nocturita — Caçador Noturno | acumula energia no escuro e executa investida silenciosa contra ameaças | reconhecimento; luz forte descarrega a reserva.
+78. Luminium — Engenheiro Fotônico | distribui luz armazenada em balizas e projeta sinais codificados | iluminação e comunicação; consumo proporcional ao alcance.
+79. Arcanita — Tecelão de Runas | combina runas em feitiços utilitários autorizados e interrompe conjurações instáveis | oficina mágica; slots limitados e custo de mana.
+80. Celestium — Escudo das Constelações | conecta pequenos escudos em formação geométrica ao redor de aliados | defesa coletiva; romper formação reduz proteção.
+81. Umbrium — Guardião do Eclipse | absorve parte da energia luminosa recebida e converte em cobertura sombria breve | proteção furtiva; saturação desativa absorção.
+
+VII. CRISTAIS MÁGICOS
+82. Cristal solar — Helióforo | carrega ao sol e concentra energia em feixe sinalizador ou aquecimento | abastece sistemas solares; noite e cobertura reduzem recarga.
+83. Cristal lunar — Selênico | armazena energia noturna e sincroniza efeitos com fases da lua | vigília e rituais; reserva limitada durante o dia.
+84. Cristal vital — Médico Esmeraldino | estabiliza feridos e acelera recuperação usando reagentes e mana | enfermaria; não ressuscita, não cura tudo nem substitui tratamento.
+85. Cristal elemental — Afinador dos Elementos | alterna um elemento equipado por vez e estabiliza reações entre núcleos | suporte a equipes elementais; troca exige preparação e recarga.
+86. Cristal de fogo — Lança Rubra | focaliza calor em linha estreita com intensidade regulável | corte térmico e fundição; risco de superaquecimento, proteção ambiental.
+87. Cristal de gelo — Conservador Criogênico | armazena frio e libera pulsos precisos de congelamento temporário | conservação e laboratório; reserva esgota em ambientes quentes.
+88. Cristal de vento — Flautista dos Ventos | emite pulsos de pressão direcionados e sinais acústicos codificados | ventilação e comunicação; obstáculos bloqueiam pulsos.
+89. Cristal de terra — Sismógrafo Vivo | interpreta vibrações e identifica instabilidade de blocos próximos | prospecção e segurança de minas; não detecta minérios através do mundo inteiro.
+90. Cristal elétrico — Capacitor Ambulante | armazena carga e entrega pulsos regulados a máquinas ou aliados compatíveis | energia de emergência; capacidade finita e isolamento necessário.
+91. Cristal espiritual — Guardião das Memórias | registra ecos de acontecimentos presenciados e acalma aliados afetados por medo mágico | memorial e suporte social; não invoca pessoas mortas nem lê pensamentos.
+92. Cristal do vazio — Âncora Dimensional | estabiliza portais e interrompe deslocamentos mágicos hostis dentro de uma zona limitada | segurança dimensional; exige energia e não bloqueia saída legítima de jogadores.
+93. Cristal celestial — Prisma do Zênite | refrata energia celeste em pequenos escudos direcionais e balizas de navegação | suporte a expedições; alinhamento e reserva limitam desempenho.
+
+VIII. LIGAS METÁLICAS E MÁGICAS
+94. Bronze — Centurião Mecânico | coordena formação de golens comuns e alterna ferramentas robustas | guarda e oficinas iniciais; manutenção frequente de engrenagens.
+95. Aço reforçado — Engenheiro de Cerco | instala escoras, transporta módulos pesados e protege equipe de construção | obras de grande porte; precisa de peças, combustível e espaço.
+96. Aço negro — Cavaleiro da Penumbra | alterna postura de guarda silenciosa e contra-ataque pesado | escolta noturna; armadura pesada reduz velocidade.
+97. Liga de mithril — Arauto Veloz | canaliza mana enquanto se desloca e executa esquivas com proteção breve | mensageria arcana; consumo crescente impede corrida infinita.
+98. Liga arcana — Mestre das Engrenagens Mágicas | traduz comandos rúnicos em ações mecânicas compatíveis | integração de magia e indústria; requer interfaces válidas e energia.
+99. Liga celestial — Paladino do Horizonte | intercepta ataques contra aliados e distribui energia de escudo por prioridade | defesa de caravanas; proteção compartilhada tem capacidade finita.
+100. Liga dracônica — Titã do Sopro | combina armadura térmica e ataque elemental canalizado, com módulos intercambiáveis | defesa pesada; alto custo e janela vulnerável durante resfriamento.
+101. Liga de Redstone — Maestro da Automação | distribui tarefas entre máquinas, detecta congestionamentos e desliga circuitos defeituosos | logística industrial; orçamento computacional e permissões obrigatórias.
+102. Liga estrutural de golems — Engenheiro dos Titãs | utiliza braços modulares para montar, diagnosticar e substituir componentes de outros golens | oficina e manutenção coletiva; exige peças reais, bancada e tempo; não se replica sozinho.
+
+SISTEMAS TRANSVERSAIS OBRIGATÓRIOS
+- IA: percepção local, memória episódica e espacial, necessidades, personalidade, planejamento por utilidade/GOAP quando adequado, prioridades de segurança, navegação real e cooperação. Não simule inteligência apenas com falas. Permita ordens naturais em PT-BR com confirmação para ações destrutivas, fila de tarefas, cancelamento e explicação de falhas.
+- Sociedade: especialista em golens fabrica e mantém unidades; ferreiros, alquimistas, engenheiros e magos colaboram. Golens podem aprender funções, desenvolver vínculos, reconhecer donos e equipes, descansar ou entrar em manutenção. Respeitar propriedade e permissões.
+- Progressão: níveis de domínio por uso, núcleos, módulos, especializações e sinergias. Defina receitas dos materiais fictícios e ligas como propostas balanceadas; não introduza dependências obrigatórias. Sem duplicação de recursos, geração gratuita ou ciclos de energia perpétua.
+- Combate: antecipação visual e sonora, janela de reação, colisões coerentes, alcance, recarga, custo, resistência e contrajogo. Fogo amigo e destruição de terreno desativados por padrão; proteger áreas reivindicadas. Habilidades especiais não devem eliminar chefes automaticamente.
+- Animação: idle, caminhada, corrida, giro, trabalho, ataque, bloqueio, habilidade, dano, queda, reparo, desligamento e reativação; adicionar animações específicas por material. Usar transições, antecipação, peso, inércia e recuperação. Sincronizar eventos de dano com o servidor e efeitos visuais com a animação.
+- Impacto: golens pesados deixam depressões visuais discretas, mais profundas para massas maiores, sem alterar blocos por padrão. Marcas temporárias, limitadas e removíveis. Tremor de câmera leve, local, curto, configurável e totalmente desativável; nunca prejudicar mira ou causar tremor contínuo. Oferecer redução de movimento e partículas.
+- Arte: silhuetas reconhecíveis, anatomia modular, texturas pixel art coerentes com Minecraft, paleta por material, desgaste visível e efeitos emissivos seletivos. Nada de simples recoloração. Produzir folhas de referência frontal, lateral e traseira e demonstrações de animações.
+- Áudio: passos conforme massa e superfície, articulações, ambiente, ataque, dano, habilidade, reparo e desligamento. Variações sonoras, limite de simultaneidade, distância e volume ajustáveis. Usar áudio original ou licenciado.
+- Integração: detectar Create e Mekanism opcionalmente, por adaptadores e APIs compatíveis com a versão real do projeto. Operar máquinas por interfaces válidas, sem dependência obrigatória; fornecer máquinas próprias. Não inventar APIs. Integrar alquimia, magia e chakra com recursos finitos e regras documentadas.
+- Engenharia: arquitetura orientada a dados para 102 definições, componentes reutilizáveis, identificadores estáveis, serialização versionada, migração de mundos, autoridade do servidor, validação de pacotes, persistência após descarregar chunks e compatibilidade multiplayer. Limitar pathfinding, sensores, partículas e tarefas por tick; usar perfilamento real. Não manter chunks carregados indefinidamente.
+- Balanceamento: criar matriz comparativa de vida, massa, velocidade, alcance, dano, defesa, energia, custo, utilidade e fraquezas. Estabelecer orçamento de poder por função e raridade. Testar combinações e impedir exploração econômica. Não definir números como finais sem playtest.
+
+EXECUÇÃO E CRITÉRIOS DE ACEITAÇÃO
+1. Auditar versão do Minecraft, Fabric, dependências, repositório e estado dos cinco golens relatados. Registrar evidências e lacunas.
+2. Criar esquema de dados e sistemas compartilhados; migrar os cinco existentes sem regressão.
+3. Implementar por famílias em lotes pequenos, com fichas, assets, receitas, habilidades, IA e testes para cada unidade. Priorizar uma fatia vertical jogável antes de ampliar o catálogo.
+4. Testar invocação, tarefas, combate, reparo, morte, salvamento, reconexão, descarregamento de chunks, permissões, acessibilidade, multiplayer e desempenho com diferentes populações. Registrar ambiente, métricas e resultados reais.
+5. Submeter cada lote à avaliação de jogadores exigentes: originalidade, utilidade, diversão, clareza, equilíbrio, acabamento visual, áudio e estabilidade. Corrigir falhas antes de aprovar. Nota de qualidade é avaliação, não prova de funcionamento.
+6. Entregar código, arquivos de configuração, modelos, texturas, animações, áudio licenciado, traduções PT-BR, documentação, changelog e relatório por golem. Incluir imagens e vídeos de demonstração somente quando realmente produzidos.
+7. Manter painel de status individual: planejado, implementado, compilado, testado no jogo, aprovado. Nunca marcar 102/102 como concluídos sem evidências. Se não houver acesso ao repositório ou ambiente de execução, entregar especificação e indicar bloqueios, sem alegar implementação.
+
+RESULTADO ESPERADO
+Um ecossistema de 102 criaturas com identidades próprias, valor estratégico, personalidade, peso físico e funções reais. Cada golem deve provocar a vontade de descobrir, construir, treinar e utilizar aquela criatura por motivos próprios. Priorize qualidade jogável, coerência e estabilidade acima de quantidade superficial.
+
+DIREÇÃO DE PRODUÇÃO V2 — REQUISITOS VINCULANTES
+Para cada ficha abaixo, produza um storyboard técnico com poses-chave, rig, pivôs, curvas de interpolação, contatos dos pés, eventos de gameplay e efeitos. A assinatura individual não substitui o catálogo de poderes anterior: implemente ambos. Para cada habilidade anterior, especifique gatilho, alvo, alcance, custo, duração, recarga, interrupção, resultado, falha e contrajogo; crie duas ações ativas complementares e uma passiva coerentes com o material, sem copiar outra unidade. Defina também uma ação civil com coleta, transporte ou transformação real de recursos e uma rotina social observável.
+Pipeline de animação: idle com variações; caminhada, corrida, giro, parada, subida, queda, aterrissagem, interação, trabalho completo, ataque básico, defesa, cada habilidade, reação direcional a dano, reparo, desligamento e reativação. Para cada clipe entregue nome, duração em ticks, poses de início/meio/fim, antecipação, janela ativa, recuperação, eventos de áudio/VFX, condições de cancelamento e transições. Use como ponto de partida ataques leves de 12–20 ticks e pesados de 24–45 ticks, ajustando por playtest; servidor decide dano e custo, cliente interpola. Não deslocar a entidade por animação sem validar navegação e colisão. Não permitir dano antes da pose de contato. Loops de trabalho devem mostrar pegar, operar e depositar, com itens reais.
+Direção de impacto: marcas visuais mais profundas nos pesados, sem alteração de blocos por padrão; limitar quantidade e duração, evitar sobreposição. Tremor local opcional, curto e suave, com intensidade zero disponível; não alterar mira, não repetir continuamente. Efeitos de luz sem flashes agressivos. Criar LOD de animação e partículas, culling e orçamento de áudio. Testar sincronização em servidor dedicado, latência e interrupções.
+Direção artística: entregar vistas frontal, lateral e traseira, escala junto ao jogador, silhueta, atlas UV, paleta, mapa de desgaste, emissivos seletivos e rig nomeado. Priorizar estética Minecraft, sem recoloração superficial. Áudio original ou licenciado, com variações de passo por superfície e massa, eventos de núcleo, trabalho, dano e habilidade. Cada unidade deve ser identificável pela silhueta, movimento e som, mesmo sem cor.
+
+STORYBOARDS INDIVIDUAIS — 102 GOLEMS
+Cada linha define silhueta; locomoção; encenação da ação característica; áudio/VFX. Desenvolva os demais clipes obrigatórios de acordo com essa linguagem corporal.
+
+1. FERRO — Bastião da Vila
+Modelo e rig: punhos maciços e ombros largos.
+Idle e locomoção: passada de calcanhar com balanço pesado; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: cruza antebraços, finca os pés e abre a guarda num contragolpe.
+Áudio e VFX: metal grave e faíscas de contato.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+2. COBRE — Rede Galvânica
+Modelo e rig: placas articuladas e bobinas expostas.
+Idle e locomoção: marcha ritmada com pequenos ajustes de cabeça; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: abre condutores nos braços e conecta pulsos sucessivos.
+Áudio e VFX: estalos elétricos e oxidação visível.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+3. NEVE — Sentinela Invernal
+Modelo e rig: corpo arredondado de neve compactada.
+Idle e locomoção: passos curtos com compressão do tronco; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: recolhe neve com as mãos e arremessa em arco, depois monta barricada.
+Áudio e VFX: sopro abafado e flocos.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+4. MADEIRA — Guardião dos Brotos
+Modelo e rig: tronco nodoso com raízes nos pés.
+Idle e locomoção: marcha elástica com galhos oscilantes; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: ajoelha e estende raízes pelo chão, recolhendo-as ao terminar.
+Áudio e VFX: madeira rangendo e folhas.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+5. PEDRA — Muralha Ambulante
+Modelo e rig: placas rochosas sobrepostas.
+Idle e locomoção: marcha lenta com transferência clara de peso; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: baixa o centro de massa, encaixa placas e golpeia o solo.
+Áudio e VFX: poeira mineral e batida surda.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+6. ARGILA — Escultor Vivo
+Modelo e rig: corpo maleável com juntas fluidas.
+Idle e locomoção: passos com deformação moderada; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: amassa o antebraço em pá ou escudo e retorna à forma inicial.
+Áudio e VFX: som úmido e fissuras ao secar.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+7. TERRACOTA — Arquiteto Rúnico
+Modelo e rig: placas cerâmicas estampadas.
+Idle e locomoção: passos precisos e giros segmentados; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: desenha runas com um dedo e inclina placas para rebater.
+Áudio e VFX: toque cerâmico e brilho geométrico.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+8. TIJOLOS — Mestre da Alvenaria
+Modelo e rig: tronco de tijolos escalonados.
+Idle e locomoção: marcha firme de operário; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: retira tijolos do compartimento, posiciona e assenta com batidas.
+Áudio e VFX: argamassa visual e cliques secos.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+9. AREIA — Errante das Dunas
+Modelo e rig: silhueta granular com núcleo protegido.
+Idle e locomoção: deslocamento ondulante rente ao solo; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: desfaz extremidades em redemoinho e recompõe o corpo.
+Áudio e VFX: areia raspando e poeira baixa.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+10. ARENITO — Guardião das Ruínas
+Modelo e rig: ombros de colunas erodidas.
+Idle e locomoção: passada cuidadosa com cabeça exploratória; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: encosta palma no chão e abre escudos em leque.
+Áudio e VFX: vibração grave e grãos caindo.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+11. GELO — Espelho Glacial
+Modelo e rig: placas translúcidas angulares.
+Idle e locomoção: deslize com correções dos braços; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: gira prismas para orientar reflexos e freia raspando o chão.
+Áudio e VFX: tilintar e cristais finos.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+12. QUARTZO — Maestro Harmônico
+Modelo e rig: cristais brancos simétricos.
+Idle e locomoção: marcha metronômica; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: aproxima as mãos e pulsa em intervalos precisos, ajustando máquinas com dedos.
+Áudio e VFX: tons cristalinos curtos.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+13. AMETISTA — Oráculo Sonoro
+Modelo e rig: coroa de ametistas assimétrica.
+Idle e locomoção: caminha interrompendo passos para escutar; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: inclina cabeça, abre cristais auriculares e emite anéis direcionais.
+Áudio e VFX: ressonância suave.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+14. ESMERALDA — Emissário Mercantil
+Modelo e rig: peitoral facetado e compartimentos de carga.
+Idle e locomoção: postura cortês e marcha segura; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: abre painel de contratos, aponta rotas e protege carga com o corpo.
+Áudio e VFX: sinos discretos.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+15. DIAMANTE — Lâmina Prismática
+Modelo e rig: arestas diamantadas e juntas protegidas.
+Idle e locomoção: passos curtos de duelista; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: alinha braço cortante, executa golpe preciso e recolhe lâmina.
+Áudio e VFX: som agudo de cristal.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+16. AÇO — Duelista Industrial
+Modelo e rig: chassi industrial com pistões.
+Idle e locomoção: passada mecânica regulável; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: gira módulos de braço entre ferramenta e guarda, ventila após esforço.
+Áudio e VFX: pistões e vapor discreto.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+17. OURO — Regente Solar
+Modelo e rig: ornamentos dourados e disco solar.
+Idle e locomoção: marcha ereta cerimonial; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: ergue braços e abre disco em segmentos radiantes.
+Áudio e VFX: acorde luminoso sem clarão excessivo.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+18. CRISTAL GENÉRICO — Arquivista Prismático
+Modelo e rig: núcleo transparente com fragmentos orbitais.
+Idle e locomoção: marcha curiosa e cabeça inclinada; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: organiza fragmentos em projeção de memória e aponta caminho.
+Áudio e VFX: notas cristalinas.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+19. OBSIDIANA — Fortaleza Abissal
+Modelo e rig: blocos negros maciços e juntas estreitas.
+Idle e locomoção: marcha muito pesada com pausa de apoio; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: finca pés, fecha placas sobre o núcleo e absorve impacto.
+Áudio e VFX: grave pétreo e marcas profundas discretas.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+20. OBSIDIANA CHORONA — Guardião do Lamento
+Modelo e rig: fissuras violetas e placas negras.
+Idle e locomoção: marcha arrastada com pulsos internos; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: fissuras acendem ao absorver dano, braços se abrem para barreira.
+Áudio e VFX: eco profundo e gotas luminosas.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+21. REDSTONE — Autômato Lógico
+Modelo e rig: chassi com trilhas de redstone.
+Idle e locomoção: passos em ciclos regulares; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: dedos acionam interfaces e luz percorre circuitos conforme lógica.
+Áudio e VFX: cliques de relé.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+22. MAGMA — Fornalha Viva
+Modelo e rig: crosta vulcânica e núcleo incandescente.
+Idle e locomoção: marcha com expansão térmica; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: abre válvulas, direciona jato e fecha para resfriar.
+Áudio e VFX: crepitação e vapor.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+23. NETHERITA — Marechal Infernal
+Modelo e rig: armadura escura compacta.
+Idle e locomoção: marcha militar estável; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: encaixa placas frontais e avança protegendo aliado.
+Áudio e VFX: metal abafado e brasas esparsas.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+24. MITHRIL — Dançarino de Prata
+Modelo e rig: silhueta esguia prateada.
+Idle e locomoção: corrida leve com pivôs rápidos; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: esquiva lateral, corta em arco e retorna à guarda.
+Áudio e VFX: assobio metálico.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+25. ADAMANTITA — Colosso Inquebrável
+Modelo e rig: colosso de camadas grossas.
+Idle e locomoção: passos lentos com compressão das juntas; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: trava joelhos e distribui impacto pelas placas em sequência.
+Áudio e VFX: estrondo amortecido.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+26. ORICALCO — Condutor Régio
+Modelo e rig: engrenagens dourado-avermelhadas.
+Idle e locomoção: marcha de torque constante; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: gira volantes internos e conecta condutor arcano à ferramenta.
+Áudio e VFX: zumbido crescente.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+27. CRISTAL DE MANA — Reservatório Vivo
+Modelo e rig: reservatório translúcido central.
+Idle e locomoção: passos cautelosos; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: abre canais nos braços e transfere fluxo em pulsos, fecha válvulas ao saturar.
+Áudio e VFX: borbulhar mágico.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+28. FOGO ELEMENTAL — Coração da Chama
+Modelo e rig: chamas em torno de núcleo flutuante.
+Idle e locomoção: locomoção por ondulação baixa; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: comprime chama, libera anel e recupera volume.
+Áudio e VFX: crepitação direcional.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+29. ÁGUA ELEMENTAL — Guardião das Marés
+Modelo e rig: corpo líquido com núcleo suspenso.
+Idle e locomoção: deslocamento fluido com ondas; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: estende braços em corrente, envolve aliado e recolhe água.
+Áudio e VFX: som de maré.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+30. TERRA ELEMENTAL — Titã Tectônico
+Modelo e rig: massa de terra com pedras e raízes.
+Idle e locomoção: passos firmes e flexão de joelhos; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: mergulha mãos no solo e ergue cobertura em etapas.
+Áudio e VFX: terra desmoronando.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+31. VENTO ELEMENTAL — Peregrino dos Céus
+Modelo e rig: fitas de ar em torno de núcleo.
+Idle e locomoção: flutuação com inclinação nas curvas; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: enrola correntes e libera impulso ascendente.
+Áudio e VFX: vento direcional.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+32. RELÂMPAGO ELEMENTAL — Arauto da Tempestade
+Modelo e rig: arcos elétricos contidos em núcleo.
+Idle e locomoção: deslocamento rápido com antecipação; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: concentra carga nos braços, avança e descarrega em sequência.
+Áudio e VFX: trovão curto.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+33. LUZ ELEMENTAL — Farol Vivo
+Modelo e rig: silhueta de luz com placas translúcidas.
+Idle e locomoção: marcha suave; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: abre leque luminoso e sustenta barreira com braços estendidos.
+Áudio e VFX: harmonia clara.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+34. SOMBRAS ELEMENTAL — Vigia do Crepúsculo
+Modelo e rig: manto de sombras com olhos discretos.
+Idle e locomoção: passos silenciosos e postura baixa; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: dissolve contorno, projeta distração e recompõe silhueta.
+Áudio e VFX: sussurro abstrato.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+35. CELESTIAL — Sentinela do Firmamento
+Modelo e rig: núcleo estrelado e anéis orbitais.
+Idle e locomoção: levitação estável; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: alinha anéis e projeta proteção em órbita.
+Áudio e VFX: sinos espaciais.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+36. VAZIO — Carcereiro do Abismo
+Modelo e rig: núcleo escuro com fragmentos suspensos.
+Idle e locomoção: deslocamento lento e antinatural; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: aproxima fragmentos, forma campo de contenção e libera gradualmente.
+Áudio e VFX: grave abafado.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+37. HÍBRIDO — Quimera Modular
+Modelo e rig: chassi de dois núcleos distinguíveis.
+Idle e locomoção: marcha muda conforme módulo; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: recolhe um conjunto de placas antes de ativar o outro.
+Áudio e VFX: combinação sonora sem sobreposição excessiva.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+38. ANCESTRAL — Memória da Terra
+Modelo e rig: pedra antiga com inscrições gastas.
+Idle e locomoção: marcha solene e pausas contemplativas; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: toca artefato, ilumina inscrições em sequência e demonstra gesto aprendido.
+Áudio e VFX: eco ritual.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+39. LENDÁRIO — Guardião do Juramento
+Modelo e rig: armadura de juramento com núcleo singular.
+Idle e locomoção: postura heroica sem exagero; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: assume postura da especialização, anuncia técnica e termina em recuperação visível.
+Áudio e VFX: motivo musical curto.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+40. GELO ELEMENTAL — Soberano da Geada
+Modelo e rig: núcleo frio com espinhos de gelo.
+Idle e locomoção: deslize controlado e passos cristalinos; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: reúne geada entre mãos e ergue cristais em sequência.
+Áudio e VFX: estalos congelantes.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+41. GRANITO — Martelo da Montanha
+Modelo e rig: ombros graníticos e punhos de impacto.
+Idle e locomoção: aceleração lenta e corrida curta; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: inclina tronco, investe e freia com ambos os pés.
+Áudio e VFX: cascalho e impacto grave.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+42. DIORITO — Escudo Mosaico
+Modelo e rig: mosaico de placas claras e escuras.
+Idle e locomoção: marcha equilibrada; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: gira placas ao redor do ponto atingido e recompõe guarda.
+Áudio e VFX: cliques pétreos.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+43. ANDESITO — Operário de Precisão
+Modelo e rig: braços finos com contrapesos.
+Idle e locomoção: passos medidos; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: estabiliza cotovelo e manipula peças com pinça articulada.
+Áudio e VFX: raspagem leve.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+44. ARDÓSIA PROFUNDA — Vigia Subterrâneo
+Modelo e rig: corpo baixo de ardósia.
+Idle e locomoção: marcha agachada em túneis; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: encosta ouvido mineral no chão e abre suportes dorsais.
+Áudio e VFX: vibração subterrânea.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+45. BASALTO — Sentinela Vulcânica
+Modelo e rig: colunas de basalto articuladas.
+Idle e locomoção: marcha escalonada; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: estende segmentos para subir e ancora mãos em apoio válido.
+Áudio e VFX: rocha raspando.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+46. PEDRA-NEGRA — Guardião da Cidadela
+Modelo e rig: armadura angular escura.
+Idle e locomoção: marcha compacta de guarda; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: gira de lado em corredor e fecha escudo frontal.
+Áudio e VFX: impacto seco.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+47. CALCITA — Purificador Mineral
+Modelo e rig: placas claras porosas e filtros visíveis.
+Idle e locomoção: passos delicados; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: abre filtro, bombeia água e troca cartucho.
+Áudio e VFX: gotejamento e som calcário.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+48. TUFO — Amortecedor de Impacto
+Modelo e rig: corpo poroso volumoso.
+Idle e locomoção: marcha com amortecimento; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: abre braços, recebe carga e comprime placas ao aterrissar.
+Áudio e VFX: impacto abafado.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+49. CARVALHO — Protetor do Pomar
+Modelo e rig: galhos largos e folhas de carvalho.
+Idle e locomoção: marcha acolhedora; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: abaixa para plantar e entrelaça galhos em escudo.
+Áudio e VFX: folhas e madeira.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+50. CARVALHO ESCURO — Vigia da Floresta
+Modelo e rig: tronco escuro e copa densa.
+Idle e locomoção: marcha furtiva; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: agacha entre vegetação, abre copa sobre aliado e recolhe galhos.
+Áudio e VFX: rangido baixo.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+51. BÉTULA — Mensageiro Branco
+Modelo e rig: casca clara e pernas longas.
+Idle e locomoção: corrida leve; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: abre placa sinalizadora e entrega item com gesto preciso.
+Áudio e VFX: batidas ocas.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+52. PINHEIRO — Guardião Boreal
+Modelo e rig: tronco cônico e resina visível.
+Idle e locomoção: marcha firme na neve; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: extrai resina de reservatório e sela junta ou lança fio aderente.
+Áudio e VFX: estalo de pinho.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+53. ACÁCIA — Corredor da Savana
+Modelo e rig: ramos angulares e pernas flexíveis.
+Idle e locomoção: corrida com passadas longas; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: muda direção com inclinação e apoio lateral.
+Áudio e VFX: madeira seca.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+54. SELVA — Guardião das Copas
+Modelo e rig: braços alongados e cipós.
+Idle e locomoção: marcha flexível; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: testa apoio, escala alternando mãos e recolhe frutos.
+Áudio e VFX: folhas tropicais.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+55. MANGUE — Engenheiro dos Pântanos
+Modelo e rig: raízes arqueadas e pés largos.
+Idle e locomoção: marcha alta na lama; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: finca raízes e estende apoio para travessia.
+Áudio e VFX: sucção de lama.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+56. CEREJEIRA — Jardineiro das Pétalas
+Modelo e rig: copa rosada e mãos delicadas.
+Idle e locomoção: marcha tranquila; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: poda com gestos precisos e libera pétalas em espiral baixa.
+Áudio e VFX: folhas suaves.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+57. BAMBU — Acrobata Modular
+Modelo e rig: segmentos de bambu com juntas elásticas.
+Idle e locomoção: corrida saltitante; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: comprime pernas, salta e estende módulos de andaime.
+Áudio e VFX: estalos ocos.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+58. CARVALHO PÁLIDO — Vigia Silencioso
+Modelo e rig: casca pálida e rosto discreto.
+Idle e locomoção: marcha contida; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: congela postura para observar e sinaliza com inclinação de galhos.
+Áudio e VFX: silêncio e ruído mínimo.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+59. CARMESIM — Guardião Micelial Rubro
+Modelo e rig: filamentos rubros e placas fúngicas.
+Idle e locomoção: marcha pulsante; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: ajoelha e conecta filamentos ao substrato.
+Áudio e VFX: som orgânico abafado.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+60. DISTORCIDA — Navegador Turquesa
+Modelo e rig: fungos turquesa e antenas.
+Idle e locomoção: marcha sinuosa; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: ergue antenas e projeta balizas ilusórias.
+Áudio e VFX: notas cavernosas.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+61. ESTANHO — Reparador de Juntas
+Modelo e rig: braços pequenos com ferramentas de solda.
+Idle e locomoção: marcha ágil de oficina; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: fixa peça, aplica solda e testa articulação.
+Áudio e VFX: chiado curto.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+62. PRATA — Exorcista Lunar
+Modelo e rig: placas prateadas e símbolo lunar.
+Idle e locomoção: marcha ritual; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: traça arco com braço e marca alvo com selo.
+Áudio e VFX: toque metálico claro.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+63. ZINCO — Escudo Galvânico
+Modelo e rig: revestimento cinza em camadas.
+Idle e locomoção: marcha estável; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: desliza aplicador sobre metal e mostra desgaste do próprio revestimento.
+Áudio e VFX: raspagem fina.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+64. ALUMÍNIO — Explorador Leve
+Modelo e rig: estrutura leve com aletas.
+Idle e locomoção: corrida rápida; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: abre aletas na queda e flexiona pernas ao pousar.
+Áudio e VFX: assobio leve.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+65. NÍQUEL — Guardião Anticorrosivo
+Modelo e rig: juntas seladas e acabamento acetinado.
+Idle e locomoção: marcha regular; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: abre compartimento, lubrifica e fecha vedação.
+Áudio e VFX: cliques úmidos.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+66. CHUMBO — Cofre Ambulante
+Modelo e rig: cofre blindado de tronco largo.
+Idle e locomoção: marcha muito lenta; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: abre compartimento com travas sequenciais e protege carga.
+Áudio e VFX: ferrolhos graves.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+67. CROMO — Espelho Blindado
+Modelo e rig: placas espelhadas orientáveis.
+Idle e locomoção: marcha precisa; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: gira placas para alinhar reflexão e recolhe ao sofrer dano.
+Áudio e VFX: tilintar metálico.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+68. MANGANÊS — Triturador Adaptativo
+Modelo e rig: mandíbulas industriais e placas grossas.
+Idle e locomoção: marcha forte; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: prensa minério e contrai placas após impactos.
+Áudio e VFX: trituração ritmada.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+69. BISMUTO — Geômetra Iridescente
+Modelo e rig: prismas iridescentes escalonados.
+Idle e locomoção: marcha geométrica; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: desdobra degraus em sequência e recolhe após uso.
+Áudio e VFX: cliques cristalinos.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+70. PLATINA — Catalisador Nobre
+Modelo e rig: corpo polido com cápsulas alquímicas.
+Idle e locomoção: passos cuidadosos; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: dosa reagentes com pinças e gira catalisador.
+Áudio e VFX: borbulhar discreto.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+71. COBALTO — Motor Azul
+Modelo e rig: motor azul e pistões largos.
+Idle e locomoção: marcha potente; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: acelera volante, aciona ferramenta e ventila calor.
+Áudio e VFX: ronco mecânico.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+72. TITÂNIO — Cavaleiro Aerodinâmico
+Modelo e rig: armadura leve com aletas.
+Idle e locomoção: corrida atlética; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: avança em guarda, gira quadril e recupera rapidamente.
+Áudio e VFX: metal leve.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+73. TUNGSTÊNIO — Punho de Alta Densidade
+Modelo e rig: punhos densos e pernas robustas.
+Idle e locomoção: marcha extremamente pesada; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: carrega punho com rotação lenta, golpeia e recupera equilíbrio.
+Áudio e VFX: impacto profundo.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+74. AETHERIUM — Pastor das Alturas
+Modelo e rig: anéis leves e núcleo aéreo.
+Idle e locomoção: flutuação com contrapesos; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: envolve carga em campo e corrige inclinação.
+Áudio e VFX: zumbido aéreo.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+75. DRACONIUM — Dragão Encouraçado
+Modelo e rig: armadura escamada e placas dorsais.
+Idle e locomoção: marcha predatória; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: abre mandíbula ou emissor, inspira, canaliza sopro e ventila costas.
+Áudio e VFX: rugido mecânico original.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+76. ASTRALITA — Cartógrafo Estelar
+Modelo e rig: constelações gravadas e visor.
+Idle e locomoção: marcha exploratória; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: aponta céu, gira mapa orbital e indica rota.
+Áudio e VFX: notas estelares.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+77. NOCTURITA — Caçador Noturno
+Modelo e rig: armadura escura esguia.
+Idle e locomoção: corrida baixa e silenciosa; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: acumula brilho escuro, prepara salto e investe.
+Áudio e VFX: sopro abafado.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+78. LUMINIUM — Engenheiro Fotônico
+Modelo e rig: painéis luminosos e lentes.
+Idle e locomoção: marcha precisa; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: orienta lentes, projeta código e reduz brilho ao descarregar.
+Áudio e VFX: pulsos tonais.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+79. ARCANITA — Tecelão de Runas
+Modelo e rig: runas em placas móveis.
+Idle e locomoção: marcha concentrada; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: desenha símbolos com dedos, encaixa runas e libera feitiço.
+Áudio e VFX: acorde arcano.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+80. CELESTIUM — Escudo das Constelações
+Modelo e rig: placas estelares em formação.
+Idle e locomoção: marcha coordenada; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: abre braços e conecta escudos geométricos entre aliados.
+Áudio e VFX: sinos harmônicos.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+81. UMBRIUM — Guardião do Eclipse
+Modelo e rig: núcleo de eclipse e placas escuras.
+Idle e locomoção: marcha cautelosa; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: fecha anel sobre luz absorvida e abre cobertura sombria.
+Áudio e VFX: grave crescente.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+82. CRISTAL SOLAR — Helióforo
+Modelo e rig: prisma solar com pétalas rígidas.
+Idle e locomoção: marcha voltada à luz; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: abre coletor, acompanha sol e focaliza feixe.
+Áudio e VFX: som quente tonal.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+83. CRISTAL LUNAR — Selênico
+Modelo e rig: cristal lunar crescente.
+Idle e locomoção: marcha suave noturna; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: gira crescente e libera pulso conforme fase.
+Áudio e VFX: notas suaves.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+84. CRISTAL VITAL — Médico Esmeraldino
+Modelo e rig: núcleo verde e braços de assistência.
+Idle e locomoção: passos cuidadosos; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: ajoelha junto ao ferido, aplica reagente e pulsa cura.
+Áudio e VFX: som calmo.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+85. CRISTAL ELEMENTAL — Afinador dos Elementos
+Modelo e rig: quatro facetas elementais.
+Idle e locomoção: marcha neutra; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: recolhe faceta ativa e gira outra para posição central.
+Áudio e VFX: timbre muda por elemento.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+86. CRISTAL DE FOGO — Lança Rubra
+Modelo e rig: prisma rubro e emissor estreito.
+Idle e locomoção: marcha firme; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: alinha emissor, aquece gradualmente e corta em linha.
+Áudio e VFX: chiado térmico.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+87. CRISTAL DE GELO — Conservador Criogênico
+Modelo e rig: cristais azulados e reservatório frio.
+Idle e locomoção: passos curtos; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: abre válvula e dispara pulso preciso, fecha após descarga.
+Áudio e VFX: estalos finos.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+88. CRISTAL DE VENTO — Flautista dos Ventos
+Modelo e rig: cristal alongado com canais.
+Idle e locomoção: marcha leve; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: gira canais e emite pulso de pressão direcionado.
+Áudio e VFX: assobio codificado.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+89. CRISTAL DE TERRA — Sismógrafo Vivo
+Modelo e rig: prisma terroso e sensores nos pés.
+Idle e locomoção: marcha pausada; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: finca sensores e projeta leitura localizada.
+Áudio e VFX: vibração curta.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+90. CRISTAL ELÉTRICO — Capacitor Ambulante
+Modelo e rig: capacitores cristalinos e terminais.
+Idle e locomoção: marcha ritmada; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: conecta terminais, pulsa carga e desconecta antes de mover.
+Áudio e VFX: estalos controlados.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+91. CRISTAL ESPIRITUAL — Guardião das Memórias
+Modelo e rig: cristal leitoso com ecos orbitais.
+Idle e locomoção: marcha serena; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: aproxima mãos do núcleo e projeta memória registrada.
+Áudio e VFX: harmonia etérea.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+92. CRISTAL DO VAZIO — Âncora Dimensional
+Modelo e rig: prisma negro e anéis de contenção.
+Idle e locomoção: marcha estável; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: finca âncora, alinha anéis e estabiliza portal.
+Áudio e VFX: grave dimensional.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+93. CRISTAL CELESTIAL — Prisma do Zênite
+Modelo e rig: prisma branco-azulado facetado.
+Idle e locomoção: marcha orientada ao céu; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: gira facetas e direciona escudos ou balizas.
+Áudio e VFX: notas altas discretas.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+94. BRONZE — Centurião Mecânico
+Modelo e rig: armadura bronze e engrenagens.
+Idle e locomoção: marcha de centurião; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: sinaliza formação com braço e troca ferramenta por escudo.
+Áudio e VFX: engrenagens ritmadas.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+95. AÇO REFORÇADO — Engenheiro de Cerco
+Modelo e rig: chassi reforçado com braços de carga.
+Idle e locomoção: marcha pesada; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: abre escoras, ergue módulo e fixa em etapas.
+Áudio e VFX: hidráulica e metal grave.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+96. AÇO NEGRO — Cavaleiro da Penumbra
+Modelo e rig: armadura negra com capa rígida segmentada.
+Idle e locomoção: marcha silenciosa; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: baixa guarda, absorve golpe e responde com arco pesado.
+Áudio e VFX: metal abafado.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+97. LIGA DE MITHRIL — Arauto Veloz
+Modelo e rig: estrutura prateada flexível.
+Idle e locomoção: corrida fluida; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: canaliza mana em movimento e esquiva com breve proteção.
+Áudio e VFX: assobio arcano.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+98. LIGA ARCANA — Mestre das Engrenagens Mágicas
+Modelo e rig: engrenagens com inscrições.
+Idle e locomoção: marcha de oficina; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: gira disco rúnico e acopla ferramenta mecânica.
+Áudio e VFX: cliques e notas sincronizadas.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+99. LIGA CELESTIAL — Paladino do Horizonte
+Modelo e rig: armadura clara e escudo modular.
+Idle e locomoção: marcha protetora; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: interpõe corpo e redistribui placas luminosas aos aliados.
+Áudio e VFX: acorde breve.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+100. LIGA DRACÔNICA — Titã do Sopro
+Modelo e rig: placas dracônicas grossas e válvulas.
+Idle e locomoção: marcha de titã; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: ancora pernas, abre emissor e canaliza sopro, ventila em recuperação.
+Áudio e VFX: grave térmico.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+101. LIGA DE REDSTONE — Maestro da Automação
+Modelo e rig: trilhas de redstone e braços de interface.
+Idle e locomoção: marcha metódica; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: aponta máquinas, alterna canais e desliga circuito com gesto físico.
+Áudio e VFX: relés em sequência.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+102. LIGA ESTRUTURAL DE GOLEMS — Engenheiro dos Titãs
+Modelo e rig: chassi modular com ferramentas dobráveis.
+Idle e locomoção: marcha de engenheiro; derive idle da postura de repouso e corrida da massa real.
+Animação de assinatura: estabiliza outro golem, remove peça, instala substituta e testa movimento.
+Áudio e VFX: ferramentas e encaixes.
+Validação individual: verificar contato, custo, interrupção, recuperação, tarefa civil e contrajogo da ficha original; gravar demonstração de cada ação em jogo.
+
+PORTÃO DE QUALIDADE V2
+A equipe de pesquisa deve entregar referências de materiais, folclore e movimentos aos avaliadores antes da produção. O diretor de gameplay aprova a identidade e os storyboards; programador e animador acordam eventos de servidor antes de implementar; áudio segue os eventos aprovados. QA testa cada unidade isoladamente e em equipes, registra falhas e reabre tarefas. Entregar manifesto por golem com IDs de clipes, habilidades, assets, testes e evidências. Nenhuma unidade recebe aprovação apenas por possuir modelo ou animação. As cinco demonstrações relatadas não comprovam todas as novas funções; as outras 97 continuam em desenvolvimento até validação real.

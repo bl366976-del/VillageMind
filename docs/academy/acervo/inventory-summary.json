@@ -1,0 +1,23 @@
+{
+  "observed_branches": 53,
+  "reachable_commits": 160,
+  "path_blob_occurrences": 55911,
+  "unique_path_blob_pairs": 1175,
+  "unique_paths": 1021,
+  "unique_blobs": 1155,
+  "excluded_restricted_path_blob_pairs": 1,
+  "text_blob_candidates": 451,
+  "classification_counts": {
+    "documentation/data": 576,
+    "other": 24,
+    "source/tool": 265,
+    "package-metadata-only": 141,
+    "visual/editable-metadata": 46,
+    "media-metadata-only": 122,
+    "restricted-reference": 1
+  },
+  "scope": "Public repository tree metadata only; text readback separately. No audio or archive bodies downloaded.",
+  "text_blobs_byte_verified": 451,
+  "text_blobs_utf8": 451,
+  "text_bytes_verified": 2399012
+}

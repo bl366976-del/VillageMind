@@ -1,0 +1,267 @@
+VILLAGEMIND | BÍBLIA DE PRODUÇÃO E ROTEIRO EXECUTIVO
+O JURAMENTO DO SOL — REGENTE SOLAR, ORC SUÍNO
+Destinatário: GPT-6.3 Astra e equipe de produção | Revisão consolidada
+
+01 — MANDATO E CONTINUIDADE CANÔNICA
+Execute a implementação no projeto real, não apenas uma descrição. Este capítulo prevalece sobre divergências dos dois documentos-base preservados ao final. O Regente é um porco/javali humanoide, nunca um orc verde: mantenha a cor natural do Piglin Bruto, focinho, orelhas, presas, anatomia suína e estética voxel. O Golem de Ouro é um javali colossal quadrúpede conforme a base, e seu machado deve permanecer reconhecível durante a sucessão. O Deus do Sol, entidade mitológica original, abençoou a relíquia para proteger vidas, não para conceder domínio. A arma guarda ecos dos juramentos de portadores, não controla suas decisões. O orc escolhe seu propósito. A coroa amaldiçoada é um artefato distinto; não confundir com a auréola solar. Seu modelo deve ser idêntico no chão, na mão e na cabeça. A recompensa da morte definitiva é a Espada do Sol: o núcleo da bênção migra do machado para a espada, consumindo a forma anterior; não há dois itens coletáveis. Em uma derrota não letal, o orc conserva a arma. Não confundir as duas rotas.
+
+02 — ROTEIRO PRINCIPAL: O JURAMENTO DO SOL
+Duração indicativa de 75–110 segundos, ajustada à atuação e ao terreno. Cenas opcionais, puláveis e sem bloquear controle em multiplayer. Câmera é apresentação opcional; todos os acontecimentos devem existir no mundo real do jogo. As rubricas não são falas. Legendas PT-BR sincronizadas. Não acelerar a voz para caber em um cronômetro.
+
+ATO I — O SILÊNCIO DO OURO (0–8 s)
+O golpe final interrompe o javali. As patas cedem em sequência; a massa desloca-se para frente. A arma escapa de sua empunhadura, bate, gira e repousa. O som metálico termina antes de uma pulsação grave. Poeira baixa, fragmentos luminosos não coletáveis, respiração que cessa. O núcleo da arma emite três pulsações irregulares. A trilha perde percussão. Plano opcional rente ao chão revela o símbolo solar na lâmina. Uma fenda violeta se abre atrás da arma, sem modificar blocos. O contraste entre âmbar e violeta guia o olhar.
+
+ATO II — A ESCOLHA (8–23 s)
+O Piglin Bruto vanilla atravessa o portal com seu machado de ouro. Para, fareja, observa a arma própria e a relíquia. Alterna o olhar duas vezes; orelhas avançam, sobrancelhas contraem, cabeça inclina. Com um grunhido de desdém, arremessa o machado antigo para o lado. A arma tem trajetória e impacto coerentes, sem loot duplicado. Ele caminha, contorna obstáculos, agacha e aproxima a mão. Hesita por um instante. O portal se fecha atrás dele. A trilha deixa espaço para os passos e o som do cabo tocado.
+
+ATO III — A BÊNÇÃO (23–42 s)
+A palma fecha no cabo e o brilho percorre dedos, braço, peito e olhos. O Piglin recua instintivamente, mas não solta a arma. Um eco distante, sem revelar literalmente a figura divina, sussurra: “A força não é um trono. É um juramento.” O personagem ergue os olhos; seus pés deixam o chão. A levitação respeita teto e colisão. Durante a ascensão, a silhueta cresce continuamente, o focinho permanece suíno, presas e musculatura se desenvolvem, armadura segmentada se encaixa com sons individuais. O machado evolui na mão sem trocar de identidade. Fitas solares orbitam em diferentes planos; não esconder o corpo com uma esfera opaca. No ápice, um breve silêncio antecede o primeiro rugido articulado. A descida é controlada, um pé recebe o peso antes do outro; onda de luz e poeira sem dano gratuito. O novo orc respira e examina a própria mão.
+
+ATO IV — A PRIMEIRA PALAVRA (42–85 s, conforme áudio)
+ORC [espanto íntimo, voz grave ainda insegura]: “Finalmente... a língua dos homens é minha.”
+[Ele toca o próprio focinho, surpreendido pela articulação da voz. Olha para a lâmina.]
+ORC: “O machado sussurra para mim. Carrega as memórias daquele que tombou... suas batalhas, seus juramentos, seu último desejo.”
+[O núcleo responde; ecos visuais discretos do guardião, sem criar outra entidade física.]
+ORC: “Agora compreendo. Este machado foi abençoado pelo próprio Deus do Sol. Não para conquistar reinos... mas para proteger aqueles que não podem lutar.”
+[Fecha a mão, endireita o peito; a voz torna-se segura.]
+ORC: “Assim como o Golem protegeu este mundo, eu também o protegerei. Onde ele caiu, permanecerei de pé.”
+[Ergue a arma, sem ocultar o rosto.]
+ORC: “Que os céus testemunhem o nascimento do Regente Solar! Ai de quem ousar ameaçá-lo!”
+[Desce o machado, olha para o jogador.]
+Se o jogador matou o guardião e está em confronto válido: “Foi sua mão que derrubou o guardião. Diga-me, viajante... sua força serve à proteção ou à conquista?”
+Se o jogador se afasta ou demonstra intenção pacífica, não inventar resposta verbal do jogador; oferecer interação explícita, se suportada. A rota de desafio original permanece disponível e a IA só inicia ataques após a fala ou interrupção legítima. Aliados e espectadores não são punidos pela ação de outro jogador. Não conceder invulnerabilidade artificial durante o discurso.
+
+ATO V — O JULGAMENTO
+A luta deve narrar o caráter: no início, o orc testa o adversário com golpes espaçados; depois adapta distância e defesa a padrões observados; por fim manifesta a bênção solar. Cada ataque é legível e esquivável. Nunca escalar dano secretamente por causa de desempenho do jogador. Frases curtas, sem interromper telegráficos. Se a rota pacífica for implementada, permitir prova de confiança por ações reais e memória, sem entregar a recompensa exclusiva de derrota gratuitamente.
+
+03 — EPÍLOGO PRINCIPAL: O CREPÚSCULO DE UM GUARDIÃO
+Duração sugerida 40–65 s, áudio determina o ritmo. Gatilho: derrota letal legítima confirmada pelo servidor. Não confundir com atordoamento, fuga, unload ou derrota não letal. A morte lógica é confirmada uma vez; o ator visual terminal não causa dano, não recebe novas recompensas e não revive. Em caso de interrupção, concluir o estado e garantir a recompensa legítima.
+Cena 1: a última defesa falha. O orc recua um passo, tenta firmar o pé, finca o machado no chão e apoia ambas as mãos. Um joelho toca o solo, depois o outro. A capa assenta, as placas de armadura apresentam desgaste e as runas apagam progressivamente. Sem gore. A trilha de combate cessa; resta um motivo de cordas e respiração irregular. A câmera opcional mantém jogador e orc no mesmo eixo.
+ORC [olhando a arma, voz baixa]: “Então... foi assim que você se sentiu, velho amigo?”
+[Pausa. A mão desliza pelo símbolo solar.]
+ORC: “Este machado foi abençoado pelo próprio Deus do Sol... Mas somente agora compreendo sua verdadeira bênção.”
+ORC: “Não era a força. Não era a glória. Era a oportunidade de proteger algo maior do que eu mesmo.”
+[Ele ergue a cabeça lentamente, procura o olhar do jogador responsável ou aliado presente. Se não houver jogador, olha o horizonte e usa a variante impessoal. Não mover a câmera do jogador à força.]
+ORC: “Proteger nunca significou ser invencível. Significou ter algo pelo qual valesse a pena cair.”
+Se adversário: “Você venceu. Que sua força jamais se torne a corrente daqueles que não podem se defender.”
+Se aliado: “Meu irmão de batalha... obrigado por me ensinar que até um monstro pode escolher quem deseja ser.”
+[Uma única centelha percorre a armadura. A mão livre se estende na direção do jogador, sem agarrá-lo.]
+ORC: “Viajante... não lamente o meu crepúsculo. Nenhum sol nasceu para brilhar eternamente.”
+ORC: “Quando a escuridão cair sobre este mundo e todos perderem a esperança... seja você o amanhecer.”
+[Silêncio de dois segundos; o olhar permanece firme, um sorriso discreto, orelhas relaxam. Última fala, sem qualquer outra fala posterior:]
+ORC: “Hoje, meu sol se põe... para que o seu possa nascer.”
+Cena 2: a mão perde força, a cabeça baixa. A dissolução começa pelas extremidades e termina no peito; partículas ascendem em espiral lenta. A luz do machado migra para um núcleo que se condensa na Espada do Sol, com guarda e lâmina materializando-se em sequência. O machado desaparece como prop, a espada repousa fisicamente no chão e torna-se coletável uma única vez. A música resolve o tema do nascimento em versão serena. Não exibir texto de vitória sobre a última frase. Se não houver jogador presente, substituir o vocativo por “Que aqueles que vierem depois de mim sejam o amanhecer”, mantendo a última frase apenas quando houver destinatário; variante final impessoal: “Hoje, meu sol se põe... para que outro possa nascer.”
+Derrota não letal: ajoelha, recupera a respiração e diz “O sol não me prometeu vitória. Prometeu-me outra chance de fazer o que é certo.” Não gerar espada nem executar morte.
+
+04 — VIDA ALÉM DO ENCONTRO
+Preserve as cenas complementares do documento-base B como eventos condicionais, não uma sequência obrigatória. Acrescente:
+• O ferreiro: após confiança suficiente, o orc observa um aldeão reparar sua armadura. “Outrora, eu tomava o ouro. Hoje, aprendo a honrar as mãos que o trabalham.” A reparação consome recursos reais e animações de interação.
+• O memorial: ao visitar o local da queda do Golem, deposita uma flor se tiver uma no inventário. “Não conheci seu nome. Mas conheço o peso do seu juramento.” Não criar túmulo destruindo blocos; marcador opcional autorizado.
+• O amanhecer após o cerco: caminha entre aldeões, abaixa a arma e ajuda um ferido se houver mecânica de cura válida. “Não contem os inimigos que caíram. Contem aqueles que voltaram para casa.”
+• A criança e a flor, a defesa da aldeia, a forma divina, a coroa e o reencontro com Piglins mantêm os diálogos e desfechos do anexo B. A flor é um item real; a coroa tem recuperação possível e a corrupção não é mero recolor. Eventos sociais exigem rota de sobrevivência/aliança; não ressuscitar o orc morto para executá-los.
+• Memória persistente: registrar ajuda, agressão, promessas e confiança por jogador, com limites de armazenamento. Rotina de patrulha, descanso, manutenção e observação. Sem teleporte, recursos infinitos ou conhecimento de eventos que não percebeu. Falas com prioridade, cooldown e variação; nunca repetir a cena de nascimento após reload.
+
+05 — COMBATE E MAGIAS: COREOGRAFIA EXECUTÁVEL
+Além dos três ataques originais, implementar progressivamente, com testes e balanceamento:
+• Investida do Javali: abaixa ombros, raspa o pé, avança em linha com correção limitada; impacto físico, recuperação longa, colisão com obstáculos. Rugido de esforço curto.
+• Eclipse da Guarda: cruza o machado diante do peito, forma escudo âmbar semitransparente; defesa direcional, consumo de energia, abertura lateral e recuperação. “Ainda estou de pé!”
+• Lança do Amanhecer: concentra um feixe estreito na lâmina, marca área antes do disparo; projétil com colisão real, dissipação no obstáculo. “Que a luz encontre seu caminho!”
+• Círculo do Guardião: finca a arma e cria proteção temporária para aliados próximos, sem curar inimigos nem atravessar paredes indevidamente. “Fiquem atrás de mim!”
+• Ascensão do Meio-Dia: forma divina temporária, auréola segmentada, placas em órbita, novas poses e ataques combinados. Não conceder invulnerabilidade permanente. Fase final tem janela de vulnerabilidade clara. Ativar em ameaça real e vida baixa conforme a rota; cooldown persistente e limite por encontro.
+Para cada golpe: especificar ID, estado, antecipação, frame/evento de impacto, hitbox, alvo, dano configurável, custo, cooldown, recuperação, interrupção, som, VFX e teste. Começar com parâmetros conservadores e ajustar por playtest; não declarar valores balanceados sem evidência. Nenhum dano a aliados por padrão, nenhuma destruição de blocos sem autorização.
+
+06 — DIREÇÃO DE ATUAÇÃO, SOM E IMAGEM
+Voz original PT-BR, grave e ressonante, com articulação clara e grunhidos suínos discretos. Três registros: descoberta (frágil), juramento (firme), combate (curto e intenso); morte (respiração curta e voz progressivamente baixa, nunca caricatural). Gravar cada frase separadamente, com takes alternativos, arquivos sem música e mapa de visemas. Sincronizar fonemas, mandíbula, focinho, olhos, orelhas, respiração e mãos. Pausas reais; sem boca em loop. Legendas por segmento, identificação de falante e opção de volume. Sons originais ou licenciados, sem imitar atores.
+Trilha: motivo solar original de quatro notas, apresentado em metais suaves no nascimento, percussão e cordas no combate, cordas e coro discreto na morte. Ducking de música sob fala, espacialização, distância e prioridade de voz. Foley por material: metal, couro, pedra, passos, respiração, portal, faíscas e impacto. Evitar clipping de áudio e repetição idêntica.
+VFX: separar núcleo, halo, partículas, decalques temporários e ondas; controlar curvas de emissão, duração e escala. Brilho nunca deve apagar silhueta ou avisos de ataque. Não exigir shader externo. Oferecer níveis baixo/médio/alto, redução de flashes, tremor e câmera desligáveis. Medir FPS e TPS em cenários equivalentes antes/depois; documentar hardware, distância, entidades e configurações. Reduzir partículas distantes e evitar alocações por frame. Não prometer desempenho sem medição.
+
+07 — PRODUÇÃO, GATES E ACEITAÇÃO
+Direção/pesquisa define referências e continuidade; roteiro/atuação prepara storyboard e mapa de falas; arte/rig produz turnarounds e contatos; animação/VFX implementa clipes e efeitos; áudio produz takes e mixagem; engenharia integra estados, IA, combate e persistência; QA independente reprova regressões. Distribuir conforme agentes realmente disponíveis, sem inventar execução. Usar branch, backup e hashes. Primeiro validar a sequência principal e morte, depois eventos sociais e poderes extras. Cada cena exige prova de jogo real, não render conceitual.
+Estados mínimos: guardião derrotado → portal → escolha → contato → ascensão → juramento → desafio/aliança → combate/vida social → derrota não letal ou morte terminal → recompensa entregue. Servidor autoritativo, eventos idempotentes, UUID de encontro, persistência de estado e recompensa, sincronização cliente. Testar reload em cada estado, desconexão, múltiplos jogadores, teto baixo, obstáculos, interrupção, ausência de alvo, aliados, dificuldade pacífica e desempenho. Se a câmera ou o áudio falhar, gameplay continua. Verificar versão real da base, não confiar cegamente nos números do anexo.
+Entregar JAR compilado, fonte, assets editáveis, licenças, manifesto, SHA-256, storyboard, tabela de falas/visemas, relatório de testes e captura real com áudio completo. Registrar o que está funcional, experimental e pendente. Não alegar implementação, teste ou qualidade perfeita sem evidência.
+
+08 — DOCUMENTOS-BASE PRESERVADOS
+Os anexos abaixo mantêm os requisitos originais para evitar perda de escopo. Em conflito, prevalecem as decisões canônicas e o roteiro ampliado acima. Não executar duas versões da mesma cena ou duplicar recompensas.
+
+========== ANEXO A — PROTOCOLO MESTRE ==========
+VILLAGEMIND — PROTOCOLO DE PRODUÇÃO CINEMATOGRÁFICA
+ASTRA 6.3 | REGENTE SOLAR • JAVALI DOURADO • PIGLIN BRUTO • ORC SOLAR • ESPADA DO SOL
+
+MISSÃO
+Atue como diretor criativo, diretor de animação, artista técnico 3D, engenheiro de gameplay e líder de qualidade de um estúdio de jogos profissional. Refatore e evolua o encontro do Regente Solar do VillageMind, usando o código e os modelos existentes como ponto de partida, não como limite artístico. O objetivo é uma sequência memorável, com narrativa, atuação, peso, iluminação, som, efeitos e combate verdadeiramente implementados no Minecraft, não uma simples maquete, vídeo conceitual ou troca de texturas. A qualidade deve estar no nível dos melhores mods cinematográficos, respeitando a linguagem voxel do Minecraft e sua performance.
+
+1 — ORGANIZAÇÃO E RESPONSABILIDADE
+• Examine o JAR experimental, o projeto fonte, arquivos de geometria, animações, texturas, efeitos, lógica de entidades, dados persistentes, sons e provas de teste fornecidos. Identifique dependências, versão Java/Fabric e contratos existentes antes de editar. Preserve todos os demais recursos do mod e compatibilidade de mundos. Crie branch/backup e registre hash de referência.
+• Distribua trabalho entre especialistas de direção/pesquisa, design/concept, rig/modelagem, animação, VFX, áudio/voz, engenharia de IA/gameplay e QA independente conforme concorrência disponível. Todos compartilham referências aprovadas e dados técnicos; o crítico joga e aponta erros antes da aprovação, sem proteger o trabalho dos outros agentes.
+• Não finja ter usado um modelo, ferramenta, plugin ou cliente que não esteja disponível. Não invente resultado, screenshot, benchmark ou teste. Se uma ferramenta não estiver disponível, use alternativa legítima e documente o limite. Não compre créditos ou dependa de serviços externos em runtime sem autorização.
+
+2 — DIREÇÃO DE ARTE E MODELAGEM
+• Fase 1: Golem de Ouro como javali colossal, poderoso e ancestral, não humano de ouro genérico. Silhueta baixa, robusta, presas, massa muscular e armadura dourada forjada com detalhes, desgaste, rebites e relevos solares. Machado de batalha enorme com lâmina legível, proporções coerentes, empunhadura e pivôs físicos. Materiais distintos (ouro, metal escuro, couro, rocha, brilho mágico) e texturas pixel art trabalhadas à mão. Nada de robô genérico, membros prismáticos sem articulação ou paleta chapada.
+• O Piglin Bruto inicial deve ser o mob vanilla real, com machado de ouro real; manter sua identidade visual e proporções enquanto age.
+• Fase 2: Orc Solar enorme, atlético, musculoso e intimidante, com rosto orgânico, presas, mandíbula articulada, olhos expressivos, orelhas, cabelo/crista, torço e armadura de guerreiro solar. Armadura encaixada ao corpo, silhueta imponente, placa de peito com símbolo do sol, assimetria deliberada, ombreiras, botas, manoplas, cinturão, saia/tasset e capa segmentada. Evitar excesso de cubos decorativos; cada peça representa material, articulação ou função. Preservar escala colossal, sem encolher o personagem. O machado da fase final evolui da arma herdada; a mudança deve ser uma metamorfose visual contínua, não uma substituição aleatória.
+• Entregar atlas editáveis com UVs coerentes, rig hierárquico, pivôs corretos, arquivos de origem (.bbmodel/.blend quando o pipeline suportar), texturas próprias e renderizações ortográficas e em ação. Auditá-los em diferentes ângulos e distância real de gameplay.
+
+3 — ROTEIRO DO ENCONTRO: DIREÇÃO DRAMÁTICA E ATUAÇÃO
+A sequência acontece no jogo após a derrota legítima do Golem de Ouro por um jogador. Sem criar portal funcional permanente ou destruir blocos/paisagem do jogador.
+A. Derrota do javali: queda pesada com desaceleração natural; machado se solta, bate no chão, raspa, vibra e produz som metálico, poeira e runas solares. Não some abruptamente. Preserve o machado como prop temporário não coletável durante o ritual.
+B. Portal do Nether: abertura gradual espacial com rachaduras roxas, obsidiana irregular, membrana pulsante e partículas em profundidade. Iluminação e som em camadas; portal claramente legível, sem ser uma placa plana genérica. Um Piglin Bruto real emerge, armado com seu machado de ouro.
+C. Atuação: o Bruto para, olha para seu próprio machado, gira o pulso, avalia e movimenta a cabeça. Percebe o machado solar no chão, alterna o olhar entre as armas, inclina o corpo com surpresa/interesse, despreza sua arma e arremessa a própria para o lado com antecipação, trajetória em arco, peso e som ao cair. O machado descartado não pode duplicar loot. O Bruto CAMINHA fisicamente até a arma solar, sem teleporte.
+D. Contato: ele se agacha dobrando joelhos/quadril, estica a mão, palma encontra exatamente o cabo. Com transferência contínua chão→mão, o machado inclina e sobe junto ao pulso; nada de arma flutuando longe da mão, clipping ou duas cópias simultâneas. No contato, magia dourada sobe pelas mãos, braços e corpo, com um clarão localizado, impacto sonoro, vibração, runas no chão e chamas solares.
+E. Ascensão: o Bruto começa a brilhar e levitar. Mostrar subida lenta com aceleração suave, pés distantes do chão e sombra/energia ancoradas, ápice dramático e aterrissagem. Ajustar a altura ao espaço livre (teto e colisão); não atravessar blocos nem teleportar entidades. A transformação acontece DURANTE a levitação. Corpo cresce por etapas, rosto muda para Orc, presas/mandíbula se desenvolvem, fragmentos reais da armadura vêm em órbita e se encaixam; cada peça tem trajetória, rotação e som de encaixe. O machado se transforma e acompanha a mão real ao longo de toda a metamorfose. Usar brilho volumétrico/translúcido, faixas luminosas, partículas em escala hierárquica e silhueta legível. A magia precisa ser espetacular, porém não esconder o personagem com uma bola opaca ou chuva aleatória de partículas. A levitação culmina em uma descida poderosa, aterrissagem sincronizada, onda curta de energia e revelação do Orc real.
+F. Revelação e juramento: pose principal marcante, olhar voltado ao jogador, respiração, mão ajustando o machado e expressões faciais. Sem ficar imóvel como estátua enquanto fala. O Orc diz, em português brasileiro, com voz grave, imponente, inteligível e teatral, sem imitação de ator ou obra existente:
+
+“Finalmente... a língua dos homens é minha. O machado sussurra para mim. Assim como o Golem protegeu este mundo, eu também o protegerei. Que os céus testemunhem o nascimento do Regente Solar! Ai de quem ousar ameaçá-lo!”
+
+• A história é a arma despertando consciência e dever de proteção. A fala precisa parecer integrada ao nascimento do personagem, não uma locução externa.
+• Sincronize mandíbula, abertura da boca, pausa, respiração, sobrancelhas, olhos e discretos acenos com o áudio. Prefira alinhamento fonético/visemas; se não for viável, envelope de áudio bem calibrado por frame com interpolações suaves. Evite atraso causado por TPS variável; use relógio de reprodução no cliente, sincronizado ao evento servidor. Boca fecha em pausas, gestos sustentam as frases e não há looping aleatório. A voz é ouvida dentro do Minecraft, som espacial, com legendas localizadas. O primeiro juramento acontece uma única vez, sem repetição em reload; evite atacar enquanto declama, mas não invente invulnerabilidade.
+
+3.1 — ROTEIRO CINEMATOGRÁFICO APRIMORADO: “O JURAMENTO DO SOL”
+A cena conta a história de uma arma que conserva a vontade do antigo guardião. Quando o Javali Dourado cai, o poder não morre: procura um novo portador. O Piglin Bruto começa como um guerreiro curioso e arrogante, mas o contato com a arma desperta a consciência, a língua e o dever de proteger. O Orc que nasce não é um monstro aleatório: é o sucessor do Golem. Essa mudança de intenção precisa ser percebida nos gestos, nas pausas, na voz e na reação ao jogador.
+
+ATO I — O FIM DO GUARDIÃO (aprox. 0–4 s)
+O último golpe interrompe o ataque do javali. Seu corpo pesa, resiste por um instante e cai com consequências físicas. O machado desliza para longe, raspando o piso. Silêncio breve; só a respiração do jogador e o som do metal cessando. Uma pulsação dourada percorre a arma como um coração. As runas surgem discretamente, e o portal do Nether abre atrás dela com um som crescente, sem destruir a área. O contraste é intencional: o roxo do Nether e o âmbar vivo do poder solar.
+Câmera opcional: plano baixo do machado; depois recuo mostrando a abertura do portal. Não inventar enquadramento no jogo nem ocultar uma queda pobre; a cena deve funcionar da perspectiva normal do jogador.
+
+ATO II — A ESCOLHA (aprox. 4–10 s)
+O Piglin Bruto emerge com o próprio machado de ouro apoiado no ombro, postura de confiança. Examina a arma que carrega, ouvindo um pequeno sinal mágico. Sua atenção muda para o brilho do machado caído. Ele alterna o olhar, inclina a cabeça, compara os tamanhos das lâminas e faz uma breve reação de desprezo. Com movimento convincente do pulso e do ombro, arremessa seu velho machado para o lado; vemos a trajetória e ouvimos a batida. O Bruto relaxa a mão que ficou vazia e caminha na direção da nova arma, curioso, sem pressa artificial. As runas intensificam o brilho a cada passo, sem colecionáveis duplicados.
+Câmera opcional: plano três-quartos que mantém ambas as armas no enquadramento; corte de detalhe no olhar e no descarte, depois acompanhamento dos passos. O jogador precisa enxergar claramente que o Bruto escolheu trocar de arma.
+
+ATO III — O DESPERTAR (aprox. 10–15 s)
+Ele se inclina, alcança o cabo e hesita antes de tocá-lo. Quando a palma fecha no cabo, um estalo de energia percorre a arma, o braço e os olhos. Um sussurro mágico original, breve e abstrato, dá a impressão de que a memória do Golem o chamou; não é necessário explicar tudo com outra voz. O Bruto tenta resistir por um instante, abre a mão esquerda e olha para ela, assustado com a energia que emerge. A energia o sustenta e seus pés se afastam do piso. O machado permanece seguro na mão. Símbolos orbitais, fitas de energia e partículas douradas desenham a ascensão, sem mascarar a anatomia. Enquanto flutua, o corpo cresce, o rosto se transforma, músculos e presas se definem, a armadura nasce em fragmentos que se encaixam fisicamente, e o machado evolui na própria empunhadura. No auge, ele abre os braços de forma expressiva, de posse da consciência que acaba de despertar. Desce intencionalmente, apoia um pé e depois o outro, com impacto pesado, poeira dourada e uma onda curta que se dissipa sem ferir ninguém nem alterar o terreno.
+Câmera opcional: travelling de baixo para cima acompanhando o corpo, lateral oposta à lâmina, revelando o rosto e a mudança de escala; plano aberto no auge, aproximação na aterrissagem. Não cortar a cabeça, os pés ou o machado.
+
+ATO IV — O JURAMENTO (aprox. 15–30 s, duração adaptada ao áudio real)
+O novo Orc Solar abre os olhos. Pela primeira vez compreende a própria voz. Olha a mão livre, depois a lâmina, e fala com surpresa contida que progride para convicção e autoridade. A voz começa quase como uma descoberta e cresce gradualmente; não usar gritos constantes, voz sintética abafada ou fala monotônica. A frase aprovada deve ser mantida inteira:
+
+“Finalmente... a língua dos homens é minha.” [Pausa. Ele observa as próprias mãos; respiração profunda.]
+“O machado sussurra para mim.” [O olhar se volta à lâmina; o núcleo reage com uma pulsação dourada.]
+“Assim como o Golem protegeu este mundo, eu também o protegerei.” [Fecha a empunhadura e endireita o peito como um juramento.]
+“Que os céus testemunhem o nascimento do Regente Solar!” [Ergue a arma em pose heroica; energia percorre a lâmina.]
+“Ai de quem ousar ameaçá-lo!” [O rosto endurece; abaixa lentamente o machado com controle.]
+
+Se o jogador for de fato o responsável pela morte do guardião e estiver em condição válida de confronto, o Orc finalmente identifica quem está ali. Uma frase curta contextual opcional, em voz firme: “Você derrubou o guardião. Agora, responda perante o sol.” Não fazê-lo dizer isso a aldeões, aliados ou espectadores inocentes. Não introduza novas ramificações de combate sem testar as condições da IA. A fala original inteira acontece uma única vez; a linha contextual só toca se a situação for verdadeira. O jogador pode se mover, esquivar e atacar, sem ficar preso por uma câmera. A IA não inicia ataque novo até terminar a declaração, sem imunidade artificial.
+Câmera opcional: close três-quartos frontal com o rosto e a mandíbula visíveis, arma fora da silhueta do rosto, movimento sutil de ombros/mãos/olhos durante toda a fala, depois recuo para revelar a escala total e a preparação real do primeiro ataque.
+
+ATO V — O DESAFIO E O LEGADO
+Depois do juramento, postura de guarda real, respiração e olhar focado. O primeiro ataque tem antecipação legível e permite reação. Cada golpe tem personalidade, esforço vocal e impacto distinto. Ao ser derrotado legitimamente, o Orc cai de forma digna, não como boneco que desliga: apoia o machado, perde força, ajoelha e libera o poder solar restante em partículas. O núcleo da magia condensa na Espada do Sol, a recompensa real é criada uma única vez e permanece coletável. O jogador pode testar os poderes da espada no mundo. O roteiro termina mostrando que o legado do guardião continua, não com uma explosão aleatória que apaga tudo.
+
+NOTA DE DIREÇÃO: os tempos são referência de atuação, não limite rígido. O áudio, o terreno e a interação real do jogador determinam a duração. Toda a sequência deve ser construída de ações reais e estados sincronizados. Um trailer com câmera pode demonstrar a experiência; não deve substituir o gameplay nem ser apresentado como captura se não for.
+
+4 — ANIMAÇÃO PROFISSIONAL E COMBATE
+Revise todos os clipes, não apenas os cinematográficos: idle com presença e respiração, andar/correr, virar, olhar, agachar, levantar arma, preparar ataque, impacto, follow-through, recuperação, receber dano, queda, morte e transições. Inclua diferentes reações conforme contexto. Aplique antecipação, arcos, inércia, contrapeso, transferência de peso, overlap, squash/stretch apenas coerente com materiais, estabilização dos pés, IK quando apropriado, follow-through de capa/armadura e curvas suaves. Não use rotações rígidas em bloco; mantenha articulações anatômicas. Elimine deslize de pés, snaps, tremores, mãos fora do cabo, clipping de arma, interpenetração de antebraço e lâmina, penetração no chão e escala que muda sem intenção.
+
+Três ataques principais da segunda fase (pode expandir quando equilibrado):
+• Golpe do Sol Nascente: levantada pesada acima do ombro, pausa de antecipação, descida com lâmina real atingindo o solo, fragmentos dourados tridimensionais, rachaduras de luz temporárias sem destruir o terreno, som grave e recoil natural.
+• Corte do Meio-Dia: rotação de quadril/torso, varredura agressiva, arco luminoso espesso, curvo e afiado acompanhando exatamente a trajetória da lâmina, impacto e retorno com contrapeso. Danos somente a alvos realmente atingidos e autorizados.
+• Onda da Coroa Solar: concentra energia com postura de carga, bate ao chão e libera onda volumétrica dourada com crista expansiva, queda de brilho e dissipação, mantendo alcance real, área de aviso e oportunidade de esquiva.
+
+Adicione vocalizações distintas para esforço, rugido, ameaça, impacto, dor e derrota; nunca uma única amostra repetida em todos os golpes. Use camadas originais de Foley (metal, couro, pedra, fogo, energia, respiração), controle de distância e mixagem clara. Não cubra diálogos com rugidos ou efeitos excessivos. Todos os três ataques exigem telegráfico legível, frame de impacto exato, cooldown e recuperação. Respeite jogadores, aldeões e criaturas aliadas, permissionamento nativo Fabric, proteção de blocos, obstáculos, carregamento de chunks e desempenho. Não torne o boss uma máquina de dano sem contrajogo.
+
+5 — ESPADA DO SOL, RECOMPENSA E INTEGRAÇÃO
+Na derrota legítima do Orc, entregar a Espada do Sol única e autenticamente coletável. Modelagem de espada ancestral de energia solar, metal trabalhado, núcleo luminoso e guarda coerente, ícone bonito e visual em primeira/terceira pessoa. Poderes: Arco Solar com corte em crescente tridimensional que percorre a direção efetiva do golpe, e Manto Solar como membrana translúcida, fluida e protetora, não uma gaiola. Consumo, recarga, durabilidade, status e cooldown devem ser reais, persistentes e equilibrados; sem duplicação de itens, drops gratuitos de invocação administrativa ou dano a aliados. Se existirem mecânicas aprovadas na base, preserve-as e expanda só mediante teste.
+
+6 — IMPLEMENTAÇÃO REAL NO FABRIC
+• Trabalhe na versão Minecraft/Fabric declarada nos arquivos (base atual Java 26.4.1, Loader 0.20.1, Fabric API 0.169.5+26.4.1, JDK25). Confirme compatibilidade real na base. Separe servidor autoritativo de cliente; efeitos cosméticos não devem modificar dano, colisões ou blocos. Estado de ritual, ator, temporizadores, permissões, itens e recompensa persistentes, verificados em salvamento/reabertura. Não force chunks nem teleporte mobs.
+• Estado sincronizado para cada ato e evento, serial de ataque, voz única e animações. Não utilize cenas pré-renderizadas como substituto da mecânica. Todos os modelos e efeitos devem aparecer em jogo offline e multiplayer compatível, sem API externa obrigatória. Se implementar câmera/cutscene, que seja opcional e não sequestre o controle do jogador em multiplayer.
+• Teste cenários de terreno aberto/fechado, jogador afastado, desistência, interrupção, morte, logout/reload, dificuldade pacífica, permissões e aliados. O portal e os props são temporários; nenhum item duplicado ou alteração irrecuperável de mundo.
+
+7 — CRITÉRIOS DE QUALIDADE (GATES OBRIGATÓRIOS)
+Não entregue apenas porque compilou. Use gates e itere: (a) conceito/silhueta, (b) rig/contato e UV, (c) animação em poses e mudanças de direção, (d) efeitos e som, (e) código e mecânica, (f) integração, (g) QA independente. Compare quadro a quadro a nova versão com a anterior, corrija falhas reais. Teste a animação em frente, perfil, costas e câmera de jogador; amostre o rig completo em múltiplas fases, inclusive cabo/antebraço próprio, lâmina/cabeça, mãos/torso e pés/chão. Verifique trajetória física da arma e correspondência com a hitbox de ataque e efeitos. Se uma revisão elimina uma colisão mas piora o golpe, não aceite: redesenhe a pose/rig preservando ambos. A qualidade visual deve melhorar sem regressão mecânica.
+
+8 — ENTREGA PROFISSIONAL
+• JAR integrado e compilado; código fonte completo ou overlay reproduzível, arquivos de arte editáveis, texturas e sons com proveniência/licença, manifesto de versões e SHA-256. Não substituir arquivos originais sem backup.
+• Vídeo real dentro do Minecraft mostrando a sequência COMPLETA: derrota do javali, portal, comparação de machados, descarte, contato, levitação, transformação, juramento inteiro com boca animada, combate, recompensa e uso dos poderes. Captura com luz, enquadramentos e proporção legíveis. Preferência 30–60 FPS reais; se a captura original for mais baixa, declarar fps nativo e fps de exportação, sem inventar frames/gameplay. A prova de áudio deve registrar fala inteira e vocalizações durante ações reais. Não mascarar falhas com edição ou música.
+• Comparativo antes/depois, imagens nativas detalhadas, relatório de testes com contagem real e falhas, critérios de aceitação e limitações remanescentes. Não classificar tudo como pronto apenas por existir um arquivo. Se algo falhar, corrigir e testar novamente. Declare o que foi de fato integrado, o que permanece experimental e o que precisa de refinamento.
+
+COMANDO FINAL: Trabalhe com profundidade e bom gosto, sem atalhos baratos. Priorize uma experiência memorável, natural e tecnicamente sólida. O resultado precisa ser um encontro jogável que faz o jogador parar e olhar, não uma apresentação de um modelo quadrado com partículas genéricas. Conclua as etapas, valide no Minecraft real e entregue os arquivos concretos. Não finalize antes de um QA exigente reprovar os pontos fracos e eles serem refinados.
+
+
+========== ANEXO B — ROTEIROS COMPLEMENTARES ==========
+VILLAGEMIND — PROMPT DE ROTEIRO CINEMATOGRÁFICO
+REGENTE SOLAR — ORC SUÍNO
+
+DESTINO: GPT-6.3 Astra / equipe de desenvolvimento do VillageMind
+
+MISSÃO
+Implemente e refine a narrativa, as animações, a dublagem, os efeitos visuais e sonoros e as mecânicas do Regente Solar. Preserve o conteúdo existente e integre as cenas abaixo de forma coerente. Trabalhe com os agentes disponíveis, distribuindo pesquisa, roteiro, programação, modelagem, animação, áudio e controle de qualidade. Não declare concluído o que não foi implementado e testado.
+
+1. IDENTIDADE VISUAL OBRIGATÓRIA
+O Regente Solar é um ORC SUÍNO: um porco ou javali humanoide, originado de um Piglin Bruto. Não é um orc verde convencional. Preserve a coloração natural do Piglin, o focinho suíno, as orelhas, as presas e os traços reconhecíveis da espécie. Após a transformação, apresente musculatura robusta, armadura dourada, runas solares, olhos luminosos e mandíbula articulada para a fala. Mantenha a estética voxel do Minecraft com acabamento profissional. O machado deve ser a mesma relíquia do Golem de Ouro, com continuidade visual entre todas as cenas. A coroa, quando presente, também deve manter o mesmo modelo no chão, nas mãos e na cabeça.
+
+2. ROTEIRO — O DESPERTAR DO REGENTE SOLAR
+O Piglin Bruto atravessa o portal, observa seu próprio machado de ouro e percebe o machado do Golem de Ouro caído no chão. Alterna o olhar entre as armas, demonstra curiosidade, descarta sua arma antiga e se aproxima da relíquia. Ao tocá-la, seu corpo começa a brilhar e flutuar. Veias douradas percorrem sua pele, partículas solares giram ao redor e seu coração pulsa como um tambor de guerra. A transformação acontece no ar, preservando seus traços suínos. Ele escuta as memórias e o juramento do Golem.
+
+ORC (voz grave, inicialmente confusa):
+“Finalmente... a língua dos homens é minha. Que os céus testemunhem o nascimento do Regente Solar!”
+“Este machado sussurra para mim... Carrega as memórias daquele que tombou. Seus juramentos, suas batalhas... seu último desejo.”
+“Onde ele protegeu, eu protegerei. Onde ele caiu, permanecerei de pé!”
+
+Ele aterrissa, produzindo uma onda de energia dourada, observa suas novas mãos e ergue o machado em direção ao céu. Sincronize a boca, o focinho, a mandíbula e os gestos com cada fala.
+
+3. ROTEIRO — O ENCONTRO COM UMA CRIANÇA ALDEÃ
+Uma criança se aproxima enquanto os adultos recuam assustados. O orc abaixa o machado, ajoelha-se e observa a criança com curiosidade.
+ORC: “Não teme minha aparência, pequena criatura? Curioso... Os adultos enxergam um monstro. Você enxerga apenas alguém.”
+A criança entrega uma flor. Ele a segura cuidadosamente.
+ORC: “Já carreguei ouro, armas e troféus... Mas jamais algo tão frágil. Vá, pequena. Enquanto eu estiver aqui, nenhum mal tocará sua casa.”
+Desenvolva um vínculo especial com as crianças da aldeia, associado à reputação e à memória do personagem.
+
+4. ROTEIRO — A CHEGADA DO EXÉRCITO INIMIGO
+Uma horda de saqueadores aproxima-se durante uma tempestade. O orc caminha até a entrada da aldeia, arrastando o machado, cuja lâmina produz faíscas douradas.
+ORC: “Vocês vieram buscar riquezas? Território? Sangue? Encontrarão apenas a consequência de sua arrogância.”
+“Atrás de mim existem vidas que jurei proteger. À minha frente... existem aqueles que cometeram o erro de ameaçá-las.”
+Ele ergue a arma, invoca uma coluna solar e assume postura de combate.
+ORC: “VENHAM! QUE O SOL JULGUE SUAS ALMAS!”
+
+5. ROTEIRO — O DESPERTAR DA FORMA DIVINA
+Quando sua vida estiver criticamente baixa e a aldeia ameaçada, ele poderá desbloquear temporariamente sua forma divina. O ambiente escurece, uma auréola solar aparece, fragmentos da armadura levitam e o machado manifesta energia celestial.
+ORC: “Meu corpo pode falhar... meus ossos podem quebrar... mas meu juramento jamais será destruído!”
+“Ó chama eterna, testemunhe minha determinação!”
+“EU SOU A VONTADE DO SOL!”
+Adicione ataques com impactos sísmicos, explosões solares, proteção coletiva, animações exclusivas e limites de duração e recarga.
+
+6. ROTEIRO — A TENTAÇÃO DA COROA
+O orc encontra uma coroa amaldiçoada. Ao colocá-la, escuta vozes, apresenta movimentos inquietos e começa a perder o controle. Use distorções sonoras, tremores, alterações de postura e efeitos visuais que comuniquem a corrupção.
+COROA: “Por que proteger aqueles que deveriam se ajoelhar diante de você? Você nasceu para governar!”
+ORC: “Cale-se! Não confunda minha força com sede de poder!”
+Se resistir:
+ORC: “Um verdadeiro rei não exige que seu povo se ajoelhe. É ele quem permanece de pé quando todos os outros caem!”
+Implemente dois desfechos possíveis: purificação da coroa ou transformação temporária em chefe corrompido. Preserve a possibilidade de recuperação.
+
+7. ROTEIRO — O ENCONTRO COM SEU ANTIGO POVO
+No Nether, o Regente Solar encontra Piglins Brutos que reconhecem sua origem.
+ORC: “Reconheço seus olhos... sua fome... sua devoção ao ouro. Eu também fui escravo desses instintos. Mas descobri algo mais precioso do que qualquer tesouro: um propósito.”
+Caso seja atacado:
+ORC: “Não desejo ferir meus irmãos. Mas não permitirei que destruam aquilo que aprendi a amar.”
+
+8. ROTEIRO — A ÚLTIMA PROMESSA
+Se derrotado definitivamente enquanto protege a aldeia, ele cai de joelhos, apoiado no machado. A energia dourada desaparece gradualmente.
+ORC (voz enfraquecida): “Então... foi assim que você se sentiu, velho amigo?”
+Ele olha para o machado, recordando o Golem de Ouro.
+ORC: “Agora compreendo... Proteger nunca significou ser invencível. Significou ter algo pelo qual valesse a pena cair. Meu sol se põe... mas que o de vocês jamais deixe de nascer.”
+Seu corpo se desfaz em partículas douradas, deixando a relíquia para um futuro sucessor. Evite duplicação de itens e preserve o estado narrativo.
+
+9. DIÁLOGOS DINÂMICOS
+Ataque pesado: “Sinta o peso do sol!”
+Ataque especial: “Que os céus se partam!”
+Bloqueio: “Não passarás!”
+Pouca vida: “Ainda não chegou meu crepúsculo!”
+Protegendo aldeão: “Atrás de mim! Agora!”
+Vitória: “O sol ainda brilha sobre nós.”
+Encontrando ouro: “Outrora, isso era tudo para mim.”
+Encontrando jogador: “Saudações, viajante. Quais são suas intenções?”
+Amizade máxima: “Você não é apenas meu aliado. É meu irmão de batalha.”
+Amanhecer: “Até a noite mais cruel termina diante do sol.”
+Tempestade: “As nuvens podem esconder o sol, mas jamais extingui-lo.”
+Inimigo poderoso: “Finalmente, um adversário digno do meu machado!”
+Visitando o túmulo do Golem: “Seu juramento permanece vivo em mim, velho amigo.”
+
+10. DIREÇÃO ARTÍSTICA E TÉCNICA
+Personalidade: guerreiro brutal em combate, gentil com inocentes, sábio e atormentado pela possibilidade de regressar aos antigos instintos.
+Dublagem: voz original grave, imponente e expressiva em português brasileiro; inclua grunhidos suínos discretos, esforços de ataque, rugidos, respiração, dor e recuperação. Não repita falas excessivamente.
+Animação: sincronização labial por fonemas, mandíbula e focinho articulados, orelhas expressivas, olhar direcionado, antecipação, impacto, recuperação, transições naturais, peso corporal e interação correta com a arma.
+Áudio: trilha orquestral original, motivos solares, impactos metálicos, sons de portal, energia, transformação e ambientes. Equilibre música, voz e efeitos.
+VFX: partículas douradas, runas, halos, ondas de impacto e iluminação compatível com o jogo. Ofereça configurações de intensidade e redução de flashes.
+Gameplay: cenas contextuais, legendas, opção de pular cinematográficas, persistência de eventos, IA coerente, reputação e memória. Evite retirar o controle do jogador sem necessidade, especialmente em multiplayer.
+
+11. VALIDAÇÃO E ENTREGA
+Inspecione o projeto existente antes de alterar arquivos. Adapte as propostas à versão do Minecraft, Fabric e bibliotecas realmente utilizadas. Teste modelos, texturas, animações, áudio, sincronização labial, ataques, eventos narrativos, persistência, multiplayer e desempenho. Registre evidências, arquivos alterados, testes executados e limitações. Corrija regressões antes de concluir. Não confunda conceitos artísticos com recursos funcionais. O objetivo é qualidade cinematográfica com jogabilidade estável e identidade visual inequívoca de ORC SUÍNO.

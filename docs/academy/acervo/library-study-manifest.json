@@ -1,0 +1,1921 @@
+{
+  "summary": {
+    "original_files_downloaded": 114,
+    "original_bytes_downloaded": 66719609,
+    "individual_and_archive_member_records": 232,
+    "unique_original_sha256_count": 175,
+    "published_study_documents": 128,
+    "exact_originals": 112,
+    "redacted_or_text_derivatives": 16,
+    "omitted_unique_objects_reasons": {
+      "logs_qa_brutos_mantidos_na_fonte": 20,
+      "conversas_metadados_privados": 21,
+      "zip_original_privado_com_mistos": 2,
+      "inventarios_e_proveniencia_privada_mantidos_somente_na_fonte": 4
+    },
+    "note": "114 study documents and small study archives materialized, not all project packages/media. Duplicates deduplicated by actual SHA. Private conversations, access metadata, broad historical Library/source inventories, raw QA diagnostics, embedded audio and unsafe mixed archives are not republished. Original Library files remain unchanged. Redacted/text derivatives are not exact originals."
+  },
+  "files": [
+    {
+      "path": "documentacao-coletanea-2026-12-25/22_SISTEMA_MULTIAGENTE.md",
+      "bytes": 4559,
+      "sha256": "002627d5d2e686c0680a78b8ecfb49a019c59118682483dc39836bb81ad23c9e",
+      "original_document_sha256": "002627d5d2e686c0680a78b8ecfb49a019c59118682483dc39836bb81ad23c9e",
+      "original_bytes": 4559,
+      "mode": "exact",
+      "aliases": [
+        "22_SISTEMA_MULTIAGENTE.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/documentacao-coletanea-2026-12-25/22_SISTEMA_MULTIAGENTE.md"
+    },
+    {
+      "path": "prompts-e-diretrizes/VillageMind-Protocolo-7-Agentes.md",
+      "bytes": 8884,
+      "sha256": "0203a1db81cc90b97117a8384c5139ee7de8c925d34bd0ad2d19246ae2c10c1a",
+      "original_document_sha256": "0203a1db81cc90b97117a8384c5139ee7de8c925d34bd0ad2d19246ae2c10c1a",
+      "original_bytes": 8884,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-Protocolo-7-Agentes.md"
+      ],
+      "original_locations_count": 2,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/prompts-e-diretrizes/VillageMind-Protocolo-7-Agentes.md"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind-0.6.0-Manual.md",
+      "bytes": 16845,
+      "sha256": "024c00baea7da4f252ef1632814f435d64b5ad0574967adc4297581f65506c35",
+      "original_document_sha256": "024c00baea7da4f252ef1632814f435d64b5ad0574967adc4297581f65506c35",
+      "original_bytes": 16845,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-0.6.0-Manual.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "provas/C14-historico/traffic.csv",
+      "bytes": 942,
+      "sha256": "03ad4c1f1f595e0791834deb9dbffc81989544945979e3d1cc6b863831f9a28e",
+      "original_document_sha256": "03ad4c1f1f595e0791834deb9dbffc81989544945979e3d1cc6b863831f9a28e",
+      "original_bytes": 942,
+      "mode": "exact",
+      "aliases": [
+        "traffic.csv"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind-0.14.8-Relatorio.md",
+      "bytes": 3415,
+      "sha256": "03e29c8c493176ecb5e0f56887bf502aa136cd2160b27e8607572cf8309bb1be",
+      "original_document_sha256": "03e29c8c493176ecb5e0f56887bf502aa136cd2160b27e8607572cf8309bb1be",
+      "original_bytes": 3415,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-0.14.8-Relatorio.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "prompts-e-diretrizes/VillageMind-Prompt-Mestre-Definitivo-Regente-Solar-Astra-6.3.txt",
+      "bytes": 86242,
+      "sha256": "0610380f63a9de29f0e378ec2e7ab27edcfb709d8b45ebf94af5f648031ac76d",
+      "original_document_sha256": "0610380f63a9de29f0e378ec2e7ab27edcfb709d8b45ebf94af5f648031ac76d",
+      "original_bytes": 86242,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-Prompt-Mestre-Definitivo-Regente-Solar-Astra-6.3 (1).txt",
+        "VillageMind-Prompt-Mestre-Definitivo-Regente-Solar-Astra-6.3.txt"
+      ],
+      "original_locations_count": 2,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/prompts-e-diretrizes/VillageMind-Prompt-Mestre-Definitivo-Regente-Solar-Astra-6.3.txt"
+    },
+    {
+      "path": "documentacao-coletanea-2026-12-25/04_PESQUISAS_CIENTIFICAS.md",
+      "bytes": 45078,
+      "sha256": "06eeec7fbaacd41a2f1f86549e10670423ed5b2a06486e5f842f836917faf107",
+      "original_document_sha256": "06eeec7fbaacd41a2f1f86549e10670423ed5b2a06486e5f842f836917faf107",
+      "original_bytes": 45078,
+      "mode": "exact",
+      "aliases": [
+        "04_PESQUISAS_CIENTIFICAS.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/documentacao-coletanea-2026-12-25/04_PESQUISAS_CIENTIFICAS.md"
+    },
+    {
+      "path": "catalogos-atlas-e-guias/VillageMind_Catalogo_Completo_Golems_102.pdf",
+      "bytes": 142684,
+      "sha256": "07ec0bdb4f80b8fddc099ef98ac5c9ea4546187944a6f49c07fa45bbde0e0b15",
+      "original_document_sha256": "07ec0bdb4f80b8fddc099ef98ac5c9ea4546187944a6f49c07fa45bbde0e0b15",
+      "original_bytes": 142684,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind_Catalogo_Completo_Golems_102.pdf"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Catalogos-01.zip"
+    },
+    {
+      "path": "documentacao-coletanea-2026-12-25/06_INTELIGENCIA_ARTIFICIAL.md",
+      "bytes": 5243,
+      "sha256": "099840658e68d6417105843228d19850ce07873fc2b18508f993e03e3726f2ee",
+      "original_document_sha256": "099840658e68d6417105843228d19850ce07873fc2b18508f993e03e3726f2ee",
+      "original_bytes": 5243,
+      "mode": "exact",
+      "aliases": [
+        "06_INTELIGENCIA_ARTIFICIAL.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/documentacao-coletanea-2026-12-25/06_INTELIGENCIA_ARTIFICIAL.md"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind-C64-Guia-Golemurgia.txt",
+      "bytes": 11987,
+      "sha256": "0cb5caf0f61b7db43bd757b061328a23c2e57923ae236765e69a5a3eb6905ef2",
+      "original_document_sha256": "0cb5caf0f61b7db43bd757b061328a23c2e57923ae236765e69a5a3eb6905ef2",
+      "original_bytes": 11987,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-C64-Guia-Golemurgia.txt"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "matrizes-e-manifestos/C18_INVENTARIO_FONTE.csv",
+      "bytes": 554318,
+      "sha256": "19f193ec8a39f69f5bf218753c44673400f64901c9e5441fc846e3747adb76df",
+      "original_document_sha256": "19f193ec8a39f69f5bf218753c44673400f64901c9e5441fc846e3747adb76df",
+      "original_bytes": 554318,
+      "mode": "exact",
+      "aliases": [
+        "C18_INVENTARIO_FONTE.csv"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "provas/C14-historico/baseline.csv",
+      "bytes": 322,
+      "sha256": "1bddfa16a80a020a697737344bdb489bd737fae1ebcf88b03fb57e2bc3237a34",
+      "original_document_sha256": "1bddfa16a80a020a697737344bdb489bd737fae1ebcf88b03fb57e2bc3237a34",
+      "original_bytes": 322,
+      "mode": "exact",
+      "aliases": [
+        "baseline.csv"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "documentacao-coletanea-2026-12-25/17_MUSICAS_E_EFEITOS_SONOROS.md",
+      "bytes": 4449,
+      "sha256": "1cdd4b99d94acb794d719fa11cd0567fc5bffb0d01d94ed5f22341b045064373",
+      "original_document_sha256": "1cdd4b99d94acb794d719fa11cd0567fc5bffb0d01d94ed5f22341b045064373",
+      "original_bytes": 4449,
+      "mode": "exact",
+      "aliases": [
+        "17_MUSICAS_E_EFEITOS_SONOROS.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/documentacao-coletanea-2026-12-25/17_MUSICAS_E_EFEITOS_SONOROS.md"
+    },
+    {
+      "path": "matrizes-e-manifestos/VillageMind-Matriz-Ultimate.md",
+      "bytes": 10225,
+      "sha256": "1f4be2477e13cb2a59fda38cd246b9ae8f364b7c3200d047ebe928d6a28f170b",
+      "original_document_sha256": "1f4be2477e13cb2a59fda38cd246b9ae8f364b7c3200d047ebe928d6a28f170b",
+      "original_bytes": 10225,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-Matriz-Ultimate.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "documentacao-coletanea-2026-12-25/20_ROADMAP_DE_DESENVOLVIMENTO.md",
+      "bytes": 12480,
+      "sha256": "2294c50c3a0228ed4e2353c1319a5e77b065ebee39533f2e734efb78cd3c6622",
+      "original_document_sha256": "2294c50c3a0228ed4e2353c1319a5e77b065ebee39533f2e734efb78cd3c6622",
+      "original_bytes": 12480,
+      "mode": "exact",
+      "aliases": [
+        "20_ROADMAP_DE_DESENVOLVIMENTO.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/documentacao-coletanea-2026-12-25/20_ROADMAP_DE_DESENVOLVIMENTO.md"
+    },
+    {
+      "path": "catalogos-atlas-e-guias/VillageMind-Atlas-Golens.html",
+      "bytes": 1832471,
+      "sha256": "26693a1886e75765a42b2ede2b55591983d1fe2c018481df3c23e8be624020ad",
+      "original_document_sha256": "26693a1886e75765a42b2ede2b55591983d1fe2c018481df3c23e8be624020ad",
+      "original_bytes": 1832471,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-Atlas-Golens.html"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Catalogos-01.zip"
+    },
+    {
+      "path": "documentacao-coletanea-2026-12-25/01_DOCUMENTO_MESTRE.md",
+      "bytes": 9436,
+      "sha256": "7a4dea604402e461199fc7eb74904d64c01fff95550c500fb6c290bc86d486a2",
+      "original_document_sha256": "2be976bd7c55f077a9e1a3d21809153de383caa18d4f9d60c260da64fe88f576",
+      "original_bytes": 9443,
+      "mode": "redacted_derivative",
+      "aliases": [
+        "01_DOCUMENTO_MESTRE.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [
+        "personal"
+      ],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/documentacao-coletanea-2026-12-25/01_DOCUMENTO_MESTRE.md"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind-0.13.0-Testes.md",
+      "bytes": 15876,
+      "sha256": "300aff0db0fd8d2c86715ccda1677bc280618b01d96ac36934edf37436576d79",
+      "original_document_sha256": "300aff0db0fd8d2c86715ccda1677bc280618b01d96ac36934edf37436576d79",
+      "original_bytes": 15876,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-0.13.0-Testes.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind-C65-Ruinas-e-Golemurgia.txt",
+      "bytes": 3466,
+      "sha256": "3072ab45472f818f671a2261a98d65fac05ea34da248593429afada727b07f5e",
+      "original_document_sha256": "3072ab45472f818f671a2261a98d65fac05ea34da248593429afada727b07f5e",
+      "original_bytes": 3466,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-C65-Ruinas-e-Golemurgia.txt"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "documentacao-coletanea-2026-12-25/08_PROFISSOES_E_ECONOMIA.md",
+      "bytes": 4903,
+      "sha256": "34c35ab1e1d697d52bc699ad7373d708069ae65691901fe16fdd72d75a018665",
+      "original_document_sha256": "34c35ab1e1d697d52bc699ad7373d708069ae65691901fe16fdd72d75a018665",
+      "original_bytes": 4903,
+      "mode": "exact",
+      "aliases": [
+        "08_PROFISSOES_E_ECONOMIA.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/documentacao-coletanea-2026-12-25/08_PROFISSOES_E_ECONOMIA.md"
+    },
+    {
+      "path": "catalogos-atlas-e-guias/VillageMind-102-Colecao.html",
+      "bytes": 398074,
+      "sha256": "35473b46ceea42b600305ae566f5868f2e1b3d6837ea2258834648c7b9aaaab3",
+      "original_document_sha256": "35473b46ceea42b600305ae566f5868f2e1b3d6837ea2258834648c7b9aaaab3",
+      "original_bytes": 398074,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-102-Colecao.html"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Catalogos-01.zip"
+    },
+    {
+      "path": "documentacao-coletanea-2026-12-25/27_FONTES_E_REFERENCIAS.md",
+      "bytes": 6209,
+      "sha256": "318a58701e4c3afdacb50d9e7786be00aeb99c6914e44f700766fbbc6f9baebd",
+      "original_document_sha256": "36b579f4124480e374fce01eb059a88200d6deec12a8a41ba85173e9418137ce",
+      "original_bytes": 7205,
+      "mode": "redacted_derivative",
+      "aliases": [
+        "27_FONTES_E_REFERENCIAS.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [
+        "library_id",
+        "private_chat"
+      ],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/documentacao-coletanea-2026-12-25/27_FONTES_E_REFERENCIAS.md"
+    },
+    {
+      "path": "catalogos-atlas-e-guias/VillageMind-C54-Guia-dos-Slimes.pdf",
+      "bytes": 35914,
+      "sha256": "370b4770090bfecf32df31496adbe56135b87ce99986bca61f36db6004588058",
+      "original_document_sha256": "370b4770090bfecf32df31496adbe56135b87ce99986bca61f36db6004588058",
+      "original_bytes": 35914,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-C54-Guia-dos-Slimes.pdf"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Catalogos-01.zip"
+    },
+    {
+      "path": "documentacao-coletanea-2026-12-25/14_CONSTRUCOES_E_CIVILIZACOES.md",
+      "bytes": 3913,
+      "sha256": "3b3b00bb2338cba5b9dcba9a5dfa77b46276aa3354542a6c40e3c5e0ae975d93",
+      "original_document_sha256": "3b3b00bb2338cba5b9dcba9a5dfa77b46276aa3354542a6c40e3c5e0ae975d93",
+      "original_bytes": 3913,
+      "mode": "exact",
+      "aliases": [
+        "14_CONSTRUCOES_E_CIVILIZACOES.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/documentacao-coletanea-2026-12-25/14_CONSTRUCOES_E_CIVILIZACOES.md"
+    },
+    {
+      "path": "prompts-e-diretrizes/VillageMind_Prompt_Mestre.txt",
+      "bytes": 35908,
+      "sha256": "3c3b7b9398e3e27efea4d8e675cc8cd84b702c563e14f62a86ecff76f5145f8a",
+      "original_document_sha256": "3c3b7b9398e3e27efea4d8e675cc8cd84b702c563e14f62a86ecff76f5145f8a",
+      "original_bytes": 35908,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind_Prompt_Mestre.txt"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/prompts-e-diretrizes/VillageMind_Prompt_Mestre.txt"
+    },
+    {
+      "path": "catalogos-atlas-e-guias/VillageMind-C56-Guia.pdf",
+      "bytes": 3055095,
+      "sha256": "3e866611defdfb23a4616b84baa519514897abca15a3e56538ea6a9a23725ba7",
+      "original_document_sha256": "3e866611defdfb23a4616b84baa519514897abca15a3e56538ea6a9a23725ba7",
+      "original_bytes": 3055095,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-C56-Guia.pdf"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Catalogos-01.zip"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind-Ciclo12-Relatorio.md",
+      "bytes": 5238,
+      "sha256": "43ae8d4d081b0f6b28189c0f21fce0b5963d9c228417e9c1ec9589097a5b4187",
+      "original_document_sha256": "43ae8d4d081b0f6b28189c0f21fce0b5963d9c228417e9c1ec9589097a5b4187",
+      "original_bytes": 5238,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-Ciclo12-Relatorio.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "documentacao-coletanea-2026-12-25/12_MINERIOS_ITENS_E_EQUIPAMENTOS.md",
+      "bytes": 6597,
+      "sha256": "444a5ee9e4ae7d59c76d916691890bb15ee3c5a846a682978e69f302650fdc4b",
+      "original_document_sha256": "444a5ee9e4ae7d59c76d916691890bb15ee3c5a846a682978e69f302650fdc4b",
+      "original_bytes": 6597,
+      "mode": "exact",
+      "aliases": [
+        "12_MINERIOS_ITENS_E_EQUIPAMENTOS.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/documentacao-coletanea-2026-12-25/12_MINERIOS_ITENS_E_EQUIPAMENTOS.md"
+    },
+    {
+      "path": "documentacao-coletanea-2026-12-25/18_TESTES_BUGS_E_CORRECOES.md",
+      "bytes": 3678,
+      "sha256": "44742d761188ba1cd92bdb3b3efc83f605cda7f7e641e6dd1ee88ad36e8fb220",
+      "original_document_sha256": "44742d761188ba1cd92bdb3b3efc83f605cda7f7e641e6dd1ee88ad36e8fb220",
+      "original_bytes": 3678,
+      "mode": "exact",
+      "aliases": [
+        "18_TESTES_BUGS_E_CORRECOES.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/documentacao-coletanea-2026-12-25/18_TESTES_BUGS_E_CORRECOES.md"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind-0.5.0-Manual.md",
+      "bytes": 13202,
+      "sha256": "488291c343903512820a040028b858139a741f9d4ff6403b57ea27cb036ba3af",
+      "original_document_sha256": "488291c343903512820a040028b858139a741f9d4ff6403b57ea27cb036ba3af",
+      "original_bytes": 13202,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-0.5.0-Manual.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "catalogos-atlas-e-guias/VillageMind-C57-Grimorio.pdf",
+      "bytes": 4213095,
+      "sha256": "4a2bf911a16d75caab2aadfb4516eab2cb253f0ac7204baf6b7c85ffdc0d4799",
+      "original_document_sha256": "4a2bf911a16d75caab2aadfb4516eab2cb253f0ac7204baf6b7c85ffdc0d4799",
+      "original_bytes": 4213095,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-C57-Grimorio.pdf"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Catalogos-02.zip"
+    },
+    {
+      "path": "prompts-e-diretrizes/VillageMind_Prompt_Mestre(2).txt",
+      "bytes": 23014,
+      "sha256": "4df0a27742806f2e404981d89ad91cfa5c25e5eb1e5f67c95677e348af3a21c7",
+      "original_document_sha256": "4df0a27742806f2e404981d89ad91cfa5c25e5eb1e5f67c95677e348af3a21c7",
+      "original_bytes": 23014,
+      "mode": "exact",
+      "aliases": [
+        "Prompt_Mestre_Consolidado_2026-12-22.txt",
+        "VillageMind_Prompt_Mestre(2)(1).txt",
+        "VillageMind_Prompt_Mestre(2)(2).txt",
+        "VillageMind_Prompt_Mestre(2).txt"
+      ],
+      "original_locations_count": 8,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/prompts-e-diretrizes/VillageMind_Prompt_Mestre(2).txt"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind-Ciclo9-Relatorio.md",
+      "bytes": 7232,
+      "sha256": "515efa67e50792edc10c11b3c0b2a08fe98de21ca2f93599abdb6a6c688d6278",
+      "original_document_sha256": "515efa67e50792edc10c11b3c0b2a08fe98de21ca2f93599abdb6a6c688d6278",
+      "original_bytes": 7232,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-Ciclo9-Relatorio.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "prompts-e-diretrizes/VillageMind-Prompt-Mestre-Orque-Suino-Plugins.txt",
+      "bytes": 48236,
+      "sha256": "5318a160c3946f21f3171b171e759c8a5dbd8b1020e76d71d453ec05622b53b3",
+      "original_document_sha256": "5318a160c3946f21f3171b171e759c8a5dbd8b1020e76d71d453ec05622b53b3",
+      "original_bytes": 48236,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-Prompt-Mestre-Orque-Suino-Plugins.txt"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/prompts-e-diretrizes/VillageMind-Prompt-Mestre-Orque-Suino-Plugins.txt"
+    },
+    {
+      "path": "provas/C14-historico/README.md",
+      "bytes": 565,
+      "sha256": "5559284f70f8cb2f09ed6640d1a83e4061a26622a3e4835d341d370b0c2c548b",
+      "original_document_sha256": "5559284f70f8cb2f09ed6640d1a83e4061a26622a3e4835d341d370b0c2c548b",
+      "original_bytes": 565,
+      "mode": "exact",
+      "aliases": [
+        "README.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "prompts-e-diretrizes/VillageMind_Prompt_Mestre(1).txt",
+      "bytes": 37077,
+      "sha256": "5747db514d04a583b1b5d6f65ee7185dea6478c3effd9c7e761e260655534373",
+      "original_document_sha256": "5747db514d04a583b1b5d6f65ee7185dea6478c3effd9c7e761e260655534373",
+      "original_bytes": 37077,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind_Prompt_Mestre(1).txt",
+        "VillageMind_Prompt_Mestre.txt"
+      ],
+      "original_locations_count": 3,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/prompts-e-diretrizes/VillageMind_Prompt_Mestre(1).txt"
+    },
+    {
+      "path": "catalogos-atlas-e-guias/Atlas-VillageMind-0.14.0.pdf",
+      "bytes": 7915867,
+      "sha256": "583554abd9c0d1fc696c3ffc59e32a78833402be5ea2bf2dafa1b8e10842c853",
+      "original_document_sha256": "583554abd9c0d1fc696c3ffc59e32a78833402be5ea2bf2dafa1b8e10842c853",
+      "original_bytes": 7915867,
+      "mode": "exact",
+      "aliases": [
+        "Atlas-VillageMind-0.14.0.pdf"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Catalogos-03.zip"
+    },
+    {
+      "path": "prompts-e-diretrizes/VillageMind-Prompt-Mestre-Astra-6.3-Orc-Solar.txt",
+      "bytes": 20758,
+      "sha256": "58bbfb25fa8ccf8f6c92a211425722df820b18d970d577681d73d83487064b08",
+      "original_document_sha256": "58bbfb25fa8ccf8f6c92a211425722df820b18d970d577681d73d83487064b08",
+      "original_bytes": 20758,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-Prompt-Mestre-Astra-6.3-Orc-Solar(1).txt",
+        "VillageMind-Prompt-Mestre-Astra-6.3-Orc-Solar(2).txt",
+        "VillageMind-Prompt-Mestre-Astra-6.3-Orc-Solar.txt"
+      ],
+      "original_locations_count": 3,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/prompts-e-diretrizes/VillageMind-Prompt-Mestre-Astra-6.3-Orc-Solar.txt"
+    },
+    {
+      "path": "prompts-e-diretrizes/VillageMind-Prompt-Mestre-Orque-Suino-Atuacao-Facial.txt",
+      "bytes": 77055,
+      "sha256": "58def7a61e5cd3982fcb84ba2ef7890390477847da4eb2bc740a06bad2de6de7",
+      "original_document_sha256": "58def7a61e5cd3982fcb84ba2ef7890390477847da4eb2bc740a06bad2de6de7",
+      "original_bytes": 77055,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-Prompt-Mestre-Orque-Suino-Atuacao-Facial(1).txt",
+        "VillageMind-Prompt-Mestre-Orque-Suino-Atuacao-Facial.txt"
+      ],
+      "original_locations_count": 2,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/prompts-e-diretrizes/VillageMind-Prompt-Mestre-Orque-Suino-Atuacao-Facial.txt"
+    },
+    {
+      "path": "documentacao-coletanea-2026-12-25/15_DIRECAO_ARTISTICA.md",
+      "bytes": 6006,
+      "sha256": "5a2cd5ef70eefe1c085c19b34899df0e60109cb5cb62b1a30ccf7bfb9161d183",
+      "original_document_sha256": "5a2cd5ef70eefe1c085c19b34899df0e60109cb5cb62b1a30ccf7bfb9161d183",
+      "original_bytes": 6006,
+      "mode": "exact",
+      "aliases": [
+        "15_DIRECAO_ARTISTICA.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/documentacao-coletanea-2026-12-25/15_DIRECAO_ARTISTICA.md"
+    },
+    {
+      "path": "prompts-e-diretrizes/VillageMind_Master_Prompt_Ultimate.txt",
+      "bytes": 41238,
+      "sha256": "5cc6d03185c2f3da0d11631637171366efedbfc7d2c62093059a5e8244fd04c4",
+      "original_document_sha256": "5cc6d03185c2f3da0d11631637171366efedbfc7d2c62093059a5e8244fd04c4",
+      "original_bytes": 41238,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind_Master_Prompt_Ultimate(1).txt",
+        "VillageMind_Master_Prompt_Ultimate(2).txt",
+        "VillageMind_Master_Prompt_Ultimate(3).txt",
+        "VillageMind_Master_Prompt_Ultimate.txt"
+      ],
+      "original_locations_count": 9,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/prompts-e-diretrizes/VillageMind_Master_Prompt_Ultimate.txt"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind-0.14.4-Teste-Cobre-24-12.md",
+      "bytes": 3135,
+      "sha256": "5fabc8e1099e460ecf600ded0ec2007d70f953dece21dc1c9df14b3693c6ca37",
+      "original_document_sha256": "5fabc8e1099e460ecf600ded0ec2007d70f953dece21dc1c9df14b3693c6ca37",
+      "original_bytes": 3135,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-0.14.4-Teste-Cobre-24-12.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "prompts-e-diretrizes/VillageMind-Prompt-Mestre-Orque-Suino-Revisado.txt",
+      "bytes": 46516,
+      "sha256": "60c97d3928ad95c175050698dcfd6b18edba8604db6a585fd7810d3955ad174a",
+      "original_document_sha256": "60c97d3928ad95c175050698dcfd6b18edba8604db6a585fd7810d3955ad174a",
+      "original_bytes": 46516,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-Prompt-Mestre-Orque-Suino-Revisado.txt"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/prompts-e-diretrizes/VillageMind-Prompt-Mestre-Orque-Suino-Revisado.txt"
+    },
+    {
+      "path": "documentacao-coletanea-2026-12-25/25_MATRIZ_DE_RASTREABILIDADE.md",
+      "bytes": 220440,
+      "sha256": "0083cfb74a437e1e4238d08a66d1c52d3016947a792a9b7869ee51f966a332ab",
+      "original_document_sha256": "62389729308fb88adfef57d27c873ea6f88116389b44d0457eb3a3488a73e267",
+      "original_bytes": 220510,
+      "mode": "redacted_derivative",
+      "aliases": [
+        "25_MATRIZ_DE_RASTREABILIDADE.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [
+        "library_id"
+      ],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/documentacao-coletanea-2026-12-25/25_MATRIZ_DE_RASTREABILIDADE.md"
+    },
+    {
+      "path": "documentacao-coletanea-2026-12-25/25_TITA_GATES_CLIPES.csv",
+      "bytes": 2400822,
+      "sha256": "c09e6fe405a632483986553c55c92b83d2a1bf836d21e786fa0e3ee9e90b159d",
+      "original_document_sha256": "624613fb0bab6bf684048f174b87b380d1de77a38839748e9849e162630574a4",
+      "original_bytes": 2403625,
+      "mode": "redacted_derivative",
+      "aliases": [
+        "25_TITA_GATES_CLIPES.csv"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [
+        "library_id"
+      ],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "catalogos-atlas-e-guias/VillageMind-0.6.0-Guia.pdf",
+      "bytes": 2884889,
+      "sha256": "62ce23c1a0cf76ab9be6b668379960377161256688f2942762e39f1972635df4",
+      "original_document_sha256": "62ce23c1a0cf76ab9be6b668379960377161256688f2942762e39f1972635df4",
+      "original_bytes": 2884889,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-0.6.0-Guia.pdf"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Catalogos-04.zip"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind-Ciclo8-Relatorio.md",
+      "bytes": 7829,
+      "sha256": "6710486b1ce667f6230f45d43016499649ff34dfcedc3b6f4ab50db2c049f2a0",
+      "original_document_sha256": "6710486b1ce667f6230f45d43016499649ff34dfcedc3b6f4ab50db2c049f2a0",
+      "original_bytes": 7829,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-Ciclo8-Relatorio.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "relatorios-e-guias/RELATORIO-TITA-C18.md",
+      "bytes": 8960,
+      "sha256": "68c3164cfcf9828820d48af2c9b2f5897b0c8bbfd07a39f791d58c6ac33400ea",
+      "original_document_sha256": "68c3164cfcf9828820d48af2c9b2f5897b0c8bbfd07a39f791d58c6ac33400ea",
+      "original_bytes": 8960,
+      "mode": "exact",
+      "aliases": [
+        "RELATORIO-TITA-C18.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "catalogos-atlas-e-guias/VillageMind-102-Colecao-Estudio.html",
+      "bytes": 476453,
+      "sha256": "6a8b3e8b01ac76b16994e82d0f1c98d226e774eef035ed0842847d484099197a",
+      "original_document_sha256": "6a8b3e8b01ac76b16994e82d0f1c98d226e774eef035ed0842847d484099197a",
+      "original_bytes": 476453,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-102-Colecao-Estudio.html"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Catalogos-04.zip"
+    },
+    {
+      "path": "prompts-e-diretrizes/VillageMind-Prompt-Mestre-Orque-Suino-Legado-do-Guardiao.txt",
+      "bytes": 59118,
+      "sha256": "6b2236138eedd1a26168fe1db9c9320fa94ff0706271fb0fb2a8ab7ee77ada10",
+      "original_document_sha256": "6b2236138eedd1a26168fe1db9c9320fa94ff0706271fb0fb2a8ab7ee77ada10",
+      "original_bytes": 59118,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-Prompt-Mestre-Orque-Suino-Legado-do-Guardiao(1).txt",
+        "VillageMind-Prompt-Mestre-Orque-Suino-Legado-do-Guardiao.txt"
+      ],
+      "original_locations_count": 2,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/prompts-e-diretrizes/VillageMind-Prompt-Mestre-Orque-Suino-Legado-do-Guardiao.txt"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind-0.14.11-Relatorio.md",
+      "bytes": 10042,
+      "sha256": "6f4723308bd695fccd54d704157d906c93c9ec01833234a0901632c4f631e30d",
+      "original_document_sha256": "6f4723308bd695fccd54d704157d906c93c9ec01833234a0901632c4f631e30d",
+      "original_bytes": 10042,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-0.14.11-Relatorio.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "documentacao-coletanea-2026-12-25/26_RELATORIO_DE_AUDITORIA.md",
+      "bytes": 5448,
+      "sha256": "70b56f691385ea94bd8597a26a7b7ba183509a588978d5d663d33c4c32dd19f9",
+      "original_document_sha256": "70b56f691385ea94bd8597a26a7b7ba183509a588978d5d663d33c4c32dd19f9",
+      "original_bytes": 5448,
+      "mode": "exact",
+      "aliases": [
+        "26_RELATORIO_DE_AUDITORIA.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/documentacao-coletanea-2026-12-25/26_RELATORIO_DE_AUDITORIA.md"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind-0.14.6-Relatorio-EXPERIMENTAL.md",
+      "bytes": 6239,
+      "sha256": "74b2de65deb3ea896ca1db21b3d050b8acd0f6740582207e96b3d3753c18b21e",
+      "original_document_sha256": "74b2de65deb3ea896ca1db21b3d050b8acd0f6740582207e96b3d3753c18b21e",
+      "original_bytes": 6239,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-0.14.6-Relatorio-EXPERIMENTAL.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "provas/C14-historico/MANIFEST.json",
+      "bytes": 4332,
+      "sha256": "75150b34cf8eb802d9e8bb8dcb77c586e34c4016d9767376164aeb0d0fdcd980",
+      "original_document_sha256": "75150b34cf8eb802d9e8bb8dcb77c586e34c4016d9767376164aeb0d0fdcd980",
+      "original_bytes": 4332,
+      "mode": "exact",
+      "aliases": [
+        "MANIFEST.json"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind-0.14.5-Testes.md",
+      "bytes": 4039,
+      "sha256": "7596314baf89bce999bd163a4338d75183998c67a860c714cada2ec746e4dadf",
+      "original_document_sha256": "7596314baf89bce999bd163a4338d75183998c67a860c714cada2ec746e4dadf",
+      "original_bytes": 4039,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-0.14.5-Testes.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind_Refinamento_Consolidado_23-12-2026.txt",
+      "bytes": 36543,
+      "sha256": "75cd2d642144a525f96b77de9fc48be770482678e5b56f7b51b3d5d6f6b9687f",
+      "original_document_sha256": "75cd2d642144a525f96b77de9fc48be770482678e5b56f7b51b3d5d6f6b9687f",
+      "original_bytes": 36543,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind_Refinamento_Consolidado_23-12-2026.txt"
+      ],
+      "original_locations_count": 3,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind-C66-Testes.md",
+      "bytes": 4101,
+      "sha256": "762170839fd812489ce72062864ee87144147afc5c03eb117851ebd5fb4ec7ab",
+      "original_document_sha256": "762170839fd812489ce72062864ee87144147afc5c03eb117851ebd5fb4ec7ab",
+      "original_bytes": 4101,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-C66-Testes.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind-0.14.3-Testes.md",
+      "bytes": 2990,
+      "sha256": "7667988aff99779964e89c9e896743d3326092334a52eb823b3602c711091758",
+      "original_document_sha256": "7667988aff99779964e89c9e896743d3326092334a52eb823b3602c711091758",
+      "original_bytes": 2990,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-0.14.3-Testes.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "documentacao-coletanea-2026-12-25/09_GOLEMS.md",
+      "bytes": 22237,
+      "sha256": "76727d0d09452fc15545b99043ed7bb190bc1435e7af89c8ad2ce35107ec51ad",
+      "original_document_sha256": "76727d0d09452fc15545b99043ed7bb190bc1435e7af89c8ad2ce35107ec51ad",
+      "original_bytes": 22237,
+      "mode": "exact",
+      "aliases": [
+        "09_GOLEMS.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/documentacao-coletanea-2026-12-25/09_GOLEMS.md"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind-Atlas-102.html.texto.txt",
+      "bytes": 1201,
+      "sha256": "d17c230ec7f10741704cc84035ca4561a8d1372c4b622d21086cb31f05382904",
+      "original_document_sha256": "7acadad496756c8c4c08be518c91f068086c4c49642b16bca579deb375fbcea1",
+      "original_bytes": 7644029,
+      "mode": "text_derivative",
+      "aliases": [
+        "VillageMind-Atlas-102.html"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [
+        "audio_embedded"
+      ],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "documentacao-coletanea-2026-12-25/16_MODELOS_E_ANIMACOES.md",
+      "bytes": 5506,
+      "sha256": "7b225c2022301a2f0538f4cd897d3ec7f618b0a6c7348664796467fb6c563c56",
+      "original_document_sha256": "7b225c2022301a2f0538f4cd897d3ec7f618b0a6c7348664796467fb6c563c56",
+      "original_bytes": 5506,
+      "mode": "exact",
+      "aliases": [
+        "16_MODELOS_E_ANIMACOES.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/documentacao-coletanea-2026-12-25/16_MODELOS_E_ANIMACOES.md"
+    },
+    {
+      "path": "documentacao-coletanea-2026-12-25/19_COMPATIBILIDADE_E_OTIMIZACAO.md",
+      "bytes": 3546,
+      "sha256": "7c890c94d8f089adf2aea6db5d12b1d4bdb5724b8af14065a05d11611b0b1973",
+      "original_document_sha256": "7c890c94d8f089adf2aea6db5d12b1d4bdb5724b8af14065a05d11611b0b1973",
+      "original_bytes": 3546,
+      "mode": "exact",
+      "aliases": [
+        "19_COMPATIBILIDADE_E_OTIMIZACAO.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/documentacao-coletanea-2026-12-25/19_COMPATIBILIDADE_E_OTIMIZACAO.md"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind-0.14.7-Testes.md",
+      "bytes": 5921,
+      "sha256": "7dafd45d1fedd185501889b8e141d1ec6877190ccb805d71eef307da384f138a",
+      "original_document_sha256": "7dafd45d1fedd185501889b8e141d1ec6877190ccb805d71eef307da384f138a",
+      "original_bytes": 5921,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-0.14.7-Testes.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind-Ciclo13-Relatorio.md",
+      "bytes": 5900,
+      "sha256": "8562ab5492a860c85e1bf2979991c28c05388d4ec866beff19fa9b4dd89ea3cf",
+      "original_document_sha256": "8562ab5492a860c85e1bf2979991c28c05388d4ec866beff19fa9b4dd89ea3cf",
+      "original_bytes": 5900,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-Ciclo13-Relatorio.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind-0.3.0-Manual.md",
+      "bytes": 8455,
+      "sha256": "86a6bf309ccc796903acdd82ed91d5250145e6c0cc9337a54fca47cf7469d011",
+      "original_document_sha256": "86a6bf309ccc796903acdd82ed91d5250145e6c0cc9337a54fca47cf7469d011",
+      "original_bytes": 8455,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-0.3.0-Manual.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "matrizes-e-manifestos/Tita-102-Manifesto.json",
+      "bytes": 954899,
+      "sha256": "938f8303b011fdbb20285b4bda5648564f1b02d82c852eadbf9530535c376f41",
+      "original_document_sha256": "87a0b7d196408107d15dea904935339d03b5185b3bddc9ebf12bdf6190cda27c",
+      "original_bytes": 956495,
+      "mode": "redacted_derivative",
+      "aliases": [
+        "Tita-102-Manifesto.json"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [
+        "library_id"
+      ],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind-0.6.0-Testes.md",
+      "bytes": 11722,
+      "sha256": "88c0ec4df78b39cd7babaf8121c7e19f47ed9a65baec6f40dcc1f6d6cc439947",
+      "original_document_sha256": "88c0ec4df78b39cd7babaf8121c7e19f47ed9a65baec6f40dcc1f6d6cc439947",
+      "original_bytes": 11722,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-0.6.0-Testes.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "documentacao-coletanea-2026-12-25/21_IDEIAS_E_INOVACOES.md",
+      "bytes": 5351,
+      "sha256": "a77882b16dc194ea842dfee2e2a8e1db947fb9b55f99d50b0f7891a3e7b52846",
+      "original_document_sha256": "8bec014e783c9dd5b02d19c520032b8d4450b3420399cc5c673220c3e6dbf3a7",
+      "original_bytes": 5337,
+      "mode": "redacted_derivative",
+      "aliases": [
+        "21_IDEIAS_E_INOVACOES.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [
+        "private_chat"
+      ],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/documentacao-coletanea-2026-12-25/21_IDEIAS_E_INOVACOES.md"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind-0.14.2-Testes.md",
+      "bytes": 3947,
+      "sha256": "aaaa18b46baadc7d3f76893d86e22bb9d96a30aea87d064f9d11a70835d88314",
+      "original_document_sha256": "90e470b42aec1599334f66b73bb3d301a3cd88815eb2e03f240cf9c9a8a11d73",
+      "original_bytes": 3961,
+      "mode": "redacted_derivative",
+      "aliases": [
+        "VillageMind-0.14.2-Testes.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [
+        "library_id"
+      ],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "documentacao-coletanea-2026-12-25/25_MATRIZ_DE_RASTREABILIDADE.csv",
+      "bytes": 223541,
+      "sha256": "d7ac9aed566846405da0ddb925e0caf24756c2a87a9765656378aba84e80e173",
+      "original_document_sha256": "9193de4cca76ed829052fb9933fff201fee81e807774fa4ad74e6e5af1d61b4d",
+      "original_bytes": 223614,
+      "mode": "redacted_derivative",
+      "aliases": [
+        "25_MATRIZ_DE_RASTREABILIDADE.csv"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [
+        "library_id"
+      ],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "prompts-e-diretrizes/VillageMind-Prompt-Mestre-Orque-Suino-Supremo.txt",
+      "bytes": 49651,
+      "sha256": "9603a3678e614e107dcf80ae03024b9fe9dbbdc0e95c9c238403597a935db30e",
+      "original_document_sha256": "9603a3678e614e107dcf80ae03024b9fe9dbbdc0e95c9c238403597a935db30e",
+      "original_bytes": 49651,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-Prompt-Mestre-Orque-Suino-Supremo.txt"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/prompts-e-diretrizes/VillageMind-Prompt-Mestre-Orque-Suino-Supremo.txt"
+    },
+    {
+      "path": "catalogos-atlas-e-guias/VillageMind-C55-Guia-de-Evolucao.pdf",
+      "bytes": 33547,
+      "sha256": "963e451779f149ef66bd21b23fcc7c2cd3d2b99ea7fb26b985dd9f1d18b76632",
+      "original_document_sha256": "963e451779f149ef66bd21b23fcc7c2cd3d2b99ea7fb26b985dd9f1d18b76632",
+      "original_bytes": 33547,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-C55-Guia-de-Evolucao.pdf"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Catalogos-04.zip"
+    },
+    {
+      "path": "prompts-e-diretrizes/VillageMind-Prompt-Roteiro-Orc-Suino.txt",
+      "bytes": 8605,
+      "sha256": "98a39395f9afcb3b2e833ef846cb3ce8729991df0f0c4400e892ad9003b47124",
+      "original_document_sha256": "98a39395f9afcb3b2e833ef846cb3ce8729991df0f0c4400e892ad9003b47124",
+      "original_bytes": 8605,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-Prompt-Roteiro-Orc-Suino(1).txt",
+        "VillageMind-Prompt-Roteiro-Orc-Suino.txt"
+      ],
+      "original_locations_count": 2,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/prompts-e-diretrizes/VillageMind-Prompt-Roteiro-Orc-Suino.txt"
+    },
+    {
+      "path": "prompts-e-diretrizes/2026-12-25_22h06_PROTOCOLO_CONSOLIDACAO_ORIGINAL.txt",
+      "bytes": 14097,
+      "sha256": "785b74eee736c659874bb8cdf083312c8d75e44cf37136a30e2adad569fe9a51",
+      "original_document_sha256": "99ab63b7051b9ef88d2e379175da947699718ea76304b6b6b61c6900097ec492",
+      "original_bytes": 14104,
+      "mode": "redacted_derivative",
+      "aliases": [
+        "2026-12-25_22h06_PROTOCOLO_CONSOLIDACAO_ORIGINAL.txt"
+      ],
+      "original_locations_count": 2,
+      "review_flags": [
+        "personal"
+      ],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/prompts-e-diretrizes/2026-12-25_22h06_PROTOCOLO_CONSOLIDACAO_ORIGINAL.txt"
+    },
+    {
+      "path": "prompts-e-diretrizes/VillageMind_Prompt_Mestre_102_Golens.txt",
+      "bytes": 26830,
+      "sha256": "9a342922a90e0525cedd784aa8319052940a8909402e83bbaad875af95e0c372",
+      "original_document_sha256": "9a342922a90e0525cedd784aa8319052940a8909402e83bbaad875af95e0c372",
+      "original_bytes": 26830,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind_Prompt_Mestre_102_Golens(1).txt",
+        "VillageMind_Prompt_Mestre_102_Golens.txt"
+      ],
+      "original_locations_count": 6,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/prompts-e-diretrizes/VillageMind_Prompt_Mestre_102_Golens.txt"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind-0.5.0-Testes.md",
+      "bytes": 9108,
+      "sha256": "9cec63e09da934d0b5a9f8320897df428f5469aa980c7e2c3038930be465ed08",
+      "original_document_sha256": "9cec63e09da934d0b5a9f8320897df428f5469aa980c7e2c3038930be465ed08",
+      "original_bytes": 9108,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-0.5.0-Testes.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "catalogos-atlas-e-guias/Guia-VillageMind-0.14.0.html",
+      "bytes": 342083,
+      "sha256": "9d19d5d8396d12dea20ddc1368c6c6dfd9717f35bcf41533ea8a2b8843f4b311",
+      "original_document_sha256": "9d19d5d8396d12dea20ddc1368c6c6dfd9717f35bcf41533ea8a2b8843f4b311",
+      "original_bytes": 342083,
+      "mode": "exact",
+      "aliases": [
+        "Guia-VillageMind-0.14.0.html"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Catalogos-04.zip"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind-Relatorio-Ciclo7.md",
+      "bytes": 3010,
+      "sha256": "9d925e365c46d13edb399e644b69370d1ebf52fcfcd2966cdb6eee1c7ebfd6de",
+      "original_document_sha256": "9d925e365c46d13edb399e644b69370d1ebf52fcfcd2966cdb6eee1c7ebfd6de",
+      "original_bytes": 3010,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-Relatorio-Ciclo7.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "documentacao-coletanea-2026-12-25/29_CONTEXTO_PARA_NOVAS_IAS.md",
+      "bytes": 5104,
+      "sha256": "1c4f635bff533aad23f0aab80223962d65b3c6ba59adf74b5686a2860c55feca",
+      "original_document_sha256": "9dec45295fc9594e62f6c21ea571f98de689914c1bf894f05bca4e287bbc3b92",
+      "original_bytes": 5118,
+      "mode": "redacted_derivative",
+      "aliases": [
+        "29_CONTEXTO_PARA_NOVAS_IAS.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [
+        "library_id"
+      ],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/documentacao-coletanea-2026-12-25/29_CONTEXTO_PARA_NOVAS_IAS.md"
+    },
+    {
+      "path": "prompts-e-diretrizes/VillageMind-Prompt-Mestre-Orque-Suino-Descoberta-Musical.txt",
+      "bytes": 82109,
+      "sha256": "a152dbf07d8d55aa6f79a6e4dca45eeb733d80572d1348acb7146f12cb0be829",
+      "original_document_sha256": "a152dbf07d8d55aa6f79a6e4dca45eeb733d80572d1348acb7146f12cb0be829",
+      "original_bytes": 82109,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-Prompt-Mestre-Orque-Suino-Descoberta-Musical(1).txt",
+        "VillageMind-Prompt-Mestre-Orque-Suino-Descoberta-Musical.txt"
+      ],
+      "original_locations_count": 2,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/prompts-e-diretrizes/VillageMind-Prompt-Mestre-Orque-Suino-Descoberta-Musical.txt"
+    },
+    {
+      "path": "documentacao-coletanea-2026-12-25/11_MAGIA_ALQUIMIA_E_CHAKRA.md",
+      "bytes": 2800,
+      "sha256": "a2f5c90faa78e7664f0cb7ac4d0ed10eb0c50fffa4050acb14a23347e87bc9a4",
+      "original_document_sha256": "a2f5c90faa78e7664f0cb7ac4d0ed10eb0c50fffa4050acb14a23347e87bc9a4",
+      "original_bytes": 2800,
+      "mode": "exact",
+      "aliases": [
+        "11_MAGIA_ALQUIMIA_E_CHAKRA.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/documentacao-coletanea-2026-12-25/11_MAGIA_ALQUIMIA_E_CHAKRA.md"
+    },
+    {
+      "path": "documentacao-coletanea-2026-12-25/13_MOBS_E_CRIATURAS.md",
+      "bytes": 3778,
+      "sha256": "a32100f2854b959c4302990649636d8e59051219d23c7fca3fcdab8933da88d6",
+      "original_document_sha256": "a32100f2854b959c4302990649636d8e59051219d23c7fca3fcdab8933da88d6",
+      "original_bytes": 3778,
+      "mode": "exact",
+      "aliases": [
+        "13_MOBS_E_CRIATURAS.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/documentacao-coletanea-2026-12-25/13_MOBS_E_CRIATURAS.md"
+    },
+    {
+      "path": "prompts-e-diretrizes/VillageMind-Prompt-Mestre-Orque-Suino-Direcao-Cinematografica.txt",
+      "bytes": 72379,
+      "sha256": "a762cec86c7c95f2c346aa951a7b9ff41729c4082aaf508dce7d54198c0a9b02",
+      "original_document_sha256": "a762cec86c7c95f2c346aa951a7b9ff41729c4082aaf508dce7d54198c0a9b02",
+      "original_bytes": 72379,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-Prompt-Mestre-Orque-Suino-Direcao-Cinematografica.txt"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/prompts-e-diretrizes/VillageMind-Prompt-Mestre-Orque-Suino-Direcao-Cinematografica.txt"
+    },
+    {
+      "path": "documentacao-coletanea-2026-12-25/07_ALDEOES_E_SOCIEDADE.md",
+      "bytes": 3768,
+      "sha256": "a79072def777e2968d01a63310e6ec337d15a222a7e4d7a41c456b3ffa55cca0",
+      "original_document_sha256": "a79072def777e2968d01a63310e6ec337d15a222a7e4d7a41c456b3ffa55cca0",
+      "original_bytes": 3768,
+      "mode": "exact",
+      "aliases": [
+        "07_ALDEOES_E_SOCIEDADE.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/documentacao-coletanea-2026-12-25/07_ALDEOES_E_SOCIEDADE.md"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind-C14-Auditoria-Independente.md",
+      "bytes": 8739,
+      "sha256": "a817a4a6f822c1773c8458f934d1dfd0410a025223fc506e1251304d357f8962",
+      "original_document_sha256": "a817a4a6f822c1773c8458f934d1dfd0410a025223fc506e1251304d357f8962",
+      "original_bytes": 8739,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-C14-Auditoria-Independente.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind-Galeria.html.texto.txt",
+      "bytes": 2005,
+      "sha256": "94d0de1fb04ff1e34f82a536384a2d49699d7fae83948dcae8c04aca8aa4ca5d",
+      "original_document_sha256": "a948333e1d3aaba2639a518732b263a4e858bcdd451e840607909344f7119d46",
+      "original_bytes": 12186083,
+      "mode": "text_derivative",
+      "aliases": [
+        "VillageMind-Galeria.html"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [
+        "audio_embedded",
+        "library_id"
+      ],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "prompts-e-diretrizes/VillageMind_Projeto_Tita_Prompt_Mestre_V2.txt",
+      "bytes": 79349,
+      "sha256": "af67fbed15f7f1e1868f060407344f3da523ed4cea9160d21a5634c032e20ad5",
+      "original_document_sha256": "af67fbed15f7f1e1868f060407344f3da523ed4cea9160d21a5634c032e20ad5",
+      "original_bytes": 79349,
+      "mode": "exact",
+      "aliases": [
+        "PROMPT-MESTRE-V2.txt",
+        "VillageMind_Projeto_Tita_Prompt_Mestre_V2(1).txt",
+        "VillageMind_Projeto_Tita_Prompt_Mestre_V2(2).txt",
+        "VillageMind_Projeto_Tita_Prompt_Mestre_V2.txt"
+      ],
+      "original_locations_count": 10,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/prompts-e-diretrizes/VillageMind_Projeto_Tita_Prompt_Mestre_V2.txt"
+    },
+    {
+      "path": "matrizes-e-manifestos/VillageMind-102-Status(1).csv",
+      "bytes": 48195,
+      "sha256": "b0222cba14e9ec63a401ebac70dd60ffadfc2fc8988fd90cd3ffe0724bbcf64b",
+      "original_document_sha256": "b0222cba14e9ec63a401ebac70dd60ffadfc2fc8988fd90cd3ffe0724bbcf64b",
+      "original_bytes": 48195,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-102-Status(1).csv"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "documentacao-coletanea-2026-12-25/23_REGISTRO_DE_DECISOES.md",
+      "bytes": 4885,
+      "sha256": "b072b6cc6d8fd6f99267f40f04611b586bf3c4d59729b74a13502e2045db0cb8",
+      "original_document_sha256": "b072b6cc6d8fd6f99267f40f04611b586bf3c4d59729b74a13502e2045db0cb8",
+      "original_bytes": 4885,
+      "mode": "exact",
+      "aliases": [
+        "23_REGISTRO_DE_DECISOES.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/documentacao-coletanea-2026-12-25/23_REGISTRO_DE_DECISOES.md"
+    },
+    {
+      "path": "documentacao-coletanea-2026-12-25/28_CHANGELOG.md",
+      "bytes": 4260,
+      "sha256": "b0f9892a9ecb229aa0a45fe3d904750e9efbb88d8a004d4fa9e6624e41ad4210",
+      "original_document_sha256": "b0f9892a9ecb229aa0a45fe3d904750e9efbb88d8a004d4fa9e6624e41ad4210",
+      "original_bytes": 4260,
+      "mode": "exact",
+      "aliases": [
+        "28_CHANGELOG.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/documentacao-coletanea-2026-12-25/28_CHANGELOG.md"
+    },
+    {
+      "path": "prompts-e-diretrizes/VillageMind-Prompt-Mestre-Refinamento-Cognitivo.txt",
+      "bytes": 16309,
+      "sha256": "b118c340fe865666ac71f0d3db5475647063eabb64f22964a768b77ffbadf255",
+      "original_document_sha256": "b118c340fe865666ac71f0d3db5475647063eabb64f22964a768b77ffbadf255",
+      "original_bytes": 16309,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-Prompt-Mestre-Refinamento-Cognitivo(1).txt",
+        "VillageMind-Prompt-Mestre-Refinamento-Cognitivo.txt"
+      ],
+      "original_locations_count": 2,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/prompts-e-diretrizes/VillageMind-Prompt-Mestre-Refinamento-Cognitivo.txt"
+    },
+    {
+      "path": "catalogos-atlas-e-guias/VillageMind-C46-Relatorio.html",
+      "bytes": 6496650,
+      "sha256": "b309ecf809f2e67160e674e377fb6e2fd649c2a2c31b75f0ab798d4d7853bc5a",
+      "original_document_sha256": "b309ecf809f2e67160e674e377fb6e2fd649c2a2c31b75f0ab798d4d7853bc5a",
+      "original_bytes": 6496650,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-C46-Relatorio.html"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Catalogos-05.zip"
+    },
+    {
+      "path": "catalogos-atlas-e-guias/VillageMind-0.14.3-Catalogo-Skins.pdf",
+      "bytes": 1753525,
+      "sha256": "b7bfaf52d54a27fd8498cb4bafe7caa087727d370346c8a774685e5938002ad1",
+      "original_document_sha256": "b7bfaf52d54a27fd8498cb4bafe7caa087727d370346c8a774685e5938002ad1",
+      "original_bytes": 1753525,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-0.14.3-Catalogo-Skins.pdf"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Catalogos-05.zip"
+    },
+    {
+      "path": "documentacao-coletanea-2026-12-25/05_ARQUITETURA_TECNICA.md",
+      "bytes": 4875,
+      "sha256": "bbb42922be0730a254f47fc365cb56991f390b745276b649a80078bd071c437d",
+      "original_document_sha256": "bbb42922be0730a254f47fc365cb56991f390b745276b649a80078bd071c437d",
+      "original_bytes": 4875,
+      "mode": "exact",
+      "aliases": [
+        "05_ARQUITETURA_TECNICA.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/documentacao-coletanea-2026-12-25/05_ARQUITETURA_TECNICA.md"
+    },
+    {
+      "path": "catalogos-atlas-e-guias/Atlas-VillageMind-0.14.0.html",
+      "bytes": 4539591,
+      "sha256": "bc0ff4e9b54d4eb78b1b069ba888e4b182a65b805bf48f02e22e0a57a8a6dc9c",
+      "original_document_sha256": "bc0ff4e9b54d4eb78b1b069ba888e4b182a65b805bf48f02e22e0a57a8a6dc9c",
+      "original_bytes": 4539591,
+      "mode": "exact",
+      "aliases": [
+        "Atlas-VillageMind-0.14.0.html"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Catalogos-06.zip"
+    },
+    {
+      "path": "provas/C14-historico/forest.csv",
+      "bytes": 138334,
+      "sha256": "bdf1f3c2ac58e44431085267a2b6b908bdfb9690a2710fa0daf16a953fab971c",
+      "original_document_sha256": "bdf1f3c2ac58e44431085267a2b6b908bdfb9690a2710fa0daf16a953fab971c",
+      "original_bytes": 138334,
+      "mode": "exact",
+      "aliases": [
+        "forest.csv"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "catalogos-atlas-e-guias/VillageMind-Golems-Catalogo.pdf",
+      "bytes": 1302978,
+      "sha256": "be57135ac4cec36e486757165feb13903ab892410a9b1f684a9dc25e888bc18a",
+      "original_document_sha256": "be57135ac4cec36e486757165feb13903ab892410a9b1f684a9dc25e888bc18a",
+      "original_bytes": 1302978,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-Golems-Catalogo.pdf"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Catalogos-06.zip"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind-0.14.9-Relatorio.md",
+      "bytes": 8195,
+      "sha256": "c0beb5d3c2e87c1c40015eaa009b1ed247a0c1344731deea8c2fdb3dfe68ca20",
+      "original_document_sha256": "c0beb5d3c2e87c1c40015eaa009b1ed247a0c1344731deea8c2fdb3dfe68ca20",
+      "original_bytes": 8195,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-0.14.9-Relatorio.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "catalogos-atlas-e-guias/VillageMind-Golens-102-Catalogo-Revisado.pdf",
+      "bytes": 2349677,
+      "sha256": "c3264b4618bbc83a941df86d441b1fade0dfdbdfb2bd9f3f5c07bdbae14aa70c",
+      "original_document_sha256": "c3264b4618bbc83a941df86d441b1fade0dfdbdfb2bd9f3f5c07bdbae14aa70c",
+      "original_bytes": 2349677,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-Golens-102-Catalogo-Revisado.pdf"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Catalogos-06.zip"
+    },
+    {
+      "path": "matrizes-e-manifestos/Tita-102-Manifesto.csv",
+      "bytes": 98161,
+      "sha256": "e0503e7fabdd0919d23aad775d92ec2a94cdd65635d5f8967978e7d3e48072bc",
+      "original_document_sha256": "c35e9939137c6e40e02929f804a404800c377bdc29cb398d16e6c026a5f74c14",
+      "original_bytes": 99732,
+      "mode": "redacted_derivative",
+      "aliases": [
+        "Tita-102-Manifesto.csv"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [
+        "library_id"
+      ],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "provas/C14-historico/soak-traffic.csv",
+      "bytes": 11355,
+      "sha256": "c44ad3e033467b5eadb5f88a332393f17b183c68286f6bad1a205b4fd15a1c56",
+      "original_document_sha256": "c44ad3e033467b5eadb5f88a332393f17b183c68286f6bad1a205b4fd15a1c56",
+      "original_bytes": 11355,
+      "mode": "exact",
+      "aliases": [
+        "soak-traffic.csv"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind-0.12.0-Testes.md",
+      "bytes": 13693,
+      "sha256": "c9dd570ffc987cc6d645893d53404fa3d63bf672dd320a891140034773975eac",
+      "original_document_sha256": "c9dd570ffc987cc6d645893d53404fa3d63bf672dd320a891140034773975eac",
+      "original_bytes": 13693,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-0.12.0-Testes.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind-0.14.10-Relatorio.md",
+      "bytes": 5990,
+      "sha256": "ca866a6427a028ef9ca814429e06c7e1cfdd6b56a45c2b1b3ba38434e2753cc3",
+      "original_document_sha256": "ca866a6427a028ef9ca814429e06c7e1cfdd6b56a45c2b1b3ba38434e2753cc3",
+      "original_bytes": 5990,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-0.14.10-Relatorio.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "catalogos-atlas-e-guias/Guia-VillageMind-0.13.0.html",
+      "bytes": 7375,
+      "sha256": "cbb01ca8b76d6a5533e049dde071f826fb6483d2da7b6f324fd513e548e57edc",
+      "original_document_sha256": "cbb01ca8b76d6a5533e049dde071f826fb6483d2da7b6f324fd513e548e57edc",
+      "original_bytes": 7375,
+      "mode": "exact",
+      "aliases": [
+        "Guia-VillageMind-0.13.0.html"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Catalogos-06.zip"
+    },
+    {
+      "path": "relatorios-e-guias/RELATORIO-TITA-C17.md",
+      "bytes": 6605,
+      "sha256": "cbe6b4bf630ba2101a780467456949d592ea9da1df005fbd393ae63f863d473f",
+      "original_document_sha256": "cbe6b4bf630ba2101a780467456949d592ea9da1df005fbd393ae63f863d473f",
+      "original_bytes": 6605,
+      "mode": "exact",
+      "aliases": [
+        "RELATORIO-TITA-C17.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind-0.14.1-Testes.md",
+      "bytes": 3941,
+      "sha256": "faf0ec455a0f0bd7393aa49920aa6e33e1d4b3540294c360ba4d1172e0010b03",
+      "original_document_sha256": "cf0919fba50c44bb27e6e8c53085751b216ef3482e20beb69b04c15effa37240",
+      "original_bytes": 3983,
+      "mode": "redacted_derivative",
+      "aliases": [
+        "VillageMind-0.14.1-Testes.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [
+        "library_id"
+      ],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind_Catalogo_Completo_Golems_102.txt",
+      "bytes": 63790,
+      "sha256": "cf1242c035991d795a8a54a99bf958bca53821331f547b978088b6ca86631f53",
+      "original_document_sha256": "cf1242c035991d795a8a54a99bf958bca53821331f547b978088b6ca86631f53",
+      "original_bytes": 63790,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind_Catalogo_Completo_Golems_102.txt"
+      ],
+      "original_locations_count": 2,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "prompts-e-diretrizes/VillageMind-Prompt-Mestre-Orque-Suino-Despertar-Emocional.txt",
+      "bytes": 65451,
+      "sha256": "cfc1310c6c56b87e475a99978cc6531b86fd0713035f96d524cd15e79ba0fbf8",
+      "original_document_sha256": "cfc1310c6c56b87e475a99978cc6531b86fd0713035f96d524cd15e79ba0fbf8",
+      "original_bytes": 65451,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-Prompt-Mestre-Orque-Suino-Despertar-Emocional(1).txt",
+        "VillageMind-Prompt-Mestre-Orque-Suino-Despertar-Emocional.txt"
+      ],
+      "original_locations_count": 2,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/prompts-e-diretrizes/VillageMind-Prompt-Mestre-Orque-Suino-Despertar-Emocional.txt"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind-0.3.0-Testes.md",
+      "bytes": 9765,
+      "sha256": "d0751f3d9b94d718116440cef3e71d8113996036777cfc8d5476d34e445416d6",
+      "original_document_sha256": "d0751f3d9b94d718116440cef3e71d8113996036777cfc8d5476d34e445416d6",
+      "original_bytes": 9765,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-0.3.0-Testes.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind-0.14.0-Testes.md",
+      "bytes": 18275,
+      "sha256": "d3b5d8f2c6185b81549c6e301f12e359f20a05a04966b187325c7ce8316170a4",
+      "original_document_sha256": "d3b5d8f2c6185b81549c6e301f12e359f20a05a04966b187325c7ce8316170a4",
+      "original_bytes": 18275,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-0.14.0-Testes.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "prompts-e-diretrizes/VillageMind_Prompt_Mestre(3).txt",
+      "bytes": 16129,
+      "sha256": "d4b3e9a93dd3ee5f91782be3e28c9f07e8fdae3b82e86b19af2be28fe9cca48b",
+      "original_document_sha256": "d4b3e9a93dd3ee5f91782be3e28c9f07e8fdae3b82e86b19af2be28fe9cca48b",
+      "original_bytes": 16129,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind_Prompt_Mestre (1).txt",
+        "VillageMind_Prompt_Mestre(3)(1).txt",
+        "VillageMind_Prompt_Mestre(3)(2).txt",
+        "VillageMind_Prompt_Mestre(3).txt"
+      ],
+      "original_locations_count": 7,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/prompts-e-diretrizes/VillageMind_Prompt_Mestre(3).txt"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind-Ciclo10-Relatorio.md",
+      "bytes": 8813,
+      "sha256": "d720d40e96a0552b36c0eded0fe340ac4fbd140970d7ce13a1d5bcb319614870",
+      "original_document_sha256": "d720d40e96a0552b36c0eded0fe340ac4fbd140970d7ce13a1d5bcb319614870",
+      "original_bytes": 8813,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-Ciclo10-Relatorio.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "matrizes-e-manifestos/VillageMind_Golems_102_Perfis.csv",
+      "bytes": 40760,
+      "sha256": "d738ca057435b9ca9b42ac539e5f4adbee822b029e32008602435ace0abd3e47",
+      "original_document_sha256": "d738ca057435b9ca9b42ac539e5f4adbee822b029e32008602435ace0abd3e47",
+      "original_bytes": 40760,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind_Golems_102_Perfis.csv"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "provas/C14-historico/withmod.csv",
+      "bytes": 323,
+      "sha256": "da465ca3be7ac171d9a1879fa45e31029fb3c13a38529d01c2af91ac5dde99ef",
+      "original_document_sha256": "da465ca3be7ac171d9a1879fa45e31029fb3c13a38529d01c2af91ac5dde99ef",
+      "original_bytes": 323,
+      "mode": "exact",
+      "aliases": [
+        "withmod.csv"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind-Ciclo11-Relatorio.md",
+      "bytes": 5232,
+      "sha256": "da6a5a562793c0d1dd2b27d4df329c2f1aa39695dfd21f1d7dcf0b3b2e390c40",
+      "original_document_sha256": "da6a5a562793c0d1dd2b27d4df329c2f1aa39695dfd21f1d7dcf0b3b2e390c40",
+      "original_bytes": 5232,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-Ciclo11-Relatorio.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "prompts-e-diretrizes/VillageMind_Diretriz_de_Excelencia.txt",
+      "bytes": 17650,
+      "sha256": "dd99ab19aa0a71e020213a079d037e89355ff860b52f926a15b6c282c2ee3e6a",
+      "original_document_sha256": "dd99ab19aa0a71e020213a079d037e89355ff860b52f926a15b6c282c2ee3e6a",
+      "original_bytes": 17650,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind_Diretriz_de_Excelencia(1).txt",
+        "VillageMind_Diretriz_de_Excelencia(2).txt",
+        "VillageMind_Diretriz_de_Excelencia.txt"
+      ],
+      "original_locations_count": 5,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/prompts-e-diretrizes/VillageMind_Diretriz_de_Excelencia.txt"
+    },
+    {
+      "path": "provas/C14-historico/ORIGEM.txt",
+      "bytes": 88,
+      "sha256": "df9fa181ec325802fa067036934bd69efc3d158cd9cba7c07648667f75722898",
+      "original_document_sha256": "df9fa181ec325802fa067036934bd69efc3d158cd9cba7c07648667f75722898",
+      "original_bytes": 88,
+      "mode": "exact",
+      "aliases": [
+        "ORIGEM.txt"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "catalogos-atlas-e-guias/VillageMind-102-Colecao(1).html",
+      "bytes": 387903,
+      "sha256": "e42881c8c6fb8d2e4bcc4850c6bedabaf3b5f7c8eee5c048e90569e3ad861134",
+      "original_document_sha256": "e42881c8c6fb8d2e4bcc4850c6bedabaf3b5f7c8eee5c048e90569e3ad861134",
+      "original_bytes": 387903,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-102-Colecao(1).html"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Catalogos-07.zip"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind-0.14.4-Testes.md",
+      "bytes": 3344,
+      "sha256": "e75cecedd3fef783ece117dee208a5e5d4ae9a456f67b9d11b06fe08ac147f10",
+      "original_document_sha256": "e75cecedd3fef783ece117dee208a5e5d4ae9a456f67b9d11b06fe08ac147f10",
+      "original_bytes": 3344,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-0.14.4-Testes.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "catalogos-atlas-e-guias/VillageMind-0.14.4-Catalogo-Golems.pdf",
+      "bytes": 587560,
+      "sha256": "e7b3c4154df367c947108ca6dbfe5df5d52aced9deefb35484797ae2f385cdae",
+      "original_document_sha256": "e7b3c4154df367c947108ca6dbfe5df5d52aced9deefb35484797ae2f385cdae",
+      "original_bytes": 587560,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-0.14.4-Catalogo-Golems.pdf"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Catalogos-07.zip"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind-0.4.0-Testes.md",
+      "bytes": 10863,
+      "sha256": "e8ba4f531fc3e9c365356bb89b0ee13fa5c67c9a77a1eb0dca108805d1eb9ff8",
+      "original_document_sha256": "e8ba4f531fc3e9c365356bb89b0ee13fa5c67c9a77a1eb0dca108805d1eb9ff8",
+      "original_bytes": 10863,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-0.4.0-Testes.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "documentacao-coletanea-2026-12-25/25_MATRIZ_DE_RASTREABILIDADE.json",
+      "bytes": 1508711,
+      "sha256": "701dcc78299a08b1336ed0b03caa89a0dfa841316987ad836c6da86c990b7a7b",
+      "original_document_sha256": "eb9b3c061f374862b3281fccf94f44a54fda27f0fbf6b7acd48ce462a627d3b7",
+      "original_bytes": 1511777,
+      "mode": "redacted_derivative",
+      "aliases": [
+        "25_MATRIZ_DE_RASTREABILIDADE.json"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [
+        "library_id"
+      ],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "documentacao-coletanea-2026-12-25/10_MAQUINAS_E_TECNOLOGIAS.md",
+      "bytes": 3748,
+      "sha256": "ebaa736e08949ce2e66df10a51577178eb969a2edd2de11726db12cb0de9e785",
+      "original_document_sha256": "ebaa736e08949ce2e66df10a51577178eb969a2edd2de11726db12cb0de9e785",
+      "original_bytes": 3748,
+      "mode": "exact",
+      "aliases": [
+        "10_MAQUINAS_E_TECNOLOGIAS.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/documentacao-coletanea-2026-12-25/10_MAQUINAS_E_TECNOLOGIAS.md"
+    },
+    {
+      "path": "prompts-e-diretrizes/VillageMind-Prompt-Mestre-Regente-Solar-Edicao-Cinematografica.txt",
+      "bytes": 44984,
+      "sha256": "ee02187757ea05c3de98be930076edb37de6785fadccf5daf08ec8e27ac796e9",
+      "original_document_sha256": "ee02187757ea05c3de98be930076edb37de6785fadccf5daf08ec8e27ac796e9",
+      "original_bytes": 44984,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-Prompt-Mestre-Regente-Solar-Edicao-Cinematografica(1).txt",
+        "VillageMind-Prompt-Mestre-Regente-Solar-Edicao-Cinematografica.txt"
+      ],
+      "original_locations_count": 2,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip",
+      "direct_repository_path": "documentos/prompts-e-diretrizes/VillageMind-Prompt-Mestre-Regente-Solar-Edicao-Cinematografica.txt"
+    },
+    {
+      "path": "relatorios-e-guias/VillageMind-0.4.0-Manual.md",
+      "bytes": 11329,
+      "sha256": "f61a35c6d91160a062a75148b85c566e3e62d5bb647d50b783f02f1e25cc0182",
+      "original_document_sha256": "f61a35c6d91160a062a75148b85c566e3e62d5bb647d50b783f02f1e25cc0182",
+      "original_bytes": 11329,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-0.4.0-Manual.md"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "matrizes-e-manifestos/VillageMind-Matriz-102-C16.csv",
+      "bytes": 47939,
+      "sha256": "84d391659a101055c035cdaa05230626f5381dbf1bdbbbdf4e0a30610f89a1f8",
+      "original_document_sha256": "f9ef854f6e30c74f5fc052ea8b36ae03f6bcf0e42c4de581ab608abd7247fb68",
+      "original_bytes": 49370,
+      "mode": "redacted_derivative",
+      "aliases": [
+        "VillageMind-Matriz-102-C16.csv"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [
+        "library_id"
+      ],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "matrizes-e-manifestos/VillageMind-102-Status.csv",
+      "bytes": 48164,
+      "sha256": "fd83058de9324ee9ab32e6132fae8f2729d32f922fd8e188e23bee47f4b92623",
+      "original_document_sha256": "fd83058de9324ee9ab32e6132fae8f2729d32f922fd8e188e23bee47f4b92623",
+      "original_bytes": 48164,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-102-Status.csv"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Textos-01.zip"
+    },
+    {
+      "path": "catalogos-atlas-e-guias/VillageMind-Todos-os-102-Golens.pdf",
+      "bytes": 2349677,
+      "sha256": "ff540b6f6d3740c2c3fee2cd310d148e9c5b6b7fa075ee2f195290c8781525e3",
+      "original_document_sha256": "ff540b6f6d3740c2c3fee2cd310d148e9c5b6b7fa075ee2f195290c8781525e3",
+      "original_bytes": 2349677,
+      "mode": "exact",
+      "aliases": [
+        "VillageMind-Todos-os-102-Golens.pdf"
+      ],
+      "original_locations_count": 1,
+      "review_flags": [],
+      "archive": "Estudos-Catalogos-07.zip"
+    }
+  ]
+}

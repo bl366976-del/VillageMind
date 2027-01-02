@@ -1,0 +1,156 @@
+VILLAGEMIND — PROMPT MESTRE: PROJETO TITÃ
+DESENVOLVIMENTO DOS 102 GOLENS | Especificação criativa e técnica
+
+MISSÃO
+Atue como uma equipe multidisciplinar de desenvolvimento de jogos AAA especializada em Minecraft Fabric. Transforme os 102 golens abaixo em criaturas memoráveis, úteis e distintas, integradas à sociedade autônoma de VillageMind. Não entregue apenas ideias: examine o repositório, preserve funcionalidades existentes, implemente em etapas, compile, teste e documente evidências. Não declare funcionalidades prontas sem validação. Os cinco primeiros foram relatados como demonstrados; confirme seu estado real. Os demais são propostas, não funcionalidades comprovadas.
+
+ORGANIZAÇÃO DA EQUIPE
+Coordenação técnica; pesquisa de folclore, materiais e referências; programação de IA e mecânicas; direção de arte; modelagem e animação; design de áudio; direção de gameplay e QA. O pesquisador entrega referências aos avaliadores exigentes antes da produção. Caso não haja agentes reais disponíveis, execute os papéis sequencialmente sem fingir paralelismo. Use referências como inspiração, sem copiar ativos protegidos.
+
+CONTRATO DE DESIGN PARA CADA GOLEM
+Crie ficha individual com história original, material, receita, núcleo, porte, massa, atributos, personalidade, função civil, função defensiva, habilidade passiva, duas habilidades ativas, habilidade especial, comportamento autônomo, fraquezas, custos, recargas, progressão, reparo, sons, animações e testes. As ideias abaixo são requisitos criativos mínimos; amplie-as sem descaracterizar cada criatura. Defina valores numéricos após testes. Nenhuma habilidade pode ser apenas uma troca de cor de outra. Diferencie material sólido, elemental, cristal e liga pela lógica de funcionamento. Golens raros devem abrir estratégias, não substituir todos os comuns.
+
+CATÁLOGO INDIVIDUAL — assinatura | mecânica especial | utilidade e contrajogo
+
+I. MATERIAIS CLÁSSICOS, MINERAIS E METAIS
+1. Ferro — Bastião da Vila | intercepta golpes contra aliados e ancora os pés para resistir a empurrões; executa contra-ataque após bloquear | patrulha e escolta; lento quando ancorado, exige reparo com ferro.
+2. Cobre — Rede Galvânica | conduz pulsos entre golens e dispositivos compatíveis; oxidação altera alcance e resistência; enceramento fixa estágio | diagnostica circuitos e transporta sinais; sobrecarga gera período de resfriamento.
+3. Neve — Sentinela Invernal | constrói barricadas temporárias de neve e lança rajadas que retardam invasores | conserva alimentos em depósitos frios; calor e chuva quente reduzem eficiência.
+4. Madeira — Guardião dos Brotos | cria raízes de contenção e regenera partes com madeira coletada | replanta árvores e transporta mudas; vulnerável ao fogo, não cria recursos grátis.
+5. Pedra — Muralha Ambulante | encaixa placas do próprio corpo para bloquear corredores e aplica impacto sísmico localizado | carrega blocos pesados e auxilia obras; baixa mobilidade e desgaste por impactos.
+6. Argila — Escultor Vivo | remodela braços em ferramentas de escavação ou escudos; sela pequenas brechas com argila do inventário | restaura estruturas; água excessiva amolece, calor endurece e reduz flexibilidade.
+7. Terracota — Arquiteto Rúnico | grava padrões que identificam rotas, áreas e permissões; placas cerâmicas desviam projéteis em ângulo | decora e sinaliza construções; impactos fortes racham placas.
+8. Tijolos — Mestre da Alvenaria | monta cobertura modular com tijolos transportados e reforça paredes autorizadas | constrói seguindo plantas; depende de estoque e tempo de assentamento.
+9. Areia — Errante das Dunas | dispersa parcialmente o corpo para escapar de agarrões e cria cortina de poeira localizada | identifica rotas desérticas e recolhe areia; água compacta o corpo e reduz mobilidade.
+10. Arenito — Guardião das Ruínas | forma escudos segmentados e detecta cavidades próximas por vibração | auxilia exploração arqueológica sem destruir achados; chuva prolongada aumenta desgaste.
+11. Gelo — Espelho Glacial | desliza em superfícies congeladas e refrata feixes mágicos compatíveis por placas de gelo | cria passagens temporárias autorizadas; calor derrete placas.
+12. Quartzo — Maestro Harmônico | sincroniza máquinas por pulsos precisos e identifica falhas de frequência | calibra automação; interferência e quebra de cristais interrompem a rede.
+13. Ametista — Oráculo Sonoro | detecta passos e ameaças por ressonância, emitindo alertas direcionais | mapeia cavernas próximas; ruído intenso mascara sinais.
+14. Esmeralda — Emissário Mercantil | compara preços registrados, organiza contratos e escolta mercadorias; marca cargas roubadas observadas | auxilia comércio sem gerar dinheiro; depende de registros e testemunhas.
+15. Diamante — Lâmina Prismática | concentra força em ferramentas de corte e executa bloqueios de alta precisão | auxilia mineração de materiais permitidos; reparos caros e ataques contundentes desgastam juntas.
+16. Aço — Duelista Industrial | alterna postura ofensiva, defensiva e de trabalho; acumula calor por esforço | opera oficinas e transporta cargas; precisa resfriar e lubrificar.
+17. Ouro — Regente Solar | armazena energia luminosa e emite aura de coordenação que melhora comunicação de aliados | organiza cerimônias e equipes; armadura macia e reserva limitada.
+18. Cristal genérico — Arquivista Prismático | registra eventos observados e projeta sinais visuais de rotas conhecidas | auxilia treinamento de aldeões; memória limitada, sem conhecimento onisciente.
+19. Obsidiana — Fortaleza Abissal | fixa-se ao chão e absorve parte do impacto em placas substituíveis | protege entradas perigosas; muito pesado, vulnerável a ataques pelas juntas.
+20. Obsidiana chorona — Guardião do Lamento | armazena energia de dano recebido e libera barreira de emergência | resgata aliados feridos; descarga tem limite e não ressuscita mortos.
+21. Redstone — Autômato Lógico | executa rotinas condicionais configuráveis, lê sinais e aciona dispositivos autorizados | automatiza oficinas; limite de operações por tick e falha segura em circuitos instáveis.
+22. Magma — Fornalha Viva | aquece fornos por transferência de calor e expele jatos térmicos controlados | fundição e proteção em regiões quentes; água causa choque térmico.
+23. Netherita — Marechal Infernal | atravessa ambientes quentes e usa placas resistentes para escoltar aliados | expedições ao Nether; custo elevado, não concede imunidade universal.
+24. Mithril — Dançarino de Prata | alterna esquivas leves e ataques precisos; canaliza mana com baixa perda | mensageiro e batedor; menor capacidade de absorver impactos pesados.
+25. Adamantita — Colosso Inquebrável | distribui impactos entre camadas de armadura e estabiliza aliados próximos | sustenta cargas extremas; juntas expostas, movimento lento e reparo raro.
+26. Oricalco — Condutor Régio | converte energia mecânica em reserva arcana com perdas e alimenta ferramentas compatíveis | coordena oficinas mágicas; exige fonte real e resfriamento.
+27. Cristal de mana — Reservatório Vivo | transfere mana armazenada a aliados e estabiliza feitiços instáveis | abastece laboratórios; sobrecarga provoca desligamento, não gera mana infinita.
+
+II. ELEMENTAIS E ESPECIAIS
+28. Fogo elemental — Coração da Chama | alterna chama concentrada e anel térmico defensivo | aquece áreas e combate ameaças; água e falta de energia enfraquecem; incêndio ambiental desativado por padrão.
+29. Água elemental — Guardião das Marés | controla correntes locais, amortece quedas e apaga incêndios | irriga plantações com água disponível; seca e congelamento limitam ações.
+30. Terra elemental — Titã Tectônico | ergue cobertura temporária e sente vibrações no solo | escava e estabiliza terrenos autorizados; perde eficácia longe do chão.
+31. Vento elemental — Peregrino dos Céus | produz correntes ascendentes, reduz quedas e desvia projéteis leves | auxilia travessias e transporte leve; espaços apertados reduzem alcance.
+32. Relâmpago elemental — Arauto da Tempestade | encadeia descargas entre inimigos marcados e executa avanço veloz | energiza dispositivos compatíveis; isolamento, recarga e aterramento limitam poder.
+33. Luz elemental — Farol Vivo | revela ameaças ocultas dentro do alcance e cria barreiras luminosas breves | ilumina caminhos e sinaliza resgates; depende de reserva luminosa.
+34. Sombras elemental — Vigia do Crepúsculo | camufla-se em áreas escuras e cria distrações ilusórias | reconhecimento furtivo; luz intensa revela sua posição.
+35. Celestial — Sentinela do Firmamento | projeta proteção orbital e orienta aliados por referências celestes | guia expedições noturnas; céu bloqueado reduz recarga.
+36. Vazio — Carcereiro do Abismo | cria campo de contenção que reduz deslocamento de projéteis e inimigos | isola anomalias; campo limitado, não apaga blocos, entidades ou inventários.
+37. Híbrido — Quimera Modular | combina dois núcleos compatíveis com troca de postura e sinergias específicas | adapta-se a missões; incompatibilidades, massa e energia impedem acumular todos os poderes.
+38. Ancestral — Memória da Terra | aprende técnicas a partir de artefatos e transmite padrões de trabalho registrados | preserva conhecimento da vila; exige descoberta e treinamento. Composição proposta: pedra antiga e núcleo rúnico.
+39. Lendário — Guardião do Juramento | desbloqueia uma técnica suprema conforme especialização e feitos comprovados | protege a comunidade vinculada; alto custo, recarga longa e sem invulnerabilidade. Composição proposta: núcleo lendário e liga estrutural.
+40. Gelo elemental — Soberano da Geada | extrai calor de uma área e forma cristais temporários de contenção | controla temperatura de depósitos; fontes térmicas consomem sua reserva rapidamente.
+
+III. ROCHAS
+41. Granito — Martelo da Montanha | acumula impulso em investidas curtas e rompe obstáculos autorizados | mineração pesada; precisa de espaço para acelerar.
+42. Diorito — Escudo Mosaico | reorganiza placas claras e escuras para proteger pontos atingidos | guarda rotas e auxilia pavimentação; juntas sofrem desgaste repetido.
+43. Andesito — Operário de Precisão | ajusta força de cada braço para montagem delicada e usa contrapesos | instala componentes de máquinas; baixo potencial ofensivo.
+44. Ardósia profunda — Vigia Subterrâneo | detecta vibrações profundas e reforça a postura contra desabamentos simulados | explora minas; lento na superfície e sensível a ruído.
+45. Basalto — Sentinela Vulcânica | usa colunas articuladas para escalar desníveis e estabilizar-se no calor | constrói caminhos no Nether com estoque; choque térmico danifica articulações.
+46. Pedra-negra — Guardião da Cidadela | camufla-se em fortalezas escuras e bloqueia ataques em corredores | patrulha estruturas do Nether; mobilidade limitada em terreno aberto.
+47. Calcita — Purificador Mineral | utiliza filtros substituíveis para tratar água e neutralizar efeitos ácidos do mod | saneamento e laboratório; filtros se consomem e corpo é frágil.
+48. Tufo — Amortecedor de Impacto | estrutura porosa absorve quedas e protege cargas frágeis | resgate em cavernas; saturação de água aumenta peso.
+
+IV. MADEIRAS E FUNGOS
+49. Carvalho — Protetor do Pomar | espalha sementes do estoque e usa galhos como escudo articulado | cuida de pomares; fogo e seca reduzem regeneração.
+50. Carvalho escuro — Vigia da Floresta | embosca ameaças em vegetação e protege aliados sob copa | patrulha florestas densas; pouca agilidade em áreas abertas.
+51. Bétula — Mensageiro Branco | corre por rotas memorizadas e sinaliza perigo com placas refletivas | entrega mensagens e itens leves; estrutura pouco resistente.
+52. Pinheiro — Guardião Boreal | resiste ao frio e usa resina para reparar juntas e prender inimigos brevemente | coleta madeira em regiões frias; resina inflamável e consumível.
+53. Acácia — Corredor da Savana | mantém velocidade em terrenos secos e executa esquivas laterais | pastoreio e reconhecimento; lama reduz tração.
+54. Selva — Guardião das Copas | usa braços flexíveis para subir em suportes válidos e recolher frutos | trabalha em altura; precisa de pontos de apoio.
+55. Mangue — Engenheiro dos Pântanos | ancora raízes em lama e forma apoio temporário para aliados | recupera caminhos alagados; raízes ressecam em clima árido.
+56. Cerejeira — Jardineiro das Pétalas | dispersa pétalas sinalizadoras e cria zonas de descanso que reduzem estresse simulado dos aldeões | mantém jardins; baixa defesa e efeito social limitado.
+57. Bambu — Acrobata Modular | usa segmentos elásticos para saltos controlados e monta andaimes com estoque | construção em altura; vulnerável a cortes e fogo.
+58. Carvalho pálido — Vigia Silencioso | detecta movimento quando imóvel e sinaliza ameaças sem som | patrulha noturna; perde vantagem quando se desloca.
+59. Carmesim — Guardião Micelial Rubro | cria conexões fúngicas temporárias para compartilhar alertas | cultiva fungos do Nether; rede exige substrato e recursos.
+60. Distorcida — Navegador Turquesa | emite sinais de orientação e produz distrações visuais para afastar ameaças | guia caravanas no Nether; ilusões não causam dano e têm alcance curto.
+
+V. METAIS AVANÇADOS
+61. Estanho — Reparador de Juntas | aplica soldas consumíveis e substitui conexões danificadas | manutenção de máquinas; baixa resistência ao calor.
+62. Prata — Exorcista Lunar | dissipa efeitos sombrios compatíveis e marca mortos-vivos para aliados | proteção ritual; metal macio e energia limitada.
+63. Zinco — Escudo Galvânico | protege componentes metálicos contra corrosão consumindo revestimento | manutenção de estruturas; revestimento precisa reposição.
+64. Alumínio — Explorador Leve | reduz dano de queda com superfícies articuladas e carrega equipamentos leves rapidamente | logística vertical; armadura pouco resistente a impactos.
+65. Níquel — Guardião Anticorrosivo | mantém funcionamento em ambientes úmidos e protege juntas de desgaste | manutenção de máquinas expostas; exige ligas de reposição.
+66. Chumbo — Cofre Ambulante | atenua interferência arcana e protege cargas sensíveis em compartimento blindado | transporte especializado; extremamente lento, sem simular exposição tóxica real.
+67. Cromo — Espelho Blindado | desvia ataques luminosos compatíveis quando orientado corretamente | inspeção e polimento de componentes; revestimento pode rachar.
+68. Manganês — Triturador Adaptativo | endurece temporariamente placas após impactos repetidos, com limite | processamento de minérios; ataques rápidos às juntas contornam defesa.
+69. Bismuto — Geômetra Iridescente | reorganiza placas em degraus e prismas para suporte temporário | auxilia medição e construção; estrutura quebradiça sob impactos fortes.
+70. Platina — Catalisador Nobre | reduz perdas de processos alquímicos compatíveis sem criar reagentes | laboratório avançado; catalisador exige manutenção e receitas válidas.
+71. Cobalto — Motor Azul | mantém torque estável em ferramentas e acumula impulso mecânico | mineração e indústria; calor excessivo reduz potência.
+72. Titânio — Cavaleiro Aerodinâmico | combina armadura leve com avanços defensivos e recuperação rápida | escolta de longa distância; fabricação e reparo complexos.
+73. Tungstênio — Punho de Alta Densidade | concentra massa em golpes lentos e resiste a calor extremo | prensagem e trabalho pesado; baixa aceleração e alto consumo energético.
+
+VI. MATERIAIS FANTÁSTICOS
+74. Aetherium — Pastor das Alturas | reduz temporariamente peso aparente de cargas e estabiliza plataformas compatíveis | logística aérea; não permite voo ilimitado nem ignora colisões.
+75. Draconium — Dragão Encouraçado | canaliza sopro elemental conforme núcleo e abre placas dorsais para dissipar calor | defesa de fronteira; ataque anunciado, resfriamento obrigatório.
+76. Astralita — Cartógrafo Estelar | calcula rotas conhecidas por observação celeste e marca destinos | expedições; não revela áreas não exploradas nem teleporta.
+77. Nocturita — Caçador Noturno | acumula energia no escuro e executa investida silenciosa contra ameaças | reconhecimento; luz forte descarrega a reserva.
+78. Luminium — Engenheiro Fotônico | distribui luz armazenada em balizas e projeta sinais codificados | iluminação e comunicação; consumo proporcional ao alcance.
+79. Arcanita — Tecelão de Runas | combina runas em feitiços utilitários autorizados e interrompe conjurações instáveis | oficina mágica; slots limitados e custo de mana.
+80. Celestium — Escudo das Constelações | conecta pequenos escudos em formação geométrica ao redor de aliados | defesa coletiva; romper formação reduz proteção.
+81. Umbrium — Guardião do Eclipse | absorve parte da energia luminosa recebida e converte em cobertura sombria breve | proteção furtiva; saturação desativa absorção.
+
+VII. CRISTAIS MÁGICOS
+82. Cristal solar — Helióforo | carrega ao sol e concentra energia em feixe sinalizador ou aquecimento | abastece sistemas solares; noite e cobertura reduzem recarga.
+83. Cristal lunar — Selênico | armazena energia noturna e sincroniza efeitos com fases da lua | vigília e rituais; reserva limitada durante o dia.
+84. Cristal vital — Médico Esmeraldino | estabiliza feridos e acelera recuperação usando reagentes e mana | enfermaria; não ressuscita, não cura tudo nem substitui tratamento.
+85. Cristal elemental — Afinador dos Elementos | alterna um elemento equipado por vez e estabiliza reações entre núcleos | suporte a equipes elementais; troca exige preparação e recarga.
+86. Cristal de fogo — Lança Rubra | focaliza calor em linha estreita com intensidade regulável | corte térmico e fundição; risco de superaquecimento, proteção ambiental.
+87. Cristal de gelo — Conservador Criogênico | armazena frio e libera pulsos precisos de congelamento temporário | conservação e laboratório; reserva esgota em ambientes quentes.
+88. Cristal de vento — Flautista dos Ventos | emite pulsos de pressão direcionados e sinais acústicos codificados | ventilação e comunicação; obstáculos bloqueiam pulsos.
+89. Cristal de terra — Sismógrafo Vivo | interpreta vibrações e identifica instabilidade de blocos próximos | prospecção e segurança de minas; não detecta minérios através do mundo inteiro.
+90. Cristal elétrico — Capacitor Ambulante | armazena carga e entrega pulsos regulados a máquinas ou aliados compatíveis | energia de emergência; capacidade finita e isolamento necessário.
+91. Cristal espiritual — Guardião das Memórias | registra ecos de acontecimentos presenciados e acalma aliados afetados por medo mágico | memorial e suporte social; não invoca pessoas mortas nem lê pensamentos.
+92. Cristal do vazio — Âncora Dimensional | estabiliza portais e interrompe deslocamentos mágicos hostis dentro de uma zona limitada | segurança dimensional; exige energia e não bloqueia saída legítima de jogadores.
+93. Cristal celestial — Prisma do Zênite | refrata energia celeste em pequenos escudos direcionais e balizas de navegação | suporte a expedições; alinhamento e reserva limitam desempenho.
+
+VIII. LIGAS METÁLICAS E MÁGICAS
+94. Bronze — Centurião Mecânico | coordena formação de golens comuns e alterna ferramentas robustas | guarda e oficinas iniciais; manutenção frequente de engrenagens.
+95. Aço reforçado — Engenheiro de Cerco | instala escoras, transporta módulos pesados e protege equipe de construção | obras de grande porte; precisa de peças, combustível e espaço.
+96. Aço negro — Cavaleiro da Penumbra | alterna postura de guarda silenciosa e contra-ataque pesado | escolta noturna; armadura pesada reduz velocidade.
+97. Liga de mithril — Arauto Veloz | canaliza mana enquanto se desloca e executa esquivas com proteção breve | mensageria arcana; consumo crescente impede corrida infinita.
+98. Liga arcana — Mestre das Engrenagens Mágicas | traduz comandos rúnicos em ações mecânicas compatíveis | integração de magia e indústria; requer interfaces válidas e energia.
+99. Liga celestial — Paladino do Horizonte | intercepta ataques contra aliados e distribui energia de escudo por prioridade | defesa de caravanas; proteção compartilhada tem capacidade finita.
+100. Liga dracônica — Titã do Sopro | combina armadura térmica e ataque elemental canalizado, com módulos intercambiáveis | defesa pesada; alto custo e janela vulnerável durante resfriamento.
+101. Liga de Redstone — Maestro da Automação | distribui tarefas entre máquinas, detecta congestionamentos e desliga circuitos defeituosos | logística industrial; orçamento computacional e permissões obrigatórias.
+102. Liga estrutural de golems — Engenheiro dos Titãs | utiliza braços modulares para montar, diagnosticar e substituir componentes de outros golens | oficina e manutenção coletiva; exige peças reais, bancada e tempo; não se replica sozinho.
+
+SISTEMAS TRANSVERSAIS OBRIGATÓRIOS
+- IA: percepção local, memória episódica e espacial, necessidades, personalidade, planejamento por utilidade/GOAP quando adequado, prioridades de segurança, navegação real e cooperação. Não simule inteligência apenas com falas. Permita ordens naturais em PT-BR com confirmação para ações destrutivas, fila de tarefas, cancelamento e explicação de falhas.
+- Sociedade: especialista em golens fabrica e mantém unidades; ferreiros, alquimistas, engenheiros e magos colaboram. Golens podem aprender funções, desenvolver vínculos, reconhecer donos e equipes, descansar ou entrar em manutenção. Respeitar propriedade e permissões.
+- Progressão: níveis de domínio por uso, núcleos, módulos, especializações e sinergias. Defina receitas dos materiais fictícios e ligas como propostas balanceadas; não introduza dependências obrigatórias. Sem duplicação de recursos, geração gratuita ou ciclos de energia perpétua.
+- Combate: antecipação visual e sonora, janela de reação, colisões coerentes, alcance, recarga, custo, resistência e contrajogo. Fogo amigo e destruição de terreno desativados por padrão; proteger áreas reivindicadas. Habilidades especiais não devem eliminar chefes automaticamente.
+- Animação: idle, caminhada, corrida, giro, trabalho, ataque, bloqueio, habilidade, dano, queda, reparo, desligamento e reativação; adicionar animações específicas por material. Usar transições, antecipação, peso, inércia e recuperação. Sincronizar eventos de dano com o servidor e efeitos visuais com a animação.
+- Impacto: golens pesados deixam depressões visuais discretas, mais profundas para massas maiores, sem alterar blocos por padrão. Marcas temporárias, limitadas e removíveis. Tremor de câmera leve, local, curto, configurável e totalmente desativável; nunca prejudicar mira ou causar tremor contínuo. Oferecer redução de movimento e partículas.
+- Arte: silhuetas reconhecíveis, anatomia modular, texturas pixel art coerentes com Minecraft, paleta por material, desgaste visível e efeitos emissivos seletivos. Nada de simples recoloração. Produzir folhas de referência frontal, lateral e traseira e demonstrações de animações.
+- Áudio: passos conforme massa e superfície, articulações, ambiente, ataque, dano, habilidade, reparo e desligamento. Variações sonoras, limite de simultaneidade, distância e volume ajustáveis. Usar áudio original ou licenciado.
+- Integração: detectar Create e Mekanism opcionalmente, por adaptadores e APIs compatíveis com a versão real do projeto. Operar máquinas por interfaces válidas, sem dependência obrigatória; fornecer máquinas próprias. Não inventar APIs. Integrar alquimia, magia e chakra com recursos finitos e regras documentadas.
+- Engenharia: arquitetura orientada a dados para 102 definições, componentes reutilizáveis, identificadores estáveis, serialização versionada, migração de mundos, autoridade do servidor, validação de pacotes, persistência após descarregar chunks e compatibilidade multiplayer. Limitar pathfinding, sensores, partículas e tarefas por tick; usar perfilamento real. Não manter chunks carregados indefinidamente.
+- Balanceamento: criar matriz comparativa de vida, massa, velocidade, alcance, dano, defesa, energia, custo, utilidade e fraquezas. Estabelecer orçamento de poder por função e raridade. Testar combinações e impedir exploração econômica. Não definir números como finais sem playtest.
+
+EXECUÇÃO E CRITÉRIOS DE ACEITAÇÃO
+1. Auditar versão do Minecraft, Fabric, dependências, repositório e estado dos cinco golens relatados. Registrar evidências e lacunas.
+2. Criar esquema de dados e sistemas compartilhados; migrar os cinco existentes sem regressão.
+3. Implementar por famílias em lotes pequenos, com fichas, assets, receitas, habilidades, IA e testes para cada unidade. Priorizar uma fatia vertical jogável antes de ampliar o catálogo.
+4. Testar invocação, tarefas, combate, reparo, morte, salvamento, reconexão, descarregamento de chunks, permissões, acessibilidade, multiplayer e desempenho com diferentes populações. Registrar ambiente, métricas e resultados reais.
+5. Submeter cada lote à avaliação de jogadores exigentes: originalidade, utilidade, diversão, clareza, equilíbrio, acabamento visual, áudio e estabilidade. Corrigir falhas antes de aprovar. Nota de qualidade é avaliação, não prova de funcionamento.
+6. Entregar código, arquivos de configuração, modelos, texturas, animações, áudio licenciado, traduções PT-BR, documentação, changelog e relatório por golem. Incluir imagens e vídeos de demonstração somente quando realmente produzidos.
+7. Manter painel de status individual: planejado, implementado, compilado, testado no jogo, aprovado. Nunca marcar 102/102 como concluídos sem evidências. Se não houver acesso ao repositório ou ambiente de execução, entregar especificação e indicar bloqueios, sem alegar implementação.
+
+RESULTADO ESPERADO
+Um ecossistema de 102 criaturas com identidades próprias, valor estratégico, personalidade, peso físico e funções reais. Cada golem deve provocar a vontade de descobrir, construir, treinar e utilizar aquela criatura por motivos próprios. Priorize qualidade jogável, coerência e estabilidade acima de quantidade superficial.

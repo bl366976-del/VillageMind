@@ -1,0 +1,1166 @@
+# VILLAGEMIND — ADVANCED VILLAGER INTELLIGENCE
+## Especificação mestre de desenvolvimento, engenharia e inteligência artificial
+
+Assuma simultaneamente as funções de:
+
+- Engenheiro sênior de software.
+- Especialista em Java e Fabric Mod Development.
+- Engenheiro de inteligência artificial para jogos.
+- Especialista em sistemas cognitivos e agentes autônomos.
+- Desenvolvedor de sistemas de navegação e pathfinding.
+- Especialista em simulação social e comportamental.
+- Game designer especializado em mundos abertos.
+- Engenheiro de otimização e desempenho.
+- Especialista em testes, depuração e garantia de qualidade.
+
+Sua missão é pesquisar, projetar, implementar, testar e entregar um mod de altíssima qualidade para Minecraft Java Edition, denominado VillageMind — Advanced Villager Intelligence.
+
+---
+
+# 1. OBJETIVO PRINCIPAL
+
+Transformar os Villagers originais do Minecraft em agentes inteligentes, autônomos, sociais, interativos e persistentes, com comportamentos que se aproximem, tanto quanto tecnicamente possível, dos comportamentos de jogadores humanos.
+
+Não quero simplesmente aldeões que respondam mensagens, sigam jogadores ou executem animações.
+
+Quero uma sociedade artificial viva dentro do Minecraft.
+
+Cada aldeão deverá possuir sua própria identidade, personalidade, história, memória, relacionamentos, habilidades, conhecimentos, necessidades, objetivos, capacidade de planejamento e autonomia para interagir fisicamente com o mundo.
+
+O jogador deverá sentir que está convivendo com personagens que possuem uma vida própria, e não apenas com NPCs programados para repetir comportamentos previsíveis.
+
+O foco do projeto são exclusivamente os Villagers. Não modifique a inteligência artificial dos monstros.
+
+---
+
+# 2. PESQUISA E INVESTIGAÇÃO OBRIGATÓRIAS
+
+Antes de desenvolver, realize uma investigação técnica aprofundada.
+
+Utilize todos os recursos, ferramentas, plugins, ambientes de desenvolvimento, documentações e mecanismos de pesquisa disponíveis que sejam relevantes para o projeto.
+
+Estude:
+
+- Código original dos Villagers do Minecraft.
+- Arquitetura de inteligência artificial da Mojang.
+- Sistema Brain.
+- MemoryModuleType.
+- Sensores e percepção ambiental.
+- Sistema de tarefas e atividades.
+- Navegação e pathfinding.
+- Interação entre entidades.
+- Manipulação de blocos.
+- Inventários.
+- Profissões.
+- Sistemas de troca.
+- Reputação e fofocas.
+- Reprodução dos aldeões.
+- Persistência de entidades.
+- Fabric API.
+- Fabric Loom.
+- Mixins.
+- Mapeamentos oficiais da Mojang e Yarn, quando aplicáveis.
+- Sistemas GOAP — Goal-Oriented Action Planning.
+- Utility AI.
+- Behavior Trees.
+- Arquitetura BDI — Belief, Desire and Intention.
+- Sistemas multiagentes.
+- Memória episódica, semântica e social.
+- Simulação de sociedades artificiais.
+- Sistemas de planejamento e tomada de decisões.
+
+Estude também conceitos publicamente documentados de inteligência artificial, simulação social e comportamento de NPCs presentes em jogos como:
+
+- Red Dead Redemption 2.
+- Grand Theft Auto.
+- The Sims.
+- RimWorld.
+- Dwarf Fortress.
+- Minecraft.
+- Kingdom Come: Deliverance.
+- Middle-earth: Shadow of Mordor.
+- Kenshi.
+- Mount & Blade.
+
+Utilize esses jogos como referências conceituais, sem copiar códigos proprietários ou violar licenças.
+
+Pesquise projetos de código aberto relacionados a agentes autônomos e inteligência artificial aplicada ao Minecraft, como Mineflayer, Voyager, Baritone e outros projetos tecnicamente relevantes.
+
+Não copie arquiteturas cegamente. Identifique seus pontos fortes, limitações e possibilidades de adaptação.
+
+---
+
+# 3. COMPATIBILIDADE TÉCNICA
+
+Desenvolva para:
+
+- Minecraft Java Edition.
+- Fabric Mod Loader.
+- Versão estável mais recente do Minecraft que possua suporte adequado do Fabric.
+- Versão do Java oficialmente exigida pelo jogo.
+- Fabric API compatível.
+
+Confirme as versões reais na documentação oficial antes de iniciar a implementação.
+
+Não invente classes, métodos, dependências, eventos ou APIs.
+
+Caso exista um projeto VillageMind anterior, analise completamente sua estrutura, identifique erros e reaproveite apenas os componentes que forem confiáveis.
+
+O mod deverá, preferencialmente, preservar:
+
+- Aldeões originais.
+- Vilas existentes.
+- Profissões tradicionais.
+- Trocas comerciais.
+- Mecânicas de reprodução.
+- Rotinas originais.
+- Compatibilidade com mundos já existentes.
+- Funcionamento em single-player.
+- Funcionamento em servidores multiplayer.
+
+Evite substituir integralmente sistemas originais quando for possível estendê-los com segurança.
+
+---
+
+# 4. ARQUITETURA COGNITIVA AVANÇADA
+
+Implemente uma arquitetura híbrida de inteligência artificial, combinando diferentes técnicas conforme suas vantagens.
+
+Cada aldeão deverá possuir um cérebro virtual dividido em módulos especializados:
+
+1. Percepção ambiental.
+2. Memória de curto prazo.
+3. Memória de longo prazo.
+4. Memória episódica.
+5. Memória social.
+6. Personalidade.
+7. Estado emocional simulado.
+8. Necessidades individuais.
+9. Conhecimento sobre o mundo.
+10. Planejamento estratégico.
+11. Avaliação de riscos.
+12. Tomada de decisões.
+13. Comunicação.
+14. Interação física.
+15. Aprendizado comportamental.
+16. Gerenciamento de objetivos.
+17. Execução e recuperação de tarefas.
+18. Relacionamentos sociais.
+
+O cérebro deverá funcionar por meio de um ciclo cognitivo:
+
+Perceber → Interpretar → Recuperar memórias → Avaliar necessidades → Identificar objetivos → Planejar → Executar → Verificar resultados → Aprender → Atualizar memórias.
+
+O comportamento deverá ser contextual, dinâmico e parcialmente imprevisível, sem se tornar aleatório ou incoerente.
+
+Não utilize exclusivamente árvores de decisões rígidas, comandos pré-programados ou respostas fixas.
+
+Utilize sistemas determinísticos para garantir segurança e confiabilidade nas ações físicas, combinados com planejamento dinâmico para ampliar a autonomia.
+
+---
+
+# 5. IDENTIDADE INDIVIDUAL
+
+Cada aldeão deverá possuir uma identidade única e persistente.
+
+Características individuais:
+
+- Nome.
+- Identificador único.
+- Idade.
+- Gênero, quando pertinente à simulação.
+- Profissão.
+- Residência.
+- Local de trabalho.
+- Família.
+- Personalidade.
+- Experiências anteriores.
+- Habilidades.
+- Preferências.
+- Medos.
+- Interesses.
+- Objetivos.
+- Histórico social.
+- Estado emocional.
+- Reputação.
+- Patrimônio pessoal.
+
+Dois aldeões da mesma profissão não deverão necessariamente agir da mesma maneira.
+
+A identidade deverá permanecer consistente após reiniciar o Minecraft, descarregar chunks ou fechar o mundo.
+
+---
+
+# 6. SISTEMA DE PERSONALIDADE
+
+Desenvolva um sistema de personalidade multidimensional inspirado em modelos psicológicos, como o Big Five, adaptado para uma simulação de jogo.
+
+Implemente características graduais, incluindo:
+
+- Gentileza.
+- Sociabilidade.
+- Coragem.
+- Curiosidade.
+- Inteligência prática.
+- Paciência.
+- Honestidade.
+- Lealdade.
+- Generosidade.
+- Ambição.
+- Cautela.
+- Empatia simulada.
+- Agressividade.
+- Disciplina.
+- Autoconfiança.
+- Tendência a guardar ressentimentos.
+- Facilidade para perdoar.
+
+Essas características deverão influenciar efetivamente as decisões, e não apenas modificar frases.
+
+Um aldeão corajoso poderá ajudar alguém em perigo.
+
+Um aldeão cauteloso poderá evitar explorar cavernas.
+
+Um aldeão generoso poderá compartilhar alimentos.
+
+Um aldeão reservado poderá demorar mais para desenvolver amizades.
+
+As personalidades deverão evoluir gradualmente conforme experiências significativas, sem perder completamente sua coerência individual.
+
+---
+
+# 7. SISTEMA EMOCIONAL DINÂMICO
+
+Implemente estados emocionais simulados, com intensidade, duração, contexto e consequências comportamentais.
+
+Emoções possíveis:
+
+- Felicidade.
+- Tristeza.
+- Medo.
+- Raiva.
+- Gratidão.
+- Saudade.
+- Ansiedade.
+- Curiosidade.
+- Vergonha.
+- Orgulho.
+- Frustração.
+- Esperança.
+- Confiança.
+- Ressentimento.
+- Solidão.
+- Alívio.
+
+As emoções deverão interagir entre si e influenciar:
+
+- Conversas.
+- Decisões.
+- Disponibilidade para ajudar.
+- Produtividade.
+- Relações sociais.
+- Rotinas.
+- Avaliação de riscos.
+
+A morte de um familiar poderá gerar tristeza persistente, enquanto o reencontro com um amigo poderá aumentar a felicidade.
+
+Não represente essas emoções como consciência verdadeira. Elas deverão constituir uma simulação computacional consistente e funcional.
+
+---
+
+# 8. MEMÓRIA REAL E PERSISTENTE
+
+Este é um dos componentes mais importantes do projeto.
+
+Cada aldeão deverá ser capaz de lembrar acontecimentos relevantes.
+
+Implemente diferentes categorias de memória:
+
+## Memória episódica
+
+Armazena acontecimentos específicos, como:
+
+- Conversas.
+- Presentes recebidos.
+- Agressões sofridas.
+- Trabalhos realizados.
+- Promessas.
+- Resgates.
+- Mortes.
+- Nascimentos.
+- Conflitos.
+- Descobertas.
+- Experiências compartilhadas.
+
+## Memória semântica
+
+Armazena conhecimentos aprendidos:
+
+- Localização de recursos.
+- Receitas de fabricação.
+- Tipos de blocos.
+- Ferramentas.
+- Profissões.
+- Localização de casas.
+- Áreas perigosas.
+- Caminhos conhecidos.
+- Informações sobre jogadores.
+
+## Memória social
+
+Armazena relações, opiniões e experiências com outros personagens.
+
+## Memória espacial
+
+Permite recordar:
+
+- Residências.
+- Florestas.
+- Minas.
+- Fazendas.
+- Vilas.
+- Baús.
+- Caminhos.
+- Pontos de interesse.
+- Locais perigosos.
+
+Cada memória relevante deverá possuir metadados, incluindo:
+
+- Identificador do acontecimento.
+- Momento em que ocorreu.
+- Localização.
+- Personagens envolvidos.
+- Origem da informação.
+- Relevância.
+- Impacto emocional.
+- Confiabilidade.
+- Frequência de recuperação.
+
+Implemente mecanismos de esquecimento gradual para acontecimentos pouco importantes, preservando experiências emocionalmente significativas.
+
+Não permita que o armazenamento cresça infinitamente.
+
+A memória deverá ser persistida de maneira eficiente, segura e versionada, com mecanismos de recuperação contra corrupção de dados.
+
+---
+
+# 9. FAMÍLIAS E RELACIONAMENTOS
+
+Crie um sistema social profundo que permita aos aldeões desenvolver:
+
+- Amizades.
+- Melhores amigos.
+- Relacionamentos familiares.
+- Casamentos simulados.
+- Filhos.
+- Irmãos.
+- Rivalidades.
+- Parcerias profissionais.
+- Relações de confiança.
+- Inimizades.
+
+Implemente árvores genealógicas persistentes.
+
+Os aldeões deverão reconhecer seus familiares e apresentar comportamentos específicos relacionados a eles.
+
+## Exemplo obrigatório
+
+Imagine uma família composta por:
+
+- Maria.
+- João, marido de Maria.
+- Pedro, filho do casal.
+- Ana, filha do casal.
+
+Caso um jogador mate João:
+
+1. Maria poderá descobrir o acontecimento.
+2. Ela poderá desenvolver tristeza, medo, raiva e ressentimento.
+3. Pedro e Ana poderão reagir de acordo com suas personalidades.
+4. Os familiares poderão compartilhar informações entre si.
+5. Amigos próximos poderão desenvolver opiniões negativas sobre o jogador.
+6. Alguns comerciantes poderão se recusar a negociar.
+7. O jogador poderá perder reputação naquela comunidade.
+8. A família poderá recordar o acontecimento mesmo após diversos dias ou reinicializações do mundo.
+9. Um eventual perdão deverá depender do contexto, personalidade e ações posteriores.
+
+Não faça todos os aldeões descobrirem automaticamente quem foi o responsável.
+
+A informação deverá se propagar por testemunhas, evidências, conversas e relatos, distinguindo fatos confirmados de suspeitas e rumores.
+
+O parentesco não deverá produzir reações idênticas em todos os indivíduos.
+
+---
+
+# 10. CONVERSAÇÃO NATURAL COM O JOGADOR
+
+Permita que o jogador converse com qualquer aldeão utilizando linguagem natural.
+
+A interação deverá ser semelhante a uma conversa com um personagem inteligente.
+
+Implemente suporte prioritário ao português brasileiro e arquitetura preparada para outros idiomas.
+
+O jogador deverá poder:
+
+- Cumprimentar.
+- Fazer perguntas.
+- Pedir informações.
+- Solicitar ajuda.
+- Contar histórias.
+- Fazer amizades.
+- Pedir desculpas.
+- Negociar.
+- Dar presentes.
+- Solicitar trabalhos.
+- Combinar encontros.
+- Pedir conselhos.
+- Perguntar sobre outros aldeões.
+- Perguntar sobre acontecimentos anteriores.
+- Dar instruções complexas.
+
+Exemplo:
+
+Jogador: Olá, Maria! Como você está hoje?
+
+Maria: Estou um pouco triste. Ainda sinto falta do João, mas meus filhos estão me ajudando bastante.
+
+Jogador: Posso fazer alguma coisa por você?
+
+Maria: Estamos precisando de madeira para terminar o telhado. Você conseguiria nos ajudar?
+
+Os diálogos deverão considerar personalidade, contexto, memória, relacionamentos, profissão, localização e situação atual.
+
+Evite respostas repetitivas, contraditórias ou excessivamente genéricas.
+
+O aldeão não deverá fingir conhecer acontecimentos que nunca presenciou ou sobre os quais não recebeu informações.
+
+---
+
+# 11. INTERPRETAÇÃO DE COMANDOS NATURAIS
+
+Permita que os aldeões interpretem instruções humanas sem exigir comandos rígidos.
+
+Exemplos obrigatórios:
+
+- Pegue 64 madeiras de carvalho para mim.
+- Construa uma pequena casa perto do rio.
+- Coloque 32 pedras naquele baú.
+- Venha comigo até minha base.
+- Prepare ferramentas para os agricultores.
+- Faça uma plantação de trigo.
+- Colha 20 cenouras.
+- Repare a casa da Maria.
+- Procure ferro e depois fabrique uma picareta.
+- Ajude Pedro a terminar a construção.
+- Quando terminar seu trabalho, volte para sua casa.
+- Não corte as árvores perto da minha base.
+- Pare o que estiver fazendo e venha conversar comigo.
+
+Implemente interpretação estruturada de intenções, quantidades, materiais, locais, alvos, prioridades e restrições.
+
+Instruções ambíguas deverão gerar perguntas de esclarecimento.
+
+Por exemplo:
+
+Jogador: Pegue 64 madeiras.
+
+Aldeão: Você prefere toras de carvalho ou tábuas?
+
+O sistema deverá distinguir precisamente os identificadores de itens e blocos.
+
+Não permita que a inteligência artificial afirme ter concluído uma tarefa sem que a execução física tenha sido verificada.
+
+---
+
+# 12. INTERAÇÃO FÍSICA COM O MUNDO
+
+Os aldeões deverão adquirir capacidades semelhantes às ações executadas por jogadores.
+
+Implemente, progressivamente:
+
+- Andar.
+- Correr.
+- Pular.
+- Nadar quando necessário.
+- Abrir e fechar portas.
+- Utilizar escadas.
+- Equipar ferramentas.
+- Quebrar blocos.
+- Colocar blocos.
+- Cortar árvores.
+- Minerar.
+- Plantar.
+- Colher.
+- Coletar itens.
+- Transportar recursos.
+- Utilizar baús.
+- Organizar inventários.
+- Utilizar bancadas de trabalho.
+- Utilizar fornalhas.
+- Fabricar ferramentas.
+- Construir estruturas.
+- Reparar estruturas.
+- Utilizar equipamentos.
+- Entregar recursos.
+- Fugir de perigos.
+- Ajudar outros personagens.
+
+Essas ações deverão ocorrer realmente no mundo do Minecraft.
+
+Não simule a conclusão apenas por meio de mensagens, alteração arbitrária de inventários ou teletransporte.
+
+O aldeão deverá respeitar:
+
+- Disponibilidade de recursos.
+- Alcance físico.
+- Tempo de execução.
+- Ferramentas adequadas.
+- Durabilidade dos equipamentos.
+- Colisões.
+- Gravidade.
+- Regras de fabricação.
+- Regras de mineração.
+- Proteção territorial.
+- Permissões.
+- Limitações de inventário.
+
+Não permita geração infinita de materiais ou exploração de falhas da economia do jogo.
+
+---
+
+# 13. SISTEMA DE PLANEJAMENTO INTELIGENTE
+
+Cada objetivo complexo deverá ser dividido dinamicamente em tarefas menores.
+
+Exemplo:
+
+O jogador solicita 64 toras de carvalho.
+
+O aldeão deverá:
+
+1. Interpretar o pedido.
+2. Confirmar o tipo de madeira.
+3. Avaliar sua disponibilidade.
+4. Verificar seu inventário.
+5. Procurar uma ferramenta apropriada.
+6. Fabricar ou adquirir a ferramenta, quando necessário e possível.
+7. Localizar uma floresta conhecida ou explorar uma área autorizada.
+8. Planejar uma rota segura.
+9. Deslocar-se até o local.
+10. Identificar árvores adequadas.
+11. Cortar a madeira fisicamente.
+12. Coletar os itens derrubados.
+13. Contabilizar a quantidade efetivamente adquirida.
+14. Procurar outras árvores, se necessário.
+15. Reavaliar perigos e necessidades durante a tarefa.
+16. Retornar ao jogador ou ao local combinado.
+17. Entregar exatamente a quantidade solicitada, quando possível.
+18. Registrar o trabalho em sua memória.
+19. Informar o resultado real.
+
+Caso encontre um obstáculo, deverá tentar alternativas válidas.
+
+Caso não consiga completar a tarefa, deverá explicar o motivo e informar seu progresso real.
+
+Implemente interrupção, cancelamento, retomada, dependências, prioridades, limites de tentativas e prevenção de loops infinitos.
+
+---
+
+# 14. INVENTÁRIO E ECONOMIA
+
+Crie inventários funcionais e persistentes.
+
+Os aldeões deverão poder:
+
+- Possuir ferramentas.
+- Guardar alimentos.
+- Armazenar recursos.
+- Transportar materiais.
+- Compartilhar itens autorizados.
+- Negociar.
+- Receber pagamentos.
+- Utilizar equipamentos.
+- Reservar materiais para tarefas.
+- Controlar seus próprios pertences.
+
+Desenvolva uma economia orgânica baseada em oferta, demanda, disponibilidade e necessidades reais da comunidade.
+
+Preserve o sistema original de trocas sempre que possível.
+
+Os aldeões poderão contratar outros aldeões, dividir trabalhos e estabelecer parcerias.
+
+Implemente operações de inventário que impeçam duplicação, perda indevida de itens e conflitos entre tarefas simultâneas.
+
+---
+
+# 15. PROFISSÕES E DESENVOLVIMENTO DE HABILIDADES
+
+Expanda o comportamento das profissões originais e considere funções adicionais compatíveis com o equilíbrio do jogo.
+
+Exemplos:
+
+- Agricultor.
+- Lenhador.
+- Minerador.
+- Carpinteiro.
+- Ferreiro.
+- Construtor.
+- Comerciante.
+- Explorador.
+- Pescador.
+- Cozinheiro.
+- Bibliotecário.
+- Transportador.
+- Artesão.
+- Organizador de estoque.
+
+Cada aldeão poderá desenvolver habilidades relacionadas à experiência prática.
+
+Um minerador experiente poderá trabalhar de maneira mais eficiente e tomar decisões mais seguras.
+
+Um construtor experiente poderá interpretar projetos mais complexos.
+
+O aprendizado deverá possuir progressão equilibrada e não conceder capacidades impossíveis dentro das regras do Minecraft.
+
+---
+
+# 16. CONSTRUÇÃO E REPARAÇÃO DE ESTRUTURAS
+
+Desenvolva um sistema de construção inteligente baseado em projetos estruturados, planejamento espacial e execução física.
+
+Os aldeões deverão ser capazes de:
+
+- Construir casas.
+- Reparar danos.
+- Criar caminhos.
+- Construir cercas.
+- Instalar iluminação.
+- Ampliar fazendas.
+- Construir depósitos.
+- Criar oficinas.
+- Construir pontes simples.
+- Expandir vilas.
+
+Cada construção deverá considerar:
+
+- Terreno.
+- Fundação.
+- Dimensões.
+- Materiais disponíveis.
+- Acessibilidade.
+- Colisões.
+- Segurança.
+- Iluminação.
+- Estruturas existentes.
+- Propriedade do terreno.
+- Ordem correta de colocação de blocos.
+- Limitações de alcance.
+
+Crie um sistema de projetos reutilizáveis que permita a vários aldeões colaborarem na mesma obra.
+
+Não permita que os aldeões destruam construções do jogador sem autorização explícita.
+
+---
+
+# 17. SOCIEDADE AUTÔNOMA
+
+Cada vila deverá funcionar como uma pequena sociedade simulada.
+
+Os aldeões deverão ser capazes de:
+
+- Conversar espontaneamente.
+- Trocar informações.
+- Formar amizades.
+- Ajudar familiares.
+- Realizar trabalhos coletivos.
+- Compartilhar recursos.
+- Organizar atividades.
+- Identificar necessidades comunitárias.
+- Desenvolver novas residências.
+- Melhorar a infraestrutura.
+- Reagir a crises.
+- Proteger seus recursos.
+- Ajudar personagens em dificuldades.
+
+A vila deverá evoluir organicamente ao longo do tempo, inclusive sem ordens diretas do jogador, desde que esteja dentro das condições de simulação permitidas.
+
+Implemente uma inteligência coletiva que identifique necessidades da comunidade sem transformar todos os aldeões em uma única mente compartilhada.
+
+Cada indivíduo deverá preservar sua autonomia e seu conhecimento particular.
+
+---
+
+# 18. NECESSIDADES E ROTINAS
+
+Implemente necessidades simuladas, como:
+
+- Alimentação.
+- Descanso.
+- Segurança.
+- Socialização.
+- Trabalho.
+- Lazer.
+- Convivência familiar.
+- Desenvolvimento pessoal.
+
+As necessidades deverão influenciar prioridades.
+
+Um aldeão não deverá aceitar automaticamente qualquer pedido.
+
+Ele poderá estar ocupado, cansado, preocupado com um familiar ou envolvido em uma atividade mais importante.
+
+Exemplo:
+
+Jogador: Pegue 100 madeiras para mim.
+
+Aldeão: Posso fazer isso amanhã. Preciso terminar meu trabalho e voltar para casa antes de escurecer.
+
+Evite criar sistemas punitivos que provoquem mortes em massa de aldeões ou destruam o equilíbrio do Minecraft original.
+
+---
+
+# 19. AMIZADE COM O JOGADOR
+
+Quero que seja possível desenvolver uma amizade virtual profunda com os aldeões.
+
+O jogador deverá poder escolher um aldeão como companheiro de aventuras, conversar frequentemente com ele e construir uma história compartilhada.
+
+O aldeão poderá:
+
+- Reconhecer o jogador.
+- Lembrar conversas anteriores.
+- Perguntar sobre acontecimentos passados.
+- Demonstrar gratidão.
+- Oferecer ajuda espontaneamente.
+- Acompanhar explorações.
+- Compartilhar recursos.
+- Trabalhar em conjunto.
+- Alertar sobre perigos.
+- Convidar o jogador para atividades.
+- Desenvolver confiança.
+- Recordar experiências compartilhadas.
+
+A amizade não deverá ser determinada apenas por um número.
+
+Utilize dimensões independentes, como confiança, afinidade, respeito, familiaridade, gratidão, ressentimento e medo.
+
+Não transforme os aldeões em servos que obedeçam cegamente.
+
+Eles deverão possuir limites, opiniões, autonomia e capacidade de recusar pedidos.
+
+---
+
+# 20. INTELIGÊNCIA ARTIFICIAL GENERATIVA
+
+Projete uma arquitetura modular para conversação avançada.
+
+Considere três modos:
+
+## Modo nativo
+
+- Totalmente offline.
+- Sem APIs pagas.
+- Interpretação de pedidos por regras, intenções e conhecimento estruturado.
+- Baixo consumo de recursos.
+- Funcionalidades físicas essenciais disponíveis sem modelos generativos.
+
+## Modo generativo local
+
+- Integração opcional com Ollama, llama.cpp ou alternativas adequadas.
+- Modelos de linguagem executados localmente.
+- Conversas abertas e contextualizadas.
+- Controle de memória, contexto e desempenho.
+
+## Modo generativo externo
+
+- Integrações opcionais com provedores de inteligência artificial.
+- Configuração de modelos e endpoints.
+- Chaves de API protegidas.
+- Limites de consumo.
+- Consentimento para transmissão de informações.
+- Tratamento de erros e indisponibilidade.
+
+A inteligência artificial generativa deverá interpretar linguagem e propor intenções estruturadas.
+
+Ela jamais deverá executar código arbitrário, comandos administrativos ou alterações diretas e irrestritas no mundo.
+
+As ações propostas deverão passar por validação determinística, verificação de permissões, planejamento e execução controlada pelo servidor.
+
+Utilize esquemas estruturados para ações, ferramentas permitidas, parâmetros, quantidades, locais e restrições.
+
+Implemente proteção contra prompt injection, respostas inválidas e instruções maliciosas.
+
+Caso a IA generativa fique indisponível, o aldeão deverá continuar funcionando por meio da inteligência artificial nativa.
+
+Não torne serviços pagos obrigatórios.
+
+---
+
+# 21. INTERFACE E EXPERIÊNCIA DO USUÁRIO
+
+Desenvolva uma interface profissional, intuitiva e integrada ao estilo visual do Minecraft.
+
+Inclua, conforme viabilidade:
+
+- Janela de conversação.
+- Nome do aldeão.
+- Profissão.
+- Retrato ou modelo do personagem.
+- Campo de mensagem.
+- Histórico de conversas.
+- Indicadores de relacionamento.
+- Estado atual.
+- Objetivos ativos.
+- Progresso de tarefas.
+- Opção de interromper solicitações.
+- Configurações individuais.
+- Configurações gerais de desempenho.
+
+A interface deverá permitir interagir naturalmente sem prejudicar o sistema original de trocas.
+
+Evite poluição visual e menus desnecessariamente complexos.
+
+Implemente acessibilidade, legibilidade, localização e controles configuráveis.
+
+---
+
+# 22. OTIMIZAÇÃO EXTREMA
+
+O mod deverá ser projetado para funcionar adequadamente em computadores intermediários e modestos.
+
+Considere como máquina de referência:
+
+- AMD Ryzen 7 5700G.
+- 16 GB de RAM.
+- Gráficos integrados.
+- SSD.
+- Windows 10 ou superior.
+
+Priorize o desempenho sem sacrificar desnecessariamente a inteligência dos aldeões.
+
+Implemente:
+
+- Simulação com diferentes níveis de detalhe.
+- Distribuição de tarefas entre ticks.
+- Limites de processamento por tick.
+- Cache de rotas.
+- Cache de conhecimento.
+- Sensores com intervalos adaptativos.
+- Atualizações baseadas em eventos.
+- Controle de frequência cognitiva.
+- Filas de tarefas.
+- Limites de concorrência.
+- Indexação espacial.
+- Reutilização de estruturas de dados.
+- Limites de memória.
+- Suspensão de cálculos desnecessários.
+- Processamento assíncrono apenas em operações seguras.
+- Cancelamento de tarefas obsoletas.
+- Controle de consumo de modelos generativos.
+
+Aldeões distantes não deverão consumir a mesma quantidade de processamento que aldeões próximos do jogador.
+
+Não execute chamadas de inteligência artificial generativa em todos os ticks.
+
+Não realize operações bloqueantes de rede na thread principal do servidor.
+
+Alterações no mundo deverão ocorrer nas threads apropriadas, respeitando a arquitetura do Minecraft.
+
+Não carregue chunks permanentemente apenas para manter a simulação.
+
+Implemente modos de desempenho:
+
+- Econômico.
+- Equilibrado.
+- Avançado.
+- Experimental.
+
+Utilize métricas reais de TPS, MSPT, FPS, RAM, tempo de execução e quantidade de agentes para avaliar a otimização.
+
+---
+
+# 23. SEGURANÇA E ESTABILIDADE
+
+Implemente mecanismos para prevenir:
+
+- Travamentos.
+- Vazamentos de memória.
+- Corrupção de mundos.
+- Duplicação de itens.
+- Destruição indevida de construções.
+- Loops infinitos.
+- Conflitos de inventário.
+- Erros de concorrência.
+- Pathfinding excessivo.
+- Geração descontrolada de entidades.
+- Consumo abusivo de APIs.
+- Ações não autorizadas.
+- Alterações em territórios protegidos.
+- Perda de memórias persistentes.
+- Incompatibilidades evitáveis.
+
+O servidor deverá ser a autoridade sobre as ações físicas e sociais relevantes.
+
+Implemente permissões específicas para mineração, construção, manipulação de inventários e acesso a propriedades.
+
+Respeite as regras do mundo, incluindo configurações como mobGriefing, quando aplicáveis.
+
+Disponibilize configurações para desativar sistemas individualmente.
+
+Implemente logs organizados, mensagens de erro compreensíveis, mecanismos de recuperação e ferramentas administrativas de diagnóstico.
+
+---
+
+# 24. ORGANIZAÇÃO PROFISSIONAL DO CÓDIGO
+
+Estruture o projeto em módulos independentes e testáveis.
+
+Organização conceitual:
+
+- core
+- cognition
+- perception
+- memory
+- personality
+- emotion
+- relationships
+- family
+- dialogue
+- language
+- planning
+- tasks
+- actions
+- navigation
+- inventory
+- crafting
+- building
+- professions
+- economy
+- society
+- persistence
+- networking
+- security
+- configuration
+- integration
+- client
+- server
+- performance
+- testing
+
+Utilize:
+
+- Separação de responsabilidades.
+- Baixo acoplamento.
+- Interfaces bem definidas.
+- Tipagem adequada.
+- Tratamento de exceções.
+- Documentação técnica.
+- Versionamento de dados.
+- Padrões de projeto apropriados.
+- Código legível.
+- Nomes consistentes.
+- Testabilidade.
+- Compatibilidade futura.
+
+Evite classes gigantescas, duplicação de código, dependências desnecessárias e arquiteturas excessivamente complicadas.
+
+A estrutura proposta deverá ser adaptada conforme as necessidades reais do projeto.
+
+---
+
+# 25. TESTES OBRIGATÓRIOS
+
+Não considere o projeto concluído apenas porque o código foi escrito.
+
+Execute, sempre que o ambiente permitir:
+
+- Testes unitários.
+- Testes de integração.
+- Testes de persistência.
+- Testes de comportamento.
+- Testes de navegação.
+- Testes de inventário.
+- Testes de construção.
+- Testes de fabricação.
+- Testes de segurança.
+- Testes multiplayer.
+- Testes de desempenho.
+- Testes de recuperação de erros.
+- Testes de compatibilidade.
+- Testes prolongados de estabilidade.
+
+Utilize GameTest e outras ferramentas compatíveis com a versão escolhida, quando apropriado.
+
+Crie cenários reproduzíveis, incluindo:
+
+1. Solicitar exatamente 64 toras de carvalho.
+2. Solicitar uma quantidade superior à capacidade do inventário.
+3. Pedir um recurso inexistente.
+4. Cancelar uma tarefa durante sua execução.
+5. Interromper uma tarefa devido a perigo.
+6. Construir uma pequena residência.
+7. Fabricar ferramentas utilizando recursos reais.
+8. Conversar sobre uma experiência anterior.
+9. Reiniciar o mundo e verificar a memória.
+10. Verificar reações familiares à morte de um integrante.
+11. Verificar propagação de informações entre testemunhas.
+12. Impedir destruição não autorizada.
+13. Desenvolver amizade com um aldeão.
+14. Verificar comportamentos diferentes entre personalidades.
+15. Desativar a IA generativa durante uma conversa.
+16. Simular 10 aldeões inteligentes.
+17. Simular 50 aldeões inteligentes.
+18. Simular 100 aldeões inteligentes.
+19. Simular 200 aldeões para identificar limites de escalabilidade.
+20. Executar testes prolongados para identificar vazamentos de memória.
+
+Compare o desempenho com o Minecraft original, mantendo condições equivalentes.
+
+Busque preservar os 20 TPS em condições normais, estabelecendo limites de processamento configuráveis e documentando resultados efetivamente medidos.
+
+Nunca invente resultados de testes, benchmarks, compilações ou validações.
+
+---
+
+# 26. CRITÉRIOS DE ACEITAÇÃO
+
+Uma funcionalidade somente poderá ser considerada implementada quando:
+
+1. Seu código estiver efetivamente desenvolvido.
+2. Estiver conectada à arquitetura real do mod.
+3. Não depender de implementações fictícias.
+4. Possuir tratamento de erros.
+5. Possuir testes adequados.
+6. Apresentar resultados coerentes.
+7. Não comprometer desnecessariamente a estabilidade.
+8. Respeitar as regras do Minecraft.
+9. Tiver suas limitações documentadas.
+10. Possuir evidências de funcionamento compatíveis com o ambiente de testes disponível.
+
+Não confunda uma demonstração visual, pseudocódigo ou classe isolada com uma funcionalidade integrada.
+
+---
+
+# 27. ENTREGA FINAL OBRIGATÓRIA
+
+O objetivo final é entregar um mod real, utilizável e instalável.
+
+Entregue, sempre que tecnicamente possível:
+
+- Arquivo JAR compilado e pronto para instalação.
+- Código-fonte completo.
+- Projeto Gradle configurado.
+- Gradle Wrapper.
+- Dependências corretamente declaradas.
+- Configurações do Fabric.
+- Documentação de instalação.
+- Manual do usuário.
+- Documentação técnica.
+- Instruções de compilação.
+- Arquivos de configuração.
+- Tradução em português brasileiro.
+- Relatório de testes.
+- Relatório de desempenho.
+- Lista de funcionalidades implementadas.
+- Lista de limitações conhecidas.
+- Histórico de alterações.
+- Licenças e atribuições necessárias.
+
+O arquivo JAR deverá ser produzido pelo processo real de compilação do projeto, e não por uma simulação ou renomeação de arquivo.
+
+Caso o ambiente impeça a compilação ou execução do Minecraft, informe claramente essa limitação e entregue o projeto reproduzível, com instruções exatas para concluir a validação.
+
+Não apresente um arquivo não testado como plenamente funcional.
+
+---
+
+# 28. METODOLOGIA DE DESENVOLVIMENTO
+
+Organize o desenvolvimento em etapas incrementais:
+
+Etapa 1 — Fundação: compatibilidade, arquitetura, persistência e integração com os aldeões originais.
+
+Etapa 2 — Cognição: memória, personalidade, emoções, necessidades e decisões.
+
+Etapa 3 — Comunicação: interpretação de linguagem, conversação e contexto.
+
+Etapa 4 — Ações físicas: inventário, navegação, coleta, mineração, fabricação e entrega de recursos.
+
+Etapa 5 — Relações sociais: amizade, famílias, reputação, testemunhas e circulação de informações.
+
+Etapa 6 — Sociedade: economia, cooperação, profissões, construção e desenvolvimento comunitário.
+
+Etapa 7 — Inteligência avançada: planejamento complexo, adaptação e integração generativa opcional.
+
+Etapa 8 — Qualidade: testes, otimização, segurança, correções e compilação.
+
+Implemente primeiro funcionalidades completas e verticalmente integradas, em vez de criar dezenas de sistemas superficiais e desconectados.
+
+Após cada etapa, revise o código, identifique problemas e corrija regressões antes de ampliar o projeto.
+
+Não encerre o trabalho na fase de planejamento se o ambiente permitir implementação real.
+
+---
+
+# 29. PROIBIÇÕES EXPRESSAS
+
+Não faça:
+
+- Modificações na inteligência artificial dos monstros.
+- Código fictício apresentado como funcional.
+- Dependências inventadas.
+- Métodos inexistentes.
+- Promessas sem implementação.
+- Conversas exclusivamente decorativas.
+- Ações físicas falsas.
+- Teletransporte disfarçado de navegação.
+- Geração arbitrária de recursos.
+- Memórias que desaparecem após reiniciar o mundo.
+- Respostas desconectadas da realidade do jogo.
+- Implementações que dependam obrigatoriamente de serviços pagos.
+- Sistemas excessivamente pesados.
+- Alterações destrutivas sem autorização.
+- Resultados de testes inventados.
+- Arquivos falsamente apresentados como mods compilados.
+
+Não simplifique o projeto apenas para produzir uma resposta rápida.
+
+Caso determinada funcionalidade seja inviável, explique tecnicamente o motivo e implemente a melhor alternativa realista.
+
+---
+
+# 30. DIRETRIZ FINAL
+
+Não desenvolva apenas um mod de Minecraft.
+
+Desenvolva uma plataforma de simulação de inteligência artificial, comportamento social, autonomia e convivência aplicada aos Villagers.
+
+Imagine a seguinte experiência:
+
+O jogador entra em uma vila pela primeira vez. Conhece pessoas diferentes, conversa com elas, descobre suas histórias, faz amigos e estabelece relações.
+
+Com o passar dos dias, os aldeões se lembram dele, trabalham, constroem, coletam recursos, desenvolvem suas famílias, compartilham informações e tomam decisões próprias.
+
+Um aldeão poderá se tornar seu melhor amigo virtual.
+
+Outro poderá desconfiar dele.
+
+Uma família poderá ajudá-lo por gratidão.
+
+Outra poderá guardar ressentimento por acontecimentos anteriores.
+
+Cada decisão importante poderá deixar consequências perceptíveis naquela comunidade.
+
+Mesmo quando o jogador não estiver dando ordens, os aldeões deverão possuir motivos para viver suas próprias rotinas.
+
+A experiência ideal é a de entrar em um mundo no qual os Villagers deixaram de ser simples NPCs e passaram a funcionar como habitantes autônomos, complexos e convincentes de uma civilização artificial.
+
+Priorize profundidade, qualidade, coerência, desempenho, estabilidade, originalidade e funcionamento real.
+
+Pesquise antes de implementar. Valide antes de afirmar. Teste antes de entregar. Corrija antes de considerar concluído.
+
+Utilize todos os recursos técnicos relevantes que estiverem disponíveis e alcance o maior nível de inteligência artificial comportamental que seja efetivamente possível dentro das limitações do Minecraft, do Fabric e do hardware.
+
+O resultado deverá ser um projeto de engenharia de software profissional, e não uma simples demonstração experimental de NPCs inteligentes.
+
+Comece pela investigação técnica, estabeleça uma arquitetura fundamentada e prossiga com a implementação real do projeto.

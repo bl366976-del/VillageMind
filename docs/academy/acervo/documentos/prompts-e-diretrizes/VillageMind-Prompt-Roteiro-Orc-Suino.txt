@@ -1,0 +1,88 @@
+VILLAGEMIND — PROMPT DE ROTEIRO CINEMATOGRÁFICO
+REGENTE SOLAR — ORC SUÍNO
+
+DESTINO: GPT-6.3 Astra / equipe de desenvolvimento do VillageMind
+
+MISSÃO
+Implemente e refine a narrativa, as animações, a dublagem, os efeitos visuais e sonoros e as mecânicas do Regente Solar. Preserve o conteúdo existente e integre as cenas abaixo de forma coerente. Trabalhe com os agentes disponíveis, distribuindo pesquisa, roteiro, programação, modelagem, animação, áudio e controle de qualidade. Não declare concluído o que não foi implementado e testado.
+
+1. IDENTIDADE VISUAL OBRIGATÓRIA
+O Regente Solar é um ORC SUÍNO: um porco ou javali humanoide, originado de um Piglin Bruto. Não é um orc verde convencional. Preserve a coloração natural do Piglin, o focinho suíno, as orelhas, as presas e os traços reconhecíveis da espécie. Após a transformação, apresente musculatura robusta, armadura dourada, runas solares, olhos luminosos e mandíbula articulada para a fala. Mantenha a estética voxel do Minecraft com acabamento profissional. O machado deve ser a mesma relíquia do Golem de Ouro, com continuidade visual entre todas as cenas. A coroa, quando presente, também deve manter o mesmo modelo no chão, nas mãos e na cabeça.
+
+2. ROTEIRO — O DESPERTAR DO REGENTE SOLAR
+O Piglin Bruto atravessa o portal, observa seu próprio machado de ouro e percebe o machado do Golem de Ouro caído no chão. Alterna o olhar entre as armas, demonstra curiosidade, descarta sua arma antiga e se aproxima da relíquia. Ao tocá-la, seu corpo começa a brilhar e flutuar. Veias douradas percorrem sua pele, partículas solares giram ao redor e seu coração pulsa como um tambor de guerra. A transformação acontece no ar, preservando seus traços suínos. Ele escuta as memórias e o juramento do Golem.
+
+ORC (voz grave, inicialmente confusa):
+“Finalmente... a língua dos homens é minha. Que os céus testemunhem o nascimento do Regente Solar!”
+“Este machado sussurra para mim... Carrega as memórias daquele que tombou. Seus juramentos, suas batalhas... seu último desejo.”
+“Onde ele protegeu, eu protegerei. Onde ele caiu, permanecerei de pé!”
+
+Ele aterrissa, produzindo uma onda de energia dourada, observa suas novas mãos e ergue o machado em direção ao céu. Sincronize a boca, o focinho, a mandíbula e os gestos com cada fala.
+
+3. ROTEIRO — O ENCONTRO COM UMA CRIANÇA ALDEÃ
+Uma criança se aproxima enquanto os adultos recuam assustados. O orc abaixa o machado, ajoelha-se e observa a criança com curiosidade.
+ORC: “Não teme minha aparência, pequena criatura? Curioso... Os adultos enxergam um monstro. Você enxerga apenas alguém.”
+A criança entrega uma flor. Ele a segura cuidadosamente.
+ORC: “Já carreguei ouro, armas e troféus... Mas jamais algo tão frágil. Vá, pequena. Enquanto eu estiver aqui, nenhum mal tocará sua casa.”
+Desenvolva um vínculo especial com as crianças da aldeia, associado à reputação e à memória do personagem.
+
+4. ROTEIRO — A CHEGADA DO EXÉRCITO INIMIGO
+Uma horda de saqueadores aproxima-se durante uma tempestade. O orc caminha até a entrada da aldeia, arrastando o machado, cuja lâmina produz faíscas douradas.
+ORC: “Vocês vieram buscar riquezas? Território? Sangue? Encontrarão apenas a consequência de sua arrogância.”
+“Atrás de mim existem vidas que jurei proteger. À minha frente... existem aqueles que cometeram o erro de ameaçá-las.”
+Ele ergue a arma, invoca uma coluna solar e assume postura de combate.
+ORC: “VENHAM! QUE O SOL JULGUE SUAS ALMAS!”
+
+5. ROTEIRO — O DESPERTAR DA FORMA DIVINA
+Quando sua vida estiver criticamente baixa e a aldeia ameaçada, ele poderá desbloquear temporariamente sua forma divina. O ambiente escurece, uma auréola solar aparece, fragmentos da armadura levitam e o machado manifesta energia celestial.
+ORC: “Meu corpo pode falhar... meus ossos podem quebrar... mas meu juramento jamais será destruído!”
+“Ó chama eterna, testemunhe minha determinação!”
+“EU SOU A VONTADE DO SOL!”
+Adicione ataques com impactos sísmicos, explosões solares, proteção coletiva, animações exclusivas e limites de duração e recarga.
+
+6. ROTEIRO — A TENTAÇÃO DA COROA
+O orc encontra uma coroa amaldiçoada. Ao colocá-la, escuta vozes, apresenta movimentos inquietos e começa a perder o controle. Use distorções sonoras, tremores, alterações de postura e efeitos visuais que comuniquem a corrupção.
+COROA: “Por que proteger aqueles que deveriam se ajoelhar diante de você? Você nasceu para governar!”
+ORC: “Cale-se! Não confunda minha força com sede de poder!”
+Se resistir:
+ORC: “Um verdadeiro rei não exige que seu povo se ajoelhe. É ele quem permanece de pé quando todos os outros caem!”
+Implemente dois desfechos possíveis: purificação da coroa ou transformação temporária em chefe corrompido. Preserve a possibilidade de recuperação.
+
+7. ROTEIRO — O ENCONTRO COM SEU ANTIGO POVO
+No Nether, o Regente Solar encontra Piglins Brutos que reconhecem sua origem.
+ORC: “Reconheço seus olhos... sua fome... sua devoção ao ouro. Eu também fui escravo desses instintos. Mas descobri algo mais precioso do que qualquer tesouro: um propósito.”
+Caso seja atacado:
+ORC: “Não desejo ferir meus irmãos. Mas não permitirei que destruam aquilo que aprendi a amar.”
+
+8. ROTEIRO — A ÚLTIMA PROMESSA
+Se derrotado definitivamente enquanto protege a aldeia, ele cai de joelhos, apoiado no machado. A energia dourada desaparece gradualmente.
+ORC (voz enfraquecida): “Então... foi assim que você se sentiu, velho amigo?”
+Ele olha para o machado, recordando o Golem de Ouro.
+ORC: “Agora compreendo... Proteger nunca significou ser invencível. Significou ter algo pelo qual valesse a pena cair. Meu sol se põe... mas que o de vocês jamais deixe de nascer.”
+Seu corpo se desfaz em partículas douradas, deixando a relíquia para um futuro sucessor. Evite duplicação de itens e preserve o estado narrativo.
+
+9. DIÁLOGOS DINÂMICOS
+Ataque pesado: “Sinta o peso do sol!”
+Ataque especial: “Que os céus se partam!”
+Bloqueio: “Não passarás!”
+Pouca vida: “Ainda não chegou meu crepúsculo!”
+Protegendo aldeão: “Atrás de mim! Agora!”
+Vitória: “O sol ainda brilha sobre nós.”
+Encontrando ouro: “Outrora, isso era tudo para mim.”
+Encontrando jogador: “Saudações, viajante. Quais são suas intenções?”
+Amizade máxima: “Você não é apenas meu aliado. É meu irmão de batalha.”
+Amanhecer: “Até a noite mais cruel termina diante do sol.”
+Tempestade: “As nuvens podem esconder o sol, mas jamais extingui-lo.”
+Inimigo poderoso: “Finalmente, um adversário digno do meu machado!”
+Visitando o túmulo do Golem: “Seu juramento permanece vivo em mim, velho amigo.”
+
+10. DIREÇÃO ARTÍSTICA E TÉCNICA
+Personalidade: guerreiro brutal em combate, gentil com inocentes, sábio e atormentado pela possibilidade de regressar aos antigos instintos.
+Dublagem: voz original grave, imponente e expressiva em português brasileiro; inclua grunhidos suínos discretos, esforços de ataque, rugidos, respiração, dor e recuperação. Não repita falas excessivamente.
+Animação: sincronização labial por fonemas, mandíbula e focinho articulados, orelhas expressivas, olhar direcionado, antecipação, impacto, recuperação, transições naturais, peso corporal e interação correta com a arma.
+Áudio: trilha orquestral original, motivos solares, impactos metálicos, sons de portal, energia, transformação e ambientes. Equilibre música, voz e efeitos.
+VFX: partículas douradas, runas, halos, ondas de impacto e iluminação compatível com o jogo. Ofereça configurações de intensidade e redução de flashes.
+Gameplay: cenas contextuais, legendas, opção de pular cinematográficas, persistência de eventos, IA coerente, reputação e memória. Evite retirar o controle do jogador sem necessidade, especialmente em multiplayer.
+
+11. VALIDAÇÃO E ENTREGA
+Inspecione o projeto existente antes de alterar arquivos. Adapte as propostas à versão do Minecraft, Fabric e bibliotecas realmente utilizadas. Teste modelos, texturas, animações, áudio, sincronização labial, ataques, eventos narrativos, persistência, multiplayer e desempenho. Registre evidências, arquivos alterados, testes executados e limitações. Corrija regressões antes de concluir. Não confunda conceitos artísticos com recursos funcionais. O objetivo é qualidade cinematográfica com jogabilidade estável e identidade visual inequívoca de ORC SUÍNO.

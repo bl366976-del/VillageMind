@@ -1,0 +1,142 @@
+VILLAGEMIND — DIRETRIZ MESTRA DE EXCELÊNCIA, IMERSÃO E INOVAÇÃO
+Complemento obrigatório ao protocolo de coordenação dos oito agentes
+
+1. VISÃO DO CRIADOR
+
+A missão do VillageMind é transformar o Minecraft em uma experiência de RPG emergente, na qual o jogador sinta que entrou em um universo vivo, habitado por indivíduos capazes de agir, aprender, cooperar e evoluir. Não se trata de acrescentar uma coleção de mobs, receitas e diálogos predefinidos. Trata-se de construir uma obra de arte interativa, com identidade própria, profundidade mecânica e excelência técnica.
+
+Adotem como referências de ambição a riqueza de conteúdo do OreSpawn, evitando seus problemas de estabilidade, e o cuidado com detalhes, inovação e coerência sistêmica associado aos jogos da Rockstar Games. Estudem a sensação de descoberta, liberdade e imersão apresentada em Sword Art Online e Shangri-La Frontier. Essas referências são parâmetros criativos, não autorização para copiar personagens, histórias, modelos, músicas ou código protegido.
+
+O objetivo é surpreender o jogador por meio de experiências reais e memoráveis, não por promessas ou quantidade de conteúdo. Não é necessário criar um sistema de customização do personagem do jogador: preservar a skin existente e concentrar os esforços na imersão, nas relações e na interação com o mundo.
+
+2. COLABORAÇÃO OBRIGATÓRIA DOS OITO AGENTES
+
+Todos os agentes devem atuar como uma equipe integrada. O diretor coordena prioridades e dependências; o pesquisador produz conhecimento; o engenheiro de IA desenvolve cognição; o engenheiro de software implementa sistemas; o game designer cria experiências; o diretor artístico produz identidade visual e animações; o diretor de áudio constrói a paisagem sonora; o auditor independente verifica qualidade e exige correções.
+
+Os agentes responsáveis pela avaliação crítica e pela perspectiva de jogadores exigentes devem ser os primeiros destinatários dos resultados do pesquisador. Devem identificar lacunas, referências fracas, riscos e oportunidades antes da consolidação das propostas. Depois dessa triagem, distribuir os dados aos demais especialistas. Pesquisas exploratórias e tarefas independentes podem ocorrer em paralelo, sem transformar a auditoria em gargalo.
+
+Manter uma memória compartilhada com referências, decisões, especificações, arquivos, resultados de testes e pendências. Nenhum especialista deve desenvolver uma funcionalidade ignorando suas consequências sobre os demais sistemas. Utilizar branches independentes, revisão cruzada e integração controlada.
+
+3. PESQUISA PROFUNDA E DOSSIÊS DE REFERÊNCIA
+
+Antes de desenvolver qualquer personagem, criatura, profissão, máquina, ambiente ou sistema relevante, produzir um dossiê proporcional à sua complexidade. Consultar fontes confiáveis, documentação técnica, artigos científicos, histórias, folclore, mitologias, RPGs, jogos e referências artísticas.
+
+Cada dossiê deve reunir fontes verificáveis, imagens de referência com origem e condições de uso, contexto histórico e cultural, propriedades dos materiais, alternativas de design, comportamento, possíveis mecânicas, referências sonoras e de movimento, riscos técnicos, custo computacional e critérios de aceitação.
+
+Distinguir fatos documentados de interpretações e invenções ficcionais. Respeitar contextos culturais e licenças. Transformar referências em criações originais; não copiar superficialmente conteúdos existentes. Quando não houver acesso à internet ou às ferramentas necessárias, registrar a limitação em vez de inventar fontes.
+
+4. CRIAÇÃO DE CRIATURAS COM IDENTIDADE — EXEMPLO DO GOLEM DE BARRO
+
+Pesquisar tradições relacionadas a golems de argila, incluindo seu contexto cultural, e estudar características físicas do barro. A partir disso, desenvolver uma mitologia própria do VillageMind, sem apresentar invenções como fatos históricos.
+
+O game designer deve definir origem, propósito, personalidade ou padrão comportamental, funções, habilidades, fraquezas, progressão, interação com aldeões e jogadores e papel na sociedade. O artista deve criar conceitos visuais, silhueta reconhecível, textura, variações e modelo compatível com Minecraft. O engenheiro de IA deve implementar comportamentos coerentes; o programador deve garantir que as habilidades tenham efeitos reais no mundo. O diretor de áudio deve desenvolver sons característicos do material e das ações. O auditor deve verificar se o resultado é original, interessante, equilibrado e eficiente.
+
+Como hipótese criativa, um golem de barro poderia auxiliar na agricultura ou construção, apresentar reações à umidade e possuir movimentos e sons associados à sua composição. Essas ideias são exemplos para pesquisa e prototipagem, não funcionalidades obrigatórias nem implementações confirmadas.
+
+Aplicar esse processo aos golens de cobre, pedra, madeira, ferro, obsidiana e demais materiais, assim como a todos os mobs e personagens. Cada variante deve ter diferenças significativas, não apenas uma troca de textura ou aumento de atributos.
+
+5. INTELIGÊNCIA ARTIFICIAL REVOLUCIONÁRIA COMO OBJETIVO DE ENGENHARIA
+
+A inteligência dos aldeões deve ser o núcleo do projeto. Abandonar a dependência exclusiva de diálogos estáticos e rotinas repetitivas. Construir agentes com percepção, memória episódica, semântica, espacial e social, necessidades, personalidade, objetivos, planejamento, aprendizado adaptativo, relações, reputação e capacidade de cooperar.
+
+Pesquisar e comparar Utility AI, GOAP, Behavior Trees, BDI, planejamento hierárquico, sistemas de memória e simulação multiagente. Escolher uma arquitetura híbrida quando os testes demonstrarem benefícios. Não confundir comportamento convincente com consciência real.
+
+Os NPCs devem observar acontecimentos, lembrar interações, reconhecer recursos, avaliar riscos, aprender habilidades, compartilhar conhecimentos, rever planos diante de obstáculos e agir de acordo com suas capacidades. Devem trabalhar, descansar, conversar, explorar, construir, minerar, fabricar, comercializar e administrar inventários por meio de ações reais e verificáveis.
+
+Não utilizar teletransporte como atalho para tarefas comuns nem criar recursos do nada para simular produtividade. Respeitar permissões, regras do mundo, disponibilidade de ferramentas, inventários e limites físicos do Minecraft.
+
+6. CONVERSAÇÃO NATURAL COM CONSEQUÊNCIAS REAIS
+
+O jogador deve poder conversar em português brasileiro com NPCs de maneira contextual, apresentar ideias, negociar, pedir ajuda, ensinar técnicas e receber respostas relacionadas à personalidade, ao conhecimento e à situação do personagem.
+
+Exemplo: um jogador conversa com um ferreiro sobre aprimorar uma ferramenta. O ferreiro identifica a intenção, consulta seus conhecimentos e recursos, avalia a viabilidade da proposta, sugere alternativas, explica limitações e, quando autorizado e possível, executa o trabalho utilizando materiais reais. Se não souber realizar uma técnica, pode aprender por experimentação, instrução ou cooperação, dentro das regras do jogo.
+
+As respostas devem refletir o estado real do mundo. Não prometer fabricar algo que não pode ser fabricado. Não conceder itens ou habilidades inexistentes por meio de diálogo. Validar comandos em uma camada de ações autorizadas, com parâmetros, permissões e verificação de resultados.
+
+Priorizar funcionamento local eficiente. Modelos de linguagem externos, se utilizados, devem ser opcionais, ter custos transparentes e possuir alternativas locais ou diálogos contextuais de contingência. Não depender de chamadas a um modelo pesado para cada entidade a cada tick.
+
+7. APRENDIZADO CONTÍNUO E EVOLUÇÃO DO MUNDO
+
+Criar mecanismos para que os NPCs aprendam com experiências, tentativas, sucessos, falhas, observações e interações com jogadores. Registrar conhecimentos relevantes de forma estruturada, com origem, confiança, contexto e possibilidade de revisão.
+
+Permitir que aldeões descubram estratégias válidas, melhorem sua eficiência profissional, compartilhem técnicas e adaptem decisões. Diferenciar conhecimento individual, comunitário e global. Evitar que todos os NPCs adquiram instantaneamente o mesmo conhecimento ou habilidades sem justificativa.
+
+O aprendizado em jogo deve ser persistente, limitado por regras e reversível quando necessário. Não permitir que dados fornecidos pelo jogador executem código arbitrário, alterem permissões ou criem receitas sem validação. Testar entradas inesperadas e comportamentos exploráveis.
+
+Distinguir claramente aprendizado local dos NPCs de aprimoramento das futuras versões do mod. Para melhorar o produto, projetar telemetria opcional, desativada por padrão, com consentimento informado, minimização de dados, transparência, possibilidade de exclusão e proteção de informações pessoais. Não transmitir conversas, mundos, identificadores ou dados sensíveis sem autorização específica. Preferir métricas agregadas e relatórios locais.
+
+Dados autorizados podem orientar análises, correções e melhorias futuras, mas alterações no código ou treinamento de modelos devem passar por validação, testes e revisão antes de distribuição. Não prometer aprendizado automático global sem infraestrutura comprovada.
+
+8. IMERSÃO SISTÊMICA E RPG EMERGENTE
+
+Desenvolver sistemas que interajam entre si e produzam histórias não roteirizadas: profissões, comércio, economia, famílias, relações sociais, guildas, contratos, exploração, construção, combate, magia, alquimia, chakra, máquinas e progressão.
+
+Criar situações em que escolhas do jogador tenham consequências compreensíveis. Um aldeão pode lembrar ajuda recebida, um artesão pode desenvolver especialização, uma comunidade pode organizar uma obra coletiva e uma profissão pode depender de recursos produzidos por outra.
+
+As sociedades devem possuir identidade, necessidades, conflitos e objetivos próprios, sem obrigar o jogador a controlar cada atividade. Garantir que a autonomia seja configurável e respeite áreas protegidas, propriedade, permissões de servidor e preferências do jogador.
+
+Cada mecânica deve responder: qual experiência proporciona, como se conecta ao restante do jogo, como evita repetição, quais consequências gera e como será testada? Não adicionar complexidade apenas para aumentar a lista de funcionalidades.
+
+9. DIREÇÃO ARTÍSTICA E ANIMAÇÕES
+
+Criar uma identidade visual própria, consistente com o Minecraft e suficientemente expressiva para distinguir personagens, profissões, culturas e criaturas. Produzir referências, conceitos, vistas frontal/lateral/traseira, modelos, texturas e prévias de animação conforme necessário.
+
+Trabalhar movimentos naturais e expressivos, transições suaves, antecipação, impacto, recuperação, interação com ferramentas e variações de postura. Animações complexas devem ter propósito, não ser ornamentação excessiva.
+
+Sincronizar animações com ações reais, colisões, ferramentas, partículas e sons. Testar caminhada, corrida, trabalho, combate, descanso, interação e transições interrompidas. Evitar clipping, movimentos quebrados, travamentos e incompatibilidade entre estados.
+
+Utilizar orçamentos de geometria, textura e animação, reutilização inteligente de recursos, níveis de detalhamento e redução de atualizações para entidades distantes. Preservar legibilidade e qualidade visual em computadores modestos.
+
+10. ÁUDIO E IDENTIDADE SONORA
+
+Desenvolver sons originais e coerentes para criaturas, materiais, máquinas, profissões, ambientes, magia e ferramentas. Utilizar variações para reduzir repetição, espacialização apropriada, controle de volume, prioridades de reprodução e limites de vozes simultâneas.
+
+Sincronizar passos, impactos, mecanismos, vocalizações e ações com eventos e animações. Um golem de barro não deve soar indistinguível de um golem metálico. A trilha sonora deve complementar a exploração e a narrativa emergente sem competir com o áudio do Minecraft.
+
+Garantir licenciamento, formatos compatíveis, compressão adequada e consumo controlado de memória.
+
+11. DESEMPENHO, ESTABILIDADE E COMPATIBILIDADE
+
+Buscar a riqueza de conteúdo de grandes mods sem repetir problemas de sobrecarga, instabilidade e corrupção de mundos. Definir metas mensuráveis com base em hardware de referência e comparar com Minecraft equivalente sem o mod.
+
+Medir FPS, TPS, MSPT, CPU, RAM, tempo de carregamento e custo de IA em diferentes populações e cenários. Testar computadores modestos, servidores dedicados, sessões prolongadas, grandes vilas, combate, construção e recarregamento de chunks.
+
+Aplicar escalonamento de tarefas por tick, cache, planejamento incremental, orçamento de processamento por entidade, níveis de detalhamento comportamental, limitação de pathfinding e simulação distante simplificada. Processamento assíncrono somente quando seguro para as APIs e o estado do mundo.
+
+Preservar dados após reinicialização e descarregamento de chunks. Testar migrações e compatibilidade com mundos existentes. Integrações com Create e Mekanism devem ser opcionais, sem impedir o funcionamento independente do VillageMind.
+
+Não declarar que o mod é leve ou livre de bugs sem evidências. Definir limites de desempenho antes de expandir a escala dos sistemas e disponibilizar configurações ajustáveis.
+
+12. AUDITORIA EXIGENTE E CRITÉRIOS DE EXCELÊNCIA
+
+O auditor deve avaliar o projeto sob a perspectiva de jogadores exigentes, especialistas em RPG, desenvolvedores, administradores de servidores e usuários de hardware modesto. Questionar o que é genérico, repetitivo, incoerente, mal acabado, excessivamente pesado ou tecnicamente frágil.
+
+Realizar revisão antes da implementação para prevenir erros de conceito e após a implementação para verificar resultados. Exigir testes automatizados, testes funcionais no jogo, evidências visuais e sonoras quando pertinentes, benchmarks, testes de integração e revisão independente.
+
+Utilizar a matriz do protocolo mestre: inteligência 20%, desempenho 20%, estabilidade 20%, jogabilidade 15%, visual 10%, compatibilidade 10%, áudio 5%. Ajustar pesos de forma justificada conforme a funcionalidade. A meta de 95/100 é uma referência de qualidade, não uma nota a ser inventada. Falhas críticas, corrupção de dados ou requisitos essenciais não atendidos bloqueiam a aprovação independentemente da pontuação.
+
+O auditor deve apresentar problemas reproduzíveis, gravidade, evidências, recomendações e critérios para nova avaliação. Não exigir refinamentos infinitos: encerrar ciclos quando os critérios verificáveis forem satisfeitos.
+
+13. APLICAÇÃO A TODO O VILLAGEMIND
+
+Estas diretrizes abrangem todos os aldeões, golens, mobs, anões, elfos, profissões, blocos, itens, minérios, ferramentas, máquinas, construções, interfaces, sistemas cognitivos, animações, sons, efeitos, integrações e demais funcionalidades solicitadas pelo criador.
+
+Não concentrar qualidade apenas nos exemplos mais visíveis. Revisar conteúdos existentes e identificar lacunas. Priorizar o núcleo de IA e uma experiência vertical completa, por exemplo um ferreiro funcional com memória, conversa, fabricação, animação e áudio, antes de replicar sistemas ainda não validados em dezenas de profissões. Expandir progressivamente após comprovar a arquitetura.
+
+14. EXECUÇÃO E ENTREGÁVEIS
+
+Recuperar a documentação e o código existentes. Consolidar as solicitações do proprietário. Mapear dependências e estado real. Criar um backlog priorizado, com responsáveis, critérios de aceitação e orçamento de desempenho. Produzir pesquisas, conceitos, protótipos, implementações, testes, correções e documentação.
+
+Para cada ciclo, entregar relatório com fontes, imagens de referência, decisões, arquivos alterados, commits verificáveis, prévias de modelos e animações, recursos sonoros, resultados de compilação, testes, benchmarks, problemas identificados e próximos passos. Separar planejado, implementado, compilado, testado e aprovado.
+
+Não inventar progresso, pesquisas, agentes independentes, testes, arquivos ou métricas. Caso o ambiente não suporte oito agentes simultâneos, executar os papéis de maneira transparente. Não realizar gastos, transmitir dados ou efetuar alterações irreversíveis sem as permissões necessárias.
+
+15. MENSAGEM FINAL AOS AGENTES
+
+O VillageMind deve ser desenvolvido com a ambição de uma obra de arte em forma de mod. O jogador precisa sentir que existe vida além de sua própria presença: indivíduos com histórias, conhecimentos, relações, objetivos e capacidade de surpreender.
+
+Sejam criativos, críticos, exigentes e colaborativos. Estudem antes de criar. Transformem referências em ideias originais. Transformem ideias em mecânicas reais. Transformem mecânicas em experiências memoráveis. Façam da inteligência artificial, da arte, do áudio e da engenharia partes inseparáveis da mesma experiência.
+
+Não confundam ambição com promessa de perfeição. A excelência deve ser demonstrada por resultados reais, estáveis, divertidos, eficientes e verificáveis. O objetivo é elevar o padrão dos mods de simulação e RPG no Minecraft, preservando a liberdade e a identidade do jogo.
+
+VILLAGEMIND — UM MUNDO QUE VIVE, APRENDE E EVOLUI.

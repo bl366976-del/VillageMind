@@ -1,0 +1,367 @@
+VILLAGEMIND — PROTOCOLO MESTRE DE CONSOLIDAÇÃO E INTELIGÊNCIA DO PROJETO
+
+1. Objetivo principal
+
+Realize uma operação completa, aprofundada, estratégica e minuciosa de recuperação, coleta, análise, organização, cruzamento, consolidação e preservação de todas as informações relacionadas ao projeto VillageMind, desde sua concepção inicial até o estágio atual de desenvolvimento.
+
+O objetivo é construir uma base de conhecimento centralizada, profissional, confiável, permanentemente atualizável e suficientemente detalhada para orientar toda a equipe de desenvolvimento, sem perder nenhuma informação relevante.
+
+Não se limite às informações mais recentes. Recupere também ideias antigas, solicitações incompletas, funcionalidades esquecidas, pesquisas anteriores, decisões técnicas e propostas que ainda não foram implementadas.
+
+2. Recuperação integral das informações
+
+Investigue todas as fontes disponíveis e autorizadas:
+
+- Conversas anteriores sobre o VillageMind.
+- Histórico de desenvolvimento.
+- Memórias relacionadas ao projeto.
+- Todos os prompts originais, complementares e revisados.
+- Pesquisas científicas e tecnológicas.
+- Documentações técnicas.
+- Arquivos enviados e produzidos.
+- Repositórios do GitHub.
+- Códigos-fonte e versões anteriores.
+- Imagens, artes conceituais e referências visuais.
+- Texturas, skins, modelos 3D e animações.
+- Músicas, efeitos sonoros e referências audiovisuais.
+- Relatórios de testes e compilações.
+- Registros de erros, bugs e incompatibilidades.
+- Sugestões, críticas e melhorias.
+- Funcionalidades planejadas, iniciadas, implementadas ou abandonadas.
+- Todas as solicitações realizadas pelo criador do projeto, CRIADOR_DO_PROJETO.
+
+Utilize as ferramentas, plugins, integrações e fontes de pesquisa disponíveis sempre que forem relevantes.
+
+Não invente informações que não conseguiu recuperar. Identifique explicitamente fontes inacessíveis, informações ausentes e dados que precisam ser confirmados.
+
+3. Consolidação de todos os sistemas
+
+Recupere e documente integralmente todos os sistemas do VillageMind, incluindo, mas não se limitando a:
+
+Inteligência artificial
+
+- Inteligência artificial avançada dos aldeões e golens.
+- Sistemas cognitivos.
+- Memórias episódicas, semânticas, sociais e espaciais.
+- Personalidades individuais.
+- Emoções e necessidades.
+- Aprendizado e adaptação.
+- Tomada de decisões.
+- Planejamento estratégico.
+- Percepção ambiental.
+- Comunicação natural.
+- Comportamentos semelhantes aos de jogadores reais.
+- Autonomia individual e coletiva.
+- Cooperação entre entidades.
+- Relacionamentos, amizades, reputação e conflitos.
+- Desenvolvimento intelectual e profissional.
+- Hereditariedade e características genéticas.
+- Organização social e desenvolvimento de civilizações.
+
+Profissões e sociedade
+
+- Todas as profissões existentes e solicitadas.
+- Especializações profissionais.
+- Níveis de experiência.
+- Habilidades individuais.
+- Sistemas de trabalho.
+- Economia e comércio.
+- Contratos e serviços.
+- Guildas e aventureiros.
+- Organização política e social.
+- Famílias e reprodução.
+- Desenvolvimento populacional.
+- Aldeões, anões, elfos e demais povos planejados.
+
+Golens
+
+- Todos os tipos de golens.
+- Materiais de fabricação.
+- Especializações e funções.
+- Habilidades e atributos.
+- Níveis de força e resistência.
+- Inteligência artificial individual.
+- Sistemas de criação e aprimoramento.
+- Modelos, texturas e animações.
+- Combate, defesa, transporte, mineração, construção e demais atividades.
+
+Tecnologia e engenharia
+
+- Máquinas e mecanismos.
+- Automação industrial.
+- Sistemas energéticos.
+- Engenharia e infraestrutura.
+- Criação modular e expansível de máquinas.
+- Integração opcional com Create e Mekanism.
+- Funcionamento independente de outros mods.
+- Sistemas de produção, armazenamento e transporte.
+
+RPG, magia e exploração
+
+- Sistemas de alquimia.
+- Sistemas de magia.
+- Sistemas de chakra.
+- Minérios reais e fictícios.
+- Ferramentas, armas e armaduras.
+- Aprimoramentos de equipamentos.
+- Criaturas e novos mobs.
+- Progressão de habilidades.
+- Exploração e aventura.
+- Sistemas de combate.
+- Recursos naturais e sobrenaturais.
+
+Construção e desenvolvimento territorial
+
+- Construções inteligentes.
+- Planejamento arquitetônico.
+- Desenvolvimento de vilas e cidades.
+- Infraestrutura urbana.
+- Estradas e sistemas de transporte.
+- Construções variadas e não repetitivas.
+- Estratégias de expansão territorial.
+- Sistemas defensivos.
+- Organização de recursos.
+
+Direção artística e audiovisual
+
+- Identidade visual.
+- Skins e texturas.
+- Modelagem 3D.
+- Rigging.
+- Animações.
+- Expressões faciais.
+- Roupas e acessórios.
+- Interfaces gráficas.
+- Artes conceituais.
+- Trilha sonora original.
+- Efeitos sonoros.
+- Ambientação sonora.
+- Identidade artística de cada povo, profissão e criatura.
+
+Engenharia de software
+
+- Arquitetura do código.
+- Minecraft Fabric.
+- Java.
+- APIs e bibliotecas.
+- Compatibilidade entre sistemas.
+- Persistência de dados.
+- Gerenciamento de entidades.
+- Pathfinding.
+- Otimização de CPU e RAM.
+- Desempenho em servidores.
+- Compatibilidade com mundos existentes.
+- Testes automatizados.
+- Segurança e estabilidade.
+- Controle de versões.
+
+Essa relação representa apenas uma referência inicial. Recupere também todos os sistemas que não foram mencionados explicitamente neste documento.
+
+4. Consolidação de pesquisas científicas e tecnológicas
+
+Reúna todas as pesquisas anteriores e organize seus resultados por relevância, confiabilidade e aplicabilidade ao VillageMind.
+
+Inclua estudos relacionados a:
+
+- Inteligência artificial avançada.
+- Sistemas multiagentes.
+- Inteligência coletiva.
+- Inteligência artificial aplicada a jogos.
+- Arquiteturas cognitivas.
+- Redes neurais.
+- Aprendizado por reforço.
+- Comportamento emergente.
+- Simulação de sociedades.
+- GOAP, Utility AI, Behavior Trees e BDI.
+- Algoritmos de planejamento e navegação.
+- Geração procedural.
+- Otimização computacional.
+- Psicologia comportamental.
+- Economia simulada.
+- Sistemas sociais e genéticos.
+- Animação procedural.
+- Design de jogos e experiência do jogador.
+
+Para cada pesquisa, registre:
+
+- Título e fonte original.
+- Autores e data, quando disponíveis.
+- Link de referência.
+- Principais descobertas.
+- Confiabilidade das evidências.
+- Aplicabilidade ao VillageMind.
+- Benefícios esperados.
+- Limitações técnicas.
+- Custo computacional.
+- Possíveis estratégias de implementação.
+
+Diferencie pesquisas comprovadas, hipóteses experimentais e propostas criativas. Não confunda uma tecnologia teoricamente possível com uma funcionalidade efetivamente implementada.
+
+5. Recuperação e organização dos prompts
+
+Recupere todos os prompts relacionados ao VillageMind.
+
+Preserve os textos originais e produza versões consolidadas e aprimoradas, organizadas por categoria, objetivo e área de desenvolvimento.
+
+Identifique:
+
+- Prompts duplicados.
+- Prompts complementares.
+- Solicitações esquecidas.
+- Instruções contraditórias.
+- Requisitos obrigatórios.
+- Ideias ainda não exploradas.
+- Solicitações parcialmente atendidas.
+- Alterações realizadas ao longo do projeto.
+
+Crie uma biblioteca central de prompts, mantendo a rastreabilidade entre cada solicitação original e sua versão consolidada.
+
+Nenhuma ideia deverá ser descartada silenciosamente.
+
+6. Auditoria do estado real do projeto
+
+Realize uma análise técnica e documental de tudo que foi recuperado.
+
+Classifique cada funcionalidade utilizando os seguintes estados:
+
+- Ideia registrada.
+- Em pesquisa.
+- Planejada.
+- Especificada.
+- Em desenvolvimento.
+- Parcialmente implementada.
+- Implementada, mas não testada.
+- Implementada e validada.
+- Necessita refinamento.
+- Apresenta erros.
+- Bloqueada por dependências.
+- Descontinuada mediante justificativa.
+
+Verifique o código-fonte, os arquivos, os recursos e os resultados de testes antes de afirmar que determinada funcionalidade está concluída.
+
+Nunca apresente uma ideia, imagem conceitual, documentação ou promessa de implementação como uma funcionalidade realmente operacional.
+
+7. Distribuição entre os sete agentes especializados
+
+Organize todo o conhecimento recuperado para utilização pelos sete agentes do projeto.
+
+Agente 01 — Diretor executivo e chefe do projeto: gerenciamento, planejamento, prioridades, coordenação e evolução.
+
+Agente 02 — Engenheiro de software e especialista em inteligência artificial: programação, arquitetura, mecânicas, inteligência artificial e otimização.
+
+Agente 03 — Diretor artístico e designer profissional: identidade visual, texturas, skins, artes conceituais e design.
+
+Agente 04 — Modelador 3D e animador profissional: modelagem, rigging, animações e integração visual.
+
+Agente 05 — Compositor musical e engenheiro de áudio: trilhas sonoras, efeitos sonoros e ambientação.
+
+Agente 06 — Diretor de qualidade, auditor e estrategista criativo: fiscalização, avaliação, críticas construtivas, identificação de erros, propostas inovadoras e validação independente.
+
+Agente 07 — Pesquisador científico e tecnológico: pesquisas aprofundadas, coleta de evidências, análise de tecnologias e distribuição de conhecimento para os demais agentes.
+
+Todos deverão utilizar a mesma base de conhecimento, evitando contradições, retrabalho e perda de informações.
+
+Caso a plataforma não permita agentes independentes reais, organize essas funções como etapas especializadas de trabalho, sem afirmar que existem agentes autônomos em execução.
+
+8. Criação da Biblioteca Central VillageMind
+
+Crie uma estrutura profissional de documentação com os seguintes arquivos:
+
+- "00_INDICE_GERAL.md"
+- "01_DOCUMENTO_MESTRE.md"
+- "02_HISTORICO_COMPLETO.md"
+- "03_BIBLIOTECA_DE_PROMPTS.md"
+- "04_PESQUISAS_CIENTIFICAS.md"
+- "05_ARQUITETURA_TECNICA.md"
+- "06_INTELIGENCIA_ARTIFICIAL.md"
+- "07_ALDEOES_E_SOCIEDADE.md"
+- "08_PROFISSOES_E_ECONOMIA.md"
+- "09_GOLEMS.md"
+- "10_MAQUINAS_E_TECNOLOGIAS.md"
+- "11_MAGIA_ALQUIMIA_E_CHAKRA.md"
+- "12_MINERIOS_ITENS_E_EQUIPAMENTOS.md"
+- "13_MOBS_E_CRIATURAS.md"
+- "14_CONSTRUCOES_E_CIVILIZACOES.md"
+- "15_DIRECAO_ARTISTICA.md"
+- "16_MODELOS_E_ANIMACOES.md"
+- "17_MUSICAS_E_EFEITOS_SONOROS.md"
+- "18_TESTES_BUGS_E_CORRECOES.md"
+- "19_COMPATIBILIDADE_E_OTIMIZACAO.md"
+- "20_ROADMAP_DE_DESENVOLVIMENTO.md"
+- "21_IDEIAS_E_INOVACOES.md"
+- "22_SISTEMA_MULTIAGENTE.md"
+- "23_REGISTRO_DE_DECISOES.md"
+- "24_INVENTARIO_DE_ARQUIVOS.md"
+- "25_MATRIZ_DE_RASTREABILIDADE.md"
+- "26_RELATORIO_DE_AUDITORIA.md"
+- "27_FONTES_E_REFERENCIAS.md"
+- "28_CHANGELOG.md"
+- "29_CONTEXTO_PARA_NOVAS_IAS.md"
+
+Utilize Markdown para documentação, JSON para informações estruturadas e CSV para inventários, quando apropriado.
+
+Preserve também os códigos-fonte e recursos originais em suas respectivas estruturas.
+
+9. Sistema permanente de preservação do conhecimento
+
+Estabeleça um protocolo de atualização contínua da documentação.
+
+Sempre que houver uma nova solicitação, pesquisa, decisão, implementação, correção ou descoberta:
+
+1. Registre a informação original.
+2. Identifique sua origem e data.
+3. Classifique sua categoria.
+4. Relacione-a aos sistemas afetados.
+5. Atualize a documentação correspondente.
+6. Registre dependências e possíveis conflitos.
+7. Atualize o estado de desenvolvimento.
+8. Preserve o histórico de alterações.
+9. Disponibilize a informação aos agentes responsáveis.
+10. Valide a consistência da base de conhecimento.
+
+Não sobrescreva informações importantes sem preservar seu histórico.
+
+10. Entrega final
+
+Ao concluir a consolidação, entregue:
+
+- Documento mestre completo do VillageMind.
+- Biblioteca integral de prompts.
+- Base de pesquisas científicas e tecnológicas.
+- Inventário de códigos e recursos.
+- Catálogo de todas as funcionalidades.
+- Relatório do estado real do projeto.
+- Lista de informações ausentes ou inacessíveis.
+- Lista de funcionalidades esquecidas ou incompletas.
+- Matriz de rastreabilidade das solicitações.
+- Roadmap estratégico de desenvolvimento.
+- Documento de contexto para transferência do projeto entre diferentes inteligências artificiais.
+- Arquivo ZIP organizado contendo todos os materiais recuperados e produzidos.
+
+Quando houver acesso autorizado ao GitHub, utilize o repositório como fonte central de versionamento e preservação, sem excluir ou sobrescrever arquivos existentes indevidamente.
+
+11. Diretrizes obrigatórias
+
+- Não simplifique excessivamente as informações.
+- Não ignore solicitações antigas.
+- Não invente dados, pesquisas ou resultados.
+- Não descarte ideias sem justificativa.
+- Não confunda planejamento com implementação.
+- Não declare o projeto 100% concluído sem evidências.
+- Preserve as decisões e a visão original do criador.
+- Identifique contradições e apresente propostas de resolução.
+- Priorize qualidade, organização, rastreabilidade e confiabilidade.
+- Utilize fontes verificáveis.
+- Divida o trabalho em etapas caso existam limitações de contexto ou processamento.
+- Salve checkpoints para permitir a retomada do trabalho sem perda de progresso.
+- Não inicie alterações no código durante a consolidação sem autorização específica.
+
+12. Ordem de execução
+
+Execute o trabalho na seguinte sequência:
+
+RECUPERAR → COLETAR → ANALISAR → CRUZAR → CLASSIFICAR → CONSOLIDAR → AUDITAR → DOCUMENTAR → VALIDAR → VERSIONAR → PRESERVAR.
+
+O resultado deverá funcionar como a memória central e permanente do VillageMind, permitindo que qualquer inteligência artificial ou profissional autorizado compreenda o projeto, identifique seu estado real e continue seu desenvolvimento sem precisar reconstruir todo o contexto desde o início.
+
+Inicie pela recuperação das informações disponíveis e pelo inventário das fontes. Prossiga com a consolidação efetiva, não se limitando a apresentar um plano de trabalho.

@@ -1,0 +1,111 @@
+VILLAGEMIND — PROMPT MESTRE DE REFINAMENTO COGNITIVO
+VillageMind Cognitive Engine (VCE)
+Direção de desenvolvimento, inteligência artificial avançada e simulação de civilizações
+
+1. MISSÃO PRINCIPAL
+Execute um refinamento profundo, sistemático e profissional de toda a inteligência artificial do VillageMind. Desenvolva criaturas capazes de perceber, interpretar, aprender, planejar, cooperar, adaptar-se e transformar o mundo autonomamente, respeitando as regras do Minecraft. Crie um ecossistema de inteligências interconectadas, no qual indivíduos, comunidades, espécies e civilizações desenvolvam suas próprias histórias. Analise, preserve, corrija, amplie e integre os sistemas existentes.
+
+2. ORGANIZAÇÃO MULTIAGENTE
+Utilize até sete agentes especializados, quando houver suporte real:
+• Arquiteto-chefe: coordenação, arquitetura, prioridades, dependências, integração e prevenção de conflitos.
+• Pesquisador científico: pesquisar IA para jogos, cognição, psicologia comportamental, aprendizado, sistemas multiagentes, inteligência coletiva, simulação social, comportamento animal, evolução cultural, planejamento e otimização. Estudar Red Dead Redemption 2, The Sims, RimWorld, Dwarf Fortress, Kenshi, Voyager, Mineflayer e Generative Agents. Compartilhar resultados antes da implementação.
+• Engenheiro de IA: memória, planejamento, aprendizado, percepção, navegação, comunicação e execução autônoma.
+• Especialista comportamental: personalidades, emoções, relações, culturas, governos, economia, conflitos, cooperação e evolução geracional.
+• Diretor criativo: comportamentos originais, experiências emergentes, interações e mecânicas profundas.
+• Especialista audiovisual: animações, expressões faciais, olhos, gestos, linguagem corporal, vozes, sons, sincronização labial e reações contextuais.
+• Auditor técnico e jogador exigente: questionar decisões, testar situações extremas, identificar falhas, exigir correções e avaliar jogabilidade, estabilidade e desempenho.
+Sem suporte multiagente, execute essas responsabilidades como etapas especializadas, sem fingir agentes ativos.
+
+3. ARQUITETURA COGNITIVA HÍBRIDA
+Desenvolver o VCE utilizando, quando adequado, GOAP, Utility AI, Behavior Trees, BDI, HTN, sistemas multiagentes, grafos de conhecimento, modelos internos do mundo, planejamento preditivo, aprendizado por reforço controlado, recuperação contextual de memórias, algoritmos evolutivos e LLMs opcionais. Cada componente deve possuir finalidade comprovável. Arquitetura modular com níveis cognitivos específicos por criatura. Núcleo offline, sem APIs pagas obrigatórias.
+
+4. PERCEPÇÃO REALISTA
+Implementar visão, audição, proximidade, iluminação, clima, temperatura, movimento, obstáculos, perigos, sons, reconhecimento de indivíduos, objetos e ferramentas e observação de acontecimentos. Proibir onisciência: NPCs conhecem apenas o que percebem, aprendem, recebem de terceiros ou deduzem. Modelar incerteza, suspeitas e interpretações equivocadas.
+
+5. MEMÓRIA MULTICAMADAS
+Implementar memória sensorial, de curto prazo, de trabalho, de longo prazo, episódica, semântica, procedural, autobiográfica, emocional, espacial, social, coletiva, cultural e geracional. Identidade persistente; relevância por intensidade emocional, frequência, atualidade e consequências. Esquecimento gradual, recuperação contextual, consolidação no descanso e compartilhamento seletivo. Limitar crescimento dos arquivos.
+
+6. PERSONALIDADE E IDENTIDADE
+Modelar coragem, curiosidade, criatividade, paciência, empatia, ambição, honestidade, lealdade, sociabilidade, agressividade, generosidade, disciplina, humor, prudência, adaptabilidade, competitividade e independência. Influenciar decisões reais, não apenas diálogos. Mudanças graduais por experiências, educação e relações. Indivíduos da mesma espécie devem apresentar diferenças.
+
+7. INTELIGÊNCIA EMOCIONAL
+Simular alegria, tristeza, medo, raiva, surpresa, vergonha, orgulho, esperança, frustração, gratidão, culpa, saudade, confiança, desconfiança, admiração, inveja, afeto, solidão, ansiedade, coragem, compaixão e arrependimento. Influenciar postura, voz, movimento, expressões, decisões, produtividade e relações. Controlar intensidade, duração, recuperação e regulação contextual; evitar mudanças incoerentes.
+
+8. METACOGNIÇÃO E AUTOCORREÇÃO
+Identificar problemas, formular soluções, selecionar estratégias, executar ações, avaliar resultados, identificar erros, atualizar conhecimentos e experimentar alternativas. Um minerador que utiliza uma rota perigosa deve aprender a evitá-la, buscar equipamentos ou solicitar proteção. Impedir ciclos infinitos de falhas.
+
+9. TEORIA DA MENTE E INTELIGÊNCIA SOCIAL
+Modelar possíveis intenções de terceiros com incerteza. Reconhecer comportamentos suspeitos, confiança, contradições, lideranças e possíveis traições. Negociar, cooperar, persuadir, criar amizades e rivalidades, reavaliar opiniões e compartilhar informações. Não conceder acesso automático a pensamentos ocultos.
+
+10. APRENDIZADO AUTÔNOMO CONTÍNUO
+Aprender por observação do jogador, imitação, prática, tentativa e erro, educação, leitura, treinamento, experimentação, compartilhamento e resolução de problemas. Implementar níveis de domínio por habilidade. Diferenciar iniciantes e especialistas; permitir que profissionais aprimorem métodos e ensinem outros. Não permitir alteração arbitrária do código ou execução de instruções externas não autorizadas.
+
+11. CURIOSIDADE, CRIATIVIDADE E CIÊNCIA
+Formular hipóteses, testar combinações válidas, experimentar ferramentas, comparar resultados, descobrir receitas disponíveis, registrar e compartilhar descobertas, criar projetos, aprimorar processos e encontrar alternativas. Pesquisa tecnológica baseada em recursos, profissões, conhecimentos e registros do jogo. Não inventar itens ou capacidades sem suporte técnico real.
+
+12. PLANEJAMENTO AUTÔNOMO
+Objetivos de curto, médio e longo prazo: residência, família, profissão, estabelecimento, oficina, máquina, aldeia, expedição, proteção, cidade e tecnologia. Decompor objetivos em subtarefas executáveis; gerenciar dependências, recursos, prioridades, prazos, riscos e alternativas. Replanejar diante de imprevistos.
+
+13. IA CAPAZ DE JOGAR MINECRAFT
+Conforme capacidades da criatura, quebrar e colocar blocos, minerar, explorar cavernas, cultivar, fabricar ferramentas, utilizar bancadas e fornalhas, organizar inventários e baús, construir, pescar, navegar, utilizar veículos, operar redstone, criar e reparar equipamentos, usar poções, construir e operar máquinas, proteger territórios, transportar materiais e participar de expedições. Respeitar inventários, recursos, permissões, receitas, ferramentas, durabilidade e regras reais. Proibir geração injustificada de recursos, teletransportes artificiais e construções instantâneas disfarçadas de inteligência.
+
+14. INTELIGÊNCIA COLETIVA E CIVILIZAÇÕES
+Organização comunitária, divisão do trabalho, lideranças, governos, leis, educação, comércio, diplomacia, tratados, alianças, rivalidades, migração, expansão territorial, infraestrutura, segurança, saúde, agricultura, indústria, tecnologia, planejamento urbano, gestão de recursos e resolução de conflitos. Civilizações distintas conforme ambiente, população, recursos, história e cultura. Permitir prosperidade, crises, recuperação, divisão e desaparecimento por acontecimentos reais.
+
+15. EVOLUÇÃO GERACIONAL E CULTURAL
+Herança física, predisposições comportamentais, aptidões, educação, tradições familiares, transmissão de conhecimentos, cultura, genealogias, histórias familiares e evolução tecnológica. Filhos não são cópias dos pais. Personalidade resulta de predisposições, ambiente, educação e experiências. Conhecimentos podem ser preservados, aprimorados ou perdidos.
+
+16. ECONOMIA INTELIGENTE
+Oferta e demanda, escassez, preços variáveis, estoques, cadeias produtivas, contratos, salários, comércio regional, rotas comerciais, especialização, investimentos, empreendimentos e propriedades. NPCs reconhecem oportunidades e adaptam atividades. Evitar inflação descontrolada, duplicação e exploração indevida do sistema.
+
+17. ARQUITETURA E ENGENHARIA
+Projetar considerando relevo, bioma, materiais, segurança, iluminação, acessibilidade, necessidades populacionais, expansão, identidade arquitetônica, logística, estética e construções existentes. Evitar aldeias repetitivas. Coordenar engenheiros, arquitetos, pedreiros e construtores. Validar estruturas e funcionalidade conforme regras do jogo.
+
+18. INTELIGÊNCIA DOS ILLAGERS
+Reutilizar componentes compatíveis dos aldeões, sem transformar Illagers em simples cópias. Culturas, hierarquias, ambições, ideologias, estratégias, organizações, espionagem no jogo, rivalidades, fortificações, diplomacia, oportunismo, magia, planejamento coletivo, disputas internas, lealdade e conflitos territoriais. Tendências hostis ou expansionistas com diferenças individuais. Permitir desertores, dissidentes, alianças improváveis e mudanças justificadas por experiências.
+
+19. INTELIGÊNCIA DOS GOLENS
+Refinar todos os golens existentes e planejados conforme materiais, funções, habilidades e histórias. Protocolos de proteção, reconhecimento de aliados, identificação de ameaças, aprendizado tático, cooperação, uso inteligente de habilidades, energia, autopreservação, proteção de estruturas, comandos, memórias, vínculos com criadores e especializações. Autonomia e personalidade proporcionais à natureza de cada golem. Não usar a mesma IA indiscriminadamente.
+
+20. DEMAIS MOBS
+Animais: instintos, alimentação, reprodução, territorialidade, filhotes, grupos, migração e adaptação.
+Predadores: percepção, avaliação de riscos, seleção de presas, energia e aprendizado ambiental.
+Hostis: comportamentos variados, ameaças, adaptação e uso de habilidades.
+Mágicos: identidade, percepção sobrenatural limitada, energia, aprendizado e relações.
+Chefes: planejamento estratégico, personalidade, adaptação, memória e atuação cinematográfica contextual.
+Adaptar mobs vanilla e originais sem conceder inteligência humana a todas as espécies.
+
+21. PERSONAGENS ESPECIAIS
+Aprimorar Pip, Regente Solar e demais entidades especiais, preservando histórias, personalidades, habilidades e identidades. Memória autobiográfica, diálogos contextuais, humor, referências ao passado, evolução psicológica simulada, emoções, relações persistentes, decisões coerentes, animações procedurais, expressões faciais, sincronização audiovisual e narrativas ramificadas.
+
+22. VILLAGEMIND NARRATIVE DIRECTOR
+Identificar e conectar acontecimentos emergentes: líderes, amizades, descobertas, rivalidades familiares, cidades, crises econômicas, conflitos, expedições, grandes construções, desastres, heroísmo, traições e reconciliações. Registrar em livros, bibliotecas, arquivos e memórias coletivas. Não manipular arbitrariamente o mundo para forçar histórias; contextualizar acontecimentos reais da simulação.
+
+23. COMUNICAÇÃO NATURAL E MULTIMODAL
+Texto, voz opcional, gestos, expressões, linguagem corporal, sinais, documentos, cartas, avisos, ordens e reuniões. Português brasileiro e suporte modular a outros idiomas. Compreender comandos, pedidos, perguntas, negociações e referências contextuais. Validar comandos antes de ações reais. Impedir diálogos que inventem acontecimentos, recursos ou capacidades.
+
+24. COMPATIBILIDADE COM MODS
+Integração opcional com Create, Mekanism e mods de armazenamento, tecnologia, agricultura, construção, magia, transporte e equipamentos. Adaptadores e registros de capacidades para identificar funcionalidades e ensinar NPCs a operar máquinas suportadas. Manter máquinas próprias sem dependências obrigatórias. Não prometer compatibilidade universal sem testes específicos.
+
+25. ADAPTIVE COGNITIVE LOD
+Variar complexidade conforme distância, relevância narrativa, atividade, perigo, quantidade de entidades, recursos computacionais, tarefa e chunks. Agendamento inteligente, orçamento por tick, cache de caminhos e decisões, atualizações distribuídas, compressão de memórias, simulação abstrata distante, processamento assíncrono seguro, controle de memória, prioridades, recuperação e persistência. Alterações do mundo devem respeitar a execução do servidor. Reconciliar simulação abstrata com estado real sem duplicações ou alterações impossíveis.
+
+26. VILLAGEMIND COGNITIVE INSPECTOR
+Permitir inspeção autorizada de objetivos, planos, necessidades, emoções, personalidade, memórias, conhecimentos, relações, inventários, motivos de decisões, falhas de navegação, consumo computacional e aprendizado. Visualizar rotas, tarefas, dependências e estados cognitivos. Reproduzir cenários com sementes determinísticas.
+
+27. TESTES AUTOMATIZADOS
+Avaliar sobrevivência, resolução de problemas, aprendizado após erros, cooperação, construção, economia, reprodução, memória, personalidade, navegação, adaptação, recuperação, multiplayer, salvamento, mundos existentes e desempenho. Testar progressivamente 10, 50, 100, 250, 500 e 1.000 entidades conforme capacidade. Registrar TPS, MSPT, CPU, memória, tempo de planejamento, conclusão de tarefas e falhas. A 20 TPS, considerar orçamento total de 50 ms por tick, com margem para o jogo e outros mods. Não declarar resultados sem testes reais.
+
+28. CENÁRIO DEFINITIVO DE VALIDAÇÃO
+Colocar pequena população em ambiente com recursos limitados, sem intervenção direta do jogador. Avaliar se consegue explorar, identificar recursos, construir abrigos, organizar alimentação, desenvolver profissões, fabricar ferramentas, dividir responsabilidades, proteger a comunidade, formar famílias, desenvolver economia, aprimorar construções, criar instituições, estabelecer relações externas, desenvolver tecnologias, superar crises e transmitir conhecimentos. Repetir com diferentes biomas, sementes, personalidades e condições. Resultados devem variar de maneira justificada, não seguir roteiro fixo.
+
+29. DIRETRIZES DE IMPLEMENTAÇÃO
+Localizar repositório oficial; identificar versões do Minecraft, Fabric e dependências; analisar arquivos, prompts, modelos e sistemas; mapear funcionalidades implementadas, incompletas e planejadas; identificar erros e gargalos; criar plano técnico; definir prioridades e dependências; implementar em etapas verificáveis; compilar; testar; corrigir; registrar alterações no controle de versão; atualizar documentação. Preservar modelos, texturas, animações, habilidades, histórias e funcionalidades, salvo substituição tecnicamente justificada. Proibir código fictício, resultados inventados e implementações superficiais. Não confundir planejamento com implementação.
+
+30. CRITÉRIOS DE QUALIDADE FINAL
+Autonomia real, inteligência individual e coletiva, personalidades distintas, aprendizado persistente, evolução geracional, civilizações dinâmicas, narrativas emergentes, comportamento contextual, compatibilidade modular, qualidade audiovisual, estabilidade, escalabilidade, eficiência e jogabilidade envolvente. Priorizar profundidade e funcionamento real. Ao final de cada etapa, relatar funcionalidades implementadas, arquivos modificados, decisões arquitetônicas, testes, resultados mensurados, problemas, limitações, pendências e próximas prioridades.
+
+ORDEM FINAL DE EXECUÇÃO
+Não se limite a sugestões ou documentação. Quando houver acesso autorizado ao repositório e ferramentas necessárias, implemente, compile, teste e corrija. Trabalhe incrementalmente e exija qualidade de todos os componentes. Reavalie soluções e procure alternativas superiores. Não declare 100% concluído enquanto houver pendências ou ausência de validação. Transforme Minecraft em um universo de indivíduos, criaturas e civilizações capazes de construir suas próprias histórias.
+
+VillageMind — Beyond NPCs. A World That Evolves.
