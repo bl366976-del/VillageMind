@@ -1,0 +1,15 @@
+{
+  "commit": "ec4068d660eaf10ac6c3e7f1650a7cf9f3b644c9",
+  "files": [
+    {
+      "path": "docs/academy/avancado/00-INDICE.md",
+      "sha256": "db0063e4403dbd8257f0581ed0001209dd71fb6ff475d28cdac3f1dcce45fbdf"
+    },
+    {
+      "path": "docs/academy/avancado/casos/2027-01-02-pip-recencia.md",
+      "sha256": "0cf16f9554f6a2c34a4b8b955f298d378db71f1aa6be8157095f0ad70f1ad95b"
+    }
+  ],
+  "proofCommit": "289b41548388191e58eaad3ec6365f598893bd41",
+  "proofZipSha256": "ae4cc3091d7c9751df5548fa641f31053265862a3950f8d55b4c7c94ad3453a2"
+}
