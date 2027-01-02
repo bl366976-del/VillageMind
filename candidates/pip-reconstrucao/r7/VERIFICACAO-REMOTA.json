@@ -1,0 +1,36 @@
+{
+  "commit": "30223daab7a72d997da3a007c8a29d25681cb003",
+  "manifest_exact": true,
+  "files": [
+    {
+      "file": "Pip-R7-Auditoria-e-Prova-Malha.zip",
+      "sha256": "78b43bc3a82a7bcdad3b570683c902989c56ab08709d251837f6d86baa412efa",
+      "verified": true
+    },
+    {
+      "file": "Pip-R7-Nether-Arte-Editavel.zip",
+      "sha256": "f5a7c4e601ca37866d6ae7648d5687e6819c8a5aff37f303055d3ea38f71725a",
+      "verified": true
+    },
+    {
+      "file": "Pip-R7-Nether-Pose-Teste.zip",
+      "sha256": "8eba8841d20002a173bb0cecd4b336e0ba0d806fe0a15cd7c25492bcb8e17fd5",
+      "verified": true
+    },
+    {
+      "file": "Pip-R7-Normal-Arte-Editavel.zip",
+      "sha256": "3a10f7333db8456f2eec881e70bc4eca28b99022c758cf18452839d19dad5765",
+      "verified": true
+    },
+    {
+      "file": "Pip-R7-Previa-Real-3D.jpg",
+      "sha256": "1c687f26569801c05dc137c8f591a74113512daebd76050ea960bc4931a766e6",
+      "verified": true
+    },
+    {
+      "file": "Pip-R7-Vistas.jpg",
+      "sha256": "fb0057fac2b02bf503fdc067ed6860248b3e5773a0585c75642b815f9636553f",
+      "verified": true
+    }
+  ]
+}
