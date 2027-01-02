@@ -18,3 +18,6 @@ O estudo inicial foi expandido por todos os seis especialistas, incluindo progra
 - Leia os capítulos 03–05 e 06–07 avançados antes de alteração em modelagem/rig/arte. Leia capítulos 01–02/07 e 01–05 avançados antes de alteração em programação/IA/cognição. Áudio/VFX/design usa 04/06 e 07–08 avançados. Ficha padrão em [treinamento](../08-ficha-de-treinamento.md). Revisão independente e prova nativa continuam obrigatórias.
 
 Aplique material ao próximo incremento de cada papel. Nunca interrompa o trabalho já aprovado para substituir por outro modelo sem necessidade. Faça progresso em módulos e preserve fontes no GitHub antes de correr riscos de sessão. 
+
+## Casos aplicados adicionais (2027)
+- [Pip R6 — recência e atuação simultânea](casos/2027-01-02-pip-recencia.md): teste nativo RED reproduzido, V1 fragilidade identificada, V2 duas execuções 20/20; JAR sem alteração.
