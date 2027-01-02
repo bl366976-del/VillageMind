@@ -1,0 +1,127 @@
+{
+  "panels": 6,
+  "lines": 96,
+  "texels": 1536,
+  "valid": true,
+  "counts": [
+    {
+      "material": "Madeira",
+      "D": 52,
+      "M": 177,
+      "L": 27
+    },
+    {
+      "material": "Aço",
+      "D": 61,
+      "M": 137,
+      "L": 58
+    },
+    {
+      "material": "Barro",
+      "D": 29,
+      "M": 194,
+      "L": 33
+    },
+    {
+      "material": "Areia",
+      "D": 32,
+      "M": 170,
+      "L": 54
+    },
+    {
+      "material": "Gelo",
+      "D": 66,
+      "M": 131,
+      "L": 59
+    },
+    {
+      "material": "Tecido",
+      "D": 29,
+      "M": 198,
+      "L": 29
+    }
+  ],
+  "minimumPatternDifference": {
+    "a": "Barro",
+    "b": "Tecido",
+    "different": 106
+  },
+  "allPairwise": [
+    {
+      "a": "Madeira",
+      "b": "Aço",
+      "different": 124
+    },
+    {
+      "a": "Madeira",
+      "b": "Barro",
+      "different": 110
+    },
+    {
+      "a": "Madeira",
+      "b": "Areia",
+      "different": 122
+    },
+    {
+      "a": "Madeira",
+      "b": "Gelo",
+      "different": 148
+    },
+    {
+      "a": "Madeira",
+      "b": "Tecido",
+      "different": 113
+    },
+    {
+      "a": "Aço",
+      "b": "Barro",
+      "different": 120
+    },
+    {
+      "a": "Aço",
+      "b": "Areia",
+      "different": 152
+    },
+    {
+      "a": "Aço",
+      "b": "Gelo",
+      "different": 167
+    },
+    {
+      "a": "Aço",
+      "b": "Tecido",
+      "different": 139
+    },
+    {
+      "a": "Barro",
+      "b": "Areia",
+      "different": 128
+    },
+    {
+      "a": "Barro",
+      "b": "Gelo",
+      "different": 167
+    },
+    {
+      "a": "Barro",
+      "b": "Tecido",
+      "different": 106
+    },
+    {
+      "a": "Areia",
+      "b": "Gelo",
+      "different": 114
+    },
+    {
+      "a": "Areia",
+      "b": "Tecido",
+      "different": 127
+    },
+    {
+      "a": "Gelo",
+      "b": "Tecido",
+      "different": 125
+    }
+  ],
+  "scope": "Validation of pattern size and distinct tone locations, not aesthetic or Minecraft QA."
+}
