@@ -1,0 +1,428 @@
+{
+  "snapshot": "2027-01-02",
+  "source_repository_snapshot": "53 refs / 160 reachable commits",
+  "original_archive_base": "13dc9c46a28dfade7a2a093690860e6d61083851",
+  "files": [
+    {
+      "path": "docs/academy/acervo/LEIA-ME.md",
+      "bytes": 4364,
+      "sha256": "b9a6dffaf48a312ba3c945c1a662149229c7409ece50686c89e4dc82a05f9413",
+      "git_blob": "764e3565c947c95be980f18bc906130cc391ab11"
+    },
+    {
+      "path": "docs/academy/acervo/01-HISTORICO.md",
+      "bytes": 12645,
+      "sha256": "3a2248a8567e04d559678277f8e87bea3eaefeba8532917a30df9cee2de63831",
+      "git_blob": "526214036fd651e5c04ef458017fe340407a6d04"
+    },
+    {
+      "path": "docs/academy/acervo/02-RECONSTRUCAO-SOCIEDADE-ECOLOGIA.md",
+      "bytes": 4734,
+      "sha256": "ea0c780ca43023984dff9e27ec02aeaad086cc71964ab50f634c7763249dc992",
+      "git_blob": "b8190f55d5f894ab5036699e15d88d8b81d8650e"
+    },
+    {
+      "path": "docs/academy/acervo/03-RECONSTRUCAO-NARRATIVA-CULTURA.md",
+      "bytes": 10551,
+      "sha256": "c074424e238b77780ec1e322a029d74c6c13ce6455cbf9a71e95d485a225afa6",
+      "git_blob": "c848079395d77bd35697b4fb5df174e2ac7bce39"
+    },
+    {
+      "path": "docs/academy/acervo/04-LACUNAS-E-PROTOCOLO.md",
+      "bytes": 4474,
+      "sha256": "f026dab71a77968212f99bef5c964c2a88ae10e952d6a07e76f9dae9f38497ac",
+      "git_blob": "a646c2caef287a17c58adebdc568c149e1b56eec"
+    },
+    {
+      "path": "docs/academy/acervo/05-DOCUMENTOS-RECUPERADOS.md",
+      "bytes": 9989,
+      "sha256": "957e8a726d6c8f28768f63ee179acfb18f68d348bd4a3b5855c9b2c9ba041074",
+      "git_blob": "df0387f66a7eae35b9920e963a287816dc905204"
+    },
+    {
+      "path": "docs/academy/acervo/library-study-manifest.json",
+      "bytes": 75639,
+      "sha256": "9cb2416464f3184117f6f240aca0343a7e9a89d3db4cd3c979a7bf3fb7f574f7",
+      "git_blob": "a0e0dec2fdadf2fbb736cf6b3b560b5a260d337c"
+    },
+    {
+      "path": "docs/academy/acervo/inventory-summary.json",
+      "bytes": 699,
+      "sha256": "0861fc447e0f64e2a4166afc0f193acb87773849e2ee8801bc74b9914e6eb99f",
+      "git_blob": "aad8603edbd337716544ba8fd37745103da4a77b"
+    },
+    {
+      "path": "docs/academy/acervo/refs.tsv",
+      "bytes": 3679,
+      "sha256": "da9365b1317ddfc8c1e0c96693999b6d6bc775a2cfd8f1fcdbec76065735be7b",
+      "git_blob": "f5d399a96a393bf8e567c9a34b49cf185a65822c"
+    },
+    {
+      "path": "docs/academy/acervo/text-verified.tsv",
+      "bytes": 52739,
+      "sha256": "e1586aa4fd64f96e1fc7cf09153429c558a008d168ca60fb03bcba57e703120a",
+      "git_blob": "ae3864b5efb9fdb40c4fe812d868abd26a4cd683"
+    },
+    {
+      "path": "docs/academy/acervo/Inventario-GitHub-Historico.zip",
+      "bytes": 929647,
+      "sha256": "511759adf3e041337d9a5de9f2df858fe64845f4d67a62de2ea026f1b586f6e1",
+      "git_blob": "8604d3cd85ca705e4717d9679916c0632aca26cd"
+    },
+    {
+      "path": "docs/academy/acervo/Estudos-Textos-01.zip",
+      "bytes": 1209520,
+      "sha256": "45fb30dc908f780899b2267192dc56832860d1d3d1159cf61bf28a424dd78e28",
+      "git_blob": "6a95fc98045fb98bb1ccb6fe8a5439b25a7755d4"
+    },
+    {
+      "path": "docs/academy/acervo/CHECKPOINT.md",
+      "bytes": 589,
+      "sha256": "e500557ed69188b4e303abe937ce43557563c1b09526b140156ec4833de6a054",
+      "git_blob": "064f5c47f2869fca37a06e001902b9bb723c1eb6"
+    },
+    {
+      "path": "docs/academy/acervo/Estudos-Catalogos-01.zip",
+      "bytes": 4110107,
+      "sha256": "e8a6e159893de242ba180d74aaf2f26d91e6b2c68ae74dc5c7bee3b065cf6d5d",
+      "git_blob": "2420503106eb1b5e96b3cd152ad8d22f2c835428"
+    },
+    {
+      "path": "docs/academy/acervo/Estudos-Catalogos-02.zip",
+      "bytes": 3416426,
+      "sha256": "d1cfe0c33a0b0c7b96c54a0da8397e5e7066f1c0bca3e30e2f74bebd3a723bea",
+      "git_blob": "d4e7450a414e9006c68afeb17405a306a2401dfe"
+    },
+    {
+      "path": "docs/academy/acervo/Estudos-Catalogos-03.zip",
+      "bytes": 6334947,
+      "sha256": "08b1ae0e662c19e26c727de9b68514a093e46abdc7080e03ffc8296cb5fb228a",
+      "git_blob": "288dc69f6ee83e8343be96c50ee6704c86bf235a"
+    },
+    {
+      "path": "docs/academy/acervo/Estudos-Catalogos-04.zip",
+      "bytes": 2777175,
+      "sha256": "ca75001ae7497fde3a1aa0a85e46d1c41164a3c11ac3df2b043db7d0e56f3733",
+      "git_blob": "093a85371c72a8af914f1d437430f91acb8ad557"
+    },
+    {
+      "path": "docs/academy/acervo/Estudos-Catalogos-05.zip",
+      "bytes": 6407991,
+      "sha256": "b50d95430229f771dddd1820c6bf8dad90b642aad003c08d50d5851be555c943",
+      "git_blob": "2a8918ab1a1447ecba3a00aff3747a5ca9380c75"
+    },
+    {
+      "path": "docs/academy/acervo/Estudos-Catalogos-06.zip",
+      "bytes": 5950206,
+      "sha256": "d8be76787d44d7436e8b661f3f757a2ed5becb80966333c2ee860356bd3e0478",
+      "git_blob": "6dc57954e4ad527a23fcde6810586f991fb8961b"
+    },
+    {
+      "path": "docs/academy/acervo/Estudos-Catalogos-07.zip",
+      "bytes": 2592260,
+      "sha256": "e940bd395dab7a85d5cbb4d0d0783fb7ff4efd8398ffac087323c6c1ebb8953f",
+      "git_blob": "017bc6e47cc7e196cdabdbca6dd90aa098f7c3db"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/documentacao-coletanea-2026-12-25/22_SISTEMA_MULTIAGENTE.md",
+      "bytes": 4559,
+      "sha256": "002627d5d2e686c0680a78b8ecfb49a019c59118682483dc39836bb81ad23c9e",
+      "git_blob": "74d4f01015be8d558affc8750e7c24fb692bd8fc"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/prompts-e-diretrizes/VillageMind-Protocolo-7-Agentes.md",
+      "bytes": 8884,
+      "sha256": "0203a1db81cc90b97117a8384c5139ee7de8c925d34bd0ad2d19246ae2c10c1a",
+      "git_blob": "4e81419c47ea775131b2029101b0c0ae5485a9cd"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/prompts-e-diretrizes/VillageMind-Prompt-Mestre-Definitivo-Regente-Solar-Astra-6.3.txt",
+      "bytes": 86242,
+      "sha256": "0610380f63a9de29f0e378ec2e7ab27edcfb709d8b45ebf94af5f648031ac76d",
+      "git_blob": "2ac77b07b462c5e74f0fcf4ff7376002a68786f8"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/documentacao-coletanea-2026-12-25/04_PESQUISAS_CIENTIFICAS.md",
+      "bytes": 45078,
+      "sha256": "06eeec7fbaacd41a2f1f86549e10670423ed5b2a06486e5f842f836917faf107",
+      "git_blob": "04522922ac6f64a46a68f321fc815e5adecd764a"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/documentacao-coletanea-2026-12-25/06_INTELIGENCIA_ARTIFICIAL.md",
+      "bytes": 5243,
+      "sha256": "099840658e68d6417105843228d19850ce07873fc2b18508f993e03e3726f2ee",
+      "git_blob": "b1cb6768eba3be5a364544fd0fe548687a494ec7"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/documentacao-coletanea-2026-12-25/17_MUSICAS_E_EFEITOS_SONOROS.md",
+      "bytes": 4449,
+      "sha256": "1cdd4b99d94acb794d719fa11cd0567fc5bffb0d01d94ed5f22341b045064373",
+      "git_blob": "51beda54a2c418818bd46812e3e8f83722163226"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/documentacao-coletanea-2026-12-25/20_ROADMAP_DE_DESENVOLVIMENTO.md",
+      "bytes": 12480,
+      "sha256": "2294c50c3a0228ed4e2353c1319a5e77b065ebee39533f2e734efb78cd3c6622",
+      "git_blob": "dc88fce4001a51ddec1337bd796a9826cbcce2b8"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/documentacao-coletanea-2026-12-25/01_DOCUMENTO_MESTRE.md",
+      "bytes": 9436,
+      "sha256": "7a4dea604402e461199fc7eb74904d64c01fff95550c500fb6c290bc86d486a2",
+      "git_blob": "2078c768dcdd25b563a144de77d0eae65e2a3632"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/documentacao-coletanea-2026-12-25/08_PROFISSOES_E_ECONOMIA.md",
+      "bytes": 4903,
+      "sha256": "34c35ab1e1d697d52bc699ad7373d708069ae65691901fe16fdd72d75a018665",
+      "git_blob": "b68f8a2e31aa4b4bfe4ed0f56de0330ca7f929c3"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/documentacao-coletanea-2026-12-25/27_FONTES_E_REFERENCIAS.md",
+      "bytes": 6209,
+      "sha256": "318a58701e4c3afdacb50d9e7786be00aeb99c6914e44f700766fbbc6f9baebd",
+      "git_blob": "845d361c6d5730ab1c9e1d23d9149551d9d78546"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/documentacao-coletanea-2026-12-25/14_CONSTRUCOES_E_CIVILIZACOES.md",
+      "bytes": 3913,
+      "sha256": "3b3b00bb2338cba5b9dcba9a5dfa77b46276aa3354542a6c40e3c5e0ae975d93",
+      "git_blob": "0f3241f6414ea3cac205063ea5b199623438a542"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/prompts-e-diretrizes/VillageMind_Prompt_Mestre.txt",
+      "bytes": 35908,
+      "sha256": "3c3b7b9398e3e27efea4d8e675cc8cd84b702c563e14f62a86ecff76f5145f8a",
+      "git_blob": "82b29c5e768e5dac225547dc58e4af94adec0807"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/documentacao-coletanea-2026-12-25/12_MINERIOS_ITENS_E_EQUIPAMENTOS.md",
+      "bytes": 6597,
+      "sha256": "444a5ee9e4ae7d59c76d916691890bb15ee3c5a846a682978e69f302650fdc4b",
+      "git_blob": "bf16b9e7aca39e4552eb27f19fc8b20551c6607b"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/documentacao-coletanea-2026-12-25/18_TESTES_BUGS_E_CORRECOES.md",
+      "bytes": 3678,
+      "sha256": "44742d761188ba1cd92bdb3b3efc83f605cda7f7e641e6dd1ee88ad36e8fb220",
+      "git_blob": "5d55e657059ad43a32a79707be6bb807adb4e730"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/prompts-e-diretrizes/VillageMind_Prompt_Mestre(2).txt",
+      "bytes": 23014,
+      "sha256": "4df0a27742806f2e404981d89ad91cfa5c25e5eb1e5f67c95677e348af3a21c7",
+      "git_blob": "a207f27b7752fd40e72e469c9d234225cc877e54"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/prompts-e-diretrizes/VillageMind-Prompt-Mestre-Orque-Suino-Plugins.txt",
+      "bytes": 48236,
+      "sha256": "5318a160c3946f21f3171b171e759c8a5dbd8b1020e76d71d453ec05622b53b3",
+      "git_blob": "f43966b9e0596adcb97fa5f2a92f7d6a143aef64"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/prompts-e-diretrizes/VillageMind_Prompt_Mestre(1).txt",
+      "bytes": 37077,
+      "sha256": "5747db514d04a583b1b5d6f65ee7185dea6478c3effd9c7e761e260655534373",
+      "git_blob": "786bc9f7fbc7ed04a89d098c7f110d88709f28f2"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/prompts-e-diretrizes/VillageMind-Prompt-Mestre-Astra-6.3-Orc-Solar.txt",
+      "bytes": 20758,
+      "sha256": "58bbfb25fa8ccf8f6c92a211425722df820b18d970d577681d73d83487064b08",
+      "git_blob": "f568958b428bc74607223c0a3cd6ad0abee3f453"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/prompts-e-diretrizes/VillageMind-Prompt-Mestre-Orque-Suino-Atuacao-Facial.txt",
+      "bytes": 77055,
+      "sha256": "58def7a61e5cd3982fcb84ba2ef7890390477847da4eb2bc740a06bad2de6de7",
+      "git_blob": "7f54a5d0cbfba6e51d8693f4ee7c11f3447c71d5"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/documentacao-coletanea-2026-12-25/15_DIRECAO_ARTISTICA.md",
+      "bytes": 6006,
+      "sha256": "5a2cd5ef70eefe1c085c19b34899df0e60109cb5cb62b1a30ccf7bfb9161d183",
+      "git_blob": "ef0aa85483eccecaa368c6ca471c0ca07cfae754"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/prompts-e-diretrizes/VillageMind_Master_Prompt_Ultimate.txt",
+      "bytes": 41238,
+      "sha256": "5cc6d03185c2f3da0d11631637171366efedbfc7d2c62093059a5e8244fd04c4",
+      "git_blob": "0a18d90e83dc0b5e71c6cb92df630c37f4838ec5"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/prompts-e-diretrizes/VillageMind-Prompt-Mestre-Orque-Suino-Revisado.txt",
+      "bytes": 46516,
+      "sha256": "60c97d3928ad95c175050698dcfd6b18edba8604db6a585fd7810d3955ad174a",
+      "git_blob": "14488a8957c1432ef2ac11476c9c0fdd6a595ada"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/documentacao-coletanea-2026-12-25/25_MATRIZ_DE_RASTREABILIDADE.md",
+      "bytes": 220440,
+      "sha256": "0083cfb74a437e1e4238d08a66d1c52d3016947a792a9b7869ee51f966a332ab",
+      "git_blob": "a00b6b7fd05b128c9c6e0ecc40d639853592a3ee"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/prompts-e-diretrizes/VillageMind-Prompt-Mestre-Orque-Suino-Legado-do-Guardiao.txt",
+      "bytes": 59118,
+      "sha256": "6b2236138eedd1a26168fe1db9c9320fa94ff0706271fb0fb2a8ab7ee77ada10",
+      "git_blob": "98e995b0628120a2ea2acdad3f1ff91ee499200a"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/documentacao-coletanea-2026-12-25/26_RELATORIO_DE_AUDITORIA.md",
+      "bytes": 5448,
+      "sha256": "70b56f691385ea94bd8597a26a7b7ba183509a588978d5d663d33c4c32dd19f9",
+      "git_blob": "a111475afa9db6bfd03737be1b3a1697f2763044"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/documentacao-coletanea-2026-12-25/09_GOLEMS.md",
+      "bytes": 22237,
+      "sha256": "76727d0d09452fc15545b99043ed7bb190bc1435e7af89c8ad2ce35107ec51ad",
+      "git_blob": "d632b74f8c59f293d86db799d1f9e26ce86a3f58"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/documentacao-coletanea-2026-12-25/16_MODELOS_E_ANIMACOES.md",
+      "bytes": 5506,
+      "sha256": "7b225c2022301a2f0538f4cd897d3ec7f618b0a6c7348664796467fb6c563c56",
+      "git_blob": "ba50d0cae4763126d5527b2a619b65cb8e939add"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/documentacao-coletanea-2026-12-25/19_COMPATIBILIDADE_E_OTIMIZACAO.md",
+      "bytes": 3546,
+      "sha256": "7c890c94d8f089adf2aea6db5d12b1d4bdb5724b8af14065a05d11611b0b1973",
+      "git_blob": "3b25132dd3ec812202d018d090c81fe6a0bc49c3"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/documentacao-coletanea-2026-12-25/21_IDEIAS_E_INOVACOES.md",
+      "bytes": 5351,
+      "sha256": "a77882b16dc194ea842dfee2e2a8e1db947fb9b55f99d50b0f7891a3e7b52846",
+      "git_blob": "61c8d96f262b322d56cf03be55b6df90c1ab8172"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/prompts-e-diretrizes/VillageMind-Prompt-Mestre-Orque-Suino-Supremo.txt",
+      "bytes": 49651,
+      "sha256": "9603a3678e614e107dcf80ae03024b9fe9dbbdc0e95c9c238403597a935db30e",
+      "git_blob": "5c9ba6ca0466582e298889562d1ac7b998acd7f0"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/prompts-e-diretrizes/VillageMind-Prompt-Roteiro-Orc-Suino.txt",
+      "bytes": 8605,
+      "sha256": "98a39395f9afcb3b2e833ef846cb3ce8729991df0f0c4400e892ad9003b47124",
+      "git_blob": "4d935843192457b10273c349f63a67ecd5fd0184"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/prompts-e-diretrizes/2026-12-25_22h06_PROTOCOLO_CONSOLIDACAO_ORIGINAL.txt",
+      "bytes": 14097,
+      "sha256": "785b74eee736c659874bb8cdf083312c8d75e44cf37136a30e2adad569fe9a51",
+      "git_blob": "a192f43f1fc028af7312af8026f4d9858bc62a2b"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/prompts-e-diretrizes/VillageMind_Prompt_Mestre_102_Golens.txt",
+      "bytes": 26830,
+      "sha256": "9a342922a90e0525cedd784aa8319052940a8909402e83bbaad875af95e0c372",
+      "git_blob": "d269a60e7a4e332000a2c469ac3391cfa9a45755"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/documentacao-coletanea-2026-12-25/29_CONTEXTO_PARA_NOVAS_IAS.md",
+      "bytes": 5104,
+      "sha256": "1c4f635bff533aad23f0aab80223962d65b3c6ba59adf74b5686a2860c55feca",
+      "git_blob": "29baa88ada019a1332b511a748f7e76169de41c0"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/prompts-e-diretrizes/VillageMind-Prompt-Mestre-Orque-Suino-Descoberta-Musical.txt",
+      "bytes": 82109,
+      "sha256": "a152dbf07d8d55aa6f79a6e4dca45eeb733d80572d1348acb7146f12cb0be829",
+      "git_blob": "a9b2619a37bdb735c1221745de6e9a7a061b56ae"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/documentacao-coletanea-2026-12-25/11_MAGIA_ALQUIMIA_E_CHAKRA.md",
+      "bytes": 2800,
+      "sha256": "a2f5c90faa78e7664f0cb7ac4d0ed10eb0c50fffa4050acb14a23347e87bc9a4",
+      "git_blob": "430127602aea2036c61ce531be38de4a4e18bd41"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/documentacao-coletanea-2026-12-25/13_MOBS_E_CRIATURAS.md",
+      "bytes": 3778,
+      "sha256": "a32100f2854b959c4302990649636d8e59051219d23c7fca3fcdab8933da88d6",
+      "git_blob": "7cb822f5a8b9eb961dbebd9ab98a4e9363e03134"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/prompts-e-diretrizes/VillageMind-Prompt-Mestre-Orque-Suino-Direcao-Cinematografica.txt",
+      "bytes": 72379,
+      "sha256": "a762cec86c7c95f2c346aa951a7b9ff41729c4082aaf508dce7d54198c0a9b02",
+      "git_blob": "4a22cfc79e2111a1ff3609040642042e676b58cb"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/documentacao-coletanea-2026-12-25/07_ALDEOES_E_SOCIEDADE.md",
+      "bytes": 3768,
+      "sha256": "a79072def777e2968d01a63310e6ec337d15a222a7e4d7a41c456b3ffa55cca0",
+      "git_blob": "2b7477855d9ffcdc4eb7971f29629d92e06ff0e6"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/prompts-e-diretrizes/VillageMind_Projeto_Tita_Prompt_Mestre_V2.txt",
+      "bytes": 79349,
+      "sha256": "af67fbed15f7f1e1868f060407344f3da523ed4cea9160d21a5634c032e20ad5",
+      "git_blob": "f8b4f6f25e446351f42957a0f63d7087ef4cb7c4"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/documentacao-coletanea-2026-12-25/23_REGISTRO_DE_DECISOES.md",
+      "bytes": 4885,
+      "sha256": "b072b6cc6d8fd6f99267f40f04611b586bf3c4d59729b74a13502e2045db0cb8",
+      "git_blob": "068bfdb1d8e687623639c23268d90aaea3bdcb20"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/documentacao-coletanea-2026-12-25/28_CHANGELOG.md",
+      "bytes": 4260,
+      "sha256": "b0f9892a9ecb229aa0a45fe3d904750e9efbb88d8a004d4fa9e6624e41ad4210",
+      "git_blob": "b646359f78d16d081bf1cda3c3fde0269e71e4c5"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/prompts-e-diretrizes/VillageMind-Prompt-Mestre-Refinamento-Cognitivo.txt",
+      "bytes": 16309,
+      "sha256": "b118c340fe865666ac71f0d3db5475647063eabb64f22964a768b77ffbadf255",
+      "git_blob": "13b5df7ef74801246c77fddafab381769cb31fa3"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/documentacao-coletanea-2026-12-25/05_ARQUITETURA_TECNICA.md",
+      "bytes": 4875,
+      "sha256": "bbb42922be0730a254f47fc365cb56991f390b745276b649a80078bd071c437d",
+      "git_blob": "c0f04a17e09c37b4e6feb8359298339422dedd41"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/prompts-e-diretrizes/VillageMind-Prompt-Mestre-Orque-Suino-Despertar-Emocional.txt",
+      "bytes": 65451,
+      "sha256": "cfc1310c6c56b87e475a99978cc6531b86fd0713035f96d524cd15e79ba0fbf8",
+      "git_blob": "b0ca716c6ef970b75a31d41af1388fe4a4039e19"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/prompts-e-diretrizes/VillageMind_Prompt_Mestre(3).txt",
+      "bytes": 16129,
+      "sha256": "d4b3e9a93dd3ee5f91782be3e28c9f07e8fdae3b82e86b19af2be28fe9cca48b",
+      "git_blob": "2a850e1c21e91c02cb25bc9b76a895ec695743cf"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/prompts-e-diretrizes/VillageMind_Diretriz_de_Excelencia.txt",
+      "bytes": 17650,
+      "sha256": "dd99ab19aa0a71e020213a079d037e89355ff860b52f926a15b6c282c2ee3e6a",
+      "git_blob": "13545385e2c556932cd17694e36b52abf4fde164"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/documentacao-coletanea-2026-12-25/10_MAQUINAS_E_TECNOLOGIAS.md",
+      "bytes": 3748,
+      "sha256": "ebaa736e08949ce2e66df10a51577178eb969a2edd2de11726db12cb0de9e785",
+      "git_blob": "d5c993596f7fb1c31e33a80f5da4ac995cbbf4cf"
+    },
+    {
+      "path": "docs/academy/acervo/documentos/prompts-e-diretrizes/VillageMind-Prompt-Mestre-Regente-Solar-Edicao-Cinematografica.txt",
+      "bytes": 44984,
+      "sha256": "ee02187757ea05c3de98be930076edb37de6785fadccf5daf08ec8e27ac796e9",
+      "git_blob": "7a280e7c2901fd30285b6accf5da238703c48e4b"
+    },
+    {
+      "path": "docs/academy/00-LEIA-PRIMEIRO.md",
+      "bytes": 8955,
+      "sha256": "c0d008b0c9170bbd7bc5b4eee742ea37c1caddfb5322bff1ac7c6dc9b67d7671",
+      "git_blob": "0eb1cb19f389d09ef882562a7f949289191f027e"
+    }
+  ],
+  "scope": "Manifesto dos arquivos curados e índices públicos. Não inclui inventário privado, conversas privadas, música protegida nem JARs/mídia histórica não reavaliados. Mantém versões anteriores."
+}

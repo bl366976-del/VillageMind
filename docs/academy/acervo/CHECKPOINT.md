@@ -1,2 +1,2 @@
-# Checkpoint histórico em andamento
-Textos e inventário público foram preservados neste checkpoint. Os pacotes de catálogos visuais apontados no manifesto estão em fase de publicação/verificação. Não tratar como entrega final, não usar como base Minecraft. Os originais continuam na Biblioteca. Não há mídia privada no checkpoint.
+# Acervo histórico — etapa de publicação concluída
+Este documento substitui o aviso de checkpoint de preparação. Textos e catálogos curados autorizados estão agrupados em oito ZIPs independentes, o inventário Git público em ZIP separado, com manifesto SHA-256 e links de acesso direto aos documentos técnicos selecionados. Originais privados e arquivos excluídos foram preservados na fonte, não publicados. Esta não é uma nova versão do Minecraft mod. A revisão data o estado desta auditoria: novos estudos devem ser acrescentados e validados, nunca apagar históricos.
